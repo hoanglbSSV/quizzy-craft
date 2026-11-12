@@ -97,3 +97,8 @@ Nếu kịch bản cần dạng khác (đoán bóng đen, chọn A/B/C, so sánh
    đi qua `waitTo`/`later`; hiệu ứng bằng CSS animation/transition hoặc canvas trong vòng lặp `requestAnimationFrame` có sẵn.
    Thêm âm thanh mới vào đối tượng `sfx` (WebAudio) – chúng tự được dựng offline khi render.
 4. Kiểm tra lại video mẫu `quiz-data.js` vẫn chạy bình thường (chụp snap) trước khi báo xong.
+
+## Dạng "ảnh zoom → chọn A/B/C" (đã có sẵn, không cần sửa code)
+Dùng `zoom.html` + `zoom-app.js` + `zoom-style.css`; mẫu dữ liệu: `videos/minecraft-zoom-30.js` (bản dài) và `videos/minecraft-zoom-short.js` (Shorts ≤ 58s).
+Muốn làm video cùng dạng cho game/chủ đề khác: copy file dữ liệu, đổi `title`, `rounds` (màu/diện tích zoom), `questions` (`choices` 3 mục, `correct` 0..2, `image`, `x,y` tâm crop), `hook`, `outro`, `audio`. Render bằng `--page=zoom.html`.
+Chạy `node tools/voice-list.mjs <file dữ liệu>` để sinh danh sách thoại cho người thu. Chi tiết cảnh/timeline: đầu `zoom-app.js`.

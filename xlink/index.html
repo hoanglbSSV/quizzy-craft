@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>XLINK – Launching Video</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="xlink.css">
+</head>
+<body>
+<div id="stage">
+  <div id="bgDark" class="layer"></div>
+  <div id="bgBrand" class="layer"></div>
+  <canvas id="fx" width="1920" height="1080" class="layer"></canvas>
+  <!-- các cảnh s1…s6 được tạo bởi scenes/*.js và chèn trước #grain -->
+  <div id="grain" class="layer"></div>
+  <div id="vignette" class="layer"></div>
+  <div id="flash" class="layer"></div>
+  <div id="cap"><span></span></div>
+  <div id="demoTag">Dữ liệu minh họa</div>
+</div>
+
+<!-- dữ liệu video (?data=xlink/xlink-launch.js) -->
+<script>
+  (function () {
+    var d = new URLSearchParams(location.search).get('data') || 'xlink/xlink-launch.js';
+    if (!/^[\w.\/-]+\.js$/.test(d) || d.indexOf('..') >= 0) d = 'xlink/xlink-launch.js';
+    document.write('<script src="../' + d + '"><\/script>');
+  })();
+</script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vo-durations.js"></script>
+<script src="timeline.js"></script>
+<script src="core.js"></script>
+<script src="comps.js"></script>
+<script src="scenes/s1.js"></script>
+<script src="scenes/s2.js"></script>
+<script src="scenes/s3a.js"></script>
+<script src="scenes/s3b.js"></script>
+<script src="scenes/s4.js"></script>
+<script src="scenes/s5.js"></script>
+<script src="scenes/s6.js"></script>
+<script src="boot.js"></script>
+</body>
+</html>

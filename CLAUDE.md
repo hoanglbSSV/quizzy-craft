@@ -14,6 +14,11 @@ Không tự sửa `quiz-data.js` (đó là video mẫu #1); mỗi video mới l�
 - `images/` – ảnh đáp án (PNG nền trong suốt; bản gốc nếu đã tách nền nằm ở `images/original/`). Thiếu ảnh → tự dùng emoji. Ảnh nền trắng đặc: `node tools/remove-bg.mjs`.
 - `audio/` – nhạc nền + thoại (khai báo trong khối `audio` của file dữ liệu; script tự trộn, nhạc tự hạ khi có thoại).
 - `tools/render.mjs` – script Puppeteer render MP4. `tools/virtual-clock.js` – đồng hồ ảo (render xác định, không giật).
+- **Dạng video thứ 2 — ảnh zoom, chọn A/B/C** (Minecraft block...): `zoom.html` + `zoom-app.js` + `zoom-style.css` (dùng chung `style.css`,
+  `tools/render.mjs`, đồng hồ ảo). Dữ liệu: `videos/minecraft-zoom-30.js` (10 phút, ngang là bản chính), `videos/minecraft-zoom-short.js`
+  (Shorts 58s, 4 câu). Ảnh: `images/minecraft-blocks/<ten-kebab>.png`; thoại: `audio/video 2/` (xem `scripts/minecraft-zoom-voice-list.md`,
+  sinh bằng `node tools/voice-list.mjs <data.js...>`). Giao diện kiểu Minecraft (font pixel trong `fonts/`, texture vẽ bằng canvas, mỗi vòng = một thế giới: Overworld/Caves/Desert/Nether/End). Thiếu ảnh → ô pixel màu giả. Tâm crop từng block chỉnh trong bảng `CROP` ở đầu file dữ liệu.
+- **Dạng video thứ 3 — video giới thiệu sản phẩm XLINK HRM (tiếng Việt, 16:9, 30fps, 4:50)**: thư mục `xlink/` (`timeline.js` là nguồn thời gian + 41 clip lời đọc, `scenes/s1…s6`, `core.js`, `comps.js`, `boot.js`, `xlink-launch.js`, `tools/`). Brief: `source/xlink-hrm/XLINK_video_brief.md` (mục 11 = trạng thái); lời đọc/giọng/nhạc: `source/xlink-hrm/XLINK_voice_script.md`. Khác dạng quiz: nội dung tiếng **Việt**, không dùng skill make-quiz-video. Render: `node tools/render.mjs --page=xlink/index.html --data=xlink/xlink-launch.js --formats=landscape --fps=30 --crf=18`. Chưa có VO/nhạc: khi có file thoại chạy `node xlink/tools/vo-durations.mjs` rồi `check-timeline.mjs`; phụ đề SRT: `xlink/tools/xlink-srt.mjs`.
 - `README.md` – hướng dẫn dùng cho chủ kênh.
 
 ## Lệnh
@@ -21,6 +26,8 @@ Không tự sửa `quiz-data.js` (đó là video mẫu #1); mỗi video mới l�
 - `node tools/render.mjs --data=videos/<ten>.js --snap=1.5,6,10,40` – chụp PNG kiểm tra bố cục (nhanh, nên luôn chạy trước)
 - `node tools/render.mjs --data=videos/<ten>.js` – render 2 MP4 vào `out/` (~5 phút mỗi định dạng cho video 43s)
 - `node tools/render.mjs --data=videos/<ten>.js --audio-only` – chỉ dựng/ghép âm thanh (nhanh) -> `out/<ten>_mix.wav`
+- Dạng zoom: thêm `--page=zoom.html`, ví dụ `node tools/render.mjs --page=zoom.html --data=videos/minecraft-zoom-30.js --formats=landscape --snap=25,32.5`
+- Render bị ngắt giữa chừng (Chrome/máy chết): chạy LẠI ĐÚNG LỆNH, script tiếp tục từ đoạn dở (đoạn lưu ở `out/*.parts-*/`, tự xoá khi xong).
 - Tuỳ chọn: `--formats=shorts|landscape`, `--limit=N`, `--fast`, `--no-sfx`, `--no-voice`, `--no-music`, `--crf=N`
 
 ## Quy tắc

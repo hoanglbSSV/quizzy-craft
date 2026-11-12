@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zoom Quiz (A/B/C) – Template</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="zoom-style.css">
+</head>
+<body class="zpage">
+  <!-- Dạng video "ảnh zoom → chọn A/B/C → mở ảnh". Dùng chung khung/nền/SFX với index.html (quiz emoji) -->
+  <div id="viewport">
+    <div id="stage">
+      <div id="bg"><div id="rays"></div><div id="blocks"></div></div>
+      <div id="scene"></div>
+      <canvas id="fx" width="1080" height="1920"></canvas>
+    </div>
+  </div>
+
+  <div id="start">
+    <button id="startBtn">▶ PLAY</button>
+    <p>
+      <b>Space</b> chạy lại &nbsp;•&nbsp; <b>M</b> tắt/bật SFX<br>
+      URL: <code>?format=landscape</code> <code>?data=videos/minecraft-zoom-short.js</code><br>
+      <code>?autoplay=1</code> <code>?loop=1</code> <code>?mute=1</code> <code>?debug=1</code>
+    </p>
+  </div>
+
+  <!-- Nạp file dữ liệu: mặc định videos/minecraft-zoom-30.js, hoặc ?data=duong/dan.js -->
+  <script>
+    (function () {
+      var d = new URLSearchParams(location.search).get('data') || 'videos/minecraft-zoom-30.js';
+      if (!/^[\w.\/-]+\.js$/.test(d) || d.indexOf('..') >= 0) d = 'videos/minecraft-zoom-30.js';
+      document.write('<script src="' + d + '"><\/script>');
+    })();
+  </script>
+  <script src="zoom-app.js"></script>
+</body>
+</html>
