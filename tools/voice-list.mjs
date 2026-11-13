@@ -1,5 +1,5 @@
 // Sinh danh sách file thoại cần thu từ file dữ liệu dạng zoom (voice + voiceText + câu hỏi).
-// Dùng: node tools/voice-list.mjs videos/minecraft-zoom-30.js [videos/minecraft-zoom-short.js ...] > scripts/xxx.md
+// Dùng: node tools/voice-list.mjs videos/minecraft-zoom-30.js [videos/minecraft-zoom-short.js ...] > scripts/minecraft-zoom/minecraft-zoom-voice-list.md
 import { readFileSync } from 'node:fs';
 import { resolve, basename } from 'node:path';
 import vm from 'node:vm';

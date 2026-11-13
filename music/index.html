@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Music visualizer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage"><canvas id="c" width="1920" height="1080"></canvas></div>
+<div id="ui">
+  <div id="bar">
+    <button id="play">▶</button>
+    <input id="seek" type="range" min="0" max="1000" value="0">
+    <span id="time">0:00.00</span>
+    <span id="st" title="trạng thái cue hiện tại"></span>
+    <button id="dl" title="Tải lyrics.json đã chỉnh (D)">⭳ lyrics.json</button>
+  </div>
+  <div id="help">Space phát/dừng · ←/→ tua 2s (Shift 0,1s) · ↑/↓ chọn cue · S đặt start = bây giờ · E đặt end · V đổi draft/verified · D tải JSON</div>
+  <div id="cues"></div>
+</div>
+<script src="player.js"></script>
+</body>
+</html>

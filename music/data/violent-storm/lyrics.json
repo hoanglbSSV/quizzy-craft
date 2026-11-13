@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 1,
+  "slug": "violent-storm",
+  "timingStatus": "draft",
+  "method": "faster-whisper medium.en (CPU, int8) word timestamps trên bản thu đầy đủ + cửa sổ bổ sung; start=onset ASR, end=phán đoán. Chưa nghe đối chiếu.",
+  "note": "Bản thu hát lặp verse1/pre/chorus1 hai lần, nhiều lần \"Have mercy\" hơn lời đã dán; cue theo bản thu. Dòng không nghe thấy ở chỗ lặp nằm trong \"unplaced\".",
+  "cues": [
+    {
+      "id": "v1-1",
+      "start": 0,
+      "end": 3.3,
+      "text": "I hear silence around me",
+      "sectionId": "v1",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "v1-2",
+      "start": 3.4,
+      "end": 7,
+      "text": "Clouds are moving in",
+      "sectionId": "v1",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "v1-3",
+      "start": 7.3,
+      "end": 10.9,
+      "text": "Dark heavens above me",
+      "sectionId": "v1",
+      "status": "draft",
+      "basis": "medium-window"
+    },
+    {
+      "id": "v1-4",
+      "start": 11.1,
+      "end": 13.5,
+      "text": "So hard to take in",
+      "sectionId": "v1",
+      "status": "draft",
+      "basis": "medium-window"
+    },
+    {
+      "id": "p1-1",
+      "start": 13.7,
+      "end": 16.3,
+      "text": "I feel so alive",
+      "sectionId": "p1",
+      "status": "draft",
+      "basis": "medium-window"
+    },
+    {
+      "id": "p1-2",
+      "start": 16.5,
+      "end": 17.7,
+      "text": "Adrenaline is pumping",
+      "sectionId": "p1",
+      "status": "draft",
+      "basis": "medium-window"
+    },
+    {
+      "id": "p1-3",
+      "start": 17.8,
+      "end": 19.9,
+      "text": "I'm in overdrive",
+      "sectionId": "p1",
+      "status": "draft",
+      "basis": "medium-window"
+    },
+    {
+      "id": "p1-4",
+      "start": 20.1,
+      "end": 22.6,
+      "text": "Needing to be found",
+      "sectionId": "p1",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "c1-1",
+      "start": 27.7,
+      "end": 29.1,
+      "text": "Violent storm",
+      "sectionId": "c1",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "c1-2",
+      "start": 29.2,
+      "end": 31.8,
+      "text": "I can see it coming in the distance",
+      "sectionId": "c1",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "c1-3",
+      "start": 31.9,
+      "end": 35.4,
+      "text": "Once more there's no way to resist it",
+      "sectionId": "c1",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "c1-4",
+      "start": 35.5,
+      "end": 38.5,
+      "text": "Break free from our mutual existence",
+      "display": "Break free from our\nmutual existence",
+      "sectionId": "c1",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "c1-5",
+      "start": 38.7,
+      "end": 45,
+      "text": "Have mercy, oh violent storm",
+      "sectionId": "c1",
+      "status": "draft",
+      "basis": "medium (Have/mercy/oh; \"violent storm\" ASR không nghe, end = nốt ngân ước lượng)"
+    },
+    {
+      "id": "c1-6",
+      "start": 55.1,
+      "end": 64.5,
+      "text": "Have mercy, oh violent storm",
+      "sectionId": "c1",
+      "status": "draft",
+      "basis": "medium (Have/mercy/oh…; end ước lượng)"
+    },
+    {
+      "id": "c1-7",
+      "start": 68.2,
+      "end": 75,
+      "text": "Have mercy, oh violent storm",
+      "sectionId": "c1",
+      "status": "draft",
+      "basis": "medium (Have/mercy/whoa; end ước lượng)"
+    },
+    {
+      "id": "v1b-1",
+      "start": 76.6,
+      "end": 78.8,
+      "text": "I hear silence around me",
+      "sectionId": "v1b",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "v1b-2",
+      "start": 78.9,
+      "end": 82,
+      "text": "Clouds are moving in",
+      "sectionId": "v1b",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "v1b-3",
+      "start": 83.4,
+      "end": 85.5,
+      "text": "Dark heavens above me",
+      "sectionId": "v1b",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "v1b-4",
+      "start": 85.6,
+      "end": 88.2,
+      "text": "So hard to take in",
+      "sectionId": "v1b",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "p1b-1",
+      "start": 88.5,
+      "end": 90.5,
+      "text": "I feel so alive",
+      "sectionId": "p1b",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "p1b-2",
+      "start": 90.6,
+      "end": 92.3,
+      "text": "Adrenaline is pumping",
+      "sectionId": "p1b",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "p1b-3",
+      "start": 92.4,
+      "end": 93.9,
+      "text": "I'm in overdrive",
+      "sectionId": "p1b",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "p1b-4",
+      "start": 94.1,
+      "end": 97.2,
+      "text": "Needing to be found",
+      "sectionId": "p1b",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "c1b-2",
+      "start": 103.8,
+      "end": 107.4,
+      "text": "I can see it coming in the distance",
+      "sectionId": "c1b",
+      "status": "draft",
+      "basis": "medium-window"
+    },
+    {
+      "id": "c1b-3",
+      "start": 107.5,
+      "end": 111.1,
+      "text": "Once more there's no way to resist it",
+      "sectionId": "c1b",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "c1b-4",
+      "start": 111.2,
+      "end": 114.1,
+      "text": "Break free from our mutual existence",
+      "display": "Break free from our\nmutual existence",
+      "sectionId": "c1b",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "c1b-5",
+      "start": 114.2,
+      "end": 121.9,
+      "text": "Have mercy, oh violent storm",
+      "sectionId": "c1b",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "c1b-6",
+      "start": 122,
+      "end": 128.7,
+      "text": "Have mercy, oh violent storm",
+      "sectionId": "c1b",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "c1b-7",
+      "start": 128.8,
+      "end": 133.9,
+      "text": "Have mercy, oh violent storm",
+      "sectionId": "c1b",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "v2-1",
+      "start": 134.3,
+      "end": 136.1,
+      "text": "Rumble's getting louder",
+      "sectionId": "v2",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "v2-2",
+      "start": 136.2,
+      "end": 138,
+      "text": "The ground is shaking",
+      "sectionId": "v2",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "v2-3",
+      "start": 138.1,
+      "end": 142.6,
+      "text": "Realise the power of madness closing in",
+      "display": "Realise the power of madness\nclosing in",
+      "sectionId": "v2",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "p2-1",
+      "start": 146.6,
+      "end": 148.8,
+      "text": "I feel so alive",
+      "sectionId": "p2",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "p2-2",
+      "start": 148.9,
+      "end": 150.6,
+      "text": "Adrenaline is pumping",
+      "sectionId": "p2",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "p2-3",
+      "start": 150.7,
+      "end": 152.4,
+      "text": "I'm in overdrive",
+      "sectionId": "p2",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "p2-4",
+      "start": 152.5,
+      "end": 154.4,
+      "text": "Needing to be found",
+      "sectionId": "p2",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "c2-1",
+      "start": 160.4,
+      "end": 162.4,
+      "text": "Violent storm",
+      "sectionId": "c2",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "c2-5",
+      "start": 172,
+      "end": 177.6,
+      "text": "Have mercy, oh violent storm",
+      "sectionId": "c2",
+      "status": "draft",
+      "basis": "medium"
+    },
+    {
+      "id": "c2-6",
+      "start": 185.4,
+      "end": 192,
+      "text": "Have mercy, oh violent storm",
+      "sectionId": "c2",
+      "status": "draft",
+      "basis": "medium (cuối bài; end = nốt ngân ước lượng)"
+    }
+  ],
+  "unplaced": [
+    {
+      "id": "c1b-1",
+      "sectionId": "c1b",
+      "text": "Violent storm",
+      "hint": "nhiều khả năng ~102–103,7 s (trước \"I can see it coming\" ở 103,8 s)"
+    },
+    {
+      "id": "c2-2",
+      "sectionId": "c2",
+      "text": "I can see it coming in the distance",
+      "hint": "khoảng trống ASR 162,4–172,0 s"
+    },
+    {
+      "id": "c2-3",
+      "sectionId": "c2",
+      "text": "Once more there's no way to resist it",
+      "hint": "khoảng trống ASR 162,4–172,0 s"
+    },
+    {
+      "id": "c2-4",
+      "sectionId": "c2",
+      "text": "Break free from our mutual existence",
+      "hint": "khoảng trống ASR 162,4–172,0 s"
+    },
+    {
+      "id": "c2-5b",
+      "sectionId": "c2",
+      "text": "Have mercy, oh violent storm",
+      "hint": "lời gốc có 3 lần ở chorus cuối; ASR chỉ nghe 2 (172,0 và 185,4 s)"
+    }
+  ]
+}

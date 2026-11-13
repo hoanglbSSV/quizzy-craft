@@ -1,0 +1,90 @@
+/* =====================================================================
+   Bố cục DỌC 1080x1920 (Shorts) — chỉ có hiệu lực khi body.port (?format=shorts).
+   Vùng an toàn Shorts: chừa đáy ~380px (y > 1540) và vài chục px lề; nội dung quan trọng nằm trong y 140..1540, x 40..1040.
+   ===================================================================== */
+.port #stage{width:1080px;height:1920px}
+.port .b-rays{top:42%}
+.port .b-ground{height:60px}
+
+/* ---------- Tiêu đề chung ---------- */
+.port .hd{left:40px;right:40px;top:140px;height:72px}
+.port .tchip{height:68px;font-size:30px;padding:0 24px 0 18px;gap:14px}
+.port .tchip .ico{height:38px}
+.port .rchip{display:none}
+.port .qn{font-size:24px}
+.port .done18{bottom:auto;top:1112px;font-size:30px}
+
+/* ---------- 1) Đoán nhân vật ---------- */
+.port .pcard{left:140px;top:250px;width:800px;height:830px;transform:rotate(-1deg)}
+.port .pc-h{height:84px;font-size:38px}
+.port .pc-img{left:92px;top:108px;width:600px;height:600px}
+.port .pc-f{left:40px;right:40px;top:722px;height:70px}
+.port .pc-f .nm{font-size:42px}
+.port .cprompt{display:none}
+.port .tm.hearts{left:90px;top:1098px;width:900px;height:88px;gap:14px;padding:0 20px}
+.port .tm.hearts .tn{font-size:46px;width:60px}
+.port .tm.hearts .tp{width:64px}
+.port .choices.cc{left:90px;top:1204px;width:900px;gap:14px}
+.port .cc .choice{height:100px;font-size:42px;gap:18px}
+.port .cc .choice b{width:70px;height:70px;font-size:42px}
+
+/* ---------- 2) Tìm ô khác ---------- */
+.port .gpanel{left:0;top:216px;width:1080px;height:920px}
+.port .osign{display:none}
+.port .rcol{left:60px;top:1150px;width:960px;height:380px}
+.port .onote{position:absolute;left:0;top:200px;width:100%;margin:0;padding:12px;font-size:26px}
+.port .tm.xp,.port .q-odd .onote~.tm.xp{top:0;width:960px;height:180px}
+.port .tm.xp .tn{font-size:56px}
+.port .oans,.port .q-odd .onote~.oans{top:0;width:960px;flex-direction:row;justify-content:center;align-items:center;gap:26px}
+.port .oans .ok{font-size:30px}
+.port .oans .onum{font-size:46px;padding:10px 24px}
+.port .q-odd.revealed .onote{display:none}
+.port .cmp{top:92px;width:960px;justify-content:center;gap:100px}
+.port .zb{width:240px}
+.port .zbi{width:240px;height:240px}
+.port .zb b{font-size:26px;margin-top:8px}
+.port .ring{width:90px;height:90px;margin:-45px 0 0 -45px}
+
+/* ---------- 3) Nhớ block ---------- */
+.port .mbanner{top:240px}
+.port .mbanner span{font-size:40px;padding:12px 28px}
+.port .mbanner.big{top:760px}
+.port .mbanner.big span{font-size:84px;padding:26px 40px}
+.port .q-mem.memorize .mbanner,.port .q-mem.guess .mbanner{left:0;right:0;text-align:center;top:240px}
+.port .shelfwrap{top:340px;height:720px}
+.port .shelf{width:calc(var(--cs)*2 + 30px)}
+.port .shelf.two{width:calc(var(--cs)*3 + 60px)}
+.port .tm.gems{right:auto;left:50%;transform:translateX(-50%);top:1090px;height:90px}
+.port .tm.gems .tn{font-size:46px}
+.port .choices.mc{left:40px;right:40px;top:1220px;gap:20px}
+.port .mc .choice{height:200px}
+.port .mc .choice b{width:56px;height:56px;font-size:34px}
+.port .mc .choice span{font-size:30px}
+.port .mc .choice.sm span{font-size:24px}
+
+/* ---------- Thẻ chuyển vòng ---------- */
+.port .zr-box{padding:50px 40px;max-width:980px}
+.port .zr-l{font-size:50px;text-align:center;line-height:1.4}
+.port .zr-s{font-size:32px;text-align:center}
+.port .zr-bar{flex-wrap:wrap;justify-content:center;max-width:700px}
+
+/* ---------- Hook ---------- */
+.port .htitle{top:190px;column-gap:20px}
+.port .zl{font-size:88px}
+.port .zl:first-child{font-size:100px}
+.port .hcards{top:700px;gap:30px;transform:scale(.62);transform-origin:50% 0}
+.port .hline{top:1130px;flex-direction:column;gap:10px;font-size:50px}
+.port .hline i{display:none}
+
+/* ---------- Outro ---------- */
+.port .osc{top:210px}
+.port .sc1{font-size:46px}
+.port .ranks{top:420px;flex-wrap:wrap;gap:16px;padding:0 40px}
+.port .rank{width:460px;height:200px}
+.port .obanner{top:420px;height:auto}
+.port .ocards{flex-direction:column;gap:22px;align-items:center}
+.port .ocard{height:120px;font-size:42px;width:520px}
+.port .sub-wrap{top:1010px}
+.port .sub-btn{font-size:64px;padding:18px 54px}
+.port .hand{top:1130px;right:210px}
+.port .ofinal{top:640px;font-size:54px}

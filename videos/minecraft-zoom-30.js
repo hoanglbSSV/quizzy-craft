@@ -1,7 +1,7 @@
 /* =====================================================================
    VIDEO: "Guess the Minecraft Block! 30 Zoom Challenges" (10:00, ngang 1920x1080 là bản chính)
    Trang dựng: zoom.html  —  node tools/render.mjs --page=zoom.html --data=videos/minecraft-zoom-30.js --formats=landscape
-   Kịch bản gốc: scripts/minecraft-zoom-quiz-10-min.md
+   Kịch bản gốc: scripts/minecraft-zoom/minecraft-zoom-quiz-10-min.md
 
    Mỗi câu: [vòng, đáp án đúng, "A|B|C" (đúng thứ tự hiển thị), lời hỏi (= thoại q), lời đáp (= thoại a), màu giả, tâm crop]
    - Ảnh: images/minecraft-blocks/<ten-dap-an-kebab>.png (thiếu file -> ô pixel màu giả để xem bố cục)
@@ -131,7 +131,7 @@
       sfxVolume: 0.6
     },
 
-    // Danh sách thoại cho người thu — tools/voice-list.mjs đọc phần này để sinh scripts/minecraft-zoom-voice-list.md
+    // Danh sách thoại cho người thu — tools/voice-list.mjs đọc phần này để sinh scripts/minecraft-zoom/minecraft-zoom-voice-list.md
     voiceText: {
       hook1: 'Can you recognize a Minecraft block from this close?',
       hook2: 'Thirty blocks. Five rounds. Choose A, B, or C.',

@@ -92,4 +92,4 @@ Nếu bổ sung ảnh AI, ưu tiên moodboard hoặc hình chuyển trang mang t
 
 ## Áp dụng trong workspace
 
-Các file mới nằm trong `scripts/`, cùng cách tổ chức bộ kịch bản hiện có. Khi triển khai, có thể tạo trang sổ tay riêng để xuất PDF và một timeline riêng để dựng video; pipeline hiện tại cần kiểm tra và điều chỉnh theo hai đầu ra đó. Với yêu cầu hiện tại, bàn giao nội dung và style, chưa triển khai trang HTML, PDF hay render MP4.
+Các file mới nằm trong `scripts/hue-2026/`, cùng cách tổ chức bộ kịch bản hiện có. Khi triển khai, có thể tạo trang sổ tay riêng để xuất PDF và một timeline riêng để dựng video; pipeline hiện tại cần kiểm tra và điều chỉnh theo hai đầu ra đó. Với yêu cầu hiện tại, bàn giao nội dung và style, chưa triển khai trang HTML, PDF hay render MP4.

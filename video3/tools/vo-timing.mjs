@@ -1,5 +1,5 @@
 // Đo thoại video 3: thời lượng + mốc từng câu (dùng cho phụ đề burn-in và canh thoại khớp hình).
-// Nguồn chữ: scripts/minecraft-real-world-voice-list.md (mục "### tên-file.mp3"). Nguồn âm: audio/video 3/*.mp3
+// Nguồn chữ: scripts/minecraft-real-world/minecraft-real-world-voice-list.md (mục "### tên-file.mp3"). Nguồn âm: audio/video 3/*.mp3
 // Cách làm: ffmpeg silencedetect tìm các khoảng lặng, rồi ghép N-1 khoảng lặng phù hợp nhất với ranh giới N câu
 // (so với vị trí dự đoán theo số ký tự). Không có khoảng lặng phù hợp thì chia theo tỉ lệ ký tự.
 // Chạy: node video3/tools/vo-timing.mjs   ->  video3/vo-timing.js  (window.V3_VO)
@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const AUDIO = join(ROOT, 'audio', 'video 3');
-const md = readFileSync(join(ROOT, 'scripts', 'minecraft-real-world-voice-list.md'), 'utf8');
+const md = readFileSync(join(ROOT, 'scripts', 'minecraft-real-world', 'minecraft-real-world-voice-list.md'), 'utf8');
 const ffmpeg = process.env.FFMPEG_PATH || 'ffmpeg';
 
 // Tên file thu thực tế đôi khi lệch tên trong kịch bản (vd. l10-herobrine-a.mp3 đang được lưu là l11-herobrine-a.mp3)

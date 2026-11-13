@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "slug": "violent-storm",
+  "status": "draft",
+  "note": "Mốc suy ra từ mốc lời ASR + khoảng trống, chưa đối chiếu cấu trúc theo nghe. gain: verse .55 / pre .75 / chorus 1 / instrumental .6.",
+  "sections": [
+    {
+      "id": "v1",
+      "label": "Verse 1",
+      "start": 0,
+      "end": 13.6
+    },
+    {
+      "id": "p1",
+      "label": "Pre-Chorus 1",
+      "start": 13.6,
+      "end": 23
+    },
+    {
+      "id": "i1",
+      "label": "Instrumental",
+      "start": 23,
+      "end": 27.4
+    },
+    {
+      "id": "c1",
+      "label": "Chorus 1",
+      "start": 27.4,
+      "end": 75.5
+    },
+    {
+      "id": "v1b",
+      "label": "Verse 1 (lặp)",
+      "start": 75.5,
+      "end": 88.3
+    },
+    {
+      "id": "p1b",
+      "label": "Pre-Chorus 1 (lặp)",
+      "start": 88.3,
+      "end": 98
+    },
+    {
+      "id": "i2",
+      "label": "Instrumental",
+      "start": 98,
+      "end": 103.3
+    },
+    {
+      "id": "c1b",
+      "label": "Chorus 1 (lặp)",
+      "start": 103.3,
+      "end": 134.1
+    },
+    {
+      "id": "v2",
+      "label": "Verse 2",
+      "start": 134.1,
+      "end": 143
+    },
+    {
+      "id": "i3",
+      "label": "Instrumental",
+      "start": 143,
+      "end": 146.2
+    },
+    {
+      "id": "p2",
+      "label": "Pre-Chorus 2",
+      "start": 146.2,
+      "end": 155
+    },
+    {
+      "id": "i4",
+      "label": "Instrumental / oh-oh",
+      "start": 155,
+      "end": 160
+    },
+    {
+      "id": "c2",
+      "label": "Chorus 2 / ending",
+      "start": 160,
+      "end": 195.26530612244898
+    }
+  ]
+}

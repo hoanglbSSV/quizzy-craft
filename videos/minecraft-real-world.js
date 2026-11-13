@@ -1,5 +1,5 @@
 /* Video 3 — "What If Minecraft Came to Life? 5 Characters in the Real World" (dạng KỂ CHUYỆN, không phải quiz).
-   Kịch bản: scripts/minecraft-real-world-3min.md · brief: scripts/minecraft-real-world-style.md · thoại: scripts/minecraft-real-world-voice-list.md
+   Kịch bản: scripts/minecraft-real-world/minecraft-real-world-3min.md · brief: scripts/minecraft-real-world/minecraft-real-world-style.md · thoại: scripts/minecraft-real-world/minecraft-real-world-voice-list.md
    Trang dựng: video3/index.html (+ app.js, style.css). Render:
      node tools/render.mjs --page=video3/index.html --data=videos/minecraft-real-world.js --fps=24 --snap=1,20,40     (chụp kiểm tra)
      node tools/render.mjs --page=video3/index.html --data=videos/minecraft-real-world.js --fps=24 --formats=landscape

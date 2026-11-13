@@ -14,3 +14,4 @@ out/*.silent.mp4
 *.log
 .DS_Store
 Thumbs.db
+out/
