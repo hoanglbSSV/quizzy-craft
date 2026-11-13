@@ -1,0 +1,47 @@
+/* Video 3 — What If Minecraft Came to Life? (HTML → MP4). Màu theo brief: than #101820, trắng ấm #F4F1E8 */
+:root { --coal: #101820; --warm: #F4F1E8; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; background: #000; overflow: hidden; }
+body { font-family: 'InterV3', 'Inter', system-ui, sans-serif; color: var(--warm); }
+
+#stage { position: absolute; left: 0; top: 0; overflow: hidden; background: var(--coal); transform-origin: 0 0; }
+body.land #stage { width: 1920px; height: 1080px; }
+body.port #stage { width: 1080px; height: 1920px; }
+#stage > * { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+#shots .shot { position: absolute; inset: 0; overflow: hidden; }
+canvas { display: block; }
+.abs { position: absolute; }
+
+/* ---- nền mờ lấy từ khung phim ---- */
+.bgblur { position: absolute; inset: -6%; width: 112%; height: 112%; filter: blur(22px) brightness(.5) saturate(1.1); }
+.shade { position: absolute; inset: 0; background: var(--noise, none), radial-gradient(ellipse at 50% 45%, rgba(16,24,32,0) 30%, rgba(16,24,32,.55) 100%); }
+
+/* ---- chữ pixel (nhãn + tên nhân vật) ---- */
+.lab { position: absolute; display: flex; flex-direction: column; gap: .35em; white-space: nowrap; will-change: transform, opacity; }
+.lab .chip { font-family: 'Silkscreen', 'PressStart', monospace; font-weight: 700; letter-spacing: .03em; line-height: 1; color: var(--warm);
+  background: rgba(16, 24, 32, .82); padding: .42em .62em .38em; border-left: .2em solid var(--ac, #F4F1E8);
+  box-shadow: .1em .1em 0 rgba(0, 0, 0, .55); text-shadow: .07em .07em 0 rgba(0, 0, 0, .6); }
+.lab .chip.sub { font-size: .62em; color: var(--ac); }
+.lab.c { align-items: center; } .lab.l { align-items: flex-start; } .lab.r { align-items: flex-end; }
+.lab.big .chip { font-family: 'PressStart', 'Silkscreen', monospace; font-weight: 400; letter-spacing: 0; }
+
+/* ---- phụ đề (lời thoại) ---- */
+#subs { pointer-events: none; opacity: 0; display: flex; justify-content: center; align-items: flex-end; }
+#subs::before { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 30%; background: linear-gradient(to top, rgba(0, 0, 0, .55), rgba(0, 0, 0, 0)); }
+#subs span { position: relative; font-weight: 700; color: #fff; text-align: center; line-height: 1.22;
+  text-shadow: 0 .06em 0 rgba(0, 0, 0, .75), 0 0 .3em rgba(0, 0, 0, .85), .04em .04em 0 #000, -.04em .04em 0 #000; }
+body.land #subs { padding: 0 190px 66px; } body.land #subs span { font-size: 50px; max-width: 1540px; }
+body.port #subs { padding: 0 120px 420px; } body.port #subs span { font-size: 64px; max-width: 840px; }
+
+#vig { background: radial-gradient(ellipse at 50% 50%, rgba(0, 0, 0, 0) 62%, rgba(0, 0, 0, .32) 100%); pointer-events: none; }
+#flash { opacity: 0; background: #fff; pointer-events: none; }
+#wipe { image-rendering: pixelated; pointer-events: none; }
+
+/* ---- thẻ nhân vật (card) ---- */
+.png { position: absolute; image-rendering: pixelated; filter: drop-shadow(0 18px 24px rgba(0, 0, 0, .55)); will-change: transform; }
+.panel { position: absolute; background: linear-gradient(160deg, rgba(86, 104, 124, .88), rgba(38, 52, 68, .9)); border: 4px solid var(--ac, #F4F1E8); box-shadow: 10px 10px 0 rgba(0, 0, 0, .45); }
+.tagp { position: absolute; font-family: 'Silkscreen', monospace; font-weight: 700; color: var(--warm); background: var(--coal); padding: .3em .55em .26em; letter-spacing: .04em; line-height: 1; border: 3px solid var(--ac, #F4F1E8); }
+.arrow { position: absolute; font-family: 'PressStart', monospace; color: var(--ac); text-shadow: 6px 6px 0 #000a; }
+.name { position: absolute; font-family: 'PressStart', 'Silkscreen', monospace; color: var(--ac); text-shadow: .09em .09em 0 rgba(0, 0, 0, .75); line-height: 1.1; white-space: nowrap; }
+.tagline { position: absolute; font-family: 'Silkscreen', monospace; font-weight: 700; color: var(--warm); text-shadow: .08em .08em 0 rgba(0, 0, 0, .7); letter-spacing: .05em; white-space: nowrap; }
+.pxdeco { position: absolute; background: var(--ac); opacity: .85; }

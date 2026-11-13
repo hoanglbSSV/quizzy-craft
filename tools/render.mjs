@@ -154,8 +154,11 @@ async function snapFormat(browser, fmt, seconds) {
   const { page, total } = await openPage(browser, fmt);
   const want = new Map(seconds.map((s) => [Math.round(s * fps), s]));
   const last = Math.max(...want.keys());
+  // Trang dạng "hàm thuần của thời gian" (vd. video3) có __snapTo: nhảy thẳng tới mốc, không phải dựng từng khung ở giữa
+  const direct = await page.evaluate(() => typeof window.__snapTo === 'function');
   for (let i = 0; i <= last; i++) {
-    await page.evaluate((ms) => window.__stepTo(ms), (i * 1000) / fps);
+    if (direct && !want.has(i)) continue;
+    await page.evaluate((ms, d) => (d ? window.__snapTo(ms) : window.__stepTo(ms)), (i * 1000) / fps, direct);
     if (want.has(i)) {
       const file = join(outDir, `snap_${fmt}_${String(want.get(i)).replace('.', '_')}s.png`);
       writeFileSync(file, await page.screenshot({ type: 'png', captureBeyondViewport: false }));
