@@ -1,0 +1,331 @@
+{
+  "channelId": "the-impossible-hour",
+  "styleVersion": "v1",
+  "status": "DRAFT: token theo brief 'The Impossible Hour' mục 5 (hướng A 'Instrument'). Màu/chữ/HUD là ĐỀ XUẤT, chờ chủ kênh duyệt; chưa phải nhận diện đã chốt. Đổi nhận diện = tạo v2.json, tập cũ giữ v1.",
+  "stage": {
+    "width": 1920,
+    "height": 1080
+  },
+  "palette": {
+    "bg": "#0A0D12",
+    "bgSoft": "#151A22",
+    "ink": "#E8ECEF",
+    "muted": "#8F9AA5",
+    "accent": "#35E0C2",
+    "paper": "#E8E3D6",
+    "desk": "#151A22",
+    "chipBg": "rgba(10,13,18,0.78)",
+    "captionBg": "rgba(10,13,18,0.66)",
+    "placeholder": "#12302B",
+    "warn": "#FFB020"
+  },
+  "type": {
+    "family": "Inter, 'Segoe UI', Arial, sans-serif",
+    "caption": {
+      "size": 42,
+      "weight": 600,
+      "line": 1.28,
+      "maxWidth": 1320
+    },
+    "chip": {
+      "size": 22,
+      "weight": 700,
+      "tracking": 0.14
+    },
+    "source": {
+      "size": 20,
+      "weight": 400
+    },
+    "kicker": {
+      "size": 30,
+      "weight": 700,
+      "tracking": 0.3
+    },
+    "title": {
+      "size": 132,
+      "weight": 700,
+      "line": 1.0
+    },
+    "subtitle": {
+      "size": 40,
+      "weight": 400
+    },
+    "tlDate": {
+      "size": 56,
+      "weight": 700,
+      "line": 1.1
+    },
+    "tlLabel": {
+      "size": 34,
+      "weight": 600
+    },
+    "tlText": {
+      "size": 26,
+      "weight": 400
+    },
+    "marker": {
+      "size": 28,
+      "weight": 700
+    }
+  },
+  "safe": {
+    "x": 96,
+    "y": 64
+  },
+  "timing": {
+    "leadIn": 1.2,
+    "outro": 2.0,
+    "fadeIn": 1.5,
+    "fadeOut": 2.0,
+    "defaultGapAfter": 0.9
+  },
+  "motions": {
+    "hold": {
+      "zoom": [
+        1,
+        1
+      ],
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0
+      ],
+      "ease": "inOutSine"
+    },
+    "slow-push": {
+      "zoom": [
+        1,
+        1.06
+      ],
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0
+      ],
+      "ease": "linear"
+    },
+    "slow-pull": {
+      "zoom": [
+        1.06,
+        1
+      ],
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0
+      ],
+      "ease": "linear"
+    },
+    "slow-pan": {
+      "zoom": [
+        1.07,
+        1.07
+      ],
+      "from": [
+        -0.035,
+        0
+      ],
+      "to": [
+        0.035,
+        0
+      ],
+      "ease": "linear"
+    }
+  },
+  "transitions": {
+    "cut": {
+      "type": "cut"
+    },
+    "dissolve-slow": {
+      "type": "dissolve",
+      "duration": 1.8,
+      "ease": "inOutSine"
+    },
+    "dissolve-soft": {
+      "type": "dissolve",
+      "duration": 1.2,
+      "ease": "inOutSine"
+    },
+    "dip-black": {
+      "type": "dip",
+      "duration": 2.0,
+      "ease": "inOutSine"
+    }
+  },
+  "kinds": {
+    "document": {
+      "margin": [
+        150,
+        90
+      ],
+      "zoomStart": 0.12,
+      "zoomEnd": 0.55,
+      "maxZoom": 3.2,
+      "highlightDim": 0.38
+    },
+    "timeline": {
+      "maxItems": 6,
+      "revealSeconds": 0.55,
+      "lineRamp": 0.7
+    },
+    "chapter": {
+      "dimBackground": 0.35
+    },
+    "map": {
+      "routeWidth": 5,
+      "markerRadius": 10
+    }
+  },
+  "labels": {
+    "auto": {
+      "illustration": "Illustration",
+      "reconstruction": "Reconstruction"
+    },
+    "delay": 0.45,
+    "fadeIn": 0.5
+  },
+  "captions": {
+    "fade": 0.15,
+    "maxChars": 100
+  },
+  "look": {
+    "vignette": 0.42,
+    "grain": 0.07
+  },
+  "audio": {
+    "voiceVolume": 1,
+    "sfxVolume": 0.4,
+    "targetLufs": -16,
+    "musicPresets": {
+      "ambient-bed": {
+        "volume": 0.16,
+        "fadeIn": 3,
+        "fadeOut": 5,
+        "filter": "highpass=f=35"
+      },
+      "tension-rise": {
+        "volume": 0.26,
+        "fadeIn": 2,
+        "fadeOut": 4,
+        "filter": "highpass=f=35"
+      }
+    },
+    "tracks": {},
+    "duck": {
+      "threshold": 0.035,
+      "ratio": 4,
+      "attack": 30,
+      "release": 900
+    },
+    "sfxMinGap": 2.5
+  },
+  "sfx": {
+    "tick": {
+      "gain": 1,
+      "steps": [
+        {
+          "tone": {
+            "f": 1500,
+            "d": 0.07,
+            "gain": 0.06
+          }
+        }
+      ]
+    },
+    "low-drone": {
+      "gain": 1,
+      "steps": [
+        {
+          "tone": {
+            "f": 55,
+            "d": 3.2,
+            "gain": 0.22,
+            "attack": 0.9,
+            "type": "sine"
+          }
+        },
+        {
+          "tone": {
+            "f": 82.5,
+            "d": 3.2,
+            "gain": 0.08,
+            "attack": 1.1,
+            "type": "sine"
+          }
+        }
+      ]
+    },
+    "soft-whoosh": {
+      "gain": 1,
+      "steps": [
+        {
+          "noise": {
+            "d": 1.2,
+            "gain": 0.12,
+            "f": 250,
+            "to": 1800,
+            "q": 0.7,
+            "rise": 0.55
+          }
+        }
+      ]
+    },
+    "paper": {
+      "gain": 1,
+      "steps": [
+        {
+          "noise": {
+            "d": 0.3,
+            "gain": 0.11,
+            "type": "highpass",
+            "f": 2800,
+            "q": 0.5,
+            "rise": 0.15
+          }
+        }
+      ]
+    }
+  },
+  "fonts": {
+    "title": "'Barlow Condensed', 'Arial Narrow', sans-serif",
+    "mono": "'JetBrains Mono', Consolas, monospace",
+    "preload": [
+      "700 40px 'Barlow Condensed'",
+      "400 40px 'JetBrains Mono'",
+      "700 40px 'JetBrains Mono'"
+    ]
+  },
+  "overlays": {
+    "disclaimer": {
+      "text": "Fictional simulation. Not a real event.",
+      "from": 1.2,
+      "hold": 4.0,
+      "fade": 0.8
+    },
+    "simulationChip": {
+      "text": "SIMULATION"
+    },
+    "hud": {
+      "enabled": true,
+      "prefix": "T+",
+      "source": "video-elapsed"
+    },
+    "endCard": {
+      "seconds": 8,
+      "lines": [
+        "Fictional simulation. Not a real event.",
+        "Scientific sources are listed in the description."
+      ],
+      "logo": null
+    }
+  }
+}

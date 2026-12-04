@@ -1,0 +1,94 @@
+{
+  "channelId": "documentary-channel",
+  "styleVersion": "starter-v1",
+  "status": "starter-default: profile khởi đầu TRUNG TÍNH, chưa phải nhận diện kênh đã duyệt. Muốn đổi: tạo file styleVersion mới (vd. starter-v2.json) và trỏ tập mới vào đó; tập cũ giữ nguyên v1.",
+
+  "stage": { "width": 1920, "height": 1080 },
+
+  "palette": {
+    "bg": "#0e1013",
+    "bgSoft": "#171a1f",
+    "ink": "#f2efe8",
+    "muted": "#a8a69e",
+    "accent": "#d4ae62",
+    "paper": "#e8e3d6",
+    "desk": "#1b1e24",
+    "chipBg": "rgba(14,16,19,0.72)",
+    "captionBg": "rgba(8,9,11,0.62)",
+    "placeholder": "#3a2d12"
+  },
+
+  "type": {
+    "family": "Inter, 'Segoe UI', Arial, sans-serif",
+    "caption": { "size": 42, "weight": 600, "line": 1.28, "maxWidth": 1320 },
+    "chip": { "size": 22, "weight": 700, "tracking": 0.14 },
+    "source": { "size": 20, "weight": 400 },
+    "kicker": { "size": 30, "weight": 700, "tracking": 0.28 },
+    "title": { "size": 108, "weight": 700, "line": 1.04 },
+    "subtitle": { "size": 40, "weight": 400 },
+    "tlDate": { "size": 56, "weight": 700 },
+    "tlLabel": { "size": 34, "weight": 600 },
+    "tlText": { "size": 26, "weight": 400 },
+    "marker": { "size": 28, "weight": 700 }
+  },
+
+  "safe": { "x": 96, "y": 64 },
+
+  "timing": {
+    "leadIn": 0.8,
+    "outro": 1.5,
+    "fadeIn": 0.8,
+    "fadeOut": 1.2,
+    "defaultGapAfter": 0.5
+  },
+
+  "motions": {
+    "hold": { "zoom": [1, 1], "from": [0, 0], "to": [0, 0], "ease": "inOutSine" },
+    "slow-push": { "zoom": [1, 1.08], "from": [0, 0], "to": [0, 0], "ease": "inOutSine" },
+    "slow-pan": { "zoom": [1.07, 1.07], "from": [-0.04, 0], "to": [0.04, 0], "ease": "inOutSine" }
+  },
+
+  "transitions": {
+    "cut": { "type": "cut" },
+    "dissolve-soft": { "type": "dissolve", "duration": 0.9, "ease": "inOutSine" },
+    "dip-black": { "type": "dip", "duration": 1.2, "ease": "inOutSine" }
+  },
+
+  "kinds": {
+    "document": { "margin": [150, 90], "zoomStart": 0.12, "zoomEnd": 0.55, "maxZoom": 3.2, "highlightDim": 0.38 },
+    "timeline": { "maxItems": 6, "revealSeconds": 0.55, "lineRamp": 0.7 },
+    "chapter": { "dimBackground": 0.35 },
+    "map": { "routeWidth": 6, "markerRadius": 11 }
+  },
+
+  "labels": {
+    "auto": { "illustration": "Illustration", "reconstruction": "Reconstruction" },
+    "delay": 0.45,
+    "fadeIn": 0.5
+  },
+
+  "captions": { "fade": 0.12, "maxChars": 110 },
+
+  "look": { "vignette": 0.34 },
+
+  "audio": {
+    "voiceVolume": 1,
+    "sfxVolume": 0.5,
+    "targetLufs": -16,
+    "musicPresets": {
+      "channel-default": { "volume": 0.22, "fadeIn": 1.5, "fadeOut": 3, "filter": "highpass=f=40" }
+    },
+    "tracks": {},
+    "duck": { "threshold": 0.04, "ratio": 3.2, "attack": 25, "release": 700 },
+    "sfxMinGap": 1.5
+  },
+
+  "sfx": {
+    "soft-whoosh": { "gain": 1, "steps": [ { "noise": { "d": 0.9, "gain": 0.16, "f": 300, "to": 2400, "q": 0.7, "rise": 0.5 } } ] },
+    "tick": { "gain": 1, "steps": [ { "tone": { "f": 1700, "d": 0.06, "gain": 0.07 } } ] },
+    "paper": { "gain": 1, "steps": [
+      { "noise": { "d": 0.3, "gain": 0.13, "type": "highpass", "f": 2800, "q": 0.5, "rise": 0.15 } },
+      { "noise": { "at": 0.08, "d": 0.22, "gain": 0.07, "type": "bandpass", "f": 4200, "q": 1 } }
+    ] }
+  }
+}

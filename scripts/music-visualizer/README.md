@@ -42,7 +42,7 @@ images/music/<slug>/
   hero.png                  ảnh chính đã chọn
   layers/                   chỉ cần nếu thực sự tách parallax
 
-music/data/<slug>/           Claude Code tạo khi triển khai
+labs/music/data/<slug>/           Claude Code tạo khi triển khai
   manifest.json             nguồn nhạc, art, seed, cấu hình xuất, trạng thái
   sections.json             các phần của bài, đơn vị giây
   features.json             năng lượng và dải tần theo thời gian
@@ -55,7 +55,7 @@ out/music/<slug>/
   render-report.json
 ```
 
-`music/` là vị trí triển khai đề xuất cho Claude Code, hiện chưa tồn tại theo quy trình này. Không dùng schema quiz để chứa bài nhạc.
+`labs/music/` là vị trí triển khai đề xuất cho Claude Code, hiện chưa tồn tại theo quy trình này. Không dùng schema quiz để chứa bài nhạc.
 
 ## 4. Quy trình cho mỗi bài
 

@@ -1,5 +1,7 @@
 # VIOLENT STORM — trạng thái bàn giao
 
+Định hướng hiện hành: nữ thành viên AI band toàn thân, quay lưng về camera như bản vách đá, đứng trên sân thượng nhìn xa ra thành phố LED và bão. Đầu và thân giữ hướng về thành phố, không nhìn lại camera. Xem [prompt ảnh và motion rooftop](hero-rooftop-prompts.md), [hai prompt identity](../../channel/ai-band-characters.md). Hero vách đá hiện có là tham khảo tư thế/bố cục; không tiếp tục animate ảnh đó. Chưa có file identity nữ được xác nhận hoặc hero rooftop trong workspace.
+
 ## Đã hoàn thành
 
 - Kiểm tra MP3 bằng ffprobe, xác nhận file giải mã được bằng FFmpeg.
@@ -15,15 +17,16 @@
 
 | Việc | Phụ trách | Trạng thái |
 |---|---|---|
-| Tạo/chọn hero bằng prompt trong art-direction.md | Người dùng, Google Flow | Đã có, đã lưu vào workspace |
-| Kiểm tra crop và vùng lời trên ảnh thực tế | Codex / Claude Code | Bố cục phù hợp; chờ screenshot có lyrics |
-| Thử clip cinemagraph và kiểm tra loop nếu chọn nền động | Người dùng / Claude Code | Có prompt, chưa có clip |
+| Chốt/lưu identity nữ | Người dùng, Google Flow | Đã có prompt, chưa có file được xác nhận |
+| Tạo/chọn hero rooftop bằng hero-rooftop-prompts.md | Người dùng, Google Flow | Có prompt mới; chưa có ảnh |
+| Kiểm tra tư thế quay lưng, tóc/trang phục, crop và vùng lời trên hero rooftop | Codex / Claude Code | Chờ ảnh mới |
+| Thử motion tóc, LED, mây và kiểm tra loop | Người dùng / Claude Code | Có prompt mới, chưa có clip |
 | Đo features đầy đủ, xác định cấu trúc theo audio | Claude Code | Chưa triển khai |
 | Căn timestamp theo câu, nghe đối chiếu | Claude Code và người review có khả năng nghe | Chưa có timing |
 | Xây HTML/Canvas và clip thử | Claude Code | Chưa triển khai |
 | Kiểm tra hình/âm thanh cuối và render toàn bài theo yêu cầu | Claude Code | Chưa render |
 
-Có hero ảnh tĩnh; chưa có MP4 hoặc timestamp lyrics hoàn chỉnh trong gói bàn giao này. Không yêu cầu người dùng cấp thêm BPM/key để bắt đầu triển khai.
+Có hero vách đá cũ, chưa có hero rooftop, MP4 hoặc timestamp lyrics hoàn chỉnh. Không yêu cầu người dùng cấp thêm BPM/key để bắt đầu phần triển khai độc lập.
 
 ## Prompt giao Claude Code cho bài này
 
@@ -32,6 +35,7 @@ Triển khai player và pipeline cho VIOLENT STORM theo:
 scripts/music-visualizer/violent-storm/production-brief.md
 scripts/music-visualizer/violent-storm/analysis.md
 scripts/music-visualizer/violent-storm/art-direction.md
+scripts/music-visualizer/violent-storm/hero-rooftop-prompts.md
 scripts/music-visualizer/violent-storm/motion-prompts.md
 scripts/music-visualizer/claude-code-handoff.md
 

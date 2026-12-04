@@ -1,5 +1,7 @@
 # VIOLENT STORM — Art direction và prompt Flow
 
+> **Định hướng hiện hành:** nhân vật nữ của AI band trên sân thượng, thành phố hiện đại với đèn LED, bão và chuyển động nhẹ. Dùng [hero-rooftop-prompts.md](hero-rooftop-prompts.md) cho prompt ảnh và video. Nội dung vách đá bên dưới được giữ làm hồ sơ phương án cũ, không dùng để tạo hero mới.
+
 Concept được chọn: **The Storm Before Me**. Thiết kế dựa trên lời người dùng cung cấp và phép đo năng lượng sơ bộ, chưa dựa trên nghe đánh giá âm điệu. Người dùng đã tạo ảnh bằng Flow; hero được lưu nguyên bản tại `images/music/violent-storm/hero.png`, PNG 2752×1536. Prompt dưới đây được giữ làm hồ sơ thiết kế. Phương án chuyển động tùy chọn ở [motion-prompts.md](motion-prompts.md).
 
 ## 1. Ý tưởng chủ đạo

@@ -1,6 +1,8 @@
-# VIOLENT STORM — Production brief v1
+# VIOLENT STORM — Production brief v2
 
-Trạng thái: đã có hero thực tế, sẵn sàng triển khai preview; có phương án thử clip nền chuyển động nhẹ. Chưa có timing lời đã xác minh hoặc clip nền đã duyệt. Claude Code phụ trách code, phân tích tín hiệu chi tiết, alignment và render; Codex đã chuẩn bị nội dung và art direction. Không xuất bản final với timestamp phỏng đoán.
+> Định hướng đã chọn: một nữ thành viên AI band trên sân thượng giữa thành phố hiện đại có LED và bão. Dùng [prompt rooftop](hero-rooftop-prompts.md), giữ identity theo [nhân vật chung](../../channel/ai-band-characters.md). Hero vách đá cũ giữ làm hồ sơ, không dùng làm art final.
+
+Trạng thái: đã có chỉ đạo và prompt hero rooftop; chưa có file identity nữ được xác nhận, hero mới hoặc clip nền đã duyệt. Chưa có timing lời đã xác minh. Claude Code phụ trách code, phân tích tín hiệu chi tiết, alignment và render. Không xuất bản final với timestamp phỏng đoán.
 
 ## 1. Nguồn và đầu ra
 
@@ -11,8 +13,9 @@ Trạng thái: đã có hero thực tế, sẵn sàng triển khai preview; có 
 | Lời nguyên văn | `source/video music/lyrics-original.txt` |
 | Lời để hiển thị | `source/video music/lyrics-display.txt` — tiếng Anh |
 | Phân tích | [analysis.md](analysis.md), chỉ đo tín hiệu và đọc lời; chưa nghe đánh giá âm điệu |
-| Art / prompt | [art-direction.md](art-direction.md) |
-| Hero thực tế | `images/music/violent-storm/hero.png` — PNG 2752×1536, đã lưu nguyên bản |
+| Art / prompt hiện hành | [hero-rooftop-prompts.md](hero-rooftop-prompts.md) |
+| Hero mới dự kiến | `images/music/violent-storm/hero-rooftop-v1.png` — chưa có, giữ định dạng thật khi nhận ảnh |
+| Hero cũ lưu tham khảo | `images/music/violent-storm/hero.png` — vách đá, PNG 2752×1536 |
 | Thời lượng đã đo | 195,265300 giây theo ffprobe; 195,265375 giây trong phép đo PCM |
 | Đầu ra chính | `out/music/violent-storm/violent-storm-1080p60.mp4` |
 | Đầu ra tùy chọn | WebM và SRT theo câu khi người dùng yêu cầu |
@@ -21,9 +24,9 @@ Nhạc 44,1 kHz stereo khoảng 320 kbps. Giữ bản nguồn; resample khi enco
 
 ## 2. Ý đồ sáng tạo
 
-**The Storm Before Me**: một người cô độc bên phải vách đá nhìn về biển bão. Cảm xúc là phấn khích xen sợ hãi trước sức mạnh không thể cưỡng lại. Một art xuyên suốt; chuyển động và ánh sáng tạo tiến triển. Không thêm nhân vật hoặc chuyện tình cụ thể vì lời chưa xác định điều đó.
+**Storm Above the City**: nữ thành viên AI band toàn thân ở một phần ba bên phải trên sân thượng, nhìn từ phía sau như tư thế bản vách đá. Đầu và thân hướng ra thành phố LED và bão, ánh nhìn xa về chân trời, tay buông tự nhiên, chân đứng vững. Không nhìn camera hoặc quay đầu qua vai. Cảm xúc trầm lặng, mong đợi và căng thẳng. Một art xuyên suốt; tóc/mép áo, mây và LED có chuyển động nhẹ nếu clip đạt. Không thêm thành viên nam hoặc tự tạo lip-sync.
 
-Màu nền xanh đen `#0B111B`, biển `#172A3A`, mây `#40586B`, điểm sáng `#9BC9D8`. Bố cục cụ thể theo art direction. Mưa, hơi biển và ánh sáng phải thuộc không gian của ảnh; không thêm vòng phổ âm, equalizer hoặc giao diện player vào khung xuất video.
+Màu nền xanh đen `#0B111B`, kiến trúc `#172A3A`, mây `#40586B`, cyan `#9BC9D8`, magenta tiết chế `#985A87`. Bố cục theo prompt rooftop; vùng lyrics giữ tối. Mưa và ánh sáng thuộc không gian thành phố, không thêm vòng phổ âm, equalizer hoặc giao diện player vào khung xuất video.
 
 ## 3. Tiến triển theo nội dung
 
@@ -34,7 +37,7 @@ Nhãn dưới dựa trên lời; **start/end đều chưa xác định**. Claude
 | v1 | Từ `I hear silence around me` đến `So hard to take in` | Mưa thưa, glow thấp, bầu không khí chờ đợi. Nếu audio thực tế mạnh ngay từ đầu, giữ reactive rõ nhưng hạn chế mật độ theo section. |
 | p1 | `I feel so alive` đến `Needing to be found` | Năng lượng hạt và glow tăng dần, không thay art hoặc rung chữ. |
 | c1 | `Violent storm` đến hai lần `Have mercy` | Mưa dày hơn, chiều sâu rõ, sáng phía phải đáp lại năng lượng; giữ vùng chữ sạch. |
-| v2 | `Rumble's getting louder` đến `Realise the power...` | Thu mật độ vừa phải, cảm giác bão gần hơn qua hơi biển và ánh sáng, không mô phỏng mặt đất rung bằng camera shake. |
+| v2 | `Rumble's getting louder` đến `Realise the power...` | Thu mật độ vừa phải, cảm giác bão gần hơn qua mây và glow cyan xa, không mô phỏng mặt đất rung bằng camera shake. |
 | p2 | Lặp nhóm `I feel so alive` | Tăng trở lại theo audio, giữ hình nhất quán với p1. |
 | c2 | `Violent storm` và ba lần `Have mercy` | Preset mạnh nhất nếu audio xác nhận; câu cuối được giữ đủ nốt ngân rồi ẩn. |
 | instrumental | Mọi khoảng thực tế không có câu hát | Ẩn lời; hạt và art vẫn hoạt động theo nhạc. Không tự đặt thêm câu hoặc countdown. |
@@ -47,14 +50,15 @@ Các con số dưới là chỉ định thiết kế để thử, không phải 
 
 | Lớp | Thiết kế / giới hạn |
 |---|---|
-| Hero | Một ảnh phẳng. Scale từ 1,025 lên tối đa 1,055 trong toàn bài; pan ngang tối đa 12 px về phía người. Tính lại crop theo ảnh thực tế, không lộ mép. |
-| Mưa gần | 120–240 streak tối đa, dài 8–22 px, rộng 0,6–1,3 px tại 1080p, tốc độ 180–420 px/s, nghiêng xuống trái khoảng 15° so với phương thẳng đứng. Opacity 0,08–0,22. Seed cố định `73129`. |
+| Hero | Ảnh hoặc clip rooftop đã duyệt, camera cố định. Không tự pan/zoom để dễ giữ mặt và kiểm tra loop. Tính crop sau khi có ảnh thực tế. |
+| Mưa gần | 120–240 streak tối đa, dài 8–22 px, rộng 0,6–1,3 px tại 1080p, tốc độ 180–420 px/s, nghiêng xuống phải khoảng 15° so với phương thẳng đứng. Opacity 0,08–0,22. Seed cố định `73129`. |
 | Mưa xa | 80–160 streak, dài 3–8 px, tốc độ 60–140 px/s, opacity 0,04–0,10; có thể cache sprite. Tổng hai lớp tối đa 400 hạt. |
-| Hơi biển | Một lớp noise/sprite mềm cache sẵn ở nửa dưới, opacity 0,03–0,08; trôi chậm 6–12 px/s. Nếu che chữ thì hạ opacity hoặc bỏ lớp. |
-| Glow bão | Gradient giới hạn phía phải quanh x=1360, y=400; cộng sáng nhẹ, không vẽ nguồn sáng lớn ở vùng lời. Alpha bổ sung 0,02–0,10. Không flash trắng toàn ảnh. |
+| Mù mưa xa | Lớp mềm thấp giữa các tòa nhà nếu cần, opacity 0,03–0,06; ưu tiên bỏ nếu clip đã có haze. Không che mặt hoặc chữ. |
+| Glow bão/LED | Giới hạn ở nguồn sáng xa phía phải; chọn mask sau khi có ảnh, tránh mặt và vùng lời. Alpha bổ sung 0,02–0,10. Không flash trắng toàn ảnh. |
+| LED chạy | Pattern ánh sáng đơn giản trượt chậm bên trong panel có sẵn; kiến trúc cố định, không yêu cầu chữ đọc được. Chỉ dựng Canvas thay clip AI nếu có vùng mask phù hợp. |
 | Vùng chữ | Giảm opacity hạt khoảng 65% trong vùng chữ bằng mask mềm, không tạo hình chữ nhật trống nhìn thấy rõ. Gradient tối nhẹ ở trái nếu ảnh thực tế cần. |
 
-Không làm mây/biển biến dạng từ ảnh phẳng. Không tạo sét ngẫu nhiên theo mọi tiếng trống. Bản v1 chỉ cần glow mềm, mưa và hơi biển; có thể thêm sét xa sau nếu có lý do cụ thể từ bản thu và review.
+Không làm mặt/tóc/kiến trúc biến dạng từ ảnh phẳng. Không tạo sét ngẫu nhiên theo tiếng trống. Các lớp chủ yếu là glow mềm, mưa và chuyển động nền nhỏ. Không cho LED chớp mạnh hoặc đèn mặt nhấp nháy theo nhạc.
 
 Mapping đề xuất: `energy` điều khiển tốc độ/mật độ mưa, `bass` điều khiển glow; `high` chỉ thêm tối đa 10% opacity mưa nếu hiệu quả, không gọi là giọng hát. Dải bass 30–180 Hz, high 2000–10000 Hz, phân tích từ PCM sample rate đầy đủ; phép đo 8 kHz trong analysis.md không phải features production.
 
@@ -84,7 +88,7 @@ Fade vào/ra 100–160 ms, lấy khoảng cue làm giới hạn, không để ha
 
 ## 6. Triển khai và xuất
 
-Đọc [chỉ dẫn Claude Code](../claude-code-handoff.md). Player đặt trong `music/`, dữ liệu riêng bài trong `music/data/violent-storm/`. Dùng cùng timeline/features cho preview và offline. `renderAt(t)` phải dùng seed cố định và chịu được seek; chờ font/ảnh sẵn sàng trước khi capture.
+Đọc [chỉ dẫn Claude Code](../claude-code-handoff.md). Player đặt trong `labs/music/`, dữ liệu riêng bài trong `labs/music/data/violent-storm/`. Dùng cùng timeline/features cho preview và offline. `renderAt(t)` phải dùng seed cố định và chịu được seek; chờ font/ảnh sẵn sàng trước khi capture.
 
 MP4: 1920×1080, 60fps cố định, H.264 yuv420p, faststart, CRF 18 khởi điểm; audio AAC stereo 48 kHz, 320 kbps. Dự kiến 11.716 frame; đo lại duration nguồn trong pipeline rồi tính `ceil(duration×60)`. WebM nếu yêu cầu: VP9 + Opus, chất lượng chỉnh qua clip thử.
 
@@ -101,12 +105,12 @@ Không coi `captureStream(60)` là bảo đảm đủ khung. Bản final ưu ti�
 
 Việc còn thiếu hiện tại: Claude Code phân tích âm thanh chi tiết và căn lời; nếu chọn nền động, người dùng tạo clip bằng Flow rồi kiểm tra theo tài liệu dưới. Nếu công cụ chưa nghe/xác minh được, ghi rõ trong report, không đổi `draft` sang `verified` chỉ để hoàn tất pipeline.
 
-## 8. Bổ sung sau khi xem hero thực tế — nền động tùy chọn
+## 8. Nền động rooftop tùy chọn
 
-Ảnh đã có và đủ độ phân giải cho 1080p. Tỷ lệ hơi rộng hơn 16:9; dùng cover crop nhẹ và kiểm tra biên, không kéo giãn. Bố cục được giữ theo brief; chưa có screenshot layout lyric thực tế.
+Chưa có hero rooftop để kiểm tra crop/độ phân giải. Dùng ảnh identity đã chọn tạo hero trước; kiểm tra tư thế quay lưng, tóc/vóc dáng/trang phục, vùng lời và nguồn sáng rồi mới animate. Không yêu cầu lộ mặt trong hero này.
 
-Xem [motion-prompts.md](motion-prompts.md) để tạo một clip ngắn: sóng nhỏ, mây trôi rất chậm, mép áo phất nhẹ. Camera, người và đá đứng yên. Clip vẫn chưa tồn tại; ảnh tĩnh là fallback sẵn có.
+Xem [hero-rooftop-prompts.md](hero-rooftop-prompts.md) để tạo một clip ngắn: tóc và mép áo nhẹ, LED chạy chậm trong panel, mây trôi rất chậm. Camera, đầu/thân và kiến trúc đứng yên. Clip chưa tồn tại; dùng ảnh rooftop đã duyệt làm fallback khi có.
 
-Nếu clip đạt kiểm tra và được dùng, các chỉ định trong đoạn này ưu tiên hơn dòng Hero ở mục 4: background lấy từ clip lặp đã xử lý điểm nối, camera trong clip cố định. Chưa cần thêm pan/zoom ngoài để dễ kiểm tra nối vòng. Thay hướng gió mưa thành ngả xuống phải cho phù hợp chuyển động áo/mây; giảm lớp hơi biển nếu clip đã có sương. Các giới hạn hạt, glow và lyrics vẫn áp dụng.
+Nếu clip đạt kiểm tra, background lấy từ clip lặp đã xử lý điểm nối; giữ nguyên camera cố định. Hướng mưa ngả xuống phải theo tóc/áo. Không chồng thêm LED hoặc haze nếu clip đã có đủ. Các giới hạn hạt, glow và lyrics vẫn áp dụng.
 
 Không yêu cầu tạo clip cho toàn bộ thời lượng nhạc. Claude cần đọc FPS thật, bỏ audio nền, giữ MP3 gốc, điều khiển seek/decode video theo `renderAt(t)` khi render offline và kiểm tra vòng lặp trước xuất toàn bài. Đầu ra 60fps không đồng nghĩa clip AI có 60 frame chuyển động khác nhau mỗi giây.

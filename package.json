@@ -1,15 +1,23 @@
 {
-  "name": "roblox-quiz-shorts",
+  "name": "video-studio",
   "private": true,
   "type": "module",
   "scripts": {
     "render": "node tools/render.mjs",
-    "snap": "node tools/render.mjs --snap=1.5,4,7,31,40"
+    "snap": "node tools/render.mjs --snap=1.5,4,7,31,40",
+    "serve": "node tools/serve.mjs"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.0",
     "gsap": "^3.15.1",
     "pngjs": "^7.0.0",
-    "puppeteer-core": "^24.0.0"
+    "puppeteer-core": "^24.0.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@fontsource/barlow-condensed": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "esbuild": "^0.28.2",
+    "opentype.js": "^2.0.0"
   }
 }

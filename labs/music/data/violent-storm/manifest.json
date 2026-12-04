@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "slug": "violent-storm",
+  "title": "Violent Storm",
+  "dataDir": "labs/music/data/violent-storm",
+  "audio": {
+    "path": "source/video music/VIOLENT STORM MP3.mp3"
+  },
+  "art": {
+    "hero": "images/music/violent-storm/hero.png",
+    "loop": {
+      "dir": "images/music/violent-storm/loop",
+      "fps": 24,
+      "frames": 204,
+      "period": 8.5,
+      "source": "source/video music/hero violet storm.mp4",
+      "delogo": "1128:568:64:64",
+      "xfade": 1.5
+    }
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60
+  },
+  "seed": 73129,
+  "timingStatus": "draft"
+}

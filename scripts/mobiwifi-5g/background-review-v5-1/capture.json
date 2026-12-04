@@ -1,0 +1,21 @@
+{
+  "errors": [],
+  "frames": 16,
+  "baseline": {
+    "hook": "radial-gradient(ellipse 60% 46% at 70% 78%,rgba(178,221,237,0.5),rgba(134,191,226,0.25) 46%,transparent 74%),radial-gradient(ellipse 50% 60% at 0% 0%,rgba(30,62,128,.5),transparent 70%),radial-gradient(ellipse 34% 30% at 93% 4%,rgba(36,74,140,.55),transparent 72%),radial-gradient(ellipse 42% 46% at 100% 104%,rgba(173,162,208,.55),transparent 70%),linear-gradient(104deg,#2B5290 0%,#3E7BBD 34%,#5A94D0 62%,#7076B8 100%)",
+    "hero": "radial-gradient(ellipse 46% 52% at 50% 30%,rgba(178,221,237,0.62),rgba(134,191,226,0.31) 46%,transparent 74%),radial-gradient(ellipse 34% 30% at 93% 4%,rgba(36,74,140,.55),transparent 72%),radial-gradient(ellipse 42% 46% at 100% 104%,rgba(173,162,208,.55),transparent 70%),linear-gradient(104deg,#2B5290 0%,#3E7BBD 34%,#5A94D0 62%,#7076B8 100%)",
+    "studio": "radial-gradient(ellipse 56% 58% at 52% 40%,rgba(178,221,237,0.5),rgba(134,191,226,0.25) 46%,transparent 74%),radial-gradient(ellipse 34% 30% at 93% 4%,rgba(36,74,140,.55),transparent 72%),radial-gradient(ellipse 42% 46% at 100% 104%,rgba(173,162,208,.55),transparent 70%),linear-gradient(104deg,#2B5290 0%,#3E7BBD 34%,#5A94D0 62%,#7076B8 100%)",
+    "price": "radial-gradient(ellipse 44% 56% at 24% 56%,rgba(178,221,237,0.6),rgba(134,191,226,0.30) 46%,transparent 74%),radial-gradient(ellipse 34% 30% at 93% 4%,rgba(36,74,140,.55),transparent 72%),radial-gradient(ellipse 42% 46% at 100% 104%,rgba(173,162,208,.55),transparent 70%),linear-gradient(104deg,#2B5290 0%,#3E7BBD 34%,#5A94D0 62%,#7076B8 100%)",
+    "options": "radial-gradient(ellipse 62% 52% at 50% 30%,rgba(178,221,237,0.5),rgba(134,191,226,0.25) 46%,transparent 74%),radial-gradient(ellipse 34% 30% at 93% 4%,rgba(36,74,140,.55),transparent 72%),radial-gradient(ellipse 42% 46% at 100% 104%,rgba(173,162,208,.55),transparent 70%),linear-gradient(104deg,#2B5290 0%,#3E7BBD 34%,#5A94D0 62%,#7076B8 100%)",
+    "offers": "radial-gradient(ellipse 44% 56% at 24% 58%,rgba(178,221,237,0.58),rgba(134,191,226,0.29) 46%,transparent 74%),radial-gradient(ellipse 34% 30% at 93% 4%,rgba(36,74,140,.55),transparent 72%),radial-gradient(ellipse 42% 46% at 100% 104%,rgba(173,162,208,.55),transparent 70%),linear-gradient(104deg,#2B5290 0%,#3E7BBD 34%,#5A94D0 62%,#7076B8 100%)",
+    "end": "radial-gradient(ellipse 42% 58% at 25% 52%,rgba(178,221,237,.58),rgba(134,191,226,.26) 48%,transparent 76%),radial-gradient(ellipse 40% 40% at 0% 100%,rgba(173,162,208,.4),transparent 70%),linear-gradient(112deg,#4B8BCB 0%,#3A6CB0 46%,#2F5A9C 74%,#344E92 100%)"
+  },
+  "productionSourceHashes": {
+    "promo/mobiwifi/mobiwifi-launch.js": "0dd2ddc2884772fd3766dc9cf69df7365e05b3296cb205820180697d5c25898b",
+    "promo/mobiwifi/style.css": "0ebb3bdad330e7d27eca634b5e98da87856773093d10ce8e9b17e8c3a2ddee11",
+    "promo/mobiwifi/app.js": "a32112ce88046601957dc49f42438efad68898085fe148574a3af51178667c0d",
+    "promo/mobiwifi/index.html": "05b9a6517ccdfb263d0aaf9825898f1a1514260cd0074e0bf849f6919985a951"
+  },
+  "productionUnchanged": true,
+  "scope": "8 scene screenshots per variant, gradients and glow only; no production modifications or audio/motion validation."
+}

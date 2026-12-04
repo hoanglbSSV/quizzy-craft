@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
+  <rect width="1200" height="1600" fill="#efe9d8"/>
+  <rect x="60" y="60" width="1080" height="1480" fill="none" stroke="#b9ae92" stroke-width="4"/>
+  <text x="600" y="190" text-anchor="middle" font-family="Georgia, serif" font-size="64" fill="#3a3326">SAMPLE RECORD</text>
+  <text x="600" y="250" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#6b6250">fixture document - synthetic content</text>
+  <g fill="#9a907a" opacity=".75">
+    <rect x="140" y="340" width="920" height="18"/><rect x="140" y="385" width="860" height="18"/><rect x="140" y="430" width="900" height="18"/>
+    <rect x="140" y="475" width="780" height="18"/><rect x="140" y="520" width="900" height="18"/><rect x="140" y="565" width="840" height="18"/>
+  </g>
+  <!-- vùng được highlight: x=0.52 y=0.30 w=0.36 h=0.12 (tương đối) -->
+  <rect x="624" y="480" width="432" height="192" fill="#d9cdaa" stroke="#7a2f2f" stroke-width="5"/>
+  <text x="840" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#7a2f2f">STAMP</text>
+  <text x="840" y="620" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#7a2f2f">no. 0000</text>
+  <g fill="#9a907a" opacity=".75">
+    <rect x="140" y="760" width="920" height="18"/><rect x="140" y="805" width="880" height="18"/><rect x="140" y="850" width="900" height="18"/>
+    <rect x="140" y="895" width="800" height="18"/><rect x="140" y="940" width="910" height="18"/><rect x="140" y="985" width="760" height="18"/>
+    <rect x="140" y="1070" width="900" height="18"/><rect x="140" y="1115" width="870" height="18"/><rect x="140" y="1160" width="640" height="18"/>
+  </g>
+</svg>

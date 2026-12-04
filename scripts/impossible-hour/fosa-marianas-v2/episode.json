@@ -1,0 +1,3580 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "fosa-marianas-v2",
+  "title": "Fosa de las Marianas: lo que nadie vio en el fondo del mundo",
+  "channelId": "the-impossible-hour",
+  "styleVersion": "v2",
+  "language": "es-419",
+  "format": "landscape",
+  "fps": 30,
+  "notes": "Tập 1 dựng lại theo quy trình đồ hoạ động (từ fosa-marianas + fosa-demo). Cùng VO, ảnh, nhạc bed.wav và timeline với bản cũ; chỉ khác hình.",
+  "visualStyle": "Nền V2 (đen/đỏ), biến tấu tập này: xanh nước sâu tối dần theo độ sâu, bụi biển trôi chậm, lưới kỹ thuật mờ trên đồ hoạ.",
+  "voiceDirection": "Giọng trầm, chậm, nghỉ rõ trước các con số và trước từ chốt.",
+  "style": {
+    "look": {
+      "dust": {
+        "count": 110,
+        "opacity": 0.3,
+        "color": "190,220,240"
+      }
+    }
+  },
+  "assets": {
+    "negro": {
+      "file": "images/documentary/fosa-marianas/negro.png",
+      "kind": "graphic",
+      "status": "ready",
+      "credit": null
+    },
+    "ventana": {
+      "file": "images/documentary/fosa-marianas/v02-ventana-agrietada.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": null
+    },
+    "challenger": {
+      "file": "images/documentary/fosa-marianas/v07-deepsea-challenger.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null,
+      "focalPoint": [
+        0.5,
+        0.5
+      ]
+    },
+    "cameron": {
+      "file": "images/documentary/fosa-marianas/v08-cameron-esfera.jpg",
+      "kind": "reconstruction",
+      "status": "ready",
+      "credit": null,
+      "focalPoint": [
+        0.5,
+        0.5
+      ]
+    },
+    "col1": {
+      "file": "images/documentary/fosa-marianas/v16-columna-1.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null
+    },
+    "col2": {
+      "file": "images/documentary/fosa-marianas/v16-columna-2.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null
+    },
+    "col3": {
+      "file": "images/documentary/fosa-marianas/v16-columna-3.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null
+    },
+    "hms": {
+      "file": "images/documentary/fosa-marianas/v18-hms-challenger.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": null
+    },
+    "trieste": {
+      "file": "images/documentary/fosa-marianas/v20-trieste.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": null
+    },
+    "piccard": {
+      "file": "images/documentary/fosa-marianas/v21-trieste-piccard-walsh.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": null
+    },
+    "megalodon": {
+      "file": "images/documentary/fosa-marianas/v30-sombra-megalodon.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null,
+      "focalPoint": [
+        0.5,
+        0.4
+      ]
+    },
+    "pez": {
+      "file": "images/documentary/fosa-marianas/v33-pez-caracol.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": null,
+      "focalPoint": [
+        0.62,
+        0.62
+      ]
+    },
+    "anfipodo": {
+      "file": "images/documentary/fosa-marianas/v35-anfipodo.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null,
+      "focalPoint": [
+        0.45,
+        0.6
+      ]
+    },
+    "xeno": {
+      "file": "images/documentary/fosa-marianas/v36-xenofioforo.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": null
+    },
+    "bolsa": {
+      "file": "images/documentary/fosa-marianas/v39-bolsa-plastico.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": null,
+      "focalPoint": [
+        0.45,
+        0.62
+      ]
+    },
+    "fondo": {
+      "file": "images/documentary/fosa-marianas/v43-fondo-vacio.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null
+    },
+    "logo-card": {
+      "file": "images/documentary/fosa-marianas/logo-card.png",
+      "kind": "graphic",
+      "status": "ready",
+      "credit": null
+    }
+  },
+  "voice": [
+    {
+      "id": "v01",
+      "text": "Enero de mil novecientos sesenta. Dos hombres están encerrados en una esfera de acero, a más de ocho mil metros bajo el océano Pacífico.\n\nY de pronto… se oye un crujido.",
+      "file": "audio/documentary/fosa-marianas/v01.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v02",
+      "text": "Un cristal de la ventana acaba de agrietarse. Si cede, el agua entrará con tanta fuerza que no habrá tiempo ni de gritar.\n\nPodían subir. Nadie se lo habría reprochado. Pero decidieron seguir bajando.",
+      "file": "audio/documentary/fosa-marianas/v02.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v03",
+      "text": "Cuando por fin tocaron el fondo, reportaron haber visto algo moviéndose. Algo vivo. En un lugar donde muchos científicos de la época creían que nada podía vivir.\n\nMás de sesenta años después, todavía discutimos qué fue lo que vieron.",
+      "file": "audio/documentary/fosa-marianas/v03.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v04",
+      "text": "Hoy vas a bajar hasta el punto más profundo del planeta: la Fosa de las Marianas. Conocerás a los seres que viven allí, a los que no deberían poder vivir, y a una criatura que mucha gente cree que acecha en esa oscuridad.\n\nY al final te haré una pregunta que divide a los científicos hasta hoy.",
+      "file": "audio/documentary/fosa-marianas/v04.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 2
+    },
+    {
+      "id": "intro",
+      "text": "(sonido de marca del canal)",
+      "file": "audio/documentary/fosa-marianas/intro-logo.mp3",
+      "status": "ready",
+      "estimatedSeconds": 4,
+      "gapAfter": 0.8,
+      "volume": 0.4
+    },
+    {
+      "id": "v05",
+      "text": "Para entender lo que significa ese abismo, primero hay que ponerle números.\n\nEl punto más profundo de la fosa se llama Challenger Deep, y está a casi once mil metros bajo la superficie.",
+      "file": "audio/documentary/fosa-marianas/v05.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v06",
+      "text": "Si pusieras el monte Everest en el fondo, su cima todavía quedaría a más de dos mil metros bajo el agua. Tendrías que apilar más de trece Burj Khalifa, o más de treinta torres Eiffel, para llegar desde abajo hasta la superficie.\n\nEs la misma altura a la que vuela un avión comercial… pero hacia abajo, hacia la oscuridad.",
+      "file": "audio/documentary/fosa-marianas/v06.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v07",
+      "text": "El veintiséis de marzo de dos mil doce, un hombre decidió ir hasta allí. Solo. Era James Cameron, el director de Titanic y de Avatar.",
+      "file": "audio/documentary/fosa-marianas/v07.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v08",
+      "text": "Se metió en una esfera de poco más de un metro de diámetro, dentro de un submarino vertical, con las piernas dobladas y sin espacio para moverse. Tardó unas dos horas y media en descender.\n\nA medida que bajaba, la luz del sol se fue apagando. Primero el azul. Después, nada.\n\nAl llegar al fondo, describió un paisaje que parecía lunar: plano, vacío, sin una sola criatura grande a la vista. La soledad más absoluta que ha vivido un ser humano.",
+      "file": "audio/documentary/fosa-marianas/v08.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v09",
+      "text": "Pero ¿por qué cuesta tanto llegar? La respuesta tiene un nombre: presión.",
+      "file": "audio/documentary/fosa-marianas/v09.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v10",
+      "text": "Cada diez metros que bajas, el agua suma el peso de una atmósfera más. En el fondo de la fosa, la presión es más de mil veces la que sientes ahora mismo. Es como tener más de una tonelada de peso sobre cada centímetro cuadrado de tu cuerpo. Más o menos, el tamaño de la uña de tu dedo meñique.",
+      "file": "audio/documentary/fosa-marianas/v10.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v11",
+      "text": "Por eso, si bajas un vaso de espuma hasta esas profundidades, vuelve del tamaño de un dedal. Cualquier cosa con aire dentro queda aplastada. Y por eso los submarinos que van allí no son largos y elegantes, sino esferas gruesas de metal: la forma que mejor reparte la fuerza del agua.",
+      "file": "audio/documentary/fosa-marianas/v11.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v12",
+      "text": "Pero ¿cómo se formó un abismo así?",
+      "file": "audio/documentary/fosa-marianas/v12.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.2
+    },
+    {
+      "id": "v13",
+      "text": "Imagina la corteza del planeta como un rompecabezas de placas gigantes que se mueven despacio, un poco más rápido que crece una uña.",
+      "file": "audio/documentary/fosa-marianas/v13.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v14",
+      "text": "En el Pacífico occidental, la placa del Pacífico, vieja y pesada, choca contra la placa de las Marianas y se hunde debajo, hacia el interior de la Tierra. A ese proceso se le llama subducción. En el punto donde una placa se curva y se sumerge, el fondo del océano se abre como una herida.",
+      "file": "audio/documentary/fosa-marianas/v14.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v15",
+      "text": "Esa herida mide más de dos mil quinientos kilómetros de largo y unos setenta de ancho. Y el Gran Cañón, comparado con ella, tiene menos de dos kilómetros de profundidad.",
+      "file": "audio/documentary/fosa-marianas/v15.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v16",
+      "text": "Ahora baja conmigo, capa por capa.\n\nHasta doscientos metros, aún llega algo de luz. Hacia los mil, ya no queda casi nada: es la oscuridad total. Y a partir de los seis mil metros entras en la zona hadal. Su nombre viene de Hades, el dios griego del inframundo.",
+      "file": "audio/documentary/fosa-marianas/v16.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v17",
+      "text": "Allí abajo no hay plantas, porque no hay luz para crecer. El agua está a pocos grados sobre cero. Y la comida llega de arriba, en forma de lo que los científicos llaman nieve marina: restos de animales muertos, algas y mucosidad que caen lentamente durante días o semanas.\n\nLo poco que llega hasta el fondo es todo lo que hay para comer.\n\nDurante siglos, nadie sabía siquiera hasta dónde llegaba esto.",
+      "file": "audio/documentary/fosa-marianas/v17.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.2
+    },
+    {
+      "id": "v18",
+      "text": "En mil ochocientos setenta y cinco, el barco británico HMS Challenger arrojó al mar una cuerda con un peso en la punta, y midió ocho mil ciento ochenta y cuatro metros. En ese momento fue la medida más profunda jamás registrada. Una cifra enorme… y todavía muy corta.",
+      "file": "audio/documentary/fosa-marianas/v18.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v19",
+      "text": "Ochenta años después, otro barco, el Challenger Segundo, midió con ondas de sonido y encontró una profundidad cercana a los once mil metros. El punto recibió el nombre del primer barco: Challenger Deep.",
+      "file": "audio/documentary/fosa-marianas/v19.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v20",
+      "text": "Pero nadie había bajado a verlo con sus propios ojos. Hasta el veintitrés de enero de mil novecientos sesenta.",
+      "file": "audio/documentary/fosa-marianas/v20.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.2
+    },
+    {
+      "id": "v21",
+      "text": "Jacques Piccard, un ingeniero suizo, y Don Walsh, un teniente de la Marina de Estados Unidos, se metieron en una esfera de acero colgada bajo un enorme flotador lleno de gasolina. La gasolina pesa menos que el agua y se comprime poco, así que ayudaba a que el aparato pudiera volver a subir.\n\nEl descenso duró casi cinco horas.",
+      "file": "audio/documentary/fosa-marianas/v21.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v22",
+      "text": "A gran profundidad, se oyó ese crujido. Una de las ventanas se había agrietado. La esfera aguantó. Comprobaron que seguía sellada, y tomaron la decisión que cambió la historia: continuar.",
+      "file": "audio/documentary/fosa-marianas/v22.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v23",
+      "text": "Llegaron al fondo y se quedaron unos veinte minutos. Vieron un suelo de sedimento claro y fino, y reportaron haber visto un animal parecido a un pez plano moviéndose en la oscuridad.\n\nSi era un pez, cambiaba todo lo que creíamos: la vida sí podía existir en el lugar más profundo de la Tierra. Hoy, muchos expertos dudan. Podría haber sido otra criatura, como un pepino de mar. Nadie lo sabe con certeza.",
+      "file": "audio/documentary/fosa-marianas/v23.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v24",
+      "text": "Y después… nada. Durante cincuenta y dos años, ningún ser humano volvió a bajar.",
+      "file": "audio/documentary/fosa-marianas/v24.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v25",
+      "text": "Los robots tomaron el relevo. En mil novecientos noventa y cinco, el robot japonés Kaiko llegó al fondo, y en dos mil nueve lo hizo el Nereus, de Estados Unidos. Hasta que, en dos mil doce, James Cameron fue el primero en bajar solo.\n\nY en dos mil diecinueve, el explorador Victor Vescovo empezó a hacer inmersiones una tras otra, con un submarino de titanio diseñado para ir y volver, una y otra vez.",
+      "file": "audio/documentary/fosa-marianas/v25.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v26",
+      "text": "Pero incluso con todo eso, hay algo más difícil de creer.",
+      "file": "audio/documentary/fosa-marianas/v26.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.2
+    },
+    {
+      "id": "v27",
+      "text": "No conocemos nuestro propio planeta.",
+      "file": "audio/documentary/fosa-marianas/v27.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.2
+    },
+    {
+      "id": "v28",
+      "text": "Según el proyecto Seabed dos mil treinta, que intenta cartografiar todo el fondo marino, apenas alrededor del veintisiete por ciento está mapeado con buen detalle. La superficie de la Luna y la de Marte están cartografiadas con más precisión que el suelo bajo nuestros océanos.\n\nY donde no hay mapas, nacen las leyendas. La más famosa de todas: el megalodón.",
+      "file": "audio/documentary/fosa-marianas/v28.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v29",
+      "text": "Un tiburón de quince metros o más, con dientes del tamaño de una mano. Hay quien jura que sigue vivo en las profundidades. En dos mil trece, un programa de televisión presentado como documental, pero con actores, convenció a millones de personas.",
+      "file": "audio/documentary/fosa-marianas/v29.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v30",
+      "text": "La realidad es otra. El megalodón se extinguió hace unos tres millones y medio de años. Necesitaba aguas cálidas y mucha comida. En el fondo de la fosa hace casi un frío de refrigerador, y apenas hay presas. Sus dientes fósiles tienen millones de años. No hay una sola prueba de que siga vivo.",
+      "file": "audio/documentary/fosa-marianas/v30.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v31",
+      "text": "Pero lo que sí vive allí abajo es mucho más extraño de lo que cualquier leyenda podría imaginar.",
+      "file": "audio/documentary/fosa-marianas/v31.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.2
+    },
+    {
+      "id": "v32",
+      "text": "Empecemos por uno que parece un fantasma.",
+      "file": "audio/documentary/fosa-marianas/v32.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v33",
+      "text": "El pez caracol de las Marianas mide unos veintidós centímetros como máximo. Su cuerpo es casi transparente, blando, como gelatina. Aguanta la presión gracias a una molécula llamada TMAO, que mantiene estables sus proteínas.\n\nSe han grabado peces vivos a unos ocho mil trescientos metros de profundidad.\n\nPero escucha esto: a partir de más o menos esa profundidad, los científicos no han encontrado peces. Una teoría dice que ahí está el límite de lo que un pez puede soportar.",
+      "file": "audio/documentary/fosa-marianas/v33.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v34",
+      "text": "Entonces, ¿qué vive en el fondo del fondo?",
+      "file": "audio/documentary/fosa-marianas/v34.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v35",
+      "text": "Un crustáceo del tamaño de una moneda grande: Hirondellea gigas. Mide poco más de tres centímetros, y forma una capa de gel de hidróxido de aluminio sobre su caparazón, que ayuda a protegerlo. Se alimenta de los restos de madera y de plantas que caen desde la superficie.\n\nY el más extraño de todos: el xenofióforo.",
+      "file": "audio/documentary/fosa-marianas/v35.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v36",
+      "text": "Es un solo organismo, una sola célula, de más de diez centímetros. Se encontró en la fosa Sirena, a más de diez mil seiscientos metros, en dos mil once. Una célula del tamaño de una mano, en el lugar más hostil del planeta.",
+      "file": "audio/documentary/fosa-marianas/v36.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v37",
+      "text": "No son monstruos de película. Son seres perfectamente adaptados a un mundo donde nosotros no duraríamos un segundo.\n\nY sin embargo, nosotros ya hemos llegado hasta ellos. Y no solo con submarinos.",
+      "file": "audio/documentary/fosa-marianas/v37.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.2
+    },
+    {
+      "id": "v38",
+      "text": "En los años recientes, los científicos han encontrado algo inquietante en esas profundidades.",
+      "file": "audio/documentary/fosa-marianas/v38.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v39",
+      "text": "Bolsas de plástico. Envoltorios. Y partículas diminutas, microplásticos, incluso fibras sintéticas de la ropa que se lavan en una lavadora a miles de kilómetros de distancia.\n\nEstudios han detectado microplásticos en el cuerpo de pequeños crustáceos que viven en la fosa, y también contaminantes industriales prohibidos hace décadas.",
+      "file": "audio/documentary/fosa-marianas/v39.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v40",
+      "text": "Lo primero que ha llegado al fondo de la Tierra no es un explorador. Es nuestra basura.",
+      "file": "audio/documentary/fosa-marianas/v40.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v41",
+      "text": "La noticia, sin embargo, trae una sorpresa. En esa misma zona se han encontrado bacterias capaces de alimentarse de hidrocarburos. La vida allí abajo es resistente, y quizá tenga más respuestas que nosotros.\n\nPero todavía queda una pregunta por responder.",
+      "file": "audio/documentary/fosa-marianas/v41.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.2
+    },
+    {
+      "id": "v42",
+      "text": "Si explorar el abismo es tan peligroso, ¿por qué seguir enviando personas?\n\nLos robots pueden pasar horas, incluso días, en el fondo, sin riesgo para nadie. Cuestan menos y no se cansan. Pero tienen ojos limitados, manos torpes y, a veces, fallan sin que nadie pueda hacer nada.\n\nUn ser humano, en cambio, puede mirar, dudar, reaccionar, reconocer algo que nadie esperaba. Quizá por eso Piccard y Walsh vieron algo que ninguna cámara de la época habría captado.\n\nO quizá esa es justo la trampa: lo que vemos allí abajo, a veces es lo que queremos ver.",
+      "file": "audio/documentary/fosa-marianas/v42.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 3
+    },
+    {
+      "id": "v43",
+      "text": "Dos hombres bajaron en mil novecientos sesenta. Vieron algo moviéndose en el fondo. Todavía no sabemos qué fue.\n\nSi después de más de sesenta años no podemos responder eso, ¿qué más hay ahí abajo, en el setenta por ciento del océano que nadie ha mapeado?",
+      "file": "audio/documentary/fosa-marianas/v43.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 2
+    },
+    {
+      "id": "v44",
+      "text": "Ahora te devuelvo la pregunta. Si tuvieras la oportunidad de bajar al fondo de la Fosa de las Marianas, en una esfera de acero, solo, durante unas horas… ¿lo harías? Cuéntamelo en los comentarios.\n\nSi te ha gustado este viaje, suscríbete y activa la campanita, porque aquí seguimos bajando.",
+      "file": "audio/documentary/fosa-marianas/v44.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1
+    }
+  ],
+  "shots": [
+    {
+      "id": "h01",
+      "cue": "v01",
+      "range": [
+        0,
+        "@Dos hombres"
+      ],
+      "kind": "still",
+      "transition": "cut",
+      "asset": "negro",
+      "motion": "hold",
+      "label": false,
+      "texts": [
+        {
+          "text": "Enero 1960",
+          "style": "stamp",
+          "at": "s+0.4",
+          "until": "@Dos hombres-0.3"
+        }
+      ]
+    },
+    {
+      "id": "h02",
+      "cue": "v01",
+      "range": [
+        "@Dos hombres",
+        "@Y de pronto"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "piccard",
+      "motion": "push",
+      "texts": [
+        {
+          "text": "A más de 8.000 m bajo el Pacífico",
+          "style": "pill",
+          "at": "@a más de",
+          "until": "@Y de pronto-0.2"
+        }
+      ]
+    },
+    {
+      "id": "h03",
+      "cue": "v01",
+      "range": [
+        "@Y de pronto",
+        1
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "negro",
+      "motion": "hold",
+      "label": false,
+      "flashAt": "@crujido",
+      "shake": [
+        {
+          "at": "@crujido",
+          "amp": 18,
+          "dur": 0.7
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@crujido"
+        }
+      ]
+    },
+    {
+      "id": "h04",
+      "cue": "v02",
+      "range": [
+        0,
+        "@Podían subir"
+      ],
+      "kind": "still",
+      "transition": "cut",
+      "asset": "ventana",
+      "motion": "push",
+      "camera": [
+        {
+          "at": "@Si cede",
+          "zoom": 1.4,
+          "focal": [
+            0.41,
+            0.47
+          ],
+          "dur": 1.2
+        }
+      ],
+      "callouts": [
+        {
+          "type": "circle",
+          "x": 0.41,
+          "y": 0.47,
+          "r": 0.05,
+          "text": "cristal agrietado",
+          "at": "@cristal"
+        }
+      ],
+      "texts": [
+        {
+          "text": "No habría tiempo ni de gritar",
+          "style": "pill-warn",
+          "at": "@no habrá tiempo",
+          "until": "@Podían subir-0.2"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@agrietarse",
+          "amp": 10,
+          "dur": 0.5
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@agrietarse"
+        }
+      ]
+    },
+    {
+      "id": "h05",
+      "cue": "v02",
+      "range": [
+        "@Podían subir",
+        1
+      ],
+      "kind": "graphic",
+      "transition": "slide-up",
+      "graphic": "depth-dive",
+      "params": {
+        "from": 8000,
+        "to": 10935,
+        "t0": "@Pero decidieron",
+        "t1": "@bajando>",
+        "counterLabel": "seguir bajando"
+      },
+      "sfx": "whoosh",
+      "texts": [
+        {
+          "text": "Podían subir",
+          "style": "pill-warn",
+          "at": "s+0.2",
+          "until": "@Pero decidieron-0.2"
+        }
+      ]
+    },
+    {
+      "id": "h06",
+      "cue": "v03",
+      "range": [
+        0,
+        "@Algo vivo"
+      ],
+      "kind": "still",
+      "transition": "cut",
+      "asset": "fondo",
+      "motion": "push",
+      "callouts": [
+        {
+          "type": "dot",
+          "x": 0.55,
+          "y": 0.72,
+          "text": "¿algo moviéndose?",
+          "at": "@algo moviéndose"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Llegaron al fondo",
+          "style": "pill",
+          "at": "s+0.3",
+          "until": "@algo moviéndose"
+        }
+      ]
+    },
+    {
+      "id": "h07",
+      "cue": "v03",
+      "range": [
+        "@Algo vivo",
+        "@Más de sesenta"
+      ],
+      "kind": "still",
+      "transition": "flash",
+      "asset": "col3",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "Algo vivo",
+          "style": "stamp",
+          "at": "@Algo vivo",
+          "until": "@En un lugar"
+        },
+        {
+          "text": "Donde se creía que nada podía vivir",
+          "style": "title",
+          "at": "@En un lugar"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@Algo vivo"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@Algo vivo",
+          "amp": 12,
+          "dur": 0.5
+        }
+      ]
+    },
+    {
+      "id": "h08",
+      "cue": "v03",
+      "range": [
+        "@Más de sesenta",
+        1
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "fondo",
+      "motion": "pull",
+      "texts": [
+        {
+          "text": "60+ años",
+          "style": "number",
+          "at": "@sesenta",
+          "sub": "y todavía discutimos qué vieron",
+          "pos": [
+            0.5,
+            0.45
+          ]
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h09",
+      "cue": "v04",
+      "range": [
+        0,
+        "@Conocerás"
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "col1",
+      "motion": "sink",
+      "label": false,
+      "texts": [
+        {
+          "text": "Hoy bajas al punto más profundo",
+          "style": "kicker",
+          "at": "s+0.3",
+          "pos": "top2"
+        },
+        {
+          "text": "Fosa de las Marianas",
+          "style": "title",
+          "at": "@la Fosa",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "h10",
+      "cue": "v04",
+      "range": [
+        "@Conocerás",
+        "@a los que"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "pez",
+      "motion": "push",
+      "texts": [
+        {
+          "text": "Los seres que viven allí",
+          "style": "pill",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "h11",
+      "cue": "v04",
+      "range": [
+        "@a los que",
+        "@y a una criatura"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "xeno",
+      "motion": "pull",
+      "texts": [
+        {
+          "text": "Los que no deberían poder vivir",
+          "style": "pill-warn",
+          "at": "s+0.2"
+        }
+      ]
+    },
+    {
+      "id": "h12",
+      "cue": "v04",
+      "range": [
+        "@y a una criatura",
+        "@Y al final"
+      ],
+      "kind": "still",
+      "transition": "flash",
+      "asset": "megalodon",
+      "motion": "push",
+      "texts": [
+        {
+          "text": "¿Una criatura que acecha?",
+          "style": "pill-warn",
+          "at": "@acecha"
+        }
+      ]
+    },
+    {
+      "id": "h13",
+      "cue": "v04",
+      "range": [
+        "@Y al final",
+        1
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col3",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "Una pregunta que divide a los científicos",
+          "style": "quote",
+          "at": "@una pregunta",
+          "sub": "al final del viaje"
+        }
+      ]
+    },
+    {
+      "id": "h14",
+      "cue": "intro",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "logo-card",
+      "motion": "hold",
+      "label": false
+    },
+    {
+      "id": "s01",
+      "cue": "v05",
+      "range": [
+        0,
+        "@El punto"
+      ],
+      "kind": "still",
+      "asset": "col1",
+      "motion": "sink",
+      "transition": "cut",
+      "label": false,
+      "texts": [
+        {
+          "text": "Capítulo 1",
+          "style": "kicker",
+          "pos": "top2",
+          "at": "s+0.4"
+        },
+        {
+          "text": "Demasiado profundo",
+          "style": "title",
+          "pos": "center",
+          "at": "s+0.6"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "cue": "v05",
+      "range": [
+        "@El punto",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "depth-dive",
+      "transition": "slide-up",
+      "sfx": "whoosh",
+      "params": {
+        "from": 0,
+        "to": 10935,
+        "t0": "@El punto",
+        "t1": "@metros>",
+        "counterLabel": "bajo la superficie",
+        "finalLabel": "Challenger Deep",
+        "finalAt": "@Challenger",
+        "marks": [
+          {
+            "depth": 10935,
+            "label": "Challenger Deep"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Ilustración · profundidad aproximada",
+          "style": "note",
+          "at": "s+0.6"
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "cue": "v06",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "height-compare",
+      "transition": "dissolve-fast",
+      "params": {
+        "total": 10935,
+        "unit": "m",
+        "surface": "SUPERFICIE",
+        "bottom": "FONDO",
+        "tickStep": 2000,
+        "darkAt": "@oscuridad",
+        "items": [
+          {
+            "type": "mountain",
+            "label": "Monte Everest",
+            "value": 8849,
+            "at": "@Everest",
+            "note": {
+              "text": "de agua sobre la cima",
+              "at": "@dos mil"
+            }
+          },
+          {
+            "type": "stack",
+            "label": "Burj Khalifa",
+            "value": 828,
+            "count": 13,
+            "at": "@trece"
+          },
+          {
+            "type": "stack",
+            "label": "Torre Eiffel",
+            "value": 330,
+            "count": 33,
+            "at": "@treinta",
+            "shape": "tower"
+          },
+          {
+            "type": "arrow",
+            "label": "altura de vuelo de un avión",
+            "at": "@avión",
+            "flipAt": "@hacia abajo",
+            "flipLabel": "… pero hacia abajo"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Si pusieras el Everest en el fondo…",
+          "style": "title",
+          "at": "s+0.2",
+          "until": "@Tendrías"
+        },
+        {
+          "text": "Ilustración a escala aproximada",
+          "style": "note",
+          "at": "s+0.6"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "pop",
+          "at": "@Everest"
+        },
+        {
+          "id": "tick",
+          "at": "@trece"
+        },
+        {
+          "id": "whoosh",
+          "at": "@hacia abajo"
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "cue": "v07",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "challenger",
+      "motion": "push",
+      "transition": "zoom-in",
+      "sfx": "tick",
+      "camera": [
+        {
+          "at": "@Solo",
+          "zoom": 1.18,
+          "focal": [
+            0.4,
+            0.55
+          ],
+          "dur": 1.2
+        }
+      ],
+      "texts": [
+        {
+          "text": "26 de marzo de 2012",
+          "style": "title",
+          "at": "@veintiséis",
+          "until": "@James-0.2"
+        },
+        {
+          "text": "SOLO",
+          "style": "pill-warn",
+          "at": "@Solo",
+          "until": "@James-0.2"
+        },
+        {
+          "text": "James Cameron",
+          "sub": "Director de Titanic y Avatar",
+          "style": "lower",
+          "at": "@James"
+        }
+      ]
+    },
+    {
+      "id": "h15",
+      "cue": "v08",
+      "range": [
+        0,
+        "@Tardó"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "cameron",
+      "motion": "push",
+      "callouts": [
+        {
+          "type": "line",
+          "x": 0.14,
+          "y": 0.93,
+          "to": [
+            0.88,
+            0.93
+          ],
+          "text": "≈ 1 m de diámetro",
+          "at": "@poco más de un metro"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Piernas dobladas, sin espacio",
+          "style": "pill",
+          "at": "@piernas dobladas",
+          "until": "@Tardó-0.1"
+        }
+      ]
+    },
+    {
+      "id": "h16",
+      "cue": "v08",
+      "range": [
+        "@Tardó",
+        "@Al llegar"
+      ],
+      "kind": "graphic",
+      "transition": "slide-up",
+      "graphic": "depth-dive",
+      "params": {
+        "from": 0,
+        "to": 10935,
+        "t0": "@A medida",
+        "t1": "@nada>",
+        "counterLabel": "bajo la superficie"
+      },
+      "sfx": "whoosh",
+      "texts": [
+        {
+          "text": "≈ 2 h 30 min de descenso",
+          "style": "pill-warn",
+          "at": "@dos horas y media",
+          "until": "@A medida-0.1"
+        },
+        {
+          "text": "Primero el azul",
+          "style": "title",
+          "at": "@Primero el azul",
+          "until": "@Después"
+        },
+        {
+          "text": "Nada",
+          "style": "stamp",
+          "at": "@Después"
+        }
+      ]
+    },
+    {
+      "id": "h17",
+      "cue": "v08",
+      "range": [
+        "@Al llegar",
+        1
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "fondo",
+      "motion": "pull",
+      "texts": [
+        {
+          "text": "Un paisaje que parecía lunar",
+          "style": "quote",
+          "at": "@lunar",
+          "until": "@plano",
+          "pos": "top2"
+        },
+        {
+          "text": "Plano · vacío · sin criaturas grandes",
+          "style": "pill",
+          "at": "@plano",
+          "until": "@La soledad"
+        },
+        {
+          "text": "Solo",
+          "style": "stamp",
+          "at": "@La soledad",
+          "sub": "la soledad más absoluta"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@La soledad",
+          "amp": 8,
+          "dur": 0.5
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "s05",
+      "cue": "v09",
+      "range": [
+        0,
+        "@Presión-0.2"
+      ],
+      "kind": "still",
+      "asset": "col2",
+      "motion": "push",
+      "transition": "dissolve-fast",
+      "label": false,
+      "texts": [
+        {
+          "text": "¿Por qué cuesta tanto llegar?",
+          "style": "title",
+          "pos": "center",
+          "at": "s+0.15"
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "cue": "v09",
+      "range": [
+        "@Presión-0.2",
+        1
+      ],
+      "kind": "still",
+      "asset": "col3",
+      "motion": "push",
+      "transition": "flash",
+      "label": false,
+      "texts": [
+        {
+          "text": "Presión",
+          "style": "stamp",
+          "at": "@Presión"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@Presión",
+          "amp": 16,
+          "dur": 0.6
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@Presión"
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "cue": "v10",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "presion",
+      "bg": "col2",
+      "bgDim": 0.6,
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "params": {
+        "start": "@Cada",
+        "fondo": "@En el fondo",
+        "mil": "@mil veces",
+        "ton": "@tonelada",
+        "cm": "@centímetro",
+        "una": "@uña"
+      },
+      "texts": [
+        {
+          "text": "Cada 10 metros: +1 atmósfera",
+          "style": "title",
+          "at": "s+0.2",
+          "until": "@En el fondo-0.2"
+        },
+        {
+          "text": "En el fondo de la fosa",
+          "style": "title",
+          "at": "@En el fondo",
+          "until": "@tonelada-0.3"
+        },
+        {
+          "text": "1 tonelada sobre cada cm²",
+          "style": "title",
+          "at": "@tonelada"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@centímetro"
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "cue": "v11",
+      "range": [
+        0,
+        "@Y por eso"
+      ],
+      "kind": "graphic",
+      "graphic": "vaso",
+      "bg": "col3",
+      "bgDim": 0.5,
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "params": {
+        "cup": "@vaso",
+        "down": "@profundidades",
+        "small": "@dedal",
+        "air": "@aire",
+        "crush": "@aplastada"
+      },
+      "texts": [
+        {
+          "text": "Todo lo que tiene aire se aplasta",
+          "style": "title",
+          "at": "@Cualquier"
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "cue": "v11",
+      "range": [
+        "@Y por eso",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "esfera",
+      "bg": "col3",
+      "bgDim": 0.5,
+      "transition": "dissolve-fast",
+      "params": {
+        "sub": "@submarinos",
+        "largos": "@largos",
+        "esf": "@esferas",
+        "reparte": "@reparte"
+      },
+      "texts": [
+        {
+          "text": "Por eso: esferas",
+          "style": "title",
+          "at": "@esferas"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "pop",
+          "at": "@esferas"
+        }
+      ]
+    },
+    {
+      "id": "h18",
+      "cue": "v12",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col3",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "¿Cómo se formó un abismo así?",
+          "style": "title",
+          "at": "s+0.2",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "h19",
+      "cue": "v13",
+      "range": [
+        0,
+        "@placas"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col2",
+      "motion": "sink",
+      "label": false,
+      "texts": [
+        {
+          "text": "Capítulo 2",
+          "style": "kicker",
+          "at": "s+0.3",
+          "pos": "top2"
+        },
+        {
+          "text": "La herida de la Tierra",
+          "style": "title",
+          "at": "s+0.5",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "h20",
+      "cue": "v13",
+      "range": [
+        "@placas",
+        1
+      ],
+      "kind": "graphic",
+      "transition": "slide-left",
+      "graphic": "placas",
+      "params": {
+        "mode": "puzzle",
+        "t0": "@placas",
+        "arrows": "@se mueven"
+      },
+      "sfx": "whoosh",
+      "texts": [
+        {
+          "text": "La corteza: un rompecabezas",
+          "style": "title",
+          "at": "s+0.2"
+        }
+      ]
+    },
+    {
+      "id": "h21",
+      "cue": "v14",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "transition": "dissolve-fast",
+      "graphic": "placas",
+      "params": {
+        "mode": "subduccion",
+        "pac": "@placa del Pacífico",
+        "mar": "@placa de las Marianas",
+        "hit": "@choca",
+        "sink": "@se hunde",
+        "sub": "@subducción",
+        "wound": "@herida"
+      },
+      "texts": [
+        {
+          "text": "Cómo se abre la fosa",
+          "style": "title",
+          "at": "s+0.3",
+          "until": "@choca"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@herida"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@herida",
+          "amp": 10,
+          "dur": 0.5
+        }
+      ]
+    },
+    {
+      "id": "h22",
+      "cue": "v15",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "transition": "slide-left",
+      "graphic": "canon",
+      "params": {
+        "len": "@dos mil quinientos",
+        "wid": "@setenta",
+        "canon": "@Gran Cañón",
+        "fosa": "@comparado con ella"
+      },
+      "sfx": "whoosh",
+      "texts": [
+        {
+          "text": "La herida, en cifras",
+          "style": "title",
+          "at": "s+0.2"
+        }
+      ]
+    },
+    {
+      "id": "h23",
+      "cue": "v16",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "transition": "slide-up",
+      "graphic": "depth-dive",
+      "params": {
+        "from": 0,
+        "to": 7000,
+        "t0": "@Ahora baja",
+        "t1": "@Hades",
+        "counterLabel": "bajo la superficie",
+        "marks": [
+          {
+            "depth": 200,
+            "label": "Luz",
+            "sub": "hasta 200 m"
+          },
+          {
+            "depth": 1000,
+            "label": "Oscuridad total"
+          },
+          {
+            "depth": 6000,
+            "label": "Zona hadal",
+            "sub": "de Hades, dios del inframundo"
+          }
+        ]
+      },
+      "sfx": "whoosh",
+      "texts": [
+        {
+          "text": "Zona hadal",
+          "style": "title",
+          "at": "@zona hadal",
+          "sub": "desde los 6.000 m"
+        }
+      ]
+    },
+    {
+      "id": "h24",
+      "cue": "v17",
+      "range": [
+        0,
+        "@Y la comida"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col3",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "Sin luz, sin plantas",
+          "style": "pill",
+          "at": "@no hay plantas",
+          "until": "@El agua"
+        },
+        {
+          "text": "A pocos grados sobre cero",
+          "style": "pill-warn",
+          "at": "@a pocos grados",
+          "until": "@Y la comida"
+        }
+      ]
+    },
+    {
+      "id": "h25",
+      "cue": "v17",
+      "range": [
+        "@Y la comida",
+        "@Lo poco"
+      ],
+      "kind": "graphic",
+      "transition": "dissolve-fast",
+      "graphic": "nieve",
+      "params": {
+        "at": "@nieve marina",
+        "peak": "@caen lentamente"
+      },
+      "bg": "col3",
+      "bgDim": 0.3,
+      "texts": [
+        {
+          "text": "Nieve marina",
+          "style": "stamp",
+          "at": "@nieve marina",
+          "until": "@restos",
+          "pos": "top2"
+        },
+        {
+          "text": "Restos de animales, algas y mucosidad",
+          "style": "pill",
+          "at": "@restos",
+          "until": "@días"
+        },
+        {
+          "text": "Cae durante días o semanas",
+          "style": "pill-warn",
+          "at": "@días",
+          "until": "@Lo poco-0.2"
+        }
+      ]
+    },
+    {
+      "id": "h26",
+      "cue": "v17",
+      "range": [
+        "@Lo poco",
+        1
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col2",
+      "motion": "drift-left",
+      "label": false,
+      "texts": [
+        {
+          "text": "Todo lo que hay para comer",
+          "style": "pill-warn",
+          "at": "@todo lo que hay",
+          "until": "@Durante siglos"
+        },
+        {
+          "text": "Durante siglos, nadie sabía hasta dónde llegaba",
+          "style": "quote",
+          "at": "@Durante siglos"
+        }
+      ]
+    },
+    {
+      "id": "h27",
+      "cue": "v18",
+      "range": [
+        0,
+        "@el barco"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col2",
+      "motion": "sink",
+      "label": false,
+      "texts": [
+        {
+          "text": "Capítulo 3",
+          "style": "kicker",
+          "at": "s+0.3",
+          "pos": "top2"
+        },
+        {
+          "text": "Los que bajaron",
+          "style": "title",
+          "at": "s+0.5",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "h28",
+      "cue": "v18",
+      "range": [
+        "@el barco",
+        "@y midió"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "hms",
+      "motion": "push",
+      "texts": [
+        {
+          "text": "HMS Challenger",
+          "style": "lower",
+          "at": "@HMS",
+          "until": "@y midió-0.2",
+          "sub": "1875"
+        },
+        {
+          "text": "Una cuerda con un peso en la punta",
+          "style": "pill",
+          "at": "@una cuerda",
+          "until": "@y midió-0.2"
+        }
+      ]
+    },
+    {
+      "id": "h29",
+      "cue": "v18",
+      "range": [
+        "@y midió",
+        1
+      ],
+      "kind": "graphic",
+      "transition": "slide-up",
+      "graphic": "depth-dive",
+      "params": {
+        "from": 0,
+        "to": 8184,
+        "t0": "@y midió",
+        "t1": "@ciento ochenta y cuatro>",
+        "counterLabel": "bajo la superficie",
+        "finalLabel": "8.184 m · récord",
+        "finalAt": "@ciento ochenta y cuatro>"
+      },
+      "sfx": "whoosh",
+      "texts": [
+        {
+          "text": "Todavía muy corta",
+          "style": "pill-warn",
+          "at": "@todavía muy corta"
+        }
+      ]
+    },
+    {
+      "id": "h30",
+      "cue": "v19",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "transition": "dissolve-fast",
+      "graphic": "depth-dive",
+      "params": {
+        "from": 8184,
+        "to": 10935,
+        "t0": "@Ochenta años",
+        "t1": "@once mil metros>",
+        "counterLabel": "bajo la superficie",
+        "marks": [
+          {
+            "depth": 8184,
+            "label": "HMS Challenger",
+            "sub": "cuerda"
+          },
+          {
+            "depth": 10935,
+            "label": "Challenger II",
+            "sub": "ondas de sonido"
+          }
+        ],
+        "finalLabel": "Challenger Deep",
+        "finalAt": "@Challenger Deep"
+      },
+      "texts": [
+        {
+          "text": "Sonar",
+          "style": "pill",
+          "at": "@ondas de sonido",
+          "until": "@El punto"
+        }
+      ]
+    },
+    {
+      "id": "h31",
+      "cue": "v20",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "trieste",
+      "motion": "push",
+      "texts": [
+        {
+          "text": "Nadie lo había visto",
+          "style": "pill",
+          "at": "s+0.2",
+          "until": "@Hasta el"
+        },
+        {
+          "text": "23 de enero de 1960",
+          "style": "lower",
+          "at": "@veintitrés",
+          "sub": "Trieste · Piccard y Walsh"
+        }
+      ]
+    },
+    {
+      "id": "h32",
+      "cue": "v21",
+      "range": [
+        0,
+        "@se metieron"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "piccard",
+      "motion": "push",
+      "camera": [
+        {
+          "at": "@Don Walsh",
+          "zoom": 1.15,
+          "focal": [
+            0.3,
+            0.5
+          ],
+          "dur": 1
+        }
+      ],
+      "texts": [
+        {
+          "text": "Jacques Piccard",
+          "style": "lower",
+          "at": "@Jacques Piccard",
+          "until": "@Don Walsh-0.1",
+          "sub": "Ingeniero suizo"
+        },
+        {
+          "text": "Don Walsh",
+          "style": "lower",
+          "at": "@Don Walsh",
+          "until": "@se metieron",
+          "sub": "Teniente de la Marina de EE. UU."
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h33",
+      "cue": "v21",
+      "range": [
+        "@se metieron",
+        "@La gasolina"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "trieste",
+      "motion": "pull",
+      "callouts": [
+        {
+          "type": "circle",
+          "x": 0.54,
+          "y": 0.83,
+          "r": 0.05,
+          "text": "esfera de acero",
+          "at": "@esfera de acero"
+        },
+        {
+          "type": "box",
+          "x": 0.22,
+          "y": 0.17,
+          "w": 0.56,
+          "h": 0.4,
+          "text": "flotador de gasolina",
+          "at": "@flotador",
+          "color": "warn"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h34",
+      "cue": "v21",
+      "range": [
+        "@La gasolina",
+        1
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "trieste",
+      "motion": "push",
+      "texts": [
+        {
+          "text": "La gasolina pesa menos que el agua",
+          "style": "pill",
+          "at": "@La gasolina",
+          "until": "@y se comprime"
+        },
+        {
+          "text": "Se comprime poco",
+          "style": "pill-ink",
+          "at": "@se comprime poco",
+          "until": "@así que"
+        },
+        {
+          "text": "Casi 5 horas de descenso",
+          "style": "pill-warn",
+          "at": "@cinco horas"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h35",
+      "cue": "v22",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "ventana",
+      "motion": "push",
+      "camera": [
+        {
+          "at": "@Una de las ventanas",
+          "zoom": 1.4,
+          "focal": [
+            0.41,
+            0.47
+          ],
+          "dur": 1.2
+        }
+      ],
+      "callouts": [
+        {
+          "type": "circle",
+          "x": 0.41,
+          "y": 0.47,
+          "r": 0.05,
+          "text": "ventana agrietada",
+          "at": "@se había agrietado"
+        }
+      ],
+      "texts": [
+        {
+          "text": "A gran profundidad",
+          "style": "pill",
+          "at": "s+0.2",
+          "until": "@Una de las"
+        },
+        {
+          "text": "La esfera aguantó",
+          "style": "pill-warn",
+          "at": "@La esfera aguantó",
+          "until": "@Comprobaron"
+        },
+        {
+          "text": "Continuar",
+          "style": "stamp",
+          "at": "@continuar"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@crujido",
+          "amp": 14,
+          "dur": 0.6
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@crujido"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h36",
+      "cue": "v23",
+      "range": [
+        0,
+        "@Vieron un suelo"
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "fondo",
+      "motion": "push",
+      "texts": [
+        {
+          "text": "≈ 20 minutos en el fondo",
+          "style": "pill",
+          "at": "@veinte minutos"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h37",
+      "cue": "v23",
+      "range": [
+        "@Vieron un suelo",
+        "@Si era un pez"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "fondo",
+      "motion": "pull",
+      "callouts": [
+        {
+          "type": "dot",
+          "x": 0.55,
+          "y": 0.72,
+          "text": "¿un pez plano?",
+          "at": "@un pez plano"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Suelo de sedimento claro y fino",
+          "style": "pill",
+          "at": "@sedimento",
+          "until": "@un animal"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h38",
+      "cue": "v23",
+      "range": [
+        "@Si era un pez",
+        "@Hoy, muchos"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col3",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "Si era un pez, cambiaba todo",
+          "style": "title",
+          "at": "s+0.2",
+          "until": "@la vida"
+        },
+        {
+          "text": "La vida sí podía existir en lo más profundo",
+          "style": "pill-warn",
+          "at": "@la vida sí"
+        }
+      ]
+    },
+    {
+      "id": "h39",
+      "cue": "v23",
+      "range": [
+        "@Hoy, muchos",
+        1
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "fondo",
+      "motion": "push",
+      "texts": [
+        {
+          "text": "Hoy, muchos expertos dudan",
+          "style": "pill-ink",
+          "at": "s+0.2",
+          "until": "@Podría haber"
+        },
+        {
+          "text": "Quizá un pepino de mar",
+          "style": "pill",
+          "at": "@pepino de mar",
+          "until": "@Nadie lo sabe"
+        },
+        {
+          "text": "Nadie lo sabe",
+          "style": "stamp",
+          "at": "@Nadie lo sabe"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@Nadie lo sabe",
+          "amp": 10,
+          "dur": 0.5
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h40",
+      "cue": "v24",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col3",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "Nada",
+          "style": "stamp",
+          "at": "@nada",
+          "until": "@Durante cincuenta"
+        },
+        {
+          "text": "52 años",
+          "style": "number",
+          "at": "@cincuenta y dos",
+          "sub": "ningún ser humano volvió a bajar"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@nada"
+        }
+      ]
+    },
+    {
+      "id": "h41",
+      "cue": "v25",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "timeline",
+      "transition": "dissolve-slow",
+      "asset": "col2",
+      "label": false,
+      "items": [
+        {
+          "date": "1995",
+          "label": "Kaiko",
+          "text": "Robot japonés",
+          "at": "@Kaiko"
+        },
+        {
+          "date": "2009",
+          "label": "Nereus",
+          "text": "Robot de Estados Unidos",
+          "at": "@Nereus"
+        },
+        {
+          "date": "2012",
+          "label": "James Cameron",
+          "text": "El primero en bajar solo",
+          "at": "@James Cameron"
+        },
+        {
+          "date": "2019",
+          "label": "Victor Vescovo",
+          "text": "Inmersiones una tras otra",
+          "at": "@Victor Vescovo"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Los robots toman el relevo",
+          "style": "title",
+          "at": "s+0.3",
+          "until": "@Kaiko"
+        }
+      ]
+    },
+    {
+      "id": "h42",
+      "cue": "v26",
+      "range": [
+        0,
+        "@Capítulo 4"
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "col2",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "Hay algo más difícil de creer",
+          "style": "quote",
+          "at": "s+0.2"
+        }
+      ]
+    },
+    {
+      "id": "h43",
+      "cue": "v26",
+      "range": [
+        "@Capítulo 4",
+        1
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "col3",
+      "motion": "sink",
+      "label": false,
+      "texts": [
+        {
+          "text": "Capítulo 4",
+          "style": "kicker",
+          "at": "s+0.3",
+          "pos": "top2"
+        },
+        {
+          "text": "Lo que aún no hemos visto",
+          "style": "title",
+          "at": "s+0.5",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "h44",
+      "cue": "v27",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "col2",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "No conocemos nuestro propio planeta",
+          "style": "title",
+          "at": "s+0.2",
+          "pos": "center"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "h45",
+      "cue": "v28",
+      "range": [
+        0,
+        "@La superficie"
+      ],
+      "kind": "graphic",
+      "transition": "zoom-in",
+      "graphic": "unit-grid",
+      "params": {
+        "value": 27,
+        "at": "@veintisiete",
+        "title": "El fondo del mar",
+        "legend": "Cada cuadro = 1 % del fondo marino",
+        "label": "del fondo marino está cartografiado con buen detalle",
+        "rest": "El resto sigue sin mapa.",
+        "restAt": "@buen detalle>"
+      },
+      "texts": [
+        {
+          "text": "Cifra aproximada (proyecto Seabed 2030)",
+          "style": "note",
+          "at": "s+0.5"
+        }
+      ]
+    },
+    {
+      "id": "h46",
+      "cue": "v28",
+      "range": [
+        "@La superficie",
+        "@Y donde"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col2",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "La Luna y Marte están mejor cartografiadas que nuestros océanos",
+          "style": "quote",
+          "at": "s+0.2"
+        }
+      ]
+    },
+    {
+      "id": "h47",
+      "cue": "v28",
+      "range": [
+        "@Y donde",
+        1
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col3",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "Donde no hay mapas, nacen las leyendas",
+          "style": "title",
+          "at": "s+0.1",
+          "until": "@La más famosa"
+        },
+        {
+          "text": "Megalodón",
+          "style": "stamp",
+          "at": "@megalodón"
+        }
+      ],
+      "flashAt": "@megalodón",
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@megalodón"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@megalodón",
+          "amp": 14,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "id": "h48",
+      "cue": "v29",
+      "range": [
+        0,
+        "@Hay quien jura"
+      ],
+      "kind": "still",
+      "transition": "flash",
+      "asset": "megalodon",
+      "motion": "push",
+      "texts": [
+        {
+          "text": "15 m",
+          "style": "number",
+          "at": "@15",
+          "sub": "o más",
+          "pos": [
+            0.5,
+            0.58
+          ]
+        },
+        {
+          "text": "Dientes del tamaño de una mano",
+          "style": "pill",
+          "at": "@dientes",
+          "until": "@Hay quien jura"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h49",
+      "cue": "v29",
+      "range": [
+        "@Hay quien jura",
+        "@En dos mil trece"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "megalodon",
+      "motion": "pull",
+      "texts": [
+        {
+          "text": "Hay quien jura que sigue vivo",
+          "style": "pill-warn",
+          "at": "s+0.1"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h50",
+      "cue": "v29",
+      "range": [
+        "@En dos mil trece",
+        1
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col2",
+      "motion": "drift-right",
+      "label": false,
+      "texts": [
+        {
+          "text": "2013",
+          "style": "stamp",
+          "at": "s+0.1",
+          "until": "@un programa"
+        },
+        {
+          "text": "Presentado como documental… con actores",
+          "style": "pill-warn",
+          "at": "@presentado",
+          "until": "@convenció"
+        },
+        {
+          "text": "Convenció a millones de personas",
+          "style": "pill-ink",
+          "at": "@convenció"
+        }
+      ]
+    },
+    {
+      "id": "h51",
+      "cue": "v30",
+      "range": [
+        0,
+        "@Necesitaba"
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "megalodon",
+      "motion": "push",
+      "texts": [
+        {
+          "text": "La realidad es otra",
+          "style": "pill",
+          "at": "s+0.2",
+          "until": "@El megalodón"
+        },
+        {
+          "text": "Extinto",
+          "style": "stamp",
+          "at": "@se extinguió",
+          "sub": "hace unos 3,5 millones de años"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h52",
+      "cue": "v30",
+      "range": [
+        "@Necesitaba",
+        "@Sus dientes"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col3",
+      "motion": "pull",
+      "label": false,
+      "texts": [
+        {
+          "text": "Necesitaba aguas cálidas y mucha comida",
+          "style": "pill",
+          "at": "s+0.1",
+          "until": "@En el fondo"
+        },
+        {
+          "text": "Aquí abajo: frío de refrigerador y pocas presas",
+          "style": "pill-warn",
+          "at": "@En el fondo"
+        }
+      ]
+    },
+    {
+      "id": "h53",
+      "cue": "v30",
+      "range": [
+        "@Sus dientes",
+        1
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "megalodon",
+      "motion": "push",
+      "texts": [
+        {
+          "text": "Dientes fósiles: millones de años",
+          "style": "pill-ink",
+          "at": "@Sus dientes",
+          "until": "@No hay"
+        },
+        {
+          "text": "Sin pruebas",
+          "style": "stamp",
+          "at": "@no hay una sola prueba",
+          "sub": "de que siga vivo"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@no hay una sola prueba",
+          "amp": 10,
+          "dur": 0.5
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@no hay una sola prueba"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h54",
+      "cue": "v31",
+      "range": [
+        0,
+        "@Capítulo 5"
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "col3",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "Lo que sí vive allí abajo es más extraño que cualquier leyenda",
+          "style": "quote",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "h55",
+      "cue": "v31",
+      "range": [
+        "@Capítulo 5",
+        1
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "col3",
+      "motion": "sink",
+      "label": false,
+      "texts": [
+        {
+          "text": "Capítulo 5",
+          "style": "kicker",
+          "at": "s+0.3",
+          "pos": "top2"
+        },
+        {
+          "text": "Los habitantes del abismo",
+          "style": "title",
+          "at": "s+0.5",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "h56",
+      "cue": "v32",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "pez",
+      "motion": "push",
+      "focalPoint": [
+        0.66,
+        0.66
+      ],
+      "texts": [
+        {
+          "text": "Empecemos por uno que parece un fantasma",
+          "style": "pill",
+          "at": "s+0.3"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h57",
+      "cue": "v33",
+      "range": [
+        0,
+        "@Su cuerpo"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "pez",
+      "motion": "push",
+      "focalPoint": [
+        0.66,
+        0.66
+      ],
+      "texts": [
+        {
+          "text": "Pez caracol de las Marianas",
+          "style": "lower",
+          "at": "@El pez caracol",
+          "until": "@Su cuerpo",
+          "sub": "Hadal"
+        },
+        {
+          "text": "22 cm",
+          "style": "number",
+          "at": "@veintidós",
+          "until": "@Su cuerpo",
+          "sub": "como máximo",
+          "pos": [
+            0.28,
+            0.3
+          ]
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h58",
+      "cue": "v33",
+      "range": [
+        "@Su cuerpo",
+        "@Aguanta la presión"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "pez",
+      "motion": "drift-left",
+      "focalPoint": [
+        0.66,
+        0.66
+      ],
+      "camera": [
+        {
+          "at": "@casi transparente",
+          "zoom": 1.35,
+          "focal": [
+            0.66,
+            0.64
+          ],
+          "dur": 1.2
+        }
+      ],
+      "callouts": [
+        {
+          "type": "circle",
+          "x": 0.66,
+          "y": 0.64,
+          "r": 0.1,
+          "text": "casi transparente",
+          "at": "@casi transparente"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Blando, como gelatina",
+          "style": "pill",
+          "at": "@blando"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h59",
+      "cue": "v33",
+      "range": [
+        "@Aguanta la presión",
+        "@Se han grabado"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "pez",
+      "motion": "pull",
+      "focalPoint": [
+        0.66,
+        0.66
+      ],
+      "texts": [
+        {
+          "text": "Aguanta la presión",
+          "style": "pill",
+          "at": "@Aguanta la presión",
+          "until": "@TMAO"
+        },
+        {
+          "text": "TMAO",
+          "style": "pill-ink",
+          "at": "@TMAO",
+          "sub": "molécula que estabiliza sus proteínas"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h60",
+      "cue": "v33",
+      "range": [
+        "@Se han grabado",
+        1
+      ],
+      "kind": "graphic",
+      "transition": "slide-up",
+      "graphic": "depth-dive",
+      "params": {
+        "from": 0,
+        "to": 8300,
+        "t0": "@Se han grabado",
+        "t1": "@de profundidad>",
+        "counterLabel": "bajo la superficie",
+        "marks": [
+          {
+            "depth": 8300,
+            "label": "Límite de los peces",
+            "sub": "según una teoría"
+          }
+        ],
+        "finalLabel": "Límite de los peces",
+        "finalAt": "@Una teoría"
+      },
+      "sfx": "whoosh",
+      "texts": [
+        {
+          "text": "Peces vivos grabados a ~8.300 m",
+          "style": "title",
+          "at": "s+0.2",
+          "until": "@Pero escucha",
+          "pos": [
+            0.36,
+            0.1
+          ]
+        },
+        {
+          "text": "Más abajo, ningún pez",
+          "style": "pill-warn",
+          "at": "@a partir de"
+        }
+      ]
+    },
+    {
+      "id": "h61",
+      "cue": "v34",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col3",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "¿Qué vive en el fondo del fondo?",
+          "style": "title",
+          "at": "s+0.2",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "h62",
+      "cue": "v35",
+      "range": [
+        0,
+        "@Mide poco más"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "anfipodo",
+      "motion": "push",
+      "focalPoint": [
+        0.36,
+        0.47
+      ],
+      "texts": [
+        {
+          "text": "Del tamaño de una moneda grande",
+          "style": "pill",
+          "at": "s+0.2",
+          "until": "@Hirondellea"
+        },
+        {
+          "text": "Hirondellea gigas",
+          "style": "lower",
+          "at": "@Hirondellea",
+          "sub": "Crustáceo"
+        }
+      ]
+    },
+    {
+      "id": "h63",
+      "cue": "v35",
+      "range": [
+        "@Mide poco más",
+        "@Se alimenta"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "anfipodo",
+      "motion": "hold",
+      "focalPoint": [
+        0.36,
+        0.47
+      ],
+      "camera": [
+        {
+          "at": "@gel",
+          "zoom": 1.7,
+          "focal": [
+            0.8,
+            0.72
+          ],
+          "dur": 1.1
+        }
+      ],
+      "callouts": [
+        {
+          "type": "box",
+          "x": 0.61,
+          "y": 0.53,
+          "w": 0.36,
+          "h": 0.37,
+          "text": "gel de hidróxido de aluminio",
+          "at": "@gel de hidróxido",
+          "color": "warn"
+        }
+      ],
+      "texts": [
+        {
+          "text": "≈ 3 cm",
+          "style": "pill-warn",
+          "at": "@tres centímetros",
+          "until": "@gel"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h64",
+      "cue": "v35",
+      "range": [
+        "@Se alimenta",
+        "@Y el más extraño"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "anfipodo",
+      "motion": "pull",
+      "focalPoint": [
+        0.36,
+        0.47
+      ],
+      "texts": [
+        {
+          "text": "Come restos de madera y plantas de la superficie",
+          "style": "pill",
+          "at": "s+0.1"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h65",
+      "cue": "v35",
+      "range": [
+        "@Y el más extraño",
+        1
+      ],
+      "kind": "still",
+      "transition": "flash",
+      "asset": "xeno",
+      "motion": "push",
+      "texts": [
+        {
+          "text": "Xenofióforo",
+          "style": "stamp",
+          "at": "@xenofióforo"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@xenofióforo"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@xenofióforo",
+          "amp": 12,
+          "dur": 0.5
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h66",
+      "cue": "v36",
+      "range": [
+        0,
+        "@Se encontró"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "xeno",
+      "motion": "push",
+      "callouts": [
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.5,
+          "r": 0.13,
+          "text": "un solo organismo",
+          "at": "@un solo organismo"
+        }
+      ],
+      "texts": [
+        {
+          "text": "10 cm",
+          "style": "number",
+          "at": "@diez centímetros",
+          "sub": "una sola célula",
+          "pos": [
+            0.2,
+            0.74
+          ]
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h67",
+      "cue": "v36",
+      "range": [
+        "@Se encontró",
+        1
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "xeno",
+      "motion": "pull",
+      "texts": [
+        {
+          "text": "Fosa Sirena",
+          "style": "pill",
+          "at": "@fosa Sirena",
+          "until": "@a más de"
+        },
+        {
+          "text": "> 10.600 m · 2011",
+          "style": "pill-warn",
+          "at": "@a más de",
+          "until": "@Una célula del"
+        },
+        {
+          "text": "Una célula del tamaño de una mano",
+          "style": "title",
+          "at": "@Una célula del"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h68",
+      "cue": "v37",
+      "range": [
+        0,
+        "@Son seres"
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "fondo",
+      "motion": "push",
+      "texts": [
+        {
+          "text": "No son monstruos de película",
+          "style": "quote",
+          "at": "s+0.2",
+          "until": "@Son seres"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h69",
+      "cue": "v37",
+      "range": [
+        "@Son seres",
+        "@Y sin embargo"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col3",
+      "motion": "pull",
+      "label": false,
+      "texts": [
+        {
+          "text": "Perfectamente adaptados",
+          "style": "title",
+          "at": "s+0.1",
+          "until": "@nosotros"
+        },
+        {
+          "text": "Nosotros no duraríamos un segundo",
+          "style": "pill-warn",
+          "at": "@nosotros no duraríamos"
+        }
+      ]
+    },
+    {
+      "id": "h70",
+      "cue": "v37",
+      "range": [
+        "@Y sin embargo",
+        "@Capítulo 6"
+      ],
+      "kind": "still",
+      "transition": "slide-left",
+      "asset": "challenger",
+      "motion": "push",
+      "sfx": "whoosh",
+      "texts": [
+        {
+          "text": "Ya hemos llegado hasta ellos",
+          "style": "pill",
+          "at": "s+0.2",
+          "until": "@Y no solo"
+        },
+        {
+          "text": "Y no solo con submarinos",
+          "style": "title",
+          "at": "@Y no solo"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h71",
+      "cue": "v37",
+      "range": [
+        "@Capítulo 6",
+        1
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "col2",
+      "motion": "sink",
+      "label": false,
+      "texts": [
+        {
+          "text": "Capítulo 6",
+          "style": "kicker",
+          "at": "s+0.3",
+          "pos": "top2"
+        },
+        {
+          "text": "Lo que llegó antes que nosotros",
+          "style": "title",
+          "at": "s+0.5",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "h72",
+      "cue": "v38",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "col2",
+      "motion": "drift-right",
+      "label": false,
+      "texts": [
+        {
+          "text": "Algo inquietante en las profundidades",
+          "style": "title",
+          "at": "s+0.2",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "h73",
+      "cue": "v39",
+      "range": [
+        0,
+        "@Y partículas"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "bolsa",
+      "motion": "push",
+      "focalPoint": [
+        0.44,
+        0.5
+      ],
+      "callouts": [
+        {
+          "type": "circle",
+          "x": 0.44,
+          "y": 0.52,
+          "r": 0.12,
+          "text": "bolsa de plástico",
+          "at": "s+0.4"
+        }
+      ],
+      "texts": [
+        {
+          "text": "Bolsas de plástico",
+          "style": "pill-warn",
+          "at": "@Bolsas",
+          "until": "@Envoltorios"
+        },
+        {
+          "text": "Envoltorios",
+          "style": "pill-warn",
+          "at": "@Envoltorios"
+        },
+        {
+          "text": "Imagen ilustrativa",
+          "style": "note",
+          "at": "s+0.4"
+        }
+      ]
+    },
+    {
+      "id": "h74",
+      "cue": "v39",
+      "range": [
+        "@Y partículas",
+        "@han detectado"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col3",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "Microplásticos",
+          "style": "title",
+          "at": "@microplásticos",
+          "until": "@fibras",
+          "pos": "center"
+        },
+        {
+          "text": "Fibras sintéticas de la ropa",
+          "style": "pill",
+          "at": "@fibras"
+        }
+      ]
+    },
+    {
+      "id": "h75",
+      "cue": "v39",
+      "range": [
+        "@han detectado",
+        1
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "fondo",
+      "motion": "push",
+      "texts": [
+        {
+          "text": "Microplásticos en crustáceos de la fosa",
+          "style": "pill-ink",
+          "at": "@han detectado",
+          "until": "@y también"
+        },
+        {
+          "text": "Contaminantes prohibidos hace décadas",
+          "style": "pill-warn",
+          "at": "@contaminantes industriales"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h76",
+      "cue": "v40",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "col3",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "No es un explorador",
+          "style": "title",
+          "at": "@no es un explorador",
+          "until": "@nuestra basura"
+        },
+        {
+          "text": "Nuestra basura",
+          "style": "stamp",
+          "at": "@nuestra basura"
+        }
+      ],
+      "flashAt": "@nuestra basura",
+      "shake": [
+        {
+          "at": "@nuestra basura",
+          "amp": 16,
+          "dur": 0.6
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@nuestra basura"
+        }
+      ]
+    },
+    {
+      "id": "h77",
+      "cue": "v41",
+      "range": [
+        0,
+        "@La vida"
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "col2",
+      "motion": "drift-left",
+      "label": false,
+      "texts": [
+        {
+          "text": "Una sorpresa",
+          "style": "pill-warn",
+          "at": "@una sorpresa",
+          "until": "@En esa misma zona"
+        },
+        {
+          "text": "Bacterias que comen hidrocarburos",
+          "style": "pill",
+          "at": "@han encontrado",
+          "until": "@La vida"
+        }
+      ]
+    },
+    {
+      "id": "h78",
+      "cue": "v41",
+      "range": [
+        "@La vida",
+        "@Capítulo 7"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col3",
+      "motion": "pull",
+      "label": false,
+      "texts": [
+        {
+          "text": "La vida allí abajo es resistente",
+          "style": "title",
+          "at": "s+0.1",
+          "until": "@Pero todavía"
+        },
+        {
+          "text": "Queda una pregunta por responder",
+          "style": "pill-warn",
+          "at": "@Pero todavía"
+        }
+      ]
+    },
+    {
+      "id": "h79",
+      "cue": "v41",
+      "range": [
+        "@Capítulo 7",
+        1
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "col2",
+      "motion": "sink",
+      "label": false,
+      "texts": [
+        {
+          "text": "Capítulo 7",
+          "style": "kicker",
+          "at": "s+0.3",
+          "pos": "top2"
+        },
+        {
+          "text": "¿Humanos o robots?",
+          "style": "title",
+          "at": "s+0.5",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "h80",
+      "cue": "v42",
+      "range": [
+        0,
+        "@Los robots"
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "col2",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "¿Por qué seguir enviando personas?",
+          "style": "quote",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "h81",
+      "cue": "v42",
+      "range": [
+        "@Los robots",
+        "@Quizá por eso"
+      ],
+      "kind": "graphic",
+      "transition": "slide-left",
+      "graphic": "versus",
+      "params": {
+        "left": {
+          "title": "Robots",
+          "at": "@Los robots",
+          "items": [
+            {
+              "text": "Horas o días en el fondo",
+              "at": "@horas",
+              "ok": true
+            },
+            {
+              "text": "Sin riesgo para nadie",
+              "at": "@sin riesgo",
+              "ok": true
+            },
+            {
+              "text": "Cuestan menos · no se cansan",
+              "at": "@Cuestan menos",
+              "ok": true
+            },
+            {
+              "text": "Ojos limitados",
+              "at": "@ojos limitados",
+              "ok": false
+            },
+            {
+              "text": "Manos torpes",
+              "at": "@manos torpes",
+              "ok": false
+            },
+            {
+              "text": "Fallan sin que nadie pueda hacer nada",
+              "at": "@fallan",
+              "ok": false
+            }
+          ]
+        },
+        "right": {
+          "title": "Humanos",
+          "at": "@Un ser humano",
+          "items": [
+            {
+              "text": "Mirar",
+              "at": "@mirar",
+              "ok": true
+            },
+            {
+              "text": "Dudar",
+              "at": "@dudar",
+              "ok": true
+            },
+            {
+              "text": "Reaccionar",
+              "at": "@reaccionar",
+              "ok": true
+            },
+            {
+              "text": "Reconocer algo que nadie esperaba",
+              "at": "@reconocer",
+              "ok": true
+            }
+          ]
+        }
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "id": "h82",
+      "cue": "v42",
+      "range": [
+        "@Quizá por eso",
+        "@lo que vemos"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "piccard",
+      "motion": "push",
+      "camera": [
+        {
+          "at": "@O quizá",
+          "zoom": 1.25,
+          "focal": [
+            0.7,
+            0.5
+          ],
+          "dur": 1.4
+        }
+      ],
+      "texts": [
+        {
+          "text": "Piccard y Walsh vieron algo",
+          "style": "pill",
+          "at": "@y Walsh",
+          "until": "@O quizá"
+        },
+        {
+          "text": "¿La trampa?",
+          "style": "pill-warn",
+          "at": "@trampa"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h83",
+      "cue": "v42",
+      "range": [
+        "@lo que vemos",
+        1
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col3",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "Lo que vemos allí abajo, a veces, es lo que queremos ver",
+          "style": "quote",
+          "at": "s+0.2",
+          "sub": "la trampa"
+        }
+      ]
+    },
+    {
+      "id": "h84",
+      "cue": "v43",
+      "range": [
+        0,
+        "@Todavía no sabemos"
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "piccard",
+      "motion": "drift-left",
+      "texts": [
+        {
+          "text": "Dos hombres · 1960",
+          "style": "pill",
+          "at": "s+0.2",
+          "until": "@Vieron algo"
+        },
+        {
+          "text": "Vieron algo moviéndose",
+          "style": "pill-warn",
+          "at": "@Vieron algo"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h85",
+      "cue": "v43",
+      "range": [
+        "@Todavía no sabemos",
+        "@Si después"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "fondo",
+      "motion": "pull",
+      "callouts": [
+        {
+          "type": "dot",
+          "x": 0.55,
+          "y": 0.72,
+          "text": "?",
+          "at": "s+0.4"
+        }
+      ],
+      "texts": [
+        {
+          "text": "¿Qué fue?",
+          "style": "stamp",
+          "at": "@qué fue"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@qué fue"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@qué fue",
+          "amp": 12,
+          "dur": 0.5
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h86",
+      "cue": "v43",
+      "range": [
+        "@Si después",
+        1
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col3",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "¿Qué más hay ahí abajo?",
+          "style": "title",
+          "at": "@qué más hay",
+          "until": "@en el setenta"
+        },
+        {
+          "text": "70 %",
+          "style": "number",
+          "at": "@setenta por ciento",
+          "sub": "del océano, sin mapear"
+        }
+      ]
+    },
+    {
+      "id": "h87",
+      "cue": "v44",
+      "range": [
+        0,
+        "@lo harías"
+      ],
+      "kind": "still",
+      "transition": "dip-black",
+      "asset": "cameron",
+      "motion": "push",
+      "texts": [
+        {
+          "text": "Ahora te devuelvo la pregunta",
+          "style": "pill",
+          "at": "s+0.2",
+          "until": "@Si tuvieras"
+        },
+        {
+          "text": "Una esfera de acero. Solo. Unas horas.",
+          "style": "pill-warn",
+          "at": "@en una esfera",
+          "until": "@lo harías"
+        }
+      ],
+      "label": false
+    },
+    {
+      "id": "h88",
+      "cue": "v44",
+      "range": [
+        "@lo harías",
+        "@Si te ha gustado"
+      ],
+      "kind": "still",
+      "transition": "dissolve-fast",
+      "asset": "col3",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "¿Lo harías?",
+          "style": "stamp",
+          "at": "@lo harías",
+          "until": "@Cuéntamelo"
+        },
+        {
+          "text": "Cuéntamelo en los comentarios",
+          "style": "pill",
+          "at": "@Cuéntamelo"
+        }
+      ]
+    },
+    {
+      "id": "h89",
+      "cue": "v44",
+      "range": [
+        "@Si te ha gustado",
+        1
+      ],
+      "kind": "still",
+      "transition": "dissolve-slow",
+      "asset": "logo-card",
+      "motion": "hold",
+      "label": false,
+      "texts": [
+        {
+          "text": "Suscríbete y activa la campanita",
+          "style": "pill",
+          "at": "@suscríbete"
+        }
+      ]
+    }
+  ],
+  "music": {
+    "preset": "ambient-bed",
+    "file": "audio/documentary/fosa-marianas/bed.wav",
+    "status": "ready",
+    "volume": 1,
+    "rights": "Nhạc/âm thanh do chủ kênh tự cung cấp; chủ kênh chịu trách nhiệm về quyền sử dụng."
+  },
+  "captions": {
+    "mode": "none",
+    "file": null
+  },
+  "sources": {}
+}

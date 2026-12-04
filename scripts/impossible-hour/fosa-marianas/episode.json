@@ -1,0 +1,1539 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "fosa-marianas",
+  "title": "Fosa de las Marianas: lo que nadie vio en el fondo del mundo",
+  "channelId": "the-impossible-hour",
+  "styleVersion": "v2",
+  "language": "es-419",
+  "format": "landscape",
+  "fps": 30,
+  "targetMinutes": 13,
+  "promptFile": null,
+  "notes": "Tập 1, nội dung thật (không nhãn giả tưởng, profile v2). Lời thoại = voz-es.md. Ảnh gốc: source/impossible-hour/fosa-marianas/source. Đồ họa vẽ bằng scripts/impossible-hour/fosa-marianas/build-graphics.mjs. Nhạc nền: bed.wav ghép từ ambient + musica-tension + musica-cierre + sfx-crujido của người dùng (scripts/impossible-hour/fosa-marianas/build-bed.mjs).",
+  "assets": {
+    "negro": {
+      "file": "images/documentary/fosa-marianas/negro.png",
+      "kind": "graphic",
+      "status": "ready",
+      "credit": null
+    },
+    "ventana": {
+      "file": "images/documentary/fosa-marianas/v02-ventana-agrietada.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": null
+    },
+    "challenger": {
+      "file": "images/documentary/fosa-marianas/v07-deepsea-challenger.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null,
+      "focalPoint": [
+        0.5,
+        0.5
+      ]
+    },
+    "cameron": {
+      "file": "images/documentary/fosa-marianas/v08-cameron-esfera.jpg",
+      "kind": "reconstruction",
+      "status": "ready",
+      "credit": null,
+      "focalPoint": [
+        0.5,
+        0.5
+      ]
+    },
+    "col1": {
+      "file": "images/documentary/fosa-marianas/v16-columna-1.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null
+    },
+    "col2": {
+      "file": "images/documentary/fosa-marianas/v16-columna-2.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null
+    },
+    "col3": {
+      "file": "images/documentary/fosa-marianas/v16-columna-3.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null
+    },
+    "hms": {
+      "file": "images/documentary/fosa-marianas/v18-hms-challenger.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": null
+    },
+    "trieste": {
+      "file": "images/documentary/fosa-marianas/v20-trieste.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": null
+    },
+    "piccard": {
+      "file": "images/documentary/fosa-marianas/v21-trieste-piccard-walsh.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": null
+    },
+    "megalodon": {
+      "file": "images/documentary/fosa-marianas/v30-sombra-megalodon.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null,
+      "focalPoint": [
+        0.5,
+        0.4
+      ]
+    },
+    "pez": {
+      "file": "images/documentary/fosa-marianas/v33-pez-caracol.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": null,
+      "focalPoint": [
+        0.62,
+        0.62
+      ]
+    },
+    "anfipodo": {
+      "file": "images/documentary/fosa-marianas/v35-anfipodo.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null,
+      "focalPoint": [
+        0.45,
+        0.6
+      ]
+    },
+    "xeno": {
+      "file": "images/documentary/fosa-marianas/v36-xenofioforo.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": null
+    },
+    "bolsa": {
+      "file": "images/documentary/fosa-marianas/v39-bolsa-plastico.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": null,
+      "focalPoint": [
+        0.45,
+        0.62
+      ]
+    },
+    "fondo": {
+      "file": "images/documentary/fosa-marianas/v43-fondo-vacio.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null
+    },
+    "g-escala": {
+      "file": "images/documentary/fosa-marianas/g-escala.png",
+      "kind": "graphic",
+      "status": "ready",
+      "credit": null
+    },
+    "g-presion": {
+      "file": "images/documentary/fosa-marianas/g-presion.png",
+      "kind": "graphic",
+      "status": "ready",
+      "credit": null
+    },
+    "g-vaso": {
+      "file": "images/documentary/fosa-marianas/g-vaso.png",
+      "kind": "graphic",
+      "status": "ready",
+      "credit": null
+    },
+    "g-subduccion": {
+      "file": "images/documentary/fosa-marianas/g-subduccion.png",
+      "kind": "graphic",
+      "status": "ready",
+      "credit": null
+    },
+    "g-canon": {
+      "file": "images/documentary/fosa-marianas/g-canon.png",
+      "kind": "graphic",
+      "status": "ready",
+      "credit": null
+    },
+    "g-profundidad": {
+      "file": "images/documentary/fosa-marianas/g-profundidad.png",
+      "kind": "graphic",
+      "status": "ready",
+      "credit": null
+    },
+    "g-mapa-27": {
+      "file": "images/documentary/fosa-marianas/g-mapa-27.png",
+      "kind": "graphic",
+      "status": "ready",
+      "credit": null
+    },
+    "logo-card": {
+      "file": "images/documentary/fosa-marianas/logo-card.png",
+      "kind": "graphic",
+      "status": "ready",
+      "credit": null
+    }
+  },
+  "voice": [
+    {
+      "id": "v01",
+      "text": "Enero de mil novecientos sesenta. Dos hombres están encerrados en una esfera de acero, a más de ocho mil metros bajo el océano Pacífico.\n\nY de pronto… se oye un crujido.",
+      "file": "audio/documentary/fosa-marianas/v01.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v02",
+      "text": "Un cristal de la ventana acaba de agrietarse. Si cede, el agua entrará con tanta fuerza que no habrá tiempo ni de gritar.\n\nPodían subir. Nadie se lo habría reprochado. Pero decidieron seguir bajando.",
+      "file": "audio/documentary/fosa-marianas/v02.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v03",
+      "text": "Cuando por fin tocaron el fondo, reportaron haber visto algo moviéndose. Algo vivo. En un lugar donde muchos científicos de la época creían que nada podía vivir.\n\nMás de sesenta años después, todavía discutimos qué fue lo que vieron.",
+      "file": "audio/documentary/fosa-marianas/v03.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v04",
+      "text": "Hoy vas a bajar hasta el punto más profundo del planeta: la Fosa de las Marianas. Conocerás a los seres que viven allí, a los que no deberían poder vivir, y a una criatura que mucha gente cree que acecha en esa oscuridad.\n\nY al final te haré una pregunta que divide a los científicos hasta hoy.",
+      "file": "audio/documentary/fosa-marianas/v04.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 2.0
+    },
+    {
+      "id": "intro",
+      "text": "(sonido de marca del canal)",
+      "file": "audio/documentary/fosa-marianas/intro-logo.mp3",
+      "status": "ready",
+      "estimatedSeconds": 4,
+      "gapAfter": 0.8,
+      "volume": 0.4
+    },
+    {
+      "id": "v05",
+      "text": "Para entender lo que significa ese abismo, primero hay que ponerle números.\n\nEl punto más profundo de la fosa se llama Challenger Deep, y está a casi once mil metros bajo la superficie.",
+      "file": "audio/documentary/fosa-marianas/v05.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v06",
+      "text": "Si pusieras el monte Everest en el fondo, su cima todavía quedaría a más de dos mil metros bajo el agua. Tendrías que apilar más de trece Burj Khalifa, o más de treinta torres Eiffel, para llegar desde abajo hasta la superficie.\n\nEs la misma altura a la que vuela un avión comercial… pero hacia abajo, hacia la oscuridad.",
+      "file": "audio/documentary/fosa-marianas/v06.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v07",
+      "text": "El veintiséis de marzo de dos mil doce, un hombre decidió ir hasta allí. Solo. Era James Cameron, el director de Titanic y de Avatar.",
+      "file": "audio/documentary/fosa-marianas/v07.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v08",
+      "text": "Se metió en una esfera de poco más de un metro de diámetro, dentro de un submarino vertical, con las piernas dobladas y sin espacio para moverse. Tardó unas dos horas y media en descender.\n\nA medida que bajaba, la luz del sol se fue apagando. Primero el azul. Después, nada.\n\nAl llegar al fondo, describió un paisaje que parecía lunar: plano, vacío, sin una sola criatura grande a la vista. La soledad más absoluta que ha vivido un ser humano.",
+      "file": "audio/documentary/fosa-marianas/v08.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v09",
+      "text": "Pero ¿por qué cuesta tanto llegar? La respuesta tiene un nombre: presión.",
+      "file": "audio/documentary/fosa-marianas/v09.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v10",
+      "text": "Cada diez metros que bajas, el agua suma el peso de una atmósfera más. En el fondo de la fosa, la presión es más de mil veces la que sientes ahora mismo. Es como tener más de una tonelada de peso sobre cada centímetro cuadrado de tu cuerpo. Más o menos, el tamaño de la uña de tu dedo meñique.",
+      "file": "audio/documentary/fosa-marianas/v10.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v11",
+      "text": "Por eso, si bajas un vaso de espuma hasta esas profundidades, vuelve del tamaño de un dedal. Cualquier cosa con aire dentro queda aplastada. Y por eso los submarinos que van allí no son largos y elegantes, sino esferas gruesas de metal: la forma que mejor reparte la fuerza del agua.",
+      "file": "audio/documentary/fosa-marianas/v11.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v12",
+      "text": "Pero ¿cómo se formó un abismo así?",
+      "file": "audio/documentary/fosa-marianas/v12.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.2
+    },
+    {
+      "id": "v13",
+      "text": "Imagina la corteza del planeta como un rompecabezas de placas gigantes que se mueven despacio, un poco más rápido que crece una uña.",
+      "file": "audio/documentary/fosa-marianas/v13.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v14",
+      "text": "En el Pacífico occidental, la placa del Pacífico, vieja y pesada, choca contra la placa de las Marianas y se hunde debajo, hacia el interior de la Tierra. A ese proceso se le llama subducción. En el punto donde una placa se curva y se sumerge, el fondo del océano se abre como una herida.",
+      "file": "audio/documentary/fosa-marianas/v14.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v15",
+      "text": "Esa herida mide más de dos mil quinientos kilómetros de largo y unos setenta de ancho. Y el Gran Cañón, comparado con ella, tiene menos de dos kilómetros de profundidad.",
+      "file": "audio/documentary/fosa-marianas/v15.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v16",
+      "text": "Ahora baja conmigo, capa por capa.\n\nHasta doscientos metros, aún llega algo de luz. Hacia los mil, ya no queda casi nada: es la oscuridad total. Y a partir de los seis mil metros entras en la zona hadal. Su nombre viene de Hades, el dios griego del inframundo.",
+      "file": "audio/documentary/fosa-marianas/v16.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v17",
+      "text": "Allí abajo no hay plantas, porque no hay luz para crecer. El agua está a pocos grados sobre cero. Y la comida llega de arriba, en forma de lo que los científicos llaman nieve marina: restos de animales muertos, algas y mucosidad que caen lentamente durante días o semanas.\n\nLo poco que llega hasta el fondo es todo lo que hay para comer.\n\nDurante siglos, nadie sabía siquiera hasta dónde llegaba esto.",
+      "file": "audio/documentary/fosa-marianas/v17.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.2
+    },
+    {
+      "id": "v18",
+      "text": "En mil ochocientos setenta y cinco, el barco británico HMS Challenger arrojó al mar una cuerda con un peso en la punta, y midió ocho mil ciento ochenta y cuatro metros. En ese momento fue la medida más profunda jamás registrada. Una cifra enorme… y todavía muy corta.",
+      "file": "audio/documentary/fosa-marianas/v18.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v19",
+      "text": "Ochenta años después, otro barco, el Challenger Segundo, midió con ondas de sonido y encontró una profundidad cercana a los once mil metros. El punto recibió el nombre del primer barco: Challenger Deep.",
+      "file": "audio/documentary/fosa-marianas/v19.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v20",
+      "text": "Pero nadie había bajado a verlo con sus propios ojos. Hasta el veintitrés de enero de mil novecientos sesenta.",
+      "file": "audio/documentary/fosa-marianas/v20.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.2
+    },
+    {
+      "id": "v21",
+      "text": "Jacques Piccard, un ingeniero suizo, y Don Walsh, un teniente de la Marina de Estados Unidos, se metieron en una esfera de acero colgada bajo un enorme flotador lleno de gasolina. La gasolina pesa menos que el agua y se comprime poco, así que ayudaba a que el aparato pudiera volver a subir.\n\nEl descenso duró casi cinco horas.",
+      "file": "audio/documentary/fosa-marianas/v21.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v22",
+      "text": "A gran profundidad, se oyó ese crujido. Una de las ventanas se había agrietado. La esfera aguantó. Comprobaron que seguía sellada, y tomaron la decisión que cambió la historia: continuar.",
+      "file": "audio/documentary/fosa-marianas/v22.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v23",
+      "text": "Llegaron al fondo y se quedaron unos veinte minutos. Vieron un suelo de sedimento claro y fino, y reportaron haber visto un animal parecido a un pez plano moviéndose en la oscuridad.\n\nSi era un pez, cambiaba todo lo que creíamos: la vida sí podía existir en el lugar más profundo de la Tierra. Hoy, muchos expertos dudan. Podría haber sido otra criatura, como un pepino de mar. Nadie lo sabe con certeza.",
+      "file": "audio/documentary/fosa-marianas/v23.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v24",
+      "text": "Y después… nada. Durante cincuenta y dos años, ningún ser humano volvió a bajar.",
+      "file": "audio/documentary/fosa-marianas/v24.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v25",
+      "text": "Los robots tomaron el relevo. En mil novecientos noventa y cinco, el robot japonés Kaiko llegó al fondo, y en dos mil nueve lo hizo el Nereus, de Estados Unidos. Hasta que, en dos mil doce, James Cameron fue el primero en bajar solo.\n\nY en dos mil diecinueve, el explorador Victor Vescovo empezó a hacer inmersiones una tras otra, con un submarino de titanio diseñado para ir y volver, una y otra vez.",
+      "file": "audio/documentary/fosa-marianas/v25.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v26",
+      "text": "Pero incluso con todo eso, hay algo más difícil de creer.",
+      "file": "audio/documentary/fosa-marianas/v26.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.2
+    },
+    {
+      "id": "v27",
+      "text": "No conocemos nuestro propio planeta.",
+      "file": "audio/documentary/fosa-marianas/v27.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.2
+    },
+    {
+      "id": "v28",
+      "text": "Según el proyecto Seabed dos mil treinta, que intenta cartografiar todo el fondo marino, apenas alrededor del veintisiete por ciento está mapeado con buen detalle. La superficie de la Luna y la de Marte están cartografiadas con más precisión que el suelo bajo nuestros océanos.\n\nY donde no hay mapas, nacen las leyendas. La más famosa de todas: el megalodón.",
+      "file": "audio/documentary/fosa-marianas/v28.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v29",
+      "text": "Un tiburón de quince metros o más, con dientes del tamaño de una mano. Hay quien jura que sigue vivo en las profundidades. En dos mil trece, un programa de televisión presentado como documental, pero con actores, convenció a millones de personas.",
+      "file": "audio/documentary/fosa-marianas/v29.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v30",
+      "text": "La realidad es otra. El megalodón se extinguió hace unos tres millones y medio de años. Necesitaba aguas cálidas y mucha comida. En el fondo de la fosa hace casi un frío de refrigerador, y apenas hay presas. Sus dientes fósiles tienen millones de años. No hay una sola prueba de que siga vivo.",
+      "file": "audio/documentary/fosa-marianas/v30.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v31",
+      "text": "Pero lo que sí vive allí abajo es mucho más extraño de lo que cualquier leyenda podría imaginar.",
+      "file": "audio/documentary/fosa-marianas/v31.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.2
+    },
+    {
+      "id": "v32",
+      "text": "Empecemos por uno que parece un fantasma.",
+      "file": "audio/documentary/fosa-marianas/v32.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v33",
+      "text": "El pez caracol de las Marianas mide unos veintidós centímetros como máximo. Su cuerpo es casi transparente, blando, como gelatina. Aguanta la presión gracias a una molécula llamada TMAO, que mantiene estables sus proteínas.\n\nSe han grabado peces vivos a unos ocho mil trescientos metros de profundidad.\n\nPero escucha esto: a partir de más o menos esa profundidad, los científicos no han encontrado peces. Una teoría dice que ahí está el límite de lo que un pez puede soportar.",
+      "file": "audio/documentary/fosa-marianas/v33.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v34",
+      "text": "Entonces, ¿qué vive en el fondo del fondo?",
+      "file": "audio/documentary/fosa-marianas/v34.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v35",
+      "text": "Un crustáceo del tamaño de una moneda grande: Hirondellea gigas. Mide poco más de tres centímetros, y forma una capa de gel de hidróxido de aluminio sobre su caparazón, que ayuda a protegerlo. Se alimenta de los restos de madera y de plantas que caen desde la superficie.\n\nY el más extraño de todos: el xenofióforo.",
+      "file": "audio/documentary/fosa-marianas/v35.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v36",
+      "text": "Es un solo organismo, una sola célula, de más de diez centímetros. Se encontró en la fosa Sirena, a más de diez mil seiscientos metros, en dos mil once. Una célula del tamaño de una mano, en el lugar más hostil del planeta.",
+      "file": "audio/documentary/fosa-marianas/v36.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v37",
+      "text": "No son monstruos de película. Son seres perfectamente adaptados a un mundo donde nosotros no duraríamos un segundo.\n\nY sin embargo, nosotros ya hemos llegado hasta ellos. Y no solo con submarinos.",
+      "file": "audio/documentary/fosa-marianas/v37.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.2
+    },
+    {
+      "id": "v38",
+      "text": "En los años recientes, los científicos han encontrado algo inquietante en esas profundidades.",
+      "file": "audio/documentary/fosa-marianas/v38.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v39",
+      "text": "Bolsas de plástico. Envoltorios. Y partículas diminutas, microplásticos, incluso fibras sintéticas de la ropa que se lavan en una lavadora a miles de kilómetros de distancia.\n\nEstudios han detectado microplásticos en el cuerpo de pequeños crustáceos que viven en la fosa, y también contaminantes industriales prohibidos hace décadas.",
+      "file": "audio/documentary/fosa-marianas/v39.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v40",
+      "text": "Lo primero que ha llegado al fondo de la Tierra no es un explorador. Es nuestra basura.",
+      "file": "audio/documentary/fosa-marianas/v40.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v41",
+      "text": "La noticia, sin embargo, trae una sorpresa. En esa misma zona se han encontrado bacterias capaces de alimentarse de hidrocarburos. La vida allí abajo es resistente, y quizá tenga más respuestas que nosotros.\n\nPero todavía queda una pregunta por responder.",
+      "file": "audio/documentary/fosa-marianas/v41.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.2
+    },
+    {
+      "id": "v42",
+      "text": "Si explorar el abismo es tan peligroso, ¿por qué seguir enviando personas?\n\nLos robots pueden pasar horas, incluso días, en el fondo, sin riesgo para nadie. Cuestan menos y no se cansan. Pero tienen ojos limitados, manos torpes y, a veces, fallan sin que nadie pueda hacer nada.\n\nUn ser humano, en cambio, puede mirar, dudar, reaccionar, reconocer algo que nadie esperaba. Quizá por eso Piccard y Walsh vieron algo que ninguna cámara de la época habría captado.\n\nO quizá esa es justo la trampa: lo que vemos allí abajo, a veces es lo que queremos ver.",
+      "file": "audio/documentary/fosa-marianas/v42.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 3.0
+    },
+    {
+      "id": "v43",
+      "text": "Dos hombres bajaron en mil novecientos sesenta. Vieron algo moviéndose en el fondo. Todavía no sabemos qué fue.\n\nSi después de más de sesenta años no podemos responder eso, ¿qué más hay ahí abajo, en el setenta por ciento del océano que nadie ha mapeado?",
+      "file": "audio/documentary/fosa-marianas/v43.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 2.0
+    },
+    {
+      "id": "v44",
+      "text": "Ahora te devuelvo la pregunta. Si tuvieras la oportunidad de bajar al fondo de la Fosa de las Marianas, en una esfera de acero, solo, durante unas horas… ¿lo harías? Cuéntamelo en los comentarios.\n\nSi te ha gustado este viaje, suscríbete y activa la campanita, porque aquí seguimos bajando.",
+      "file": "audio/documentary/fosa-marianas/v44.mp3",
+      "status": "ready",
+      "estimatedSeconds": 15,
+      "gapAfter": 1.0
+    }
+  ],
+  "shots": [
+    {
+      "id": "s001",
+      "cue": "v01",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "negro",
+      "motion": "hold",
+      "transition": "cut",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s002",
+      "cue": "v02",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "ventana",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s003",
+      "cue": "v03",
+      "range": [
+        0,
+        0.6
+      ],
+      "kind": "still",
+      "asset": "fondo",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s004",
+      "cue": "v03",
+      "range": [
+        0.6,
+        1
+      ],
+      "kind": "still",
+      "asset": "col3",
+      "motion": "slow-pull",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s005",
+      "cue": "v04",
+      "range": [
+        0,
+        0.4
+      ],
+      "kind": "still",
+      "asset": "col1",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s006",
+      "cue": "v04",
+      "range": [
+        0.4,
+        0.72
+      ],
+      "kind": "still",
+      "asset": "megalodon",
+      "motion": "slow-pull",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s007",
+      "cue": "v04",
+      "range": [
+        0.72,
+        1
+      ],
+      "kind": "still",
+      "asset": "col3",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s008",
+      "cue": "intro",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "logo-card",
+      "motion": "hold",
+      "transition": "dip-black",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s009",
+      "cue": "v05",
+      "range": [
+        0,
+        0.35
+      ],
+      "kind": "chapter",
+      "kicker": "CAPÍTULO 1",
+      "title": "Demasiado profundo",
+      "asset": "col1",
+      "label": false,
+      "transition": "dissolve-soft",
+      "sfx": "none"
+    },
+    {
+      "id": "s010",
+      "cue": "v05",
+      "range": [
+        0.35,
+        1
+      ],
+      "kind": "still",
+      "asset": "col2",
+      "motion": "slow-push",
+      "transition": "dissolve-soft",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s011",
+      "cue": "v06",
+      "range": [
+        0,
+        0.75
+      ],
+      "kind": "still",
+      "asset": "g-escala",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s012",
+      "cue": "v06",
+      "range": [
+        0.75,
+        1
+      ],
+      "kind": "still",
+      "asset": "col3",
+      "motion": "slow-pull",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s013",
+      "cue": "v07",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "challenger",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s014",
+      "cue": "v08",
+      "range": [
+        0,
+        0.39
+      ],
+      "kind": "still",
+      "asset": "cameron",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s015",
+      "cue": "v08",
+      "range": [
+        0.39,
+        0.56
+      ],
+      "kind": "still",
+      "asset": "col1",
+      "motion": "slow-pull",
+      "transition": "dissolve-soft",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s016",
+      "cue": "v08",
+      "range": [
+        0.56,
+        1
+      ],
+      "kind": "still",
+      "asset": "fondo",
+      "motion": "slow-pan",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s017",
+      "cue": "v09",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "col2",
+      "motion": "slow-push",
+      "transition": "dissolve-soft",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s018",
+      "cue": "v10",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "g-presion",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s019",
+      "cue": "v11",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "g-vaso",
+      "motion": "slow-pull",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s020",
+      "cue": "v12",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "col3",
+      "motion": "hold",
+      "transition": "dissolve-soft",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s021",
+      "cue": "v13",
+      "range": [
+        0,
+        0.5
+      ],
+      "kind": "chapter",
+      "kicker": "CAPÍTULO 2",
+      "title": "La herida de la Tierra",
+      "asset": "col2",
+      "label": false,
+      "transition": "dissolve-soft",
+      "sfx": "none"
+    },
+    {
+      "id": "s022",
+      "cue": "v13",
+      "range": [
+        0.5,
+        1
+      ],
+      "kind": "still",
+      "asset": "col2",
+      "motion": "slow-pull",
+      "transition": "dissolve-soft",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s023",
+      "cue": "v14",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "g-subduccion",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s024",
+      "cue": "v15",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "g-canon",
+      "motion": "slow-pull",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s025",
+      "cue": "v16",
+      "range": [
+        0,
+        0.32
+      ],
+      "kind": "still",
+      "asset": "col1",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s026",
+      "cue": "v16",
+      "range": [
+        0.32,
+        0.55
+      ],
+      "kind": "still",
+      "asset": "col2",
+      "motion": "slow-pull",
+      "transition": "dissolve-soft",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s027",
+      "cue": "v16",
+      "range": [
+        0.55,
+        1
+      ],
+      "kind": "still",
+      "asset": "g-profundidad",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s028",
+      "cue": "v17",
+      "range": [
+        0,
+        0.5
+      ],
+      "kind": "still",
+      "asset": "col3",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s029",
+      "cue": "v17",
+      "range": [
+        0.5,
+        1
+      ],
+      "kind": "still",
+      "asset": "col3",
+      "motion": "slow-pan",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s030",
+      "cue": "v18",
+      "range": [
+        0,
+        0.22
+      ],
+      "kind": "chapter",
+      "kicker": "CAPÍTULO 3",
+      "title": "Los que bajaron",
+      "asset": "col2",
+      "label": false,
+      "transition": "dissolve-soft",
+      "sfx": "none"
+    },
+    {
+      "id": "s031",
+      "cue": "v18",
+      "range": [
+        0.22,
+        1
+      ],
+      "kind": "still",
+      "asset": "hms",
+      "motion": "slow-push",
+      "transition": "dissolve-soft",
+      "sfx": "none"
+    },
+    {
+      "id": "s032",
+      "cue": "v19",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "hms",
+      "motion": "slow-pull",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s033",
+      "cue": "v20",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "trieste",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s034",
+      "cue": "v21",
+      "range": [
+        0,
+        0.5
+      ],
+      "kind": "still",
+      "asset": "piccard",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s035",
+      "cue": "v21",
+      "range": [
+        0.5,
+        1
+      ],
+      "kind": "still",
+      "asset": "trieste",
+      "motion": "slow-pan",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s036",
+      "cue": "v22",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "ventana",
+      "motion": "slow-pull",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s037",
+      "cue": "v23",
+      "range": [
+        0,
+        0.43
+      ],
+      "kind": "still",
+      "asset": "fondo",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s038",
+      "cue": "v23",
+      "range": [
+        0.43,
+        1
+      ],
+      "kind": "still",
+      "asset": "col3",
+      "motion": "slow-pull",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s039",
+      "cue": "v24",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "col2",
+      "motion": "hold",
+      "transition": "dip-black",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s040",
+      "cue": "v25",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "timeline",
+      "asset": "col2",
+      "label": false,
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "items": [
+        {
+          "date": "1995",
+          "label": "Kaiko",
+          "text": "Robot japonés",
+          "at": 0.17
+        },
+        {
+          "date": "2009",
+          "label": "Nereus",
+          "text": "Robot de Estados Unidos",
+          "at": 0.33
+        },
+        {
+          "date": "2012",
+          "label": "James Cameron",
+          "text": "El primero en bajar solo",
+          "at": 0.52
+        },
+        {
+          "date": "2019",
+          "label": "Victor Vescovo",
+          "text": "Inmersiones una tras otra",
+          "at": 0.66
+        }
+      ]
+    },
+    {
+      "id": "s041",
+      "cue": "v26",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "col2",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s042",
+      "cue": "v27",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "kicker": "CAPÍTULO 4",
+      "title": "Lo que aún no hemos visto",
+      "asset": "col3",
+      "label": false,
+      "transition": "dissolve-soft",
+      "sfx": "none"
+    },
+    {
+      "id": "s043",
+      "cue": "v28",
+      "range": [
+        0,
+        0.77
+      ],
+      "kind": "still",
+      "asset": "g-mapa-27",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s044",
+      "cue": "v28",
+      "range": [
+        0.77,
+        1
+      ],
+      "kind": "still",
+      "asset": "col2",
+      "motion": "slow-pull",
+      "transition": "dissolve-soft",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s045",
+      "cue": "v29",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "megalodon",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s046",
+      "cue": "v30",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "col2",
+      "motion": "slow-pan",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s047",
+      "cue": "v31",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "col3",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s048",
+      "cue": "v32",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "kicker": "CAPÍTULO 5",
+      "title": "Los habitantes del abismo",
+      "asset": "col3",
+      "label": false,
+      "transition": "dissolve-soft",
+      "sfx": "none"
+    },
+    {
+      "id": "s049",
+      "cue": "v33",
+      "range": [
+        0,
+        0.55
+      ],
+      "kind": "still",
+      "asset": "pez",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s050",
+      "cue": "v33",
+      "range": [
+        0.55,
+        1
+      ],
+      "kind": "still",
+      "asset": "pez",
+      "motion": "slow-pan",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "focalPoint": [
+        0.25,
+        0.62
+      ]
+    },
+    {
+      "id": "s051",
+      "cue": "v34",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "col3",
+      "motion": "hold",
+      "transition": "dissolve-soft",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s052",
+      "cue": "v35",
+      "range": [
+        0,
+        0.84
+      ],
+      "kind": "still",
+      "asset": "anfipodo",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s053",
+      "cue": "v35",
+      "range": [
+        0.84,
+        1
+      ],
+      "kind": "still",
+      "asset": "xeno",
+      "motion": "slow-push",
+      "transition": "dissolve-soft",
+      "sfx": "none"
+    },
+    {
+      "id": "s054",
+      "cue": "v36",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "xeno",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s055",
+      "cue": "v37",
+      "range": [
+        0,
+        0.55
+      ],
+      "kind": "still",
+      "asset": "fondo",
+      "motion": "slow-pan",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s056",
+      "cue": "v37",
+      "range": [
+        0.55,
+        1
+      ],
+      "kind": "still",
+      "asset": "challenger",
+      "motion": "slow-pull",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s057",
+      "cue": "v38",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "kicker": "CAPÍTULO 6",
+      "title": "Lo que llegó antes que nosotros",
+      "asset": "col2",
+      "label": false,
+      "transition": "dissolve-soft",
+      "sfx": "none"
+    },
+    {
+      "id": "s058",
+      "cue": "v39",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "bolsa",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s059",
+      "cue": "v40",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "col3",
+      "motion": "hold",
+      "transition": "dip-black",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s060",
+      "cue": "v41",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "col2",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s061",
+      "cue": "v42",
+      "range": [
+        0,
+        0.135
+      ],
+      "kind": "chapter",
+      "kicker": "CAPÍTULO 7",
+      "title": "¿Humanos o robots?",
+      "asset": "col3",
+      "label": false,
+      "transition": "dissolve-soft",
+      "sfx": "none"
+    },
+    {
+      "id": "s062",
+      "cue": "v42",
+      "range": [
+        0.135,
+        0.495
+      ],
+      "kind": "still",
+      "asset": "challenger",
+      "motion": "slow-push",
+      "transition": "dissolve-soft",
+      "sfx": "none"
+    },
+    {
+      "id": "s063",
+      "cue": "v42",
+      "range": [
+        0.495,
+        0.84
+      ],
+      "kind": "still",
+      "asset": "cameron",
+      "motion": "slow-pull",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s064",
+      "cue": "v42",
+      "range": [
+        0.84,
+        1
+      ],
+      "kind": "still",
+      "asset": "ventana",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s065",
+      "cue": "v43",
+      "range": [
+        0,
+        0.38
+      ],
+      "kind": "still",
+      "asset": "piccard",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s066",
+      "cue": "v43",
+      "range": [
+        0.38,
+        1
+      ],
+      "kind": "still",
+      "asset": "fondo",
+      "motion": "slow-pull",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s067",
+      "cue": "v44",
+      "range": [
+        0,
+        0.5
+      ],
+      "kind": "still",
+      "asset": "cameron",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "none"
+    },
+    {
+      "id": "s068",
+      "cue": "v44",
+      "range": [
+        0.5,
+        0.85
+      ],
+      "kind": "still",
+      "asset": "col3",
+      "motion": "slow-pull",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    },
+    {
+      "id": "s069",
+      "cue": "v44",
+      "range": [
+        0.85,
+        1
+      ],
+      "kind": "still",
+      "asset": "logo-card",
+      "motion": "hold",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false
+    }
+  ],
+  "music": {
+    "preset": "ambient-bed",
+    "file": "audio/documentary/fosa-marianas/bed.wav",
+    "status": "ready",
+    "volume": 1,
+    "rights": "Nhạc/âm thanh do chủ kênh tự cung cấp; chủ kênh chịu trách nhiệm về quyền sử dụng."
+  },
+  "captions": {
+    "mode": "none",
+    "file": null
+  },
+  "sources": {}
+}

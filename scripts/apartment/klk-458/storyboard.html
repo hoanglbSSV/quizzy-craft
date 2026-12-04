@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KLK Develop · Storyboard v2 · Modern Luxury</title>
+  <style>
+    @import url('../../../node_modules/@fontsource/inter/400.css');
+    @import url('../../../node_modules/@fontsource/inter/500.css');
+    @import url('../../../node_modules/@fontsource/inter/600.css');
+    :root{color-scheme:light;--navy:#112339;--navy-soft:#1e3048;--gold:#c8a45c;--gold-light:#e3c889;--ivory:#f5f4f0;--white:#faf9f5;--muted:#bdc7d2}
+    *{box-sizing:border-box}
+    body{margin:0;background:#e9ecee;color:var(--navy);font:14px/1.6 'Inter',Arial,sans-serif}
+    button,a{-webkit-tap-highlight-color:transparent}
+    .page-header{background:var(--navy);color:var(--white);border-bottom:2px solid var(--gold)}
+    .header-content,.page{max-width:1320px;margin:auto;padding:36px 36px}
+    .masthead{display:flex;align-items:center;gap:15px;margin-bottom:36px}
+    .masthead img{width:56px;height:56px;object-fit:contain}
+    .masthead strong{display:block;font:27px/1.2 Georgia,'Times New Roman',serif;font-weight:normal}
+    .masthead small{font-size:10px;letter-spacing:2px;color:var(--gold-light)}
+    .eyebrow{color:var(--gold-light);font-size:11px;letter-spacing:2.7px;text-transform:uppercase}
+    h1{font-size:clamp(30px,4vw,52px);font-weight:400;line-height:1.15;letter-spacing:-1.8px;max-width:980px;margin:14px 0 18px}
+    .intro{max-width:870px;margin:0;color:#c2ccd6;font-size:13px;line-height:1.9}
+    .links{display:flex;gap:24px;flex-wrap:wrap;margin-top:24px}
+    .links a{color:var(--gold-light);font-size:12px;text-decoration:none;border-bottom:1px solid #c8a45c66;padding-bottom:3px}
+    .board-title{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-bottom:25px}
+    .board-title p{margin:0;font-size:12px;color:#52606d}
+    .swatches{display:flex;gap:8px;align-items:center;font-size:10px;letter-spacing:1px;color:#52606d}
+    .swatch{width:17px;height:17px;border:1px solid #11233920;background:var(--color)}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 26px}
+    article{min-width:0}
+    .scene-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px}
+    .scene-meta strong{font-size:12px;font-weight:500}
+    .scene-meta button{background:none;border:0;color:#52606d;font:11px 'Inter',Arial,sans-serif;cursor:pointer;padding:4px 0 4px 10px}
+    .scene-meta button:hover{color:#86682d}
+    .stage{width:100%;aspect-ratio:9/16;position:relative;overflow:hidden;background:var(--navy);box-shadow:0 9px 25px #11233912}
+    .art{position:absolute;width:1080px;height:1920px;overflow:hidden;transform-origin:0 0;transform:scale(.36);background:var(--navy);color:var(--white)}
+    .art.light{background:var(--ivory);color:var(--navy)}
+    .brand{position:absolute;left:80px;top:180px;display:flex;align-items:center;gap:25px;z-index:4}
+    .brand img{width:96px;height:96px;object-fit:contain}
+    .brand-name{font:43px/1.12 Georgia,'Times New Roman',serif;letter-spacing:.2px}
+    .brand-name small{display:block;margin-top:10px;font:18px/1.3 'Inter',Arial,sans-serif;letter-spacing:3.8px;color:var(--gold-light)}
+    .light .brand-name small{color:#715828}
+    .folio{position:absolute;right:180px;top:208px;font-size:25px;letter-spacing:3px;color:var(--gold-light)}
+    .light .folio{color:#715828}
+    .kicker{position:absolute;left:80px;top:345px;font-size:25px;font-weight:500;letter-spacing:3.1px;color:var(--gold-light)}
+    .light .kicker{color:#715828}
+    .headline{position:absolute;left:80px;top:410px;width:820px;margin:0;font-size:92px;font-weight:400;line-height:1.06;letter-spacing:-4px}
+    .headline em{font-style:normal;color:var(--gold-light)}
+    .light .headline em{color:#8e703b}
+    .imagebox{position:absolute;overflow:hidden}
+    .imagebox>img{display:block;width:100%;height:100%;object-fit:contain}
+    .rail{position:absolute;height:3px;background:linear-gradient(90deg,var(--gold-light),var(--gold));z-index:3}
+    .caption{position:absolute;left:80px;width:820px;font-size:37px;font-weight:400;line-height:1.5;color:var(--muted);letter-spacing:-.6px}
+    .light .caption{color:#52606d}
+    .smallprint{position:absolute;left:80px;top:1480px;font-size:27px;letter-spacing:2.2px;color:var(--muted)}
+    .light .smallprint{color:#52606d}
+    .edge{position:absolute;right:-190px;top:1450px;width:300px;height:700px;border-left:2px solid #c8a45c80;transform:rotate(29deg)}
+    .hero .imagebox{left:80px;top:670px;width:1000px;height:750px}
+    .hero .rail{left:80px;top:1420px;width:820px}
+    .hero .headline{top:410px}
+    .overview .headline{top:365px}
+    .overview .imagebox{left:0;top:630px;width:1000px;height:750px}
+    .overview .rail{left:80px;top:630px;width:820px}
+    .overview .caption{top:1420px}
+    .features .headline{top:367px;font-size:96px}
+    .features .imagebox{left:80px;top:550px;width:920px;height:690px}
+    .features .rail{left:80px;top:1240px;width:820px}
+    .features .legend{position:absolute;left:80px;top:1302px;width:820px;display:grid;gap:30px}
+    .legend-row{display:flex;align-items:baseline;gap:28px;font-size:36px;line-height:1.4;letter-spacing:-.5px}
+    .legend-row b{font-size:27px;font-weight:500;color:var(--gold-light);min-width:42px}
+    .light .legend-row b{color:#80652f}
+    .point{position:absolute;display:grid;place-items:center;transform:translate(-50%,-50%);width:54px;height:54px;border:2px solid var(--gold-light);border-radius:50%;background:#112339e6;color:var(--white);font-size:25px;font-weight:500;line-height:1}
+    .features .caption{top:1480px;font-size:33px}
+    .detail .headline{top:345px;font-size:80px}
+    .detail .detail-photo{left:0;top:575px;width:760px;height:900px}
+    .detail-photo>img{object-fit:cover;object-position:75% 50%}
+    .detail .context-photo{left:600px;top:1090px;width:480px;height:360px;outline:12px solid var(--navy)}
+    .detail .caption{top:1490px;font-size:34px;left:80px}
+    .detail .rail{left:760px;top:575px;width:160px}
+    .kitchen .headline{top:330px;font-size:86px}
+    .kitchen .imagebox{top:565px}
+    .kitchen .rail{top:1255px}
+    .kitchen .legend{top:1320px}
+    .dining .imagebox{left:80px;top:400px;width:1000px;height:750px}
+    .dining .rail{left:80px;top:350px;width:820px}
+    .dining .headline{top:1220px;font-size:103px;width:520px}
+    .dining .caption{top:1270px;left:610px;width:290px;font-size:35px}
+    .closing .backdrop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:48% 50%}
+    .closing .veil{position:absolute;inset:0;background:linear-gradient(180deg,#112339e8 0%,#112339c9 50%,#112339f8 85%)}
+    .closing .rail{left:80px;top:358px;width:820px}
+    .closing .headline{top:620px;font-size:98px}
+    .closing .caption{top:920px;font-size:37px}
+    .closing .cta{position:absolute;left:80px;top:1230px;width:820px;min-height:136px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:30px 36px;background:linear-gradient(110deg,#e3c889,#c8a45c);color:#112339;font-size:37px;font-weight:500;letter-spacing:-1px;line-height:1.35}
+    .cta span{font-size:47px;font-weight:400}
+    .closing .smallprint{top:1460px}
+    .note{font-size:11px;line-height:1.8;color:#52606d;margin:12px 0 0}
+    .note time{display:block;font-size:10px;color:#7b858f;letter-spacing:.4px;margin-bottom:5px}
+    footer{margin-top:42px;padding-top:24px;border-top:1px solid #11233925;color:#52606d;font-size:11px;max-width:960px}
+    dialog{border:1px solid #c8a45c60;background:#112339;padding:14px;max-width:none;max-height:none;overflow:visible}
+    dialog::backdrop{background:#07121fe8}
+    dialog .stage{box-shadow:none}
+    .close-dialog{position:absolute;right:0;top:-38px;border:0;background:none;color:#faf9f5;cursor:pointer;font:13px 'Inter',Arial,sans-serif;padding:7px 0}
+    @media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.header-content,.page{padding:28px 20px}.grid{grid-template-columns:minmax(0,1fr);gap:28px}.board-title{align-items:flex-start;flex-direction:column;gap:10px}.masthead{margin-bottom:30px}h1{letter-spacing:-1px}.links{gap:18px}}
+    @media print{.page-header{background:#112339!important;print-color-adjust:exact}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}article{break-inside:avoid}.scene-meta button,.links{display:none}.stage{box-shadow:none;print-color-adjust:exact}}
+  </style>
+</head>
+<body>
+  <header class="page-header"><div class="header-content">
+    <div class="masthead"><img src="../../../images/brand/klk-develop/emblem-crop.png" alt="Biểu trưng KLK Develop trích từ ảnh nhận diện"><div><strong>KLK Develop</strong><small>REAL ESTATE</small></div></div>
+    <div class="eyebrow">Art direction v2 · Modern Luxury · 42 giây / 9:16</div>
+    <h1>Không gian thật. Dấu ấn riêng.</h1>
+    <p class="intro">Hướng thiết kế mới từ nhận diện KLK Develop: navy, vàng kim, ảnh lớn và bố cục bất đối xứng. Bảy khung tĩnh từ bốn ảnh căn hộ, minh họa cho brief demo 42 giây. Có thể phóng lớn từng cảnh để xem bố cục; chuyển động và audio chưa được triển khai.</p>
+    <nav class="links" aria-label="Tài liệu"><a href="../klk-develop-brand-direction.md">Nhận diện &amp; hướng sáng tạo ↗</a><a href="production-brief.md">Brief demo v2 ↗</a><a href="../skill-brief.md">Brief tạo skill v2 ↗</a></nav>
+  </div></header>
+  <main class="page">
+    <div class="board-title"><p>KLK-458 · 4 ảnh thực tế · Storyboard tĩnh</p><div class="swatches"><span class="swatch" style="--color:#112339"></span><span class="swatch" style="--color:#c8a45c"></span><span class="swatch" style="--color:#f5f4f0"></span> KLK / PALETTE ĐỀ XUẤT</div></div>
+    <div class="grid">
+      <article><div class="scene-meta"><strong>01 / Mở đầu</strong><button type="button" data-open="0">Phóng lớn ↗</button></div>
+        <div class="stage"><div class="art hero">
+          <div class="brand"><img src="../../../images/brand/klk-develop/emblem-crop.png" alt="KLK Develop"><div class="brand-name">KLK Develop<small>REAL ESTATE</small></div></div><div class="folio">01 / 07</div>
+          <div class="kicker">BỘ ẢNH CĂN HỘ · KLK-458</div>
+          <h2 class="headline">Không gian thật.<br><em>Dấu ấn riêng.</em></h2>
+          <div class="imagebox"><img src="../../../images/apartment/klk-458/KLK-458_01.jpg" alt="Toàn cảnh phòng khách với sofa và đèn sàn"></div><div class="rail"></div>
+          <div class="smallprint">KHÁM PHÁ QUA ẢNH THỰC TẾ</div><div class="edge"></div>
+        </div></div><p class="note"><time>00:00–00:05 · hero-reveal / Ảnh 01</time>Một ảnh chính lớn, đường vàng mở mép ảnh. Headline hiện theo dòng; thương hiệu xuất hiện cùng không gian từ đầu.</p>
+      </article>
+      <article><div class="scene-meta"><strong>02 / Nhìn tổng thể</strong><button type="button" data-open="1">Phóng lớn ↗</button></div>
+        <div class="stage"><div class="art overview light">
+          <div class="brand"><img src="../../../images/brand/klk-develop/emblem-crop.png" alt="KLK Develop"><div class="brand-name">KLK Develop<small>REAL ESTATE</small></div></div><div class="folio">02 / 07</div>
+          <h2 class="headline">Một nhịp sống,<br>liền mạch.</h2>
+          <div class="imagebox"><img src="../../../images/apartment/klk-458/KLK-458_05.jpg" alt="Sofa, bàn ăn và bếp trong cùng góc chụp"></div><div class="rail"></div>
+          <div class="caption">Phòng khách · bếp · bàn ăn</div>
+        </div></div><p class="note"><time>00:05–00:10 · editorial-wide / Ảnh 05</time>Nhịp nền sáng để đổi cảm giác. Ảnh ngang tràn mép trái, giữ toàn bộ quan hệ giữa các khu vực.</p>
+      </article>
+      <article><div class="scene-meta"><strong>03 / Chi tiết phòng khách</strong><button type="button" data-open="2">Phóng lớn ↗</button></div>
+        <div class="stage"><div class="art features living">
+          <div class="brand"><img src="../../../images/brand/klk-develop/emblem-crop.png" alt="KLK Develop"><div class="brand-name">KLK Develop<small>REAL ESTATE</small></div></div><div class="folio">03 / 07</div>
+          <h2 class="headline">Phòng khách.</h2>
+          <div class="imagebox"><img src="../../../images/apartment/klk-458/KLK-458_01.jpg" alt="Phòng khách, điểm số chỉ sofa và đèn sàn"><span class="point" style="left:24%;top:68%">01</span><span class="point" style="left:35%;top:47%">02</span></div><div class="rail"></div>
+          <div class="legend"><div class="legend-row"><b>01</b><span>Sofa tông xám</span></div><div class="legend-row"><b>02</b><span>Đèn sàn ánh ấm</span></div></div>
+          <div class="caption">Tông trung tính, ánh đèn ấm</div>
+        </div></div><p class="note"><time>00:10–00:17 · indexed-features / Ảnh 01</time>Marker số gọn và chú giải dưới ảnh. Đây là lượt nhãn đầu; lượt tiếp theo đổi sang kệ thấp theo cue trong brief.</p>
+      </article>
+      <article><div class="scene-meta"><strong>04 / Nhịp thư giãn</strong><button type="button" data-open="3">Phóng lớn ↗</button></div>
+        <div class="stage"><div class="art detail">
+          <div class="brand"><img src="../../../images/brand/klk-develop/emblem-crop.png" alt="KLK Develop"><div class="brand-name">KLK Develop<small>REAL ESTATE</small></div></div><div class="folio">04 / 07</div>
+          <h2 class="headline">Ánh sáng ấm.<br>Khoảng nghỉ riêng.</h2>
+          <div class="imagebox detail-photo"><img src="../../../images/apartment/klk-458/KLK-458_02.jpg" alt="Crop chi tiết từ ảnh sofa và đèn sàn"></div>
+          <div class="imagebox context-photo"><img src="../../../images/apartment/klk-458/KLK-458_02.jpg" alt="Toàn ảnh gốc của cùng góc sofa"></div><div class="rail"></div>
+          <div class="caption">Sofa &amp; ánh đèn ấm</div>
+        </div></div><p class="note"><time>00:17–00:22 · detail-split / Ảnh 02</time>Hai tỷ lệ từ cùng một ảnh: crop lớn tạo điểm nhấn, toàn cảnh nhỏ giữ bối cảnh. Hai vùng ảnh có nhịp reveal riêng.</p>
+      </article>
+      <article><div class="scene-meta"><strong>05 / Chi tiết góc bếp</strong><button type="button" data-open="4">Phóng lớn ↗</button></div>
+        <div class="stage"><div class="art features kitchen light">
+          <div class="brand"><img src="../../../images/brand/klk-develop/emblem-crop.png" alt="KLK Develop"><div class="brand-name">KLK Develop<small>REAL ESTATE</small></div></div><div class="folio">05 / 07</div>
+          <h2 class="headline">Góc bếp,<br>gọn gàng.</h2>
+          <div class="imagebox"><img src="../../../images/apartment/klk-458/KLK-458_03.jpg" alt="Bếp chữ L với tủ trên sáng màu và đèn hắt"><span class="point" style="left:58%;top:35%">01</span><span class="point" style="left:61%;top:48%">02</span></div><div class="rail"></div>
+          <div class="legend"><div class="legend-row"><b>01</b><span>Tủ bếp sáng màu</span></div><div class="legend-row"><b>02</b><span>Đèn hắt dưới tủ</span></div></div>
+        </div></div><p class="note"><time>00:22–00:29 · indexed-features / Ảnh 03</time>Giữ bố cục bếp chữ L. Lượt đầu chỉ tủ và đèn hắt; lượt tiếp theo chỉ bồn rửa. Màu vàng chỉ làm điểm nhấn.</p>
+      </article>
+      <article><div class="scene-meta"><strong>06 / Bếp &amp; bàn ăn</strong><button type="button" data-open="5">Phóng lớn ↗</button></div>
+        <div class="stage"><div class="art dining light">
+          <div class="brand"><img src="../../../images/brand/klk-develop/emblem-crop.png" alt="KLK Develop"><div class="brand-name">KLK Develop<small>REAL ESTATE</small></div></div><div class="folio">06 / 07</div><div class="rail"></div>
+          <div class="imagebox"><img src="../../../images/apartment/klk-458/KLK-458_05.jpg" alt="Góc nhìn từ sofa về khu bếp và bàn ăn"></div>
+          <h2 class="headline">Bếp &amp;<br>bàn ăn.</h2><div class="caption">Góc nhìn từ<br>phòng khách</div><div class="smallprint">KLK-458 · ẢNH THỰC TẾ</div>
+        </div></div><p class="note"><time>00:29–00:35 · editorial-wide / Ảnh 05</time>Đưa headline xuống dưới ảnh, chia cột với caption. Cùng một preset toàn cảnh nhưng nhịp bố cục đổi rõ.</p>
+      </article>
+      <article><div class="scene-meta"><strong>07 / Lời mời từ KLK</strong><button type="button" data-open="6">Phóng lớn ↗</button></div>
+        <div class="stage"><div class="art closing">
+          <img class="backdrop" src="../../../images/apartment/klk-458/KLK-458_01.jpg" alt="Ảnh phòng khách đã xuất hiện, dùng làm nền kết thúc"><div class="veil"></div>
+          <div class="brand"><img src="../../../images/brand/klk-develop/emblem-crop.png" alt="KLK Develop"><div class="brand-name">KLK Develop<small>REAL ESTATE</small></div></div><div class="folio">07 / 07</div><div class="rail"></div>
+          <h2 class="headline">Xem tận mắt.<br><em>Cảm nhận riêng.</em></h2>
+          <div class="caption">Khám phá căn hộ cùng KLK Develop</div>
+          <div class="cta">Nhắn tin để tìm hiểu thêm<span aria-hidden="true">↗</span></div><div class="smallprint">KLK-458 · ẢNH THỰC TẾ</div>
+        </div></div><p class="note"><time>00:35–00:42 · brand-close / Nền ảnh 01</time>Nền ảnh phủ navy tạo khoảng đọc; nhận diện và CTA rõ trước 37s, giữ đến hết. Không thêm số điện thoại hoặc thông số căn hộ chưa có.</p>
+      </article>
+    </div>
+    <footer>Storyboard v2 thay thế hướng album ở bản đầu. Palette là đề xuất từ ảnh nhận diện raster, chưa phải mã màu guideline chính thức. Biểu trưng được trích từ ảnh người dùng cung cấp; tên thương hiệu là text trình bày, chưa phải file wordmark master. Bản này minh họa bố cục, chưa kiểm chứng chuyển động hoặc audio.</footer>
+  </main>
+  <dialog aria-label="Xem lớn bố cục cảnh"><button class="close-dialog" type="button">Đóng ✕</button><div class="stage"></div></dialog>
+  <script>
+    const grid = document.querySelector('.grid');
+    const dialog = document.querySelector('dialog');
+    const dialogStage = dialog.querySelector('.stage');
+    const sizeStages = () => document.querySelectorAll('.stage').forEach(stage => {
+      if(stage.firstElementChild) stage.firstElementChild.style.transform = `scale(${stage.clientWidth / 1080})`;
+    });
+    const fitDialog = () => {
+      const width = Math.min(innerWidth - 60, (innerHeight - 100) * 9 / 16, 540);
+      dialogStage.style.width = `${Math.max(160, width)}px`;
+      sizeStages();
+    };
+    document.querySelectorAll('[data-open]').forEach(button => button.addEventListener('click', () => {
+      const source = grid.querySelectorAll('.art')[Number(button.dataset.open)];
+      dialogStage.replaceChildren(source.cloneNode(true));
+      dialog.showModal();
+      fitDialog();
+    }));
+    dialog.querySelector('button').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', event => {if(event.target === dialog) dialog.close();});
+    new ResizeObserver(sizeStages).observe(grid);
+    addEventListener('resize', () => {if(dialog.open) fitDialog();});
+    sizeStages();
+  </script>
+</body>
+</html>

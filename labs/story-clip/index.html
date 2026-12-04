@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>What If Minecraft Came to Life? — Video 3</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="shots"></div>
+  <div id="labels"></div>
+  <div id="vig"></div>
+  <div id="flash"></div>
+  <canvas id="wipe"></canvas>
+  <div id="subs"><span></span></div>
+</div>
+
+<!-- dữ liệu video: ?data=labs/story-clip/videos/minecraft-real-world.js (tương đối từ thư mục gốc dự án) -->
+<script>
+  (function () {
+    var d = new URLSearchParams(location.search).get('data') || 'labs/story-clip/videos/minecraft-real-world.js';
+    if (!/^[\w.\/-]+\.js$/.test(d) || d.indexOf('..') >= 0) d = 'labs/story-clip/videos/minecraft-real-world.js';
+    document.write('<script src="../../' + d + '"><\/script>');
+  })();
+</script>
+<script src="vo-timing.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

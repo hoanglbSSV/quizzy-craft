@@ -2,7 +2,7 @@
 
 Title, description, tags bằng tiếng Anh. Bộ chính bên dưới sẵn để copy. Thumbnail đi kèm dùng chữ **MINECRAFT IRL?** và hình Creeper/chó + Ender Dragon/thành phố.
 
-Đã đối chiếu dữ liệu dựng `videos/minecraft-real-world.js`: bản ngang hiện khai báo **162,2 giây (~02:42)**, Shorts **58 giây**. Không dùng claim “3 minutes” trong metadata; thời lượng file render cuối mới là kết quả chính xác.
+Đã đối chiếu dữ liệu dựng `labs/story-clip/videos/minecraft-real-world.js`: bản ngang hiện khai báo **162,2 giây (~02:42)**, Shorts **58 giây**. Không dùng claim “3 minutes” trong metadata; thời lượng file render cuối mới là kết quả chính xác.
 
 ## 1. Video ngang — bộ chính
 

@@ -1,0 +1,23 @@
+{
+  "sourcePage": "https://hanoi.mobifone.vn/wifi5g/",
+  "sourceUrl": "https://hanoi.mobifone.vn/wifi5g/img/LOGO%20mobiwifi_white-red.png",
+  "downloadedOn": "2026-11-18",
+  "localSource": "source/mobifone/branding/web/mobiwifi-white-red-online.png",
+  "sourceSha256": "fb323ea9b83f4dee14356f3db21962310df47fdb703c6f4c875a69d391d3a3c0",
+  "sourceSize": [
+    2237,
+    1009
+  ],
+  "alphaCrop": [
+    0,
+    0,
+    2237,
+    1009
+  ],
+  "runtimeAsset": "promo/mobiwifi/assets/mobiwifi-5g-logo.png",
+  "runtimeSize": [
+    2237,
+    1009
+  ],
+  "treatment": "Crop transparent margins only; retain original colors, alpha and aspect ratio. No redraw or generated logo."
+}

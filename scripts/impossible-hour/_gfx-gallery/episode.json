@@ -1,0 +1,344 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "gfx-gallery",
+  "title": "Catálogo de gráficos y estilos (preview, sin voz)",
+  "channelId": "the-impossible-hour",
+  "styleVersion": "v2",
+  "language": "es-419",
+  "format": "landscape",
+  "fps": 30,
+  "notes": "Catalog + kiểm tra hồi quy cho documentary/graphics và các lớp chữ/chú thích/chuyển cảnh. Không có VO: thời lượng ước tính theo số từ, mốc \"@từ\" ước lượng theo ký tự.",
+  "style": {
+    "look": {
+      "dust": {
+        "count": 80,
+        "opacity": 0.28
+      }
+    }
+  },
+  "assets": {
+    "sub": {
+      "file": "images/documentary/fosa-marianas/v07-deepsea-challenger.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "focalPoint": [
+        0.42,
+        0.55
+      ]
+    },
+    "deep": {
+      "file": "images/documentary/fosa-marianas/v16-columna-2.jpg",
+      "kind": "illustration",
+      "status": "ready"
+    },
+    "c01": {
+      "file": "images/documentary/_gfx-gallery/c01-test.mp4",
+      "kind": "ai-video",
+      "status": "ready",
+      "brief": "Clip thử (testsrc của ffmpeg, tạo bằng: ffmpeg -f lavfi -i testsrc2=size=1280x720:rate=24:duration=4 -pix_fmt yuv420p images/documentary/_gfx-gallery/c01-test.mp4)",
+      "motionPrompt": "slow push-in"
+    }
+  },
+  "voice": [
+    {
+      "id": "g1",
+      "text": "Estilos de texto. Un título arriba, una etiqueta, y una palabra que golpea: presión. Luego un número que cuenta hasta diez mil novecientos treinta y cinco.",
+      "file": "audio/documentary/_gfx-gallery/g1.mp3",
+      "status": "planned",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "g2",
+      "text": "Anotaciones sobre una imagen. Un círculo aquí, una flecha hacia allí, y un recuadro sobre el detalle, mientras la cámara se acerca.",
+      "file": "audio/documentary/_gfx-gallery/g2.mp3",
+      "status": "planned",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "g3",
+      "text": "Descenso. Bajamos desde la superficie hasta el fondo, y el contador sigue la profundidad metro a metro.",
+      "file": "audio/documentary/_gfx-gallery/g3.mp3",
+      "status": "planned",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "g4",
+      "text": "Comparación de alturas. Primero una montaña, luego trece edificios, después treinta torres, y por último un avión que gira hacia abajo.",
+      "file": "audio/documentary/_gfx-gallery/g4.mp3",
+      "status": "planned",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "g5",
+      "text": "Cuadrícula de porcentaje. Solo alrededor del veintisiete por ciento del fondo marino está cartografiado con buen detalle. El resto sigue sin mapa.",
+      "file": "audio/documentary/_gfx-gallery/g5.mp3",
+      "status": "planned",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "g6",
+      "text": "Un clip de vídeo corto, buscado fotograma a fotograma, con una anotación encima y la cámara que se acerca despacio.",
+      "file": "audio/documentary/_gfx-gallery/g6.mp3",
+      "status": "planned",
+      "gapAfter": 0.6
+    }
+  ],
+  "shots": [
+    {
+      "id": "a1",
+      "cue": "g1",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "deep",
+      "motion": "push",
+      "label": false,
+      "texts": [
+        {
+          "text": "Título de sección",
+          "sub": "subtítulo opcional",
+          "style": "title",
+          "at": "@título",
+          "until": "@presión-0.3"
+        },
+        {
+          "text": "Etiqueta pill",
+          "style": "pill",
+          "at": "@etiqueta",
+          "until": "@presión-0.3"
+        },
+        {
+          "text": "Presión",
+          "style": "stamp",
+          "at": "@presión",
+          "until": "@número-0.2"
+        },
+        {
+          "text": "10.935 m",
+          "sub": "number cuenta hacia arriba",
+          "style": "number",
+          "at": "@número"
+        },
+        {
+          "text": "nota de honestidad · cifra aproximada",
+          "style": "note",
+          "at": "s+0.5"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@presión",
+          "amp": 14,
+          "dur": 0.5
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@presión"
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "cue": "g2",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "sub",
+      "motion": "hold",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "camera": [
+        {
+          "at": "@cámara",
+          "zoom": 1.25,
+          "focal": [
+            0.62,
+            0.42
+          ],
+          "dur": 1.2
+        }
+      ],
+      "callouts": [
+        {
+          "type": "circle",
+          "x": 0.55,
+          "y": 0.27,
+          "r": 0.06,
+          "text": "círculo",
+          "at": "@círculo"
+        },
+        {
+          "type": "arrow",
+          "x": 0.85,
+          "y": 0.8,
+          "to": [
+            0.66,
+            0.6
+          ],
+          "text": "flecha",
+          "at": "@flecha"
+        },
+        {
+          "type": "box",
+          "x": 0.22,
+          "y": 0.62,
+          "w": 0.2,
+          "h": 0.22,
+          "text": "recuadro",
+          "at": "@recuadro",
+          "color": "warn"
+        }
+      ],
+      "texts": [
+        {
+          "text": "James Cameron",
+          "sub": "lower third",
+          "style": "lower",
+          "at": "@imagen"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "cue": "g3",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "depth-dive",
+      "transition": "slide-up",
+      "sfx": "whoosh",
+      "params": {
+        "from": 0,
+        "to": 10935,
+        "t0": "@superficie",
+        "t1": "@metro#2>",
+        "counterLabel": "bajo la superficie",
+        "finalLabel": "Fondo",
+        "marks": [
+          {
+            "depth": 10935,
+            "label": "Fondo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a4",
+      "cue": "g4",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "height-compare",
+      "transition": "dissolve-fast",
+      "params": {
+        "total": 10935,
+        "surface": "SUPERFICIE",
+        "bottom": "FONDO",
+        "darkAt": "@abajo",
+        "items": [
+          {
+            "type": "mountain",
+            "label": "Montaña",
+            "value": 8849,
+            "at": "@montaña",
+            "note": {
+              "text": "de agua encima",
+              "at": "@trece-0.6"
+            }
+          },
+          {
+            "type": "stack",
+            "label": "Edificio",
+            "value": 828,
+            "count": 13,
+            "at": "@trece"
+          },
+          {
+            "type": "stack",
+            "label": "Torre",
+            "value": 330,
+            "count": 33,
+            "at": "@treinta",
+            "shape": "tower"
+          },
+          {
+            "type": "arrow",
+            "label": "avión",
+            "at": "@avión",
+            "flipAt": "@gira",
+            "flipLabel": "hacia abajo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a5",
+      "cue": "g5",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "unit-grid",
+      "transition": "zoom-in",
+      "params": {
+        "value": 27,
+        "at": "@veintisiete",
+        "title": "El fondo del mar",
+        "legend": "Cada cuadro = 1 % del fondo marino",
+        "label": "del fondo marino está cartografiado con buen detalle",
+        "rest": "El resto sigue sin mapa.",
+        "restAt": "@resto"
+      },
+      "texts": [
+        {
+          "text": "Cifra aproximada (proyecto Seabed 2030)",
+          "style": "note",
+          "at": "s+0.5"
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "cue": "g6",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "clip",
+      "asset": "c01",
+      "rate": 0.8,
+      "motion": "push",
+      "transition": "dissolve-fast",
+      "label": false,
+      "callouts": [
+        {
+          "type": "circle",
+          "x": 0.5,
+          "y": 0.5,
+          "r": 0.08,
+          "text": "anotación",
+          "at": "@anotación"
+        }
+      ]
+    }
+  ],
+  "music": {
+    "status": "none"
+  },
+  "captions": {
+    "mode": "none",
+    "file": null
+  },
+  "sources": {}
+}

@@ -36,7 +36,7 @@ GAMING QUIZZES & ADVENTURES
 Minecraft • Roblox
 ```
 
-Tham chiếu ảnh gốc: [avatar QC.png](../../avatar%20QC.png). Nếu công cụ không mở đường dẫn trong Markdown, chọn file `avatar QC.png` ở gốc workspace và đính kèm khi gửi prompt. Dùng làm tham chiếu mascot, không dán nguyên avatar vuông cùng dòng chữ cũ vào banner.
+Tham chiếu ảnh gốc: [brand/quizzy-craft/avatar.png](../../brand/quizzy-craft/avatar.png). Nếu công cụ không mở đường dẫn trong Markdown, chọn file `brand/quizzy-craft/avatar.png` ở gốc workspace và đính kèm khi gửi prompt. Dùng làm tham chiếu mascot, không dán nguyên avatar vuông cùng dòng chữ cũ vào banner.
 
 ## Prompt tạo banner
 

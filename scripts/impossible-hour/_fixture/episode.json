@@ -1,0 +1,247 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "impossible-hour-fixture",
+  "title": "The Impossible Hour fixture - layout and overlay test (not a real episode)",
+  "channelId": "the-impossible-hour",
+  "styleVersion": "v1",
+  "language": "en-US",
+  "format": "landscape",
+  "fps": 30,
+  "targetMinutes": 0.5,
+  "promptFile": null,
+  "notes": "FIXTURE: dùng lại ảnh SVG + thoại/nhạc âm thử của _fixture documentary (tone tổng hợp, KHÔNG phải lời dẫn). Chỉ để kiểm profile the-impossible-hour/v1 + lớp phủ. Không đăng.",
+  "assets": {
+    "location-wide": {
+      "file": "images/documentary/_fixture/location-wide.svg",
+      "kind": "illustration",
+      "status": "ready",
+      "focalPoint": [
+        0.5,
+        0.45
+      ],
+      "credit": null
+    },
+    "record-page": {
+      "file": "images/documentary/_fixture/record-page.svg",
+      "kind": "document",
+      "status": "ready",
+      "sourceId": "source-01",
+      "credit": "Fixture credit - synthetic sample"
+    },
+    "map-sample": {
+      "file": "images/documentary/_fixture/map-sample.svg",
+      "kind": "map",
+      "status": "ready",
+      "credit": null
+    }
+  },
+  "voice": [
+    {
+      "id": "v01",
+      "text": "Fixture narration for the chapter card.",
+      "file": "audio/documentary/_fixture/v01.wav",
+      "status": "ready",
+      "estimatedSeconds": 3,
+      "gapAfter": 0.4
+    },
+    {
+      "id": "v02",
+      "text": "This is fixture narration for the first scene. It reuses a single image in two shots, with a different crop and motion each time.",
+      "file": "audio/documentary/_fixture/v02.wav",
+      "status": "ready",
+      "estimatedSeconds": 6,
+      "gapAfter": 0.5
+    },
+    {
+      "id": "v03",
+      "text": "A document appears, and the view moves in on one highlighted region. The page content is never redrawn.",
+      "file": "audio/documentary/_fixture/v03.wav",
+      "status": "ready",
+      "estimatedSeconds": 5,
+      "gapAfter": 0.6
+    },
+    {
+      "id": "v04",
+      "text": "Three timeline entries reveal in step with the narration.",
+      "file": "audio/documentary/_fixture/v04.wav",
+      "status": "ready",
+      "estimatedSeconds": 5,
+      "gapAfter": 0.5
+    },
+    {
+      "id": "v05",
+      "text": "Finally, a map with two markers and a simple route.",
+      "file": "audio/documentary/_fixture/v05.wav",
+      "status": "ready",
+      "estimatedSeconds": 4,
+      "gapAfter": 0.3
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "cue": "v01",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "kicker": "Fixture - T+00:00",
+      "title": "The Sky Is Wrong",
+      "subtitle": "Layout test only - not a real episode",
+      "transition": "cut",
+      "sfx": "none"
+    },
+    {
+      "id": "s02",
+      "cue": "v02",
+      "range": [
+        0,
+        0.5
+      ],
+      "kind": "still",
+      "asset": "location-wide",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "sfx": "soft-whoosh"
+    },
+    {
+      "id": "s03",
+      "cue": "v02",
+      "range": [
+        0.5,
+        1
+      ],
+      "kind": "still",
+      "asset": "location-wide",
+      "motion": "slow-pan",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "focalPoint": [
+        0.65,
+        0.45
+      ]
+    },
+    {
+      "id": "s04",
+      "cue": "v03",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "document",
+      "asset": "record-page",
+      "motion": "hold",
+      "transition": "dip-black",
+      "sfx": "paper",
+      "region": [
+        0.52,
+        0.3,
+        0.36,
+        0.12
+      ],
+      "sourceIds": [
+        "source-01"
+      ],
+      "showCredit": true
+    },
+    {
+      "id": "s05",
+      "cue": "v04",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "timeline",
+      "transition": "dissolve-slow",
+      "sfx": "tick",
+      "items": [
+        {
+          "date": "Year A",
+          "label": "First entry",
+          "at": 0.1
+        },
+        {
+          "date": "Year B",
+          "label": "Second entry",
+          "text": "Optional detail line",
+          "at": 0.45
+        },
+        {
+          "date": "Year C",
+          "label": "Third entry",
+          "at": 0.75
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "cue": "v05",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "map",
+      "asset": "map-sample",
+      "motion": "slow-push",
+      "transition": "cut",
+      "sfx": "none",
+      "label": "Synthetic map",
+      "markers": [
+        {
+          "x": 0.28,
+          "y": 0.4,
+          "label": "Point A",
+          "at": 0.1
+        },
+        {
+          "x": 0.7,
+          "y": 0.55,
+          "label": "Point B",
+          "at": 0.55
+        }
+      ],
+      "route": {
+        "points": [
+          [
+            0.28,
+            0.4
+          ],
+          [
+            0.45,
+            0.3
+          ],
+          [
+            0.58,
+            0.52
+          ],
+          [
+            0.7,
+            0.55
+          ]
+        ],
+        "at": [
+          0.2,
+          0.7
+        ]
+      }
+    }
+  ],
+  "music": {
+    "preset": "ambient-bed",
+    "file": "audio/documentary/_fixture/bed.wav",
+    "status": "ready",
+    "rights": "synthetic fixture tone generated locally, no third-party rights"
+  },
+  "captions": {
+    "mode": "cue",
+    "file": null
+  },
+  "sources": {
+    "source-01": {
+      "title": "Fixture source (synthetic)",
+      "locator": "p. 1",
+      "url": null
+    }
+  }
+}

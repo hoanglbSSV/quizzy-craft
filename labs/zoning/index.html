@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Phủ phân khu lên ảnh phối cảnh</title>
+<link rel="stylesheet" href="../../promo/mobiwifi/assets/fonts.css"><!-- Inter local có subset vietnamese -->
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#111}
+  #stage{position:relative;width:2048px;height:1200px;overflow:hidden;font-family:'Inter',sans-serif}
+  #stage img{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+  #ov{position:absolute;left:0;top:0;width:100%;height:100%}
+  .big{font-weight:800;font-size:84px;letter-spacing:-.01em;fill:#fff}
+  .sub{font-weight:700;font-size:25px;letter-spacing:.12em;fill:#DCEBFF}
+  .note{font-weight:500;font-size:19px;fill:rgba(255,255,255,.75)}
+  .chipT{font-weight:800;font-size:28px;letter-spacing:.03em;fill:#fff}
+  .chipN{font-weight:800;font-size:28px;fill:#0A164D;text-anchor:middle}
+</style>
+</head>
+<body>
+<div id="stage"><img id="base" alt=""><svg id="ov" viewBox="0 0 2048 1200"></svg></div>
+<script>document.write('<script src="' + (new URLSearchParams(location.search).get('data') || 'zones-test.js') + '"><\/script>');</script>
+<script>
+(() => {
+  const Z = window.ZONING, NS = 'http://www.w3.org/2000/svg', ov = document.getElementById('ov');
+  const el = (t, a = {}, p = ov) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
+  const pts = (z) => z.pts.map((p) => p.join(',')).join(' ');
+  document.getElementById('base').src = Z.image;
+
+  const defs = el('defs');
+  const mask = el('mask', { id: 'cut' }, defs);
+  el('rect', { width: Z.width, height: Z.height, fill: '#fff' }, mask);
+  Z.zones.filter((z) => z.pts.length > 2).forEach((z) => el('polygon', { points: pts(z), fill: '#000', stroke: '#000', 'stroke-width': 6, 'stroke-linejoin': 'round' }, mask));
+  const glow = el('filter', { id: 'glow', x: '-20%', y: '-20%', width: '140%', height: '140%' }, defs);
+  el('feGaussianBlur', { stdDeviation: 7 }, glow);
+  const sh = el('filter', { id: 'shadow', x: '-20%', y: '-40%', width: '140%', height: '200%' }, defs);
+  el('feDropShadow', { dx: 0, dy: 4, stdDeviation: 6, 'flood-color': '#000', 'flood-opacity': .45 }, sh);
+  const vg = el('linearGradient', { id: 'top', x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
+  el('stop', { offset: 0, 'stop-color': '#04103A', 'stop-opacity': .9 }, vg); el('stop', { offset: 1, 'stop-color': '#04103A', 'stop-opacity': 0 }, vg);
+
+  // làm tối phần ngoài các phân khu
+  el('rect', { width: Z.width, height: Z.height, fill: '#041033', opacity: Z.dim, mask: 'url(#cut)' });
+
+  // vùng phân khu: tô màu + viền sáng + glow
+  Z.zones.forEach((z) => {
+    el('polygon', { points: pts(z), fill: z.color, 'fill-opacity': .26, stroke: z.color, 'stroke-width': 9, 'stroke-linejoin': 'round', filter: 'url(#glow)', opacity: .85 });
+    el('polygon', { points: pts(z), fill: z.color, 'fill-opacity': .18, stroke: '#fff', 'stroke-width': 3.5, 'stroke-linejoin': 'round' });
+    el('polygon', { points: pts(z), fill: 'none', stroke: z.color, 'stroke-width': 2, 'stroke-linejoin': 'round', transform: '' });
+  });
+
+  // nhãn: chip có số + tên, đường dẫn xuống vùng
+  Z.zones.forEach((z) => {
+    const cx = z.pts.reduce((a, p) => a + p[0], 0) / z.pts.length, cy = z.pts.reduce((a, p) => a + p[1], 0) / z.pts.length;
+    const g = el('g', { filter: 'url(#shadow)' });
+    const lab = z.label || [cx, Math.min(...z.pts.map((p) => p[1])) - 70];
+    const t = el('text', { class: 'chipT', x: 0, y: 0 }); t.textContent = z.name;
+    const w = t.getComputedTextLength() + 108, h = 66;
+    const x = lab[0] - w / 2, y = lab[1] - h / 2;
+    el('line', { x1: lab[0], y1: y + (lab[1] > cy ? 0 : h), x2: cx, y2: cy, stroke: '#fff', 'stroke-width': 3, 'stroke-dasharray': '2 7', 'stroke-linecap': 'round' }, g);
+    el('circle', { cx, cy, r: 8, fill: '#fff', stroke: z.color, 'stroke-width': 4 }, g);
+    el('rect', { x, y, width: w, height: h, rx: 33, fill: '#0B1C5C', stroke: z.color, 'stroke-width': 3.5 }, g);
+    el('circle', { cx: x + 38, cy: y + h / 2, r: 24, fill: z.color }, g);
+    const n = el('text', { class: 'chipN', x: x + 38, y: y + h / 2 + 10 }, g); n.textContent = z.num;
+    g.appendChild(t); t.setAttribute('x', x + 76); t.setAttribute('y', y + h / 2 + 10);
+  });
+
+  // tiêu đề trên dải tối
+  el('rect', { width: Z.width, height: 330, fill: 'url(#top)' });
+  const tg = el('g', { transform: 'translate(70 130)' });
+  const b = el('text', { class: 'big' }, tg); b.textContent = Z.title.big;
+  const s = el('text', { class: 'sub', y: 52 }, tg); s.textContent = Z.title.sub;
+  if (Z.title.note) { const n = el('text', { class: 'note', y: 90 }, tg); n.textContent = Z.title.note; }
+
+  window.__ready = document.getElementById('base').decode ? document.getElementById('base').decode().catch(() => {}) : Promise.resolve();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MobiWifi 5G · Bảng tham chiếu & storyboard</title>
+  <style>
+    :root{color-scheme:dark;--bg:#080c20;--surface:#11172f;--line:#2a3353;--text:#f7faff;--muted:#adb8d7;--cyan:#38cfff;--pink:#d946d8}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 "Segoe UI",Arial,sans-serif}a{color:#8ee2ff;text-underline-offset:4px}button{font:inherit}main{max-width:1480px;margin:auto;padding:52px 40px 72px}
+    .eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);font-weight:700}h1{font-size:clamp(34px,4.4vw,62px);line-height:1.12;margin:14px 0 20px;letter-spacing:-.04em;max-width:950px}h2{font-size:26px;line-height:1.25;margin:0 0 12px}h3{font-size:19px;line-height:1.35;margin:12px 0}p{margin:8px 0 16px}.lead{font-size:19px;color:var(--muted);max-width:920px}.pills{display:flex;gap:9px;flex-wrap:wrap;margin:24px 0}.pill{font-size:12px;border:1px solid var(--line);padding:6px 11px;border-radius:6px;color:#c5cfe8}.pill.accent{color:#d8b6ff;border-color:#584182;background:#251a46}
+    .concept{border:1px solid #3d3968;padding:28px 32px;margin:30px 0 48px;border-radius:14px;background:radial-gradient(ellipse at 95% 0,#38206b77,transparent 65%),#11152e}.concept strong{font-size:24px;letter-spacing:-.02em}.concept p{color:#bec9e6;max-width:1000px;margin-bottom:0}
+    section{margin-top:44px}.section-top{display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;margin-bottom:20px}.section-top p{color:var(--muted);font-size:14px;max-width:700px}.refs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.card{border:1px solid var(--line);background:var(--surface);border-radius:12px;overflow:hidden}.card-copy{padding:20px}.role{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:12px}.role b{color:var(--cyan);letter-spacing:.08em;font-size:11px}.screen{height:255px;background:#030513;display:flex;align-items:center;justify-content:center}.screen video{display:block;width:100%;height:100%;object-fit:contain}.card p{color:#bac5df;font-size:14px}.clips{display:flex;gap:8px;flex-wrap:wrap}.clips button{cursor:pointer;padding:7px 10px;background:#1d284b;color:#d6efff;border:1px solid #364769;border-radius:5px;font-size:12px}.clips button:hover,.clips button:focus-visible{background:#303e68;outline:2px solid var(--cyan);outline-offset:2px}.source{font-size:12px;display:inline-block;margin-top:14px}.sheet-links{font-size:12px;margin-top:10px;display:flex;gap:12px;flex-wrap:wrap}.status{font-size:12px;color:#b9c5e4;min-height:20px;margin:14px 0 0}
+    .palette{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}.swatch{overflow:hidden;border:1px solid var(--line);border-radius:8px;background:var(--surface)}.paint{height:86px;background:var(--swatch)}.swatch p{margin:0;padding:10px 12px;font-size:12px;color:#c5cee5}.swatch code{display:block;color:white}.note{color:var(--muted);font-size:13px;margin-top:14px}.story{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.beat{border:1px solid var(--line);border-radius:10px;padding:20px;background:linear-gradient(135deg,#18143b,#11172f);min-height:230px;position:relative;overflow:hidden}.beat .time{font-size:12px;letter-spacing:.08em;color:var(--cyan);font-weight:700}.beat .number{position:absolute;right:14px;top:5px;font-size:58px;color:#ffffff09;font-weight:900;line-height:1}.beat p{font-size:13px;color:#b8c4e0;margin-bottom:0}.beat h3{max-width:230px}.flow{font-size:12px;color:#e3b6f9;margin-top:12px}
+    .bottom{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}.brief-card{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:28px}.brief-card ul{padding-left:20px;color:#bdc9e5}.brief-card li{margin:10px 0}.device{float:right;width:112px;height:168px;object-fit:contain;margin:-4px -8px 0 12px}.doc-links{display:flex;gap:10px;flex-wrap:wrap}.doc-links a{padding:10px 15px;border:1px solid #465477;border-radius:6px;text-decoration:none;font-size:14px}.doc-links a:first-child{background:#253960;border-color:#5b84ab;color:white}footer{font-size:12px;color:#8492b6;border-top:1px solid var(--line);padding-top:20px;margin-top:44px}
+    @media(min-width:1450px){.screen{height:280px}}@media(max-width:1050px){.refs{grid-template-columns:1fr}.screen{height:340px}.story{grid-template-columns:repeat(2,1fr)}.palette{grid-template-columns:repeat(4,1fr)}.bottom{grid-template-columns:1fr}}@media(max-width:600px){main{padding:30px 18px 44px}.concept{padding:22px}.story{grid-template-columns:1fr}.palette{grid-template-columns:repeat(2,1fr)}.section-top{gap:0}.screen{height:300px}}
+  </style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">Creative direction / 17.11.2026</div>
+  <h1>Một sợi kết nối<br>được giải phóng.</h1>
+  <p class="lead">MobiWifi 5G · Từ dây cáp rối đến kết nối nhẹ nhàng. Bảng xem ba video tham chiếu và cấu trúc motion graphic 30 giây để bàn giao dựng bằng HTML.</p>
+  <div class="pills"><span class="pill">30 giây / tiếng Việt</span><span class="pill">16:9 đề xuất / 1080p30</span><span class="pill accent">Thiết bị & URL sample đã được cho phép</span><span class="pill">Thay thế hoàn toàn hai ảnh cũ</span></div>
+  <div class="concept"><strong>Dây cáp → dải sóng → dữ liệu → ưu đãi → đăng ký.</strong><p>Giữ một motif xuyên suốt. Màu chàm/tím và vệt sáng từ video 5G; chuyển động tiến/lùi, xoay thẻ và dải sáng từ hai video motion. Thiết bị là chủ thể từ giây 6,4 đến hết.</p></div>
+
+  <section aria-labelledby="ref-heading">
+    <div class="section-top"><h2 id="ref-heading">Ba nguồn tham chiếu</h2><p>Video lưu local. Chọn mốc để phát đoạn ngắn rồi tự dừng. Video mặc định tắt tiếng; phần phân tích chỉ đánh giá hình ảnh, chưa phân tích audio.</p></div>
+    <div class="refs">
+      <article class="card"><div class="screen"><video id="r1" controls muted playsinline preload="metadata" poster="../../source/mobifone/references/palette-reference-6s.png" src="../../source/mobifone/references/528912213227057.mp4" aria-label="Tham chiếu màu sắc MobiFone 5G"></video></div><div class="card-copy"><div class="role"><b>01 / MÀU SẮC</b><span>1080×1080 · 30fps</span></div><h3>Chàm đậm. Tím. Ánh sáng kết nối.</h3><p>Nền đêm có chiều sâu, vệt hồng tím ở tiền cảnh, điểm xanh trong không gian. Logo trắng/đỏ nổi rõ.</p><div class="clips"><button data-target="r1" data-start="0" data-end="3.2">0–3,2s / tia sáng</button><button data-target="r1" data-start="3.1" data-end="5">3,1–5s / reveal</button><button data-target="r1" data-start="5" data-end="9.8">5–9,8s / palette</button></div><a class="source" href="https://www.facebook.com/reel/528912213227057" target="_blank" rel="noreferrer">Video Facebook gốc ↗</a><div class="sheet-links"><a href="../../source/mobifone/references/528912213227057-contact.jpg">Ảnh tổng quan</a><a href="../../source/mobifone/references/528912213227057-motion.jpg">Chuỗi chuyển động</a></div></div></article>
+      <article class="card"><div class="screen"><video id="r2" controls muted playsinline preload="metadata" src="../../source/mobifone/references/8662685717099875.mp4" aria-label="Tham chiếu chuyển động thẻ ưu đãi"></video></div><div class="card-copy"><div class="role"><b>02 / CHIỀU SÂU & THẺ</b><span>1280×720 · 24fps</span></div><h3>Tiến gần, mở thông tin, lùi chuyển cảnh.</h3><p>Thẻ chính dẫn nhịp; thẻ phụ và icon xuất hiện sau. Cụm cũ lùi vào điểm tụ để cụm mới tiến ra.</p><div class="clips"><button data-target="r2" data-start="2.9" data-end="4.1">2,9–4,1s / thẻ vào</button><button data-target="r2" data-start="5" data-end="6.2">5–6,2s / đổi cụm</button><button data-target="r2" data-start="16.7" data-end="18.1">16,7–18,1s / chủ thể</button></div><a class="source" href="https://www.facebook.com/reel/8662685717099875" target="_blank" rel="noreferrer">Video Facebook gốc ↗</a><div class="sheet-links"><a href="../../source/mobifone/references/8662685717099875-contact.jpg">Ảnh tổng quan</a><a href="../../source/mobifone/references/8662685717099875-motion.jpg">Chuỗi chuyển động</a></div></div></article>
+      <article class="card"><div class="screen"><video id="r3" controls muted playsinline preload="metadata" src="../../source/mobifone/references/3847428615532433.mp4" aria-label="Tham chiếu dải sáng và các lớp phối cảnh"></video></div><div class="card-copy"><div class="role"><b>03 / DẢI SÁNG & LIÊN KẾT</b><span>1280×720 · 24fps</span></div><h3>Dải sáng nối chủ thể với lợi ích.</h3><p>Ruy băng có phần trước và sau vật thể; vật thể tiến qua tiền cảnh để dẫn sang thông tin tiếp theo.</p><div class="clips"><button data-target="r3" data-start="0" data-end="1.4">0–1,4s / các lớp</button><button data-target="r3" data-start="10.5" data-end="11.9">10,5–11,9s / wipe</button><button data-target="r3" data-start="19.7" data-end="21.1">19,7–21,1s / mở cảnh</button></div><a class="source" href="https://www.facebook.com/reel/3847428615532433" target="_blank" rel="noreferrer">Video Facebook gốc ↗</a><div class="sheet-links"><a href="../../source/mobifone/references/3847428615532433-contact.jpg">Ảnh tổng quan</a><a href="../../source/mobifone/references/3847428615532433-motion.jpg">Chuỗi chuyển động</a></div></div></article>
+    </div>
+    <p class="status" id="playback-status" role="status">Chọn video hoặc một mốc chuyển động để xem.</p>
+  </section>
+
+  <section aria-labelledby="palette-heading"><div class="section-top"><h2 id="palette-heading">Palette cho bản dựng mới</h2><p>Chọn nền tối để thiết bị trắng, số và đường sóng cùng nổi bật.</p></div><div class="palette">
+    <div class="swatch"><div class="paint" style="--swatch:#0A0F53"></div><p>Night · nền sâu<code>#0A0F53</code></p></div>
+    <div class="swatch"><div class="paint" style="--swatch:#0F0877"></div><p>Indigo · nền sáng<code>#0F0877</code></p></div>
+    <div class="swatch"><div class="paint" style="--swatch:#280D75"></div><p>Violet · chiều sâu<code>#280D75</code></p></div>
+    <div class="swatch"><div class="paint" style="--swatch:#38CFFF"></div><p>Cyan · tín hiệu<code>#38CFFF</code></p></div>
+    <div class="swatch"><div class="paint" style="--swatch:#D946D8"></div><p>Magenta · điểm nhấn<code>#D946D8</code></p></div>
+    <div class="swatch"><div class="paint" style="--swatch:#F7FAFF"></div><p>White · chữ/sản phẩm<code>#F7FAFF</code></p></div>
+    <div class="swatch"><div class="paint" style="--swatch:#0A164D"></div><p>Ink · chữ trên panel<code>#0A164D</code></p></div>
+  </div><p class="note">Ba màu nền được chọn từ cụm pixel video R1. Cyan/magenta và các màu chữ là đề xuất tinh chỉnh cho bản mới. Đây chưa phải mã màu chính thức của brand kit; giữ nguyên màu asset logo được duyệt.</p></section>
+
+  <section aria-labelledby="story-heading"><div class="section-top"><h2 id="story-heading">Tám nhịp kể chuyện</h2><p>Sơ đồ nội dung và mạch chuyển cảnh, chưa phải style frame đã render.</p></div><div class="story">
+    <article class="beat"><span class="number">01</span><div class="time">00–05s / BEFORE</div><h3>Internet — sao phải phức tạp?</h3><p>Một line bị ngắt, tách thành cáp và siết thành nút. Icon yếu/loading tăng cảm giác chờ đợi.</p><div class="flow">Nút thắt tích sáng →</div></article>
+    <article class="beat"><span class="number">02</span><div class="time">05–07s / REVEAL</div><h3>MobiWifi 5G xuất hiện.</h3><p>Cyan mở nút; cáp kéo thành dải sóng. Dải sáng hé lộ thiết bị, tên sản phẩm và lời hứa cắm điện.</p><div class="flow">Cùng sản phẩm, cùng sóng →</div></article>
+    <article class="beat"><span class="number">03</span><div class="time">07–12s / AFTER</div><h3>Cắm điện, có WiFi ngay!</h3><p>Nguồn điện kết nối, máy sáng đèn. Máy dịch phải, text đứng bên trái; sóng nở quanh thiết bị.</p><div class="flow">Sóng dẫn về chỉ số →</div></article>
+    <article class="beat"><span class="number">04</span><div class="time">12–15s / SPEED</div><h3>Lên đến 400 Mbps.</h3><p>Dữ liệu hội tụ thành số 400, đếm nhanh rồi dừng. Thiết bị và điều kiện tốc độ vẫn hiện.</p><div class="flow">Điểm sáng chia ba nhánh →</div></article>
+    <article class="beat"><span class="number">05</span><div class="time">15–19s / CONNECT</div><h3>Nhiều thiết bị. Linh hoạt vị trí đặt.</h3><p>Điện thoại, laptop và tablet nối quanh máy. Máy dịch nhẹ; đường nối đi theo.</p><div class="flow">Sóng gom thành viền panel →</div></article>
+    <article class="beat"><span class="number">06</span><div class="time">19–22s / PRICE</div><h3>Chỉ từ 137.000Đ/tháng.</h3><p>Thiết bị sang trái; panel giá tiến lên. Giá đọc ngay, giữ ổn định cùng chữ “Chỉ từ”.</p><div class="flow">Giá thu lên, giữ chủ thể →</div></article>
+    <article class="beat"><span class="number">07</span><div class="time">22–25s / OFFER</div><h3>6 + 1 tháng.<br>12 + 2 tháng.</h3><p>Hai hàng ưu đãi mở lệch 0,15 giây rồi cùng giữ. Làm nổi phần tháng được tặng.</p><div class="flow">Viền sáng hội tụ →</div></article>
+    <article class="beat"><span class="number">08</span><div class="time">25–30s / ACTION</div><h3>Đăng ký ngay!<br>Kiểm tra vùng phủ miễn phí.</h3><p>Logo, thiết bị, CTA và URL mẫu hoàn chỉnh trước 26s. Giữ bốn giây cuối để đọc và hành động.</p><div class="flow">Một pulse nhẹ. Giữ đến hết.</div></article>
+  </div></section>
+
+  <section class="bottom" aria-label="Tài nguyên và bàn giao">
+    <div class="brief-card"><h2>Quyết định biên tập</h2><ul><li>VO giới thiệu chạy xuyên 5,1–9,05s; câu “Cắm điện…” ở 9,15–11,7s để đọc tự nhiên.</li><li>Câu tốc độ được đề xuất rút gọn; mốc VO cần đo lại khi có audio.</li><li>Hai ưu đãi hiện đồng thời từ khoảng 22,6s; end frame giữ từ 26s.</li><li>137.000đ và 400 Mbps cần câu điều kiện phù hợp; không gán hai mức vào cùng một gói.</li></ul></div>
+    <div class="brief-card"><img class="device" src="../../source/mobifone/sample/router-sample.svg" alt="Router generic minh họa, chưa phải thiết bị thật của chiến dịch"><h2>Dựng được với sample.</h2><p class="note">Thiết bị generic bằng SVG và URL <code>example.com/mobiwifi-5g</code> đã được cho phép. Đây là bảng nghiên cứu và storyboard; video MobiWifi chưa được dựng.</p><div class="doc-links"><a href="production-brief.md">Đọc brief đầy đủ</a><a href="agent-handoff.md">Prompt cho agent</a><a href="timeline.json">Timeline JSON</a></div></div>
+  </section>
+  <footer>Hình ảnh video tham chiếu thuộc nội dung nguồn được liên kết. Các clip được lưu để phân tích phong cách; bản MobiWifi sẽ dựng đồ họa riêng. Quan sát dựa trên chuỗi frame, không khẳng định đã phân tích âm thanh.</footer>
+</main>
+<script>
+  const videos=[...document.querySelectorAll('video')];
+  const stops=new WeakMap();
+  const status=document.getElementById('playback-status');
+  for(const video of videos){
+    video.addEventListener('play',()=>{for(const other of videos)if(other!==video)other.pause();});
+    video.addEventListener('timeupdate',()=>{const end=stops.get(video);if(end!==undefined&&video.currentTime>=end){video.pause();stops.delete(video);status.textContent='Đã dừng ở cuối đoạn. Chọn mốc để xem lại hoặc dùng thanh điều khiển video.';}});
+    video.addEventListener('error',()=>{status.textContent='Trình duyệt chưa phát được một file local. Mở bằng Chrome/Edge hoặc xem các chuỗi ảnh chuyển động bên dưới video.';});
+  }
+  for(const button of document.querySelectorAll('[data-target]'))button.addEventListener('click',async()=>{
+    const video=document.getElementById(button.dataset.target);
+    stops.set(video,Number(button.dataset.end));
+    video.currentTime=Number(button.dataset.start);
+    status.textContent='Đang phát '+button.textContent+'.';
+    try{await video.play();}catch{stops.delete(video);status.textContent='Bấm nút phát trên video để xem đoạn đã chọn.';}
+  });
+</script>
+</body>
+</html>

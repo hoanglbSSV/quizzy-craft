@@ -15,7 +15,7 @@ Triển khai music visualizer Static Art + Particle Effects + Synced Lyrics.
 
 Dùng đúng MP3, lời và art được chỉ định. Ngôn ngữ lyrics theo bài hát;
 không áp quy tắc tiếng Anh hoặc schema hỏi/đáp của video quiz vào video nhạc.
-Xây player/renderer trong music/, giữ nội dung từng bài ở data/<slug>/.
+Xây player/renderer trong labs/music/, giữ nội dung từng bài ở data/<slug>/.
 Tạo dữ liệu phân tích và timing còn thiếu bằng công cụ thực tế; ghi phương pháp,
 giới hạn và cue chưa xác minh. Không bịa timestamp hoặc chia đều lời theo thời lượng.
 
@@ -33,7 +33,7 @@ nếu chỉ kiểm tra JSON hoặc ảnh chụp.
 
 Workspace có `tools/render.mjs`, `tools/virtual-clock.js`, Puppeteer và FFmpeg. Renderer hiện đọc các hook quiz như `__quizReady`, `__quizTotalSeconds`, `QUIZ_DATA.audio`, `__quizTimeline`, `__quizPlay`; không coi trang Canvas bất kỳ là tương thích sẵn.
 
-Đánh giá tái sử dụng cơ chế chụp frame, encode, chia đoạn và resume. Có thể viết adapter hoặc renderer riêng trong `music/tools/`; chọn cách ít ảnh hưởng các video hiện có. Không tự sửa file quiz mẫu, asset hoặc audio của các dự án khác. Không cần áp dụng skill make-quiz-video cho dạng nhạc.
+Đánh giá tái sử dụng cơ chế chụp frame, encode, chia đoạn và resume. Có thể viết adapter hoặc renderer riêng trong `labs/music/tools/`; chọn cách ít ảnh hưởng các video hiện có. Không tự sửa file quiz mẫu, asset hoặc audio của các dự án khác. Không cần áp dụng skill make-quiz-video cho dạng nhạc.
 
 ## 2. Hợp đồng player và dữ liệu
 

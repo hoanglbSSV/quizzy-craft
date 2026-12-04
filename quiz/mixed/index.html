@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minecraft Brain Challenge — mixed quiz (1920×1080)</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portrait.css">
+</head>
+<body>
+<!-- Video "Minecraft Brain Challenge": 3 thể loại (đoán nhân vật / tìm ô khác / nhớ block), mỗi thể loại một phong cách.
+     Chỉ bản ngang 1920x1080. Dữ liệu: ?data=videos/minecraft-mixed-quiz.js (tương đối từ thư mục gốc dự án) -->
+<div id="viewport">
+  <div id="stage">
+    <div id="bg"></div>
+    <div id="scene"></div>
+    <canvas id="fx" width="1920" height="1080"></canvas>
+  </div>
+</div>
+
+<div id="start">
+  <button id="startBtn">▶ PLAY</button>
+  <p><b>Space</b> chạy lại &nbsp;•&nbsp; <b>M</b> tắt/bật SFX<br>
+  <code>?autoplay=1</code> <code>?loop=1</code> <code>?debug=1</code></p>
+</div>
+
+<script>
+  (function () {
+    var d = new URLSearchParams(location.search).get('data') || 'videos/minecraft-mixed-quiz.js';
+    if (!/^[\w.\/-]+\.js$/.test(d) || d.indexOf('..') >= 0) d = 'videos/minecraft-mixed-quiz.js';
+    document.write('<script src="../../' + d + '"><\/script>');
+  })();
+</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Bản đồ 2D → cảnh quan 3D (three.js)</title>
+<link rel="stylesheet" href="../../promo/mobiwifi/assets/fonts.css">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#111}
+  #stage{position:relative;overflow:hidden;font-family:'Inter',sans-serif;background:#dbe9f3}
+  #gl{display:block}
+  #ui{position:absolute;inset:0;pointer-events:none}
+  .haze{position:absolute;border-radius:50%;filter:blur(30px);background:radial-gradient(closest-side,rgba(255,255,255,.72),rgba(255,255,255,0))}
+  .vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 62%,rgba(10,30,60,.22) 100%)}
+  .tag{position:absolute;transform:translate(-50%,-100%);display:flex;align-items:center;gap:6px;padding:3px 10px 3px 3px;border-radius:99px;background:#0B1C5C;color:#fff;font-weight:800;font-size:15px;white-space:nowrap;border:2px solid #fff;box-shadow:0 3px 8px rgba(0,0,0,.35)}
+  .tag i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--c,#FFC21A);color:#0A164D;font-size:14px}
+  .tag::after{content:'';position:absolute;left:50%;bottom:-9px;width:2px;height:8px;background:#fff;transform:translateX(-50%)}
+  .pin{position:absolute;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center}
+  .pin .rib{background:#E8372C;color:#fff;font-weight:800;font-size:17px;letter-spacing:.04em;padding:7px 16px;border-radius:99px;border:3px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.4);white-space:nowrap}
+  .pin svg{margin-top:-2px;filter:drop-shadow(0 4px 4px rgba(0,0,0,.4))}
+  .ttl{position:absolute;left:28px;top:22px;color:#fff;text-shadow:0 2px 10px rgba(0,60,20,.6)}
+  .ttl b{display:block;font-size:42px;font-weight:800;letter-spacing:-.01em}
+  .ttl span{font-size:19px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.95}
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="gl"></canvas><div id="ui"></div></div>
+<script>
+  window.__ready = new Promise((res) => { window.__res = res; });
+  document.write('<script src="vendor/three.global.js"><\/script>');
+  document.write('<script src="' + (new URLSearchParams(location.search).get('data') || 'zones-kcn.js') + '"><\/script>');
+</script>
+<script>
+(async () => {
+const Z = window.ZONING, stage = document.getElementById('stage'), ui = document.getElementById('ui'), THREE = window.THREE;
+const [OW, OH] = Z.out || [1300, 1200];
+stage.style.width = OW + 'px'; stage.style.height = OH + 'px';
+
+/* ---------- tiện ích ---------- */
+const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+const lerp = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+const quadPt = (q, u, v) => lerp(lerp(q[0], q[1], u), lerp(q[3], q[2], u), v);
+const subQuad = (q, u0, u1, v0, v1) => [quadPt(q, u0, v0), quadPt(q, u1, v0), quadPt(q, u1, v1), quadPt(q, u0, v1)];
+const inPoly = (pt, pg) => { let c = false; for (let i = 0, j = pg.length - 1; i < pg.length; j = i++) if ((pg[i][1] > pt[1]) !== (pg[j][1] > pt[1]) && pt[0] < (pg[j][0] - pg[i][0]) * (pt[1] - pg[i][1]) / (pg[j][1] - pg[i][1]) + pg[i][0]) c = !c; return c; };
+const rngOf = (s) => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+const smooth = (a, b, x) => { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+const quadOf = (pts) => {
+  const q = pts.length === 4 ? pts : (() => { const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys); return [[x0, y0], [x1, y0], [x1, y1], [x0, y1]]; })();
+  return dist(q[0], q[1]) >= dist(q[1], q[2]) ? q : [q[1], q[2], q[3], q[0]];
+};
+const frameOf = (q) => ({ cx: (q[0][0] + q[1][0] + q[2][0] + q[3][0]) / 4, cz: (q[0][1] + q[1][1] + q[2][1] + q[3][1]) / 4, ang: Math.atan2(q[1][1] - q[0][1], q[1][0] - q[0][0]), L: (dist(q[0], q[1]) + dist(q[3], q[2])) / 2, W: (dist(q[1], q[2]) + dist(q[0], q[3])) / 2 });
+const mkGroup = (q) => { const f = frameOf(q), g = new THREE.Group(); g.position.set(f.cx, 0, f.cz); g.rotation.y = -f.ang; return { g, ...f }; };
+const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+
+/* ---------- renderer / scene ---------- */
+const canvasEl = document.getElementById('gl');
+const renderer = new THREE.WebGLRenderer({ canvas: canvasEl, antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(window.devicePixelRatio || 1); renderer.setSize(OW, OH, false);
+canvasEl.style.width = OW + 'px'; canvasEl.style.height = OH + 'px';
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+const HAZE = '#dbe9f3', scene = new THREE.Scene(); scene.background = new THREE.Color(HAZE);
+
+/* ---------- đọc bản đồ 2D ---------- */
+const img = new Image(); img.src = Z.image; await img.decode();
+const [cx0, cy0, cw, ch] = Z.crop || [0, 0, img.width, img.height];
+const c1 = document.createElement('canvas'); c1.width = cw; c1.height = ch;
+const x1 = c1.getContext('2d', { willReadFrequently: true }); x1.drawImage(img, cx0, cy0, cw, ch, 0, 0, cw, ch);
+const id = x1.getImageData(0, 0, cw, ch), D = id.data, N = cw * ch;
+const minRGB = (i) => Math.min(D[i * 4], D[i * 4 + 1], D[i * 4 + 2]);
+
+// (1) nền trắng ngoài dự án → trong suốt
+const seen = new Uint8Array(N), st = [];
+for (let x = 0; x < cw; x++) st.push(x, (ch - 1) * cw + x); for (let y = 0; y < ch; y++) st.push(y * cw, y * cw + cw - 1);
+while (st.length) { const i = st.pop(); if (seen[i] || minRGB(i) <= 228) continue; seen[i] = 1; const x = i % cw, y = (i / cw) | 0; if (x > 0) st.push(i - 1); if (x < cw - 1) st.push(i + 1); if (y > 0) st.push(i - cw); if (y < ch - 1) st.push(i + cw); }
+const outM = new Uint8Array(seen);
+for (let y = 1; y < ch - 1; y++) for (let x = 1; x < cw - 1; x++) { const i = y * cw + x; if (!seen[i] && (seen[i - 1] || seen[i + 1] || seen[i - cw] || seen[i + cw]) && minRGB(i) > 200) outM[i] = 1; }
+for (let i = 0; i < N; i++) if (!outM[i] && minRGB(i) > 242) outM[i] = 1;
+
+// (2) tách ĐƯỜNG theo màu vàng + lọc vết nhỏ (số thứ tự, chú thích)
+const isRoadColor = Z.roadColor || ((r, g, b) => r > 212 && g > 190 && b < 125 && r - b > 100);
+const road = new Uint8Array(N);
+for (let i = 0; i < N; i++) if (isRoadColor(D[i * 4], D[i * 4 + 1], D[i * 4 + 2]) && !outM[i]) road[i] = 1;
+{ const lab = new Int32Array(N); let L = 0; const minA = Z.roadMinArea || 160;
+  for (let s = 0; s < N; s++) { if (!road[s] || lab[s]) continue; L++; const q = [s]; lab[s] = L; const mem = []; while (q.length) { const i = q.pop(); mem.push(i); const x = i % cw, y = (i / cw) | 0; for (const j of [x > 0 ? i - 1 : -1, x < cw - 1 ? i + 1 : -1, y > 0 ? i - cw : -1, y < ch - 1 ? i + cw : -1]) if (j >= 0 && road[j] && !lab[j]) { lab[j] = L; q.push(j); } } if (mem.length < minA) mem.forEach((i) => { road[i] = 0; }); } }
+// khoảng cách chamfer: trong lòng đường (dIn) và ngoài đường (dOut)
+const chamfer = (src) => { const d = new Float32Array(N).fill(1e9); for (let i = 0; i < N; i++) if (!src[i]) d[i] = 0;
+  const at = (x, y) => (x < 0 || y < 0 || x >= cw || y >= ch) ? 0 : d[y * cw + x];
+  for (let y = 0; y < ch; y++) for (let x = 0; x < cw; x++) { const i = y * cw + x; d[i] = Math.min(d[i], at(x - 1, y) + 1, at(x, y - 1) + 1, at(x - 1, y - 1) + 1.414, at(x + 1, y - 1) + 1.414); }
+  for (let y = ch - 1; y >= 0; y--) for (let x = cw - 1; x >= 0; x--) { const i = y * cw + x; d[i] = Math.min(d[i], at(x + 1, y) + 1, at(x, y + 1) + 1, at(x + 1, y + 1) + 1.414, at(x - 1, y + 1) + 1.414); }
+  return d; };
+const dIn = chamfer(road), dOut = chamfer(road.map((v) => 1 - v));
+
+// (2b) xoá vệt vàng của đường (viền) và chấm số thứ tự cam/vàng khỏi nền: thay bằng màu trung bình xung quanh
+{ const fill = new Uint8Array(N), isMark = (i) => { const r = D[i * 4], g = D[i * 4 + 1], b = D[i * 4 + 2]; return !outM[i] && !road[i] && ((r > 215 && g > 100 && g < 215 && b < 95) || isRoadColor(r, g, b)); };
+  for (let i = 0; i < N; i++) if (road[i] || (dOut[i] <= 1.5 && isMark(i)) || isMark(i)) fill[i] = 1;
+  const grow = new Uint8Array(fill); for (let y = 1; y < ch - 1; y++) for (let x = 1; x < cw - 1; x++) { const i = y * cw + x; if (!fill[i] && (fill[i - 1] || fill[i + 1] || fill[i - cw] || fill[i + cw]) && !outM[i]) grow[i] = 1; }
+  const src = new Uint8ClampedArray(D), R = 7;
+  for (let y = 0; y < ch; y++) for (let x = 0; x < cw; x++) { const i = y * cw + x; if (!grow[i] || outM[i]) continue; let sr = 0, sg = 0, sb = 0, n = 0;
+    for (let dy = -R; dy <= R; dy++) for (let dx = -R; dx <= R; dx++) { const xx = x + dx, yy = y + dy; if (xx < 0 || yy < 0 || xx >= cw || yy >= ch) continue; const j = yy * cw + xx; if (grow[j] || outM[j]) continue; sr += src[j * 4]; sg += src[j * 4 + 1]; sb += src[j * 4 + 2]; n++; }
+    if (n) { D[i * 4] = sr / n; D[i * 4 + 1] = sg / n; D[i * 4 + 2] = sb / n; } } }
+
+// (3) làm sạch chữ/nét mảnh trên bản đồ bằng median 5×5 (đường & vùng màu lớn vẫn giữ)
+{ const src = new Uint8ClampedArray(D), r = 2, buf = [[], [], []];
+  for (let y = 0; y < ch; y++) for (let x = 0; x < cw; x++) { const i = y * cw + x; if (outM[i]) continue; buf[0].length = buf[1].length = buf[2].length = 0;
+    for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) { const xx = Math.min(cw - 1, Math.max(0, x + dx)), yy = Math.min(ch - 1, Math.max(0, y + dy)), j = (yy * cw + xx) * 4; if (outM[yy * cw + xx]) continue; buf[0].push(src[j]); buf[1].push(src[j + 1]); buf[2].push(src[j + 2]); }
+    for (let c = 0; c < 3; c++) { buf[c].sort((a, b) => a - b); D[i * 4 + c] = buf[c][buf[c].length >> 1]; } } }
+for (let i = 0; i < N; i++) D[i * 4 + 3] = outM[i] ? 0 : 255;
+x1.putImageData(id, 0, 0);
+
+/* ---------- ground texture độ phân giải cao: nền + vỉa hè + nhựa đường + vạch ---------- */
+const S = 5, GW = cw * S, GH = ch * S;
+const baseC = document.createElement('canvas'); baseC.width = GW; baseC.height = GH;
+{ const b = baseC.getContext('2d'); b.imageSmoothingQuality = 'high'; b.filter = `blur(${S * .6}px)`; b.drawImage(c1, 0, 0, GW, GH); }
+const mk = document.createElement('canvas'); mk.width = cw; mk.height = ch; { const m = mk.getContext('2d'), md = m.createImageData(cw, ch); for (let i = 0; i < N; i++) { md.data[i * 4] = md.data[i * 4 + 1] = md.data[i * 4 + 2] = 255; md.data[i * 4 + 3] = road[i] ? 255 : 0; } m.putImageData(md, 0, 0); }
+const mkBig = document.createElement('canvas'); mkBig.width = GW; mkBig.height = GH; { const m = mkBig.getContext('2d'); m.imageSmoothingQuality = 'high'; m.filter = `blur(${S * 1.1}px)`; m.drawImage(mk, 0, 0, GW, GH); }
+const gData = baseC.getContext('2d', { willReadFrequently: true }).getImageData(0, 0, GW, GH), G = gData.data, Bm = mkBig.getContext('2d', { willReadFrequently: true }).getImageData(0, 0, GW, GH).data;
+{ const side = hex(Z.sidewalk || '#D9DCE1'), asph = hex(Z.asphalt || '#454A54'), rnd = rngOf(11);
+  for (let i = 0; i < GW * GH; i++) { const b = Bm[i * 4 + 3]; if (b < 30) continue; const o = i * 4;
+    const aS = smooth(30, 62, b), aR = smooth(104, 124, b), ring = smooth(150, 164, b) * (1 - smooth(176, 190, b)), n = (rnd() - .5) * 7;
+    let r = G[o], g = G[o + 1], bl = G[o + 2], a = G[o + 3];
+    r += (side[0] - r) * aS; g += (side[1] - g) * aS; bl += (side[2] - bl) * aS; a = Math.max(a, aS * 255);
+    r += (asph[0] + n - r) * aR; g += (asph[1] + n - g) * aR; bl += (asph[2] + n - bl) * aR; a = Math.max(a, aR * 255);
+    r += (250 - r) * ring * .9; g += (250 - g) * ring * .9; bl += (250 - bl) * ring * .9;
+    G[o] = r; G[o + 1] = g; G[o + 2] = bl; G[o + 3] = a; } }
+baseC.getContext('2d').putImageData(gData, 0, 0);
+const mapTex = new THREE.CanvasTexture(baseC); mapTex.colorSpace = THREE.SRGBColorSpace; mapTex.anisotropy = 16;
+const mapMesh = new THREE.Mesh(new THREE.PlaneGeometry(cw, ch), new THREE.MeshBasicMaterial({ map: mapTex, transparent: true }));
+mapMesh.rotation.x = -Math.PI / 2; mapMesh.position.set(cx0 + cw / 2, .06, cy0 + ch / 2); scene.add(mapMesh);
+
+/* ---------- nền ngoài khu: đồng ruộng (các thửa, luống cây) ---------- */
+const CX = cx0 + cw / 2, CZ = cy0 + ch / 2, WORLD = 1700;
+{ const fc = document.createElement('canvas'); fc.width = fc.height = 2048; const f = fc.getContext('2d'), rnd = rngOf(21);
+  f.fillStyle = '#9ccc68'; f.fillRect(0, 0, 2048, 2048);
+  const pal = ['#a3d16c', '#8bc45c', '#b9d97c', '#c8d98c', '#7db854', '#94c862', '#d6dc96', '#6faf4f'];
+  const split = (x, y, w, h, d) => { if ((w < 110 && h < 110) || d > 5 || (w < 70 && rnd() < .5)) { f.fillStyle = pal[Math.floor(rnd() * pal.length)]; f.fillRect(x, y, w, h);
+      f.strokeStyle = 'rgba(40,100,30,.18)'; f.lineWidth = 1; const horiz = rnd() < .5, gap = 5 + rnd() * 4;
+      for (let t = gap; t < (horiz ? h : w); t += gap) { f.beginPath(); if (horiz) { f.moveTo(x, y + t); f.lineTo(x + w, y + t); } else { f.moveTo(x + t, y); f.lineTo(x + t, y + h); } f.stroke(); }
+      f.strokeStyle = 'rgba(214,200,150,.9)'; f.lineWidth = 2.2; f.strokeRect(x + 1, y + 1, w - 2, h - 2); return; }
+    if (w > h) { const c = w * (.35 + rnd() * .3); split(x, y, c, h, d + 1); split(x + c, y, w - c, h, d + 1); } else { const c = h * (.35 + rnd() * .3); split(x, y, w, c, d + 1); split(x, y + c, w, h - c, d + 1); } };
+  split(0, 0, 2048, 2048, 0);
+  const fT = new THREE.CanvasTexture(fc); fT.colorSpace = THREE.SRGBColorSpace; fT.anisotropy = 16;
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(WORLD, WORLD), new THREE.MeshBasicMaterial({ map: fT }));
+  ground.rotation.x = -Math.PI / 2; ground.position.set(CX, 0, CZ); scene.add(ground); }
+const shadowPlane = new THREE.Mesh(new THREE.PlaneGeometry(WORLD, WORLD), new THREE.ShadowMaterial({ opacity: .3 }));
+shadowPlane.rotation.x = -Math.PI / 2; shadowPlane.position.set(CX, .12, CZ); shadowPlane.receiveShadow = true; scene.add(shadowPlane);
+
+/* ---------- ánh sáng ---------- */
+scene.add(new THREE.HemisphereLight('#e4f1ff', '#9ab87a', 1.6));
+const sun = new THREE.DirectionalLight('#fff0d4', 2.5);
+sun.position.set(CX - 260, 380, CZ + 120); sun.target.position.set(CX, 0, CZ);
+sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096); sun.shadow.bias = -0.0004; sun.shadow.normalBias = .4; sun.shadow.radius = 3;
+Object.assign(sun.shadow.camera, { left: -440, right: 440, top: 440, bottom: -440, near: 10, far: 1300 });
+scene.add(sun, sun.target);
+
+/* ---------- vật liệu & hình dạng ---------- */
+const col = (h, o = {}) => new THREE.MeshStandardMaterial({ color: h, roughness: .85, metalness: 0, ...o });
+const wallM = col('#F1EFE8'), wallDark = col('#D9D5C8'), concrete = col('#C9CCD3');
+const facadeTex = (F, cols) => {
+  const c = document.createElement('canvas'); c.width = 128 * cols; c.height = 96 * F; const x = c.getContext('2d');
+  x.fillStyle = '#F3F1EA'; x.fillRect(0, 0, c.width, c.height);
+  for (let f = 0; f < F; f++) for (let k = 0; k < cols; k++) {
+    const wx = k * 128 + 24, wy = (F - 1 - f) * 96 + 20, ww = 80, wh = f === 0 ? 62 : 52;
+    const g = x.createLinearGradient(0, wy, 0, wy + wh); g.addColorStop(0, '#9CCBF0'); g.addColorStop(1, '#4F86B8');
+    x.fillStyle = '#c9c5b8'; x.fillRect(wx - 3, wy - 3, ww + 6, wh + 6); x.fillStyle = g; x.fillRect(wx, wy, ww, wh);
+    x.fillStyle = 'rgba(255,255,255,.5)'; x.fillRect(wx + ww / 2 - 1.5, wy, 3, wh);
+    if (f > 0) { x.fillStyle = '#b9b4a6'; x.fillRect(wx - 6, wy + wh + 3, ww + 12, 5); }
+  }
+  x.fillStyle = 'rgba(0,0,0,.08)'; x.fillRect(0, c.height - 6, c.width, 6);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+};
+const facadeCache = {}, facade = (F, cols) => facadeCache[F + '_' + cols] ??= col('#fff', { map: facadeTex(F, cols) });
+const gableGeo = (len, width, rise) => {
+  const sh = new THREE.Shape(); sh.moveTo(-width / 2, 0); sh.lineTo(width / 2, 0); sh.lineTo(0, rise); sh.closePath();
+  const g = new THREE.ExtrudeGeometry(sh, { depth: len, bevelEnabled: false }); g.translate(0, 0, -len / 2); g.rotateY(Math.PI / 2); return g;
+};
+const mesh = (geo, mat, x, y, z, parent) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; parent.add(m); return m; };
+const topPts = [], trees = [];
+
+/* ---------- các loại công trình ---------- */
+function factory(z, q) {
+  const fp = subQuad(q, .07, .93, .09, .91), { g, L, W } = mkGroup(fp), h = z.h || 9, roofC = col(z.roof || '#3D7BE0', { roughness: .6 });
+  mesh(new THREE.BoxGeometry(L, h, W), wallM, 0, h / 2, 0, g);
+  mesh(new THREE.BoxGeometry(L + .2, 1.1, W + .2), wallDark, 0, h * .3, 0, g);
+  const nb = Math.max(1, Math.round(W / 22)), bw = W / nb;
+  for (let k = 0; k < nb; k++) {
+    mesh(gableGeo(L + 1.2, bw + .3, Math.min(5, bw * .22)), roofC, 0, h, -W / 2 + bw * (k + .5), g);
+    for (let v = 0; v < Math.floor(L / 26); v++) mesh(new THREE.BoxGeometry(5, 1.4, 1.8), col('#e8edf2'), -L / 2 + 16 + v * 26, h + Math.min(5, bw * .22) + .5, -W / 2 + bw * (k + .5), g);
+  }
+  const nd = Math.floor(L / 30);
+  for (let i = 0; i < nd; i++) mesh(new THREE.BoxGeometry(7, 4.2, .5), col('#59616f'), -L / 2 + 15 + i * 30, 2.1, W / 2 + .1, g);
+  mesh(new THREE.BoxGeometry(L + 10, .5, W + 10), concrete, 0, .35, 0, g);
+  scene.add(g); topPts.push([g.position.x, h + 7, g.position.z, z]);
+}
+function townhouses(z, q, zi) {
+  const fp = subQuad(q, .02, .98, .1, .9), { g, L, W } = mkGroup(fp), F = z.floors || 4, H = F * (z.floorH || 2.7);
+  const uw = z.unitW || 6.4, n = Math.max(1, Math.round(L / uw)), w = L / n, roofC = col(z.roof || ['#D9382B', '#2F6FDB'][zi % 2], { roughness: .55 }), rnd = rngOf(zi * 31 + 7), fm = facade(F, 2);
+  for (let i = 0; i < n; i++) {
+    const x = -L / 2 + w * (i + .5);
+    mesh(new THREE.BoxGeometry(w * .94, H, W), [wallM, wallM, wallM, wallM, fm, fm], x, H / 2, 0, g);
+    const r = mesh(gableGeo(W + .8, w * .98, 2.2), roofC, x, H, 0, g); r.rotation.y = Math.PI / 2;
+    if (rnd() < .5) mesh(new THREE.BoxGeometry(1.4, 1.2, 1.4), col('#cfd6dc'), x + (rnd() - .5) * w * .4, H + 1.6, (rnd() - .5) * W * .5, g);
+  }
+  mesh(new THREE.BoxGeometry(L + 2, .4, W + 4), concrete, 0, .3, 0, g);
+  scene.add(g); topPts.push([g.position.x, H + 6, g.position.z, z]);
+}
+function school(z, q) {
+  const fp = subQuad(q, .08, .92, .22, .78), { g, L, W } = mkGroup(fp), F = z.floors || 3, H = F * 3.1, fm = facade(F, Math.max(2, Math.round(L / 6)));
+  mesh(new THREE.BoxGeometry(L, H, W), [wallM, wallM, wallM, wallM, fm, fm], 0, H / 2, 0, g);
+  mesh(gableGeo(L + 1.4, W + 1.4, 5), col(z.roof || '#C8382C', { roughness: .6 }), 0, H, 0, g);
+  mesh(new THREE.BoxGeometry(L + 12, .5, W + 18), col('#BFD9A8'), 0, .3, 0, g);
+  scene.add(g); topPts.push([g.position.x, H + 8, g.position.z, z]);
+}
+function park(z, zi) {
+  const rnd = rngOf(zi * 13 + 3), xs = z.pts.map((p) => p[0]), ys = z.pts.map((p) => p[1]);
+  for (let y = Math.min(...ys); y < Math.max(...ys); y += z.treeGap || 9) for (let x = Math.min(...xs); x < Math.max(...xs); x += z.treeGap || 9) {
+    const p = [x + (rnd() - .5) * 6, y + (rnd() - .5) * 6]; if (inPoly(p, z.pts)) trees.push([p[0], p[1], 2.4 + rnd() * 1.4]);
+  }
+}
+Z.zones.forEach((z, zi) => {
+  if (z.pts.length < 3) return;
+  const q = quadOf(z.pts);
+  if (z.type === 'factory') factory(z, q); else if (z.type === 'lot') townhouses(z, q, zi);
+  else if (z.type === 'school' || z.type === 'admin') school(z, q); else if (z.type === 'park') park(z, zi);
+});
+
+/* ---------- cây ven đường, ô tô trên làn, nhà dân + cụm cây ngoài khu ---------- */
+const inAnyZone = (p) => Z.zones.some((z) => z.pts.length > 2 && inPoly(p, z.pts));
+const opaqueAt = (x, z) => { const ix = Math.floor(x - cx0), iy = Math.floor(z - cy0); return !(ix < 0 || iy < 0 || ix >= cw || iy >= ch || outM[iy * cw + ix]); };
+{ const rnd = rngOf(77), placed = [], tooClose = (x, y, d) => placed.some((p) => Math.hypot(p[0] - x, p[1] - y) < d);
+  for (let t = 0; t < 40000 && placed.length < (Z.roadTrees ?? 220); t++) { const i = Math.floor(rnd() * N); if (dOut[i] < 2.2 || dOut[i] > 3.4 || road[i]) continue;
+    const x = cx0 + (i % cw) + .5, y = cy0 + ((i / cw) | 0) + .5; if (inAnyZone([x, y]) || tooClose(x, y, 11)) continue; placed.push([x, y]); trees.push([x, y, 2.1 + rnd() * .7]); }
+  for (let c = 0; c < 140; c++) { const ox = CX + (rnd() - .5) * (cw + 800), oz = CZ + (rnd() - .5) * (ch + 800); if (opaqueAt(ox, oz)) continue;
+    const n = 3 + Math.floor(rnd() * 6); for (let k = 0; k < n; k++) { const x = ox + (rnd() - .5) * 30, z = oz + (rnd() - .5) * 30; if (!opaqueAt(x, z) && !opaqueAt(x + 5, z) && !opaqueAt(x - 5, z) && !opaqueAt(x, z + 5) && !opaqueAt(x, z - 5)) trees.push([x, z, 2.4 + rnd() * 1.8]); } }
+  const hm = [col('#F3EFE6'), col('#EFE3C8')], rm = [col('#D9382B'), col('#C9503A'), col('#2F6FDB')];
+  for (let h = 0; h < 70; h++) { const x = CX + (rnd() - .5) * (cw + 700), z = CZ + (rnd() - .5) * (ch + 700); if (opaqueAt(x, z) || opaqueAt(x + 12, z) || opaqueAt(x - 12, z) || opaqueAt(x, z + 12) || opaqueAt(x, z - 12)) continue;
+    const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = rnd() < .5 ? 0 : Math.PI / 2; const w = 5 + rnd() * 3, d = 4 + rnd() * 2;
+    mesh(new THREE.BoxGeometry(w, 3, d), hm[h % 2], 0, 1.5, 0, g); const r = mesh(gableGeo(w + .8, d + .8, 1.8), rm[h % 3], 0, 3, 0, g); r.rotation.y = 0; scene.add(g); }
+  const cars = [], dI = (x, y) => (x < 0 || y < 0 || x >= cw || y >= ch) ? 0 : dIn[y * cw + x];
+  for (let t = 0; t < 60000 && cars.length < (Z.cars ?? 55); t++) { const i = Math.floor(rnd() * N), x = i % cw, y = (i / cw) | 0; if (!road[i] || dIn[i] < 2.2 || dIn[i] > 3.3) continue;
+    const gx = dI(x + 1, y) - dI(x - 1, y), gy = dI(x, y + 1) - dI(x, y - 1); if (Math.hypot(gx, gy) < .5) continue;
+    const wx = cx0 + x + .5, wz = cy0 + y + .5; if (cars.some((c) => Math.hypot(c[0] - wx, c[1] - wz) < 9)) continue; cars.push([wx, wz, Math.atan2(gx, -gy) + (rnd() < .5 ? 0 : Math.PI)]); }
+  const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), V = new THREE.Vector3(), Sc = new THREE.Vector3(1, 1, 1);
+  const body = new THREE.InstancedMesh(new THREE.BoxGeometry(4.4, 1.2, 2), col('#fff', { roughness: .35 }), cars.length), cab = new THREE.InstancedMesh(new THREE.BoxGeometry(2.3, 1, 1.8), col('#2a3446', { roughness: .2 }), cars.length), cc = ['#F4F4F2', '#D9382B', '#2F6FDB', '#333a4d', '#E8B93A', '#9aa3ad'];
+  cars.forEach(([x, z, a], i) => { Q.setFromAxisAngle(new THREE.Vector3(0, 1, 0), -a); M.compose(V.set(x, .95, z), Q, Sc); body.setMatrixAt(i, M); M.compose(V.set(x - Math.cos(a) * .2, 1.95, z - Math.sin(a) * .2), Q, Sc); cab.setMatrixAt(i, M); body.setColorAt(i, new THREE.Color(cc[Math.floor(rnd() * cc.length)])); });
+  body.castShadow = cab.castShadow = true; scene.add(body, cab);
+}
+{ const n = trees.length, rnd = rngOf(1234), M = new THREE.Matrix4(), Q = new THREE.Quaternion(), V = new THREE.Vector3(), Sc = new THREE.Vector3();
+  const trunk = new THREE.InstancedMesh(new THREE.CylinderGeometry(.22, .3, 1, 6), col('#6b4a2b'), n), crown = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 1), col('#fff', { roughness: .9, flatShading: true }), n);
+  trunk.castShadow = crown.castShadow = true; crown.receiveShadow = true; const greens = ['#4FA43C', '#3E9138', '#62B047', '#2F7D32', '#78BE50'];
+  trees.forEach(([x, z, r], i) => { const th = r * 1.3;
+    M.compose(V.set(x, th / 2, z), Q.identity(), Sc.set(r * .55, th, r * .55)); trunk.setMatrixAt(i, M);
+    M.compose(V.set(x, th + r * .75, z), Q.setFromAxisAngle(new THREE.Vector3(0, 1, 0), rnd() * 6), Sc.set(r, r * (.9 + rnd() * .25), r)); crown.setMatrixAt(i, M);
+    crown.setColorAt(i, new THREE.Color(greens[Math.floor(rnd() * greens.length)])); });
+  scene.add(trunk, crown); }
+
+/* ---------- camera ---------- */
+const cam = { az: -28, el: 36, dist: 860, fov: 30, ...(Z.cam || {}) };
+const camera = new THREE.PerspectiveCamera(cam.fov, OW / OH, 5, 6000);
+const tgt = cam.target || [CX, 0, CZ + 10], az = cam.az * Math.PI / 180, el = cam.el * Math.PI / 180;
+camera.position.set(tgt[0] + Math.sin(az) * Math.cos(el) * cam.dist, tgt[1] + Math.sin(el) * cam.dist, tgt[2] + Math.cos(az) * Math.cos(el) * cam.dist);
+camera.lookAt(tgt[0], tgt[1], tgt[2]);
+scene.fog = new THREE.Fog(HAZE, cam.dist * 1.45, cam.dist * 2.6);
+renderer.render(scene, camera);
+
+/* ---------- lớp chữ / ghim / sương mù (HTML) ---------- */
+const scr = (x, y, zz) => { const v = new THREE.Vector3(x, y, zz).project(camera); return [(v.x + 1) / 2 * OW, (1 - v.y) / 2 * OH]; };
+[[.08, .12, 520, 220], [.9, .1, 560, 240], [.95, .55, 420, 260], [.04, .92, 480, 240], [.8, .98, 540, 200]].forEach(([fx, fy, w, h]) =>
+  ui.insertAdjacentHTML('beforeend', `<div class="haze" style="left:${fx * OW - w / 2}px;top:${fy * OH - h / 2}px;width:${w}px;height:${h}px;opacity:${Z.haze ?? .8}"></div>`));
+ui.insertAdjacentHTML('beforeend', '<div class="vig"></div>');
+if (Z.title?.big) ui.insertAdjacentHTML('beforeend', `<div class="ttl"><b>${Z.title.big}</b><span>${Z.title.sub || ''}</span></div>`);
+topPts.filter(([, , , z]) => z.tag).forEach(([x, y, zz, z]) => { const [sx, sy] = scr(x, y, zz); ui.insertAdjacentHTML('beforeend', `<div class="tag" style="left:${sx}px;top:${sy}px;--c:${z.color}"><i>${z.num}</i>${z.name}</div>`); });
+if (Z.herePt) { const [sx, sy] = scr(Z.herePt[0], 0, Z.herePt[1]);
+  ui.insertAdjacentHTML('beforeend', `<div class="pin" style="left:${sx}px;top:${sy}px">${Z.hereText ? `<div class="rib">${Z.hereText}</div>` : ''}<svg width="46" height="62" viewBox="-20 -38 40 42"><path d="M0 0C-9 -14 -17 -22 -17 -34a17 17 0 1 1 34 0C17 -22 9 -14 0 0Z" fill="#E8372C" stroke="#fff" stroke-width="3"/><circle cy="-34" r="7" fill="#fff"/></svg></div>`); }
+window.__res();
+})().catch((e) => { console.error(e); window.__res(); });
+</script>
+</body>
+</html>

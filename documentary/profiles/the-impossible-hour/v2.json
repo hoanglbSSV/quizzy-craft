@@ -1,0 +1,520 @@
+{
+  "channelId": "the-impossible-hour",
+  "styleVersion": "v2",
+  "status": "v2: bản cho nội dung THẬT bằng tiếng Tây Ban Nha (Video 1 Fosa de las Marianas). Không có khối 'overlays' nên không hiện nhãn 'Fictional simulation', thẻ SIMULATION, HUD T+ hay end card giả tưởng (chủ kênh quyết định hướng kênh mới). Màu/chữ giữ nguyên token của v1, vẫn chờ chủ kênh duyệt. v1 giữ nguyên cho tập giả lập.",
+  "stage": {
+    "width": 1920,
+    "height": 1080
+  },
+  "palette": {
+    "bg": "#0A0D12",
+    "bgSoft": "#151A22",
+    "ink": "#E8ECEF",
+    "muted": "#8F9AA5",
+    "accent": "#E01818",
+    "paper": "#E8E3D6",
+    "desk": "#151A22",
+    "chipBg": "rgba(10,13,18,0.78)",
+    "captionBg": "rgba(10,13,18,0.66)",
+    "placeholder": "#2A0F12",
+    "warn": "#FFB020"
+  },
+  "type": {
+    "family": "Inter, 'Segoe UI', Arial, sans-serif",
+    "caption": {
+      "size": 42,
+      "weight": 600,
+      "line": 1.28,
+      "maxWidth": 1320
+    },
+    "chip": {
+      "size": 22,
+      "weight": 700,
+      "tracking": 0.14
+    },
+    "source": {
+      "size": 20,
+      "weight": 400
+    },
+    "kicker": {
+      "size": 30,
+      "weight": 700,
+      "tracking": 0.3
+    },
+    "title": {
+      "size": 132,
+      "weight": 700,
+      "line": 1
+    },
+    "subtitle": {
+      "size": 40,
+      "weight": 400
+    },
+    "tlDate": {
+      "size": 56,
+      "weight": 700,
+      "line": 1.1
+    },
+    "tlLabel": {
+      "size": 34,
+      "weight": 600
+    },
+    "tlText": {
+      "size": 26,
+      "weight": 400
+    },
+    "marker": {
+      "size": 28,
+      "weight": 700
+    }
+  },
+  "safe": {
+    "x": 96,
+    "y": 64
+  },
+  "timing": {
+    "leadIn": 1.2,
+    "outro": 2,
+    "fadeIn": 1.5,
+    "fadeOut": 2,
+    "defaultGapAfter": 0.9
+  },
+  "motions": {
+    "hold": {
+      "zoom": [
+        1,
+        1
+      ],
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0
+      ],
+      "ease": "inOutSine"
+    },
+    "slow-push": {
+      "zoom": [
+        1,
+        1.06
+      ],
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0
+      ],
+      "ease": "linear"
+    },
+    "slow-pull": {
+      "zoom": [
+        1.06,
+        1
+      ],
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0
+      ],
+      "ease": "linear"
+    },
+    "slow-pan": {
+      "zoom": [
+        1.07,
+        1.07
+      ],
+      "from": [
+        -0.035,
+        0
+      ],
+      "to": [
+        0.035,
+        0
+      ],
+      "ease": "linear"
+    },
+    "push": {
+      "zoom": [
+        1,
+        1.12
+      ],
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0
+      ],
+      "ease": "linear"
+    },
+    "pull": {
+      "zoom": [
+        1.12,
+        1
+      ],
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0
+      ],
+      "ease": "linear"
+    },
+    "drift-left": {
+      "zoom": [
+        1.1,
+        1.1
+      ],
+      "from": [
+        0.04,
+        0
+      ],
+      "to": [
+        -0.04,
+        0
+      ],
+      "ease": "linear"
+    },
+    "drift-right": {
+      "zoom": [
+        1.1,
+        1.1
+      ],
+      "from": [
+        -0.04,
+        0
+      ],
+      "to": [
+        0.04,
+        0
+      ],
+      "ease": "linear"
+    },
+    "rise": {
+      "zoom": [
+        1.12,
+        1.12
+      ],
+      "from": [
+        0,
+        0.05
+      ],
+      "to": [
+        0,
+        -0.05
+      ],
+      "ease": "linear"
+    },
+    "sink": {
+      "zoom": [
+        1.12,
+        1.12
+      ],
+      "from": [
+        0,
+        -0.05
+      ],
+      "to": [
+        0,
+        0.05
+      ],
+      "ease": "linear"
+    }
+  },
+  "transitions": {
+    "cut": {
+      "type": "cut"
+    },
+    "dissolve-slow": {
+      "type": "dissolve",
+      "duration": 1.8,
+      "ease": "inOutSine"
+    },
+    "dissolve-soft": {
+      "type": "dissolve",
+      "duration": 1.2,
+      "ease": "inOutSine"
+    },
+    "dip-black": {
+      "type": "dip",
+      "duration": 2,
+      "ease": "inOutSine"
+    },
+    "dissolve-fast": {
+      "type": "dissolve",
+      "duration": 0.5,
+      "ease": "inOutSine"
+    },
+    "slide-left": {
+      "type": "slide",
+      "duration": 0.7,
+      "ease": "inOut",
+      "dir": "left"
+    },
+    "slide-up": {
+      "type": "slide",
+      "duration": 0.8,
+      "ease": "inOut",
+      "dir": "up"
+    },
+    "flash": {
+      "type": "flash",
+      "duration": 0.4,
+      "ease": "linear"
+    },
+    "zoom-in": {
+      "type": "zoom",
+      "duration": 0.7,
+      "ease": "inOut"
+    }
+  },
+  "kinds": {
+    "document": {
+      "margin": [
+        150,
+        90
+      ],
+      "zoomStart": 0.12,
+      "zoomEnd": 0.55,
+      "maxZoom": 3.2,
+      "highlightDim": 0.38
+    },
+    "timeline": {
+      "maxItems": 6,
+      "revealSeconds": 0.55,
+      "lineRamp": 0.7
+    },
+    "chapter": {
+      "dimBackground": 0.35
+    },
+    "map": {
+      "routeWidth": 5,
+      "markerRadius": 10
+    }
+  },
+  "labels": {
+    "auto": {
+      "illustration": "Ilustración",
+      "reconstruction": "Recreación"
+    },
+    "delay": 0.45,
+    "fadeIn": 0.5
+  },
+  "captions": {
+    "fade": 0.15,
+    "maxChars": 100
+  },
+  "look": {
+    "vignette": 0.42,
+    "grain": 0.07
+  },
+  "audio": {
+    "voiceVolume": 1,
+    "sfxVolume": 0.4,
+    "targetLufs": -16,
+    "musicPresets": {
+      "ambient-bed": {
+        "volume": 0.16,
+        "fadeIn": 3,
+        "fadeOut": 5,
+        "filter": "highpass=f=35"
+      },
+      "tension-rise": {
+        "volume": 0.26,
+        "fadeIn": 2,
+        "fadeOut": 4,
+        "filter": "highpass=f=35"
+      }
+    },
+    "tracks": {},
+    "duck": {
+      "threshold": 0.035,
+      "ratio": 4,
+      "attack": 30,
+      "release": 900
+    },
+    "sfxMinGap": 2.5
+  },
+  "sfx": {
+    "tick": {
+      "gain": 1,
+      "steps": [
+        {
+          "tone": {
+            "f": 1500,
+            "d": 0.07,
+            "gain": 0.06
+          }
+        }
+      ]
+    },
+    "low-drone": {
+      "gain": 1,
+      "steps": [
+        {
+          "tone": {
+            "f": 55,
+            "d": 3.2,
+            "gain": 0.22,
+            "attack": 0.9,
+            "type": "sine"
+          }
+        },
+        {
+          "tone": {
+            "f": 82.5,
+            "d": 3.2,
+            "gain": 0.08,
+            "attack": 1.1,
+            "type": "sine"
+          }
+        }
+      ]
+    },
+    "soft-whoosh": {
+      "gain": 1,
+      "steps": [
+        {
+          "noise": {
+            "d": 1.2,
+            "gain": 0.12,
+            "f": 250,
+            "to": 1800,
+            "q": 0.7,
+            "rise": 0.55
+          }
+        }
+      ]
+    },
+    "paper": {
+      "gain": 1,
+      "steps": [
+        {
+          "noise": {
+            "d": 0.3,
+            "gain": 0.11,
+            "type": "highpass",
+            "f": 2800,
+            "q": 0.5,
+            "rise": 0.15
+          }
+        }
+      ]
+    },
+    "whoosh": {
+      "gain": 1,
+      "steps": [
+        {
+          "noise": {
+            "d": 0.55,
+            "gain": 0.16,
+            "type": "bandpass",
+            "f": 400,
+            "to": 3200,
+            "q": 0.8,
+            "rise": 0.6
+          }
+        }
+      ]
+    },
+    "impact": {
+      "gain": 1,
+      "steps": [
+        {
+          "tone": {
+            "f": 70,
+            "to": 38,
+            "d": 0.9,
+            "gain": 0.5,
+            "attack": 0.005,
+            "type": "sine"
+          }
+        },
+        {
+          "noise": {
+            "d": 0.35,
+            "gain": 0.18,
+            "type": "lowpass",
+            "f": 900,
+            "to": 120,
+            "q": 0.7
+          }
+        }
+      ]
+    },
+    "pop": {
+      "gain": 1,
+      "steps": [
+        {
+          "tone": {
+            "f": 880,
+            "to": 1320,
+            "d": 0.09,
+            "gain": 0.07,
+            "attack": 0.004,
+            "type": "triangle"
+          }
+        }
+      ]
+    },
+    "riser": {
+      "gain": 1,
+      "steps": [
+        {
+          "noise": {
+            "d": 1.6,
+            "gain": 0.1,
+            "type": "bandpass",
+            "f": 300,
+            "to": 4000,
+            "q": 1.2,
+            "rise": 0.92
+          }
+        },
+        {
+          "tone": {
+            "f": 110,
+            "to": 220,
+            "d": 1.6,
+            "gain": 0.06,
+            "attack": 1.3,
+            "type": "sawtooth"
+          }
+        }
+      ]
+    },
+    "tick-soft": {
+      "gain": 1,
+      "steps": [
+        {
+          "noise": {
+            "d": 0.04,
+            "gain": 0.08,
+            "type": "highpass",
+            "f": 3000,
+            "q": 0.7
+          }
+        }
+      ]
+    }
+  },
+  "fonts": {
+    "title": "'Barlow Condensed', 'Arial Narrow', sans-serif",
+    "mono": "'JetBrains Mono', Consolas, monospace",
+    "preload": [
+      "700 40px 'Barlow Condensed'",
+      "400 40px 'JetBrains Mono'",
+      "700 40px 'JetBrains Mono'"
+    ]
+  }
+}

@@ -1,0 +1,205 @@
+/* =====================================================================
+   Zoom Quiz (A/B/C) — giao diện kiểu Minecraft (GUI xám vát cạnh, chữ pixel + bóng, nền theo "thế giới")
+   Bổ sung cho style.css (keyframes popIn/pulse/wiggle..., nút Subscribe dùng chung).
+   Mặc định = Shorts 1080x1920 (chừa đáy 380px); body.land = ngang 1920x1080.
+   Texture (--tx-*) do zoom-app.js tự vẽ bằng canvas 16x16 rồi gán vào #stage.
+   ===================================================================== */
+@font-face{font-family:'Press Start 2P';font-display:block;src:url(../fonts/PressStart2P-Regular.ttf) format('truetype')}
+@font-face{font-family:'Silkscreen';font-weight:700;font-display:block;src:url(../fonts/Silkscreen-Bold.ttf) format('truetype')}
+
+.zpage #stage{font-family:'Silkscreen','Press Start 2P',monospace;font-weight:700;letter-spacing:1px}
+.zpage #rays,.zpage #blocks{display:none}
+.zpage #bg{background-size:100% 100%;animation:none}
+.zpage #bg::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse at 50% 45%,transparent 50%,rgba(0,0,0,.38) 100%)}
+
+/* ---------- Nền theo thế giới ---------- */
+.zpat{position:absolute;inset:0;opacity:.2;background-size:128px 128px;image-rendering:pixelated}
+.zground{position:absolute;left:0;right:0;bottom:0;height:300px;image-rendering:pixelated;
+  background-size:96px 96px,96px 96px;background-repeat:repeat-x,repeat;background-position:0 0,0 96px;
+  box-shadow:0 -8px 0 rgba(0,0,0,.35)}
+.zground::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.35))}
+.zclouds{position:absolute;inset:0;overflow:hidden}
+.zcloud{position:absolute;left:0;top:var(--y);width:48px;height:48px;background:#fff;opacity:.6;
+  box-shadow:48px 0 #fff,96px 0 #fff,144px 0 #fff,192px 0 #fff,48px -48px #fff,96px -48px #fff,144px -48px #fff,96px -96px #fff;
+  transform:scale(var(--k));animation:zdrift var(--t) linear infinite;animation-delay:var(--d)}
+@keyframes zdrift{from{margin-left:-500px}to{margin-left:2400px}}
+
+/* ---------- Câu hỏi ---------- */
+.zs{position:absolute;inset:0;animation:sceneIn .25s ease-out both}
+.zbadge{position:absolute;left:60px;top:96px;padding:10px 26px;font-size:38px;line-height:1;color:#fff;background:var(--accent);
+  border:5px solid #000;box-shadow:inset 5px 5px 0 rgba(255,255,255,.45),inset -5px -5px 0 rgba(0,0,0,.35);
+  text-shadow:3px 3px 0 rgba(0,0,0,.45);animation:dropIn .5s cubic-bezier(.2,1.5,.4,1) both}
+.zqnum{position:absolute;left:60px;top:176px;width:760px;font-family:'Press Start 2P',monospace;font-weight:400;font-size:42px;line-height:1.2;
+  color:#fff;text-shadow:5px 5px 0 #2b2b2b;animation:popIn .5s .1s cubic-bezier(.2,1.6,.4,1) both}
+.zqnum.small{font-size:30px}
+.zprompt{position:absolute;left:60px;right:60px;top:268px;height:150px;display:flex;align-items:center;justify-content:center;text-align:center;
+  font-size:50px;line-height:1.1;color:#fff;text-shadow:4px 4px 0 #2b2b2b;padding:0 30px;
+  background:rgba(8,10,16,.84);border:5px solid #000;box-shadow:inset 0 0 0 4px rgba(255,255,255,.14);
+  transition:opacity .2s;animation:popIn .5s .2s cubic-bezier(.2,1.6,.4,1) both}
+body:not(.land) .zq.revealed .zprompt{animation:none;opacity:0}
+
+/* đồng hồ: số XP xanh + thanh XP chia ô */
+.ztimer{position:absolute;right:40px;top:84px;width:330px;display:flex;flex-direction:column;align-items:center;gap:12px;padding:16px 20px;
+  background:rgba(8,10,16,.84);border:5px solid #000;box-shadow:inset 0 0 0 4px rgba(255,255,255,.14);
+  animation:popIn .5s .5s cubic-bezier(.2,1.6,.4,1) both}
+.ztimer .num{font-family:'Press Start 2P',monospace;font-weight:400;font-size:54px;line-height:1;color:#80ff20;
+  text-shadow:4px 4px 0 #1b4a05,3px 0 #000,-3px 0 #000,0 3px #000,0 -3px #000}
+.ztimer .num.tick{animation:tickPop .45s cubic-bezier(.2,1.8,.4,1)}
+.ztimer .xp{display:flex;gap:3px;width:100%;height:32px;padding:4px;background:#1c1c1c;border:5px solid #000;box-shadow:inset 0 0 0 2px #555}
+.ztimer .xp i{flex:1;background:#80ff20;box-shadow:inset 0 5px 0 #c9ff94,inset 0 -5px 0 #4cae0b}
+.ztimer .xp i.off{background:#3a3a3a;box-shadow:inset 0 5px 0 #505050,inset 0 -5px 0 #262626}
+.ztimer.gone{opacity:0;animation:none}
+
+/* hotbar tiến độ trong vòng (chỉ bản ngang) */
+.zdots{display:none}
+.zslot{position:relative;width:68px;height:68px;background:#8b8b8b;box-shadow:inset 4px 4px 0 #373737,inset -4px -4px 0 #fff}
+.zslot .zv{inset:8px}
+.zslot.cur{outline:6px solid #fff;outline-offset:2px;transform:translateY(-6px)}
+
+/* khung ảnh = ô inventory */
+.zframe{position:absolute;left:190px;top:468px;width:700px;height:700px;background:#8b8b8b;border:8px solid #000;overflow:hidden;
+  box-shadow:0 0 0 8px #c6c6c6,0 0 0 16px #000,18px 18px 0 16px rgba(0,0,0,.35);
+  animation:popIn .5s .15s cubic-bezier(.2,1.5,.4,1) both}
+.zframe::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 8px 8px 0 #373737,inset -8px -8px 0 #fff}
+.zv{position:absolute;inset:0;transform-origin:0 0;transition:transform .7s cubic-bezier(.25,.8,.3,1)}
+.zimg{display:block;width:100%;height:100%;image-rendering:pixelated}
+
+/* công bố: tooltip tím của Minecraft */
+.zans{position:absolute;left:40px;right:40px;top:268px;height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;opacity:0}
+.zans.show{animation:popIn .55s cubic-bezier(.2,1.8,.4,1) both}
+.zok{font-size:40px;color:#80ff20;text-shadow:4px 4px 0 #1b4a05,3px 0 #000,-3px 0 #000,0 3px #000,0 -3px #000}
+.ztip{padding:14px 30px;font-size:56px;line-height:1;color:#fff;background:#100010;border:6px solid #2d0a63;outline:5px solid #100010;
+  box-shadow:inset 0 0 0 3px #5a1fa8;text-shadow:4px 4px 0 #3f3f3f;text-align:center}
+.ztip.sm{font-size:44px}
+
+/* ba lựa chọn = nút Minecraft */
+.zchoices{position:absolute;left:60px;right:60px;top:1210px;display:flex;flex-direction:column;gap:14px}
+.choice{height:100px;display:flex;align-items:center;gap:22px;padding:0 24px 0 14px;font-size:50px;line-height:1;color:#fff;text-shadow:4px 4px 0 #2b2b2b;
+  background:#707070;border:6px solid #000;box-shadow:inset 6px 6px 0 #b4b4b4,inset -6px -6px 0 #3e3e3e;
+  animation:popIn .45s var(--d) cubic-bezier(.2,1.7,.4,1) both}
+.choice b{flex:none;width:68px;height:68px;display:flex;align-items:center;justify-content:center;font-size:42px;font-weight:700;
+  background:var(--lc);border:5px solid #000;box-shadow:inset 5px 5px 0 rgba(255,255,255,.5),inset -5px -5px 0 rgba(0,0,0,.35);text-shadow:3px 3px 0 rgba(0,0,0,.45)}
+.choice.right{background:#4fa835;box-shadow:inset 6px 6px 0 #97e97a,inset -6px -6px 0 #2a6a1c;animation:pulse .7s ease-in-out 3}
+.choice.wrong{opacity:.4;animation:none;transition:opacity .3s}
+
+/* ---------- Hook ---------- */
+.zlogo{display:flex;flex-direction:column;align-items:center;gap:16px}
+.zl{font-family:'Press Start 2P',monospace;font-weight:400;font-size:98px;line-height:1.1;color:transparent;
+  background-image:linear-gradient(var(--c),var(--c)),var(--tx-logo);background-size:auto,96px 96px;background-blend-mode:multiply,normal;
+  -webkit-background-clip:text;background-clip:text;
+  filter:drop-shadow(5px 0 0 #000) drop-shadow(-5px 0 0 #000) drop-shadow(0 5px 0 #000) drop-shadow(0 -5px 0 #000) drop-shadow(8px 12px 0 #333);
+  animation:popIn .6s cubic-bezier(.2,1.6,.4,1) both,bounce 1.4s ease-in-out infinite;animation-delay:var(--d),calc(var(--d) + .6s)}
+.zsub{margin-top:26px;font-size:52px;text-align:center;color:#ffe34d;text-shadow:5px 5px 0 #3a2f00;animation:popIn .5s .9s cubic-bezier(.2,1.6,.4,1) both}
+.zmont{display:flex;gap:34px;margin-top:40px}
+.zmt{--ts:290px;position:relative;width:var(--ts);height:var(--ts);overflow:hidden;background:#8b8b8b;border:6px solid #000;
+  box-shadow:0 0 0 6px #c6c6c6,0 0 0 12px #000,12px 12px 0 12px rgba(0,0,0,.35);transform:rotate(var(--r));
+  animation:popIn .5s var(--d) cubic-bezier(.2,1.6,.4,1) both}
+.zmt::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 6px 6px 0 #373737,inset -6px -6px 0 #fff}
+.zdeco{position:absolute;width:210px;height:210px;filter:drop-shadow(0 12px 0 rgba(0,0,0,.3));animation:zfloat 3s ease-in-out infinite;animation-delay:var(--fd)}
+.zdeco .zv{transition:none}
+.zdeco.d0{left:50px;top:90px;--fd:-.4s}.zdeco.d1{right:50px;top:110px;--fd:-1.6s}
+.zdeco.d2,.zdeco.d3{display:none}
+@keyframes zfloat{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-22px) rotate(4deg)}}
+
+.zr-big{font-size:68px;text-align:center;line-height:1.15;color:#fff;text-shadow:6px 6px 0 #2b2b2b;animation:popIn .6s cubic-bezier(.2,1.6,.4,1) both}
+.zworlds{display:flex;gap:14px;margin-top:26px}
+.zworld{display:flex;flex-direction:column;align-items:center;gap:10px;font-size:22px;color:#fff;text-shadow:3px 3px 0 #2b2b2b;
+  animation:popIn .5s var(--d) cubic-bezier(.2,1.7,.4,1) both}
+.zw-sw{width:104px;height:104px;border:5px solid #000;background-size:52px 52px;image-rendering:pixelated;
+  box-shadow:inset 5px 5px 0 rgba(255,255,255,.35),inset -5px -5px 0 rgba(0,0,0,.4)}
+.zabcs{display:flex;gap:26px;margin:26px 0 18px}
+.zabc{width:150px;height:150px;display:flex;align-items:center;justify-content:center;font-family:'Press Start 2P',monospace;font-weight:400;font-size:84px;color:#fff;
+  background:var(--lc);border:6px solid #000;box-shadow:inset 6px 6px 0 rgba(255,255,255,.5),inset -6px -6px 0 rgba(0,0,0,.35);text-shadow:6px 6px 0 rgba(0,0,0,.4);
+  animation:popIn .5s var(--d) cubic-bezier(.2,1.8,.4,1) both,wiggle 1.3s calc(var(--d) + .5s) ease-in-out infinite}
+
+/* ---------- Chuyển vòng: màn hình "loading" ---------- */
+.zround{justify-content:center;align-items:center}
+.zr-box{display:flex;flex-direction:column;align-items:center;gap:14px;padding:46px 70px 50px;background:rgba(0,0,0,.6);border:6px solid #000;
+  box-shadow:inset 0 0 0 4px rgba(255,255,255,.16),14px 14px 0 rgba(0,0,0,.3);animation:popIn .5s cubic-bezier(.2,1.5,.4,1) both}
+.zr-l{font-family:'Press Start 2P',monospace;font-weight:400;font-size:66px;color:#fff;text-shadow:6px 6px 0 #2b2b2b;animation:popIn .5s .1s cubic-bezier(.2,1.6,.4,1) both}
+.zr-n{font-family:'Press Start 2P',monospace;font-weight:400;font-size:74px;color:#ffd84a;text-shadow:6px 6px 0 #4a3a00;animation:popIn .5s .2s cubic-bezier(.2,1.6,.4,1) both}
+.zr-w{font-size:34px;color:#c8c8c8;text-shadow:3px 3px 0 #2b2b2b;margin-top:8px;animation:popIn .5s .4s cubic-bezier(.2,1.6,.4,1) both}
+.zr-s{font-size:42px;color:#fff;text-shadow:4px 4px 0 #2b2b2b;margin-top:10px;animation:popIn .5s .5s cubic-bezier(.2,1.6,.4,1) both}
+.zr-bar{position:relative;width:760px;height:62px;margin-top:22px;background:#1c1c1c;border:6px solid #000;box-shadow:inset 0 0 0 3px #555;overflow:hidden;
+  animation:popIn .5s .6s cubic-bezier(.2,1.6,.4,1) both}
+.zr-bar i{position:absolute;left:5px;top:5px;bottom:5px;width:calc((100% - 10px) * var(--p));background:#80ff20;box-shadow:inset 0 8px 0 #c9ff94,inset 0 -8px 0 #4cae0b;
+  animation:barGrow 1s .8s ease-out both}
+.zr-bar span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:30px;color:#fff;text-shadow:3px 3px 0 #000}
+@keyframes barGrow{from{width:0}}
+
+/* ---------- Outro ---------- */
+.zscore,.ztiers{justify-content:center;align-items:center;gap:34px}
+.zs-title{font-size:58px;line-height:1.2;text-align:center;color:#fff;text-shadow:6px 6px 0 #2b2b2b;animation:popIn .6s cubic-bezier(.2,1.6,.4,1) both}
+.zinv{padding:18px;background:#c6c6c6;border:6px solid #000;box-shadow:inset 6px 6px 0 #fff,inset -6px -6px 0 #555,14px 14px 0 rgba(0,0,0,.3);
+  animation:popIn .5s .3s cubic-bezier(.2,1.5,.4,1) both}
+.zprev{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:760px}
+.zthumb{position:relative;aspect-ratio:1;background:#8b8b8b;box-shadow:inset 6px 6px 0 #373737,inset -6px -6px 0 #fff;
+  animation:popIn .5s calc(.5s + var(--i) * .2s) cubic-bezier(.2,1.8,.4,1) both}
+.zthumb .zv{inset:12px}
+.zt-grid{display:grid;grid-template-columns:1fr;gap:20px;width:960px}
+.ztier{height:170px;display:flex;align-items:center;gap:26px;padding:0 24px;background:#2b2b2b;border:6px solid #000;
+  box-shadow:inset 6px 6px 0 #5a5a5a,inset -6px -6px 0 #151515,10px 10px 0 rgba(0,0,0,.3);animation:popIn .5s .35s cubic-bezier(.2,1.7,.4,1) both}
+.ztier .zi{position:relative;flex:none;width:118px;height:118px;background:#8b8b8b;box-shadow:inset 5px 5px 0 #373737,inset -5px -5px 0 #fff}
+.ztier .zi .zv{inset:10px}
+.ztier .zt{display:flex;flex-direction:column;gap:14px}
+.ztier b{font-size:40px;font-weight:700;color:var(--c);text-shadow:4px 4px 0 #1a1a1a}
+.ztier span{font-size:36px;color:#fff;text-shadow:4px 4px 0 #1a1a1a;line-height:1.05}
+.zend{justify-content:flex-start;padding-top:240px;gap:30px}
+.zsign{padding:34px 46px;max-width:960px;background-image:var(--tx-planks);background-size:96px 96px;image-rendering:pixelated;border:8px solid #3b2a14;
+  box-shadow:inset 0 0 0 6px rgba(0,0,0,.18),14px 14px 0 rgba(0,0,0,.3);text-align:center;animation:popIn .6s cubic-bezier(.2,1.6,.4,1) both}
+.zsign .zs-t{font-size:56px;line-height:1.2;color:#1b120a;text-shadow:3px 3px 0 rgba(255,255,255,.18)}
+.zsign .zs-s{margin-top:18px;font-size:34px;color:#3a2a14}
+.zend .sub-wrap{margin-top:30px}
+.zpage .sub-btn{font-family:'Silkscreen',monospace;font-weight:700;font-size:62px;padding:22px 56px;background:#d02a20;border-radius:0;border:7px solid #000;
+  box-shadow:inset 7px 7px 0 #ff7a6e,inset -7px -7px 0 #8a1a12;text-shadow:5px 5px 0 #5a0d08}
+.zpage .sub-btn .play{border-radius:0}
+.zpage .sub-btn.done{background:#707070;box-shadow:inset 7px 7px 0 #b4b4b4,inset -7px -7px 0 #3e3e3e;font-size:52px;text-shadow:4px 4px 0 #2b2b2b}
+
+/* =====================================================================
+   LANDSCAPE 1920x1080
+   ===================================================================== */
+.land .zground{height:96px}
+.land .zbadge{left:70px;top:50px;font-size:34px}
+.land .zqnum{left:70px;top:130px;width:560px;font-size:44px}
+.land .zqnum.small{font-size:28px}
+.land .zprompt{left:70px;right:auto;width:500px;top:236px;height:330px;padding:24px 28px;justify-content:flex-start;align-items:flex-start;
+  text-align:left;font-size:42px;line-height:1.15;align-items:center}
+.land .zdots{display:flex;position:absolute;left:70px;top:640px;gap:12px;animation:popIn .5s .4s both}
+.land .ztimer{right:auto;left:1340px;top:190px;width:500px;gap:22px;padding:26px 30px}
+.land .ztimer .num{font-size:130px;text-shadow:8px 8px 0 #1b4a05,5px 0 #000,-5px 0 #000,0 5px #000,0 -5px #000}
+.land .ztimer .xp{height:50px;padding:6px;gap:4px}
+.land .zframe{left:610px;top:48px;width:700px;height:700px}
+.land .zans{left:1340px;right:auto;width:520px;top:250px;height:auto;gap:26px}
+.land .zok{font-size:50px}
+.land .ztip{font-size:56px}
+.land .ztip.sm{font-size:42px}
+.land .zchoices{left:80px;right:80px;top:800px;flex-direction:row;gap:36px}
+.land .choice{flex:1;height:180px;font-size:46px;gap:22px;padding:0 20px 0 18px;border-width:7px;
+  box-shadow:inset 7px 7px 0 #b4b4b4,inset -7px -7px 0 #3e3e3e}
+.land .choice.right{box-shadow:inset 7px 7px 0 #97e97a,inset -7px -7px 0 #2a6a1c}
+.land .choice.sm{font-size:34px;line-height:1.1}
+.land .choice b{width:96px;height:96px;font-size:60px;border-width:6px}
+
+.land .zl{font-size:104px}
+.land .zlogo{gap:12px}
+.land .zsub{font-size:44px;margin-top:20px}
+.land .zmont{margin-top:34px}
+.land .zmt{--ts:250px}
+.land .zdeco{width:300px;height:300px}
+.land .zdeco.d0{left:70px;top:70px}.land .zdeco.d1{right:70px;top:70px}
+.land .zdeco.d2{display:block;left:90px;top:560px;--fd:-2.2s}.land .zdeco.d3{display:block;right:90px;top:560px;--fd:-.9s}
+.land .zr-big{font-size:64px}
+.land .zworld{font-size:26px}
+.land .zw-sw{width:150px;height:150px;background-size:75px 75px}
+.land .zabc{width:160px;height:160px}
+.land .zr-bar{width:1000px}
+.land .zs-title{font-size:62px}
+.land .zprev{grid-template-columns:repeat(6,1fr);width:1500px}
+.land .zt-grid{grid-template-columns:1fr 1fr;gap:28px;width:1740px}
+.land .ztier{height:220px}
+.land .ztier .zi{width:150px;height:150px}
+.land .ztier b{font-size:54px}.land .ztier span{font-size:46px}
+.land .zend{padding-top:80px}
+.land .zsign{max-width:1500px}
+.land .zsign .zs-t{font-size:64px}

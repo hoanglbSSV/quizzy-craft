@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Video căn hộ 9:16</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="viewport"><div id="stage"></div></div>
+<div id="review">
+  <button id="rvPlay" type="button">▶</button>
+  <input id="rvBar" type="range" min="0" max="1" step="0.01" value="0">
+  <span id="rvTime">0.00 / 0.00</span>
+</div>
+<div id="err" hidden></div>
+
+<!-- dữ liệu video: ?data=labs/apartment/videos/klk-458-demo.js (tương đối từ thư mục gốc dự án) -->
+<script>
+  (function () {
+    var d = new URLSearchParams(location.search).get('data') || 'labs/apartment/videos/klk-458-demo.js';
+    if (!/^[\w.\/-]+\.js$/.test(d) || d.indexOf('..') >= 0) d = 'labs/apartment/videos/klk-458-demo.js';
+    document.write('<script src="../../' + d + '"><\/script>');
+  })();
+</script>
+<script src="geometry.js"></script>
+<script src="profiles.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 /* =====================================================================
    VIDEO: "Guess the Minecraft Block! 30 Zoom Challenges" (10:00, ngang 1920x1080 là bản chính)
-   Trang dựng: zoom.html  —  node tools/render.mjs --page=zoom.html --data=videos/minecraft-zoom-30.js --formats=landscape
+   Trang dựng: quiz/zoom.html  —  node tools/render.mjs --page=quiz/zoom.html --data=videos/minecraft-zoom-30.js --formats=landscape
    Kịch bản gốc: scripts/minecraft-zoom/minecraft-zoom-quiz-10-min.md
 
    Mỗi câu: [vòng, đáp án đúng, "A|B|C" (đúng thứ tự hiển thị), lời hỏi (= thoại q), lời đáp (= thoại a), màu giả, tâm crop]

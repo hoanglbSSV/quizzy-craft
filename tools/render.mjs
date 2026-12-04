@@ -19,8 +19,9 @@ if (opt.help) {
   console.log(`
 Dùng: node tools/render.mjs [tuỳ chọn]
 
-  --data=quiz-data.js        file dữ liệu video (mặc định quiz-data.js)
-  --page=index.html          trang HTML dựng video (mặc định index.html; dạng zoom A/B/C dùng zoom.html)
+  --data=videos/quiz-data.js file dữ liệu video (mặc định videos/quiz-data.js)
+  --page=quiz/index.html     trang HTML dựng video (mặc định quiz/index.html; zoom A/B/C: quiz/zoom.html;
+                             mixed: quiz/mixed/index.html; promo: promo/<tên>/index.html; documentary/index.html)
   --formats=shorts,landscape định dạng cần render (mặc định cả hai)
   --out=out                  thư mục xuất (mặc định ./out)
   --fps=60                   số khung hình/giây
@@ -43,8 +44,8 @@ const FORMATS = {
   shorts: { w: 1080, h: 1920, query: 'shorts' },
   landscape: { w: 1920, h: 1080, query: 'landscape' },
 };
-const dataFile = String(opt.data || 'quiz-data.js');
-const pageFile = String(opt.page || 'index.html');
+const dataFile = String(opt.data || 'videos/quiz-data.js');
+const pageFile = String(opt.page || 'quiz/index.html');
 const formats = String(opt.formats || 'shorts,landscape').split(',').map((s) => s.trim()).filter(Boolean);
 const outDir = resolve(String(opt.out || 'out'));
 const fps = Number(opt.fps || 60);
@@ -189,13 +190,13 @@ async function audioOnly(browser, fmt) {
 function stateHash(fmt) {
   const h = createHash('sha1');
   const add = (f) => { try { h.update(readFileSync(join(ROOT, f))); } catch { /* bỏ qua */ } };
-  [dataFile, pageFile, 'style.css', 'app.js', 'zoom-style.css', 'zoom-app.js', 'tools/virtual-clock.js'].forEach(add);
+  [dataFile, pageFile, 'quiz/style.css', 'quiz/app.js', 'quiz/zoom-style.css', 'quiz/zoom-app.js', 'tools/virtual-clock.js'].forEach(add);
   const walk = (d) => { try { for (const e of readdirSync(join(ROOT, d), { withFileTypes: true })) {
     const rel = d + '/' + e.name;
     if (e.isDirectory()) walk(rel); else { const st = statSync(join(ROOT, rel)); h.update(`${rel}:${st.size}:${st.mtimeMs}`); }
   } } catch { /* bỏ qua */ } };
   walk('images');
-  const pageDir = dirname(pageFile);                           // trang nằm trong thư mục con (vd. xlink/): băm cả thư mục đó
+  const pageDir = dirname(pageFile);                           // trang nằm trong thư mục con (vd. promo/xlink/): băm cả thư mục đó
   if (pageDir && pageDir !== '.') walk(pageDir.replace(/\\/g, '/'));
   h.update(`${fmt}|${fps}|${crf}|${!!opt.fast}|${opt.limit || ''}|${PART}`);
   return h.digest('hex').slice(0, 10);

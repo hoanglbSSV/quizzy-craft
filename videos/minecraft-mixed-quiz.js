@@ -1,10 +1,10 @@
 /* =====================================================================
    "Minecraft Brain Challenge! Guess, Spot & Remember | 18 Levels" — 5:00, chỉ bản ngang 1920x1080
    Kịch bản: scripts/minecraft-mixed-quiz/minecraft-mixed-quiz-5min.md   Danh sách thoại: ...-voice-list.md
-   Trang dựng: mixed/index.html
-     node tools/render.mjs --page=mixed/index.html --data=videos/minecraft-mixed-quiz.js --formats=landscape --snap=3,13,...
+   Trang dựng: quiz/mixed/index.html
+     node tools/render.mjs --page=quiz/mixed/index.html --data=videos/minecraft-mixed-quiz.js --formats=landscape --snap=3,13,...
    Thời lượng: hook 15 + thẻ Round 1 (3) + 18 × 14 + 2 × 5 (chuyển vòng) + outro 20 = 300s (khớp bảng timeline của kịch bản).
-   Ảnh: block có sẵn ở images/minecraft-blocks/; nhân vật + ảnh chỉnh do `node mixed/tools/make-assets.mjs` tạo
+   Ảnh: block có sẵn ở images/minecraft-blocks/; nhân vật + ảnh chỉnh do `node quiz/mixed/tools/make-assets.mjs` tạo
    (images/minecraft-characters/, images/minecraft-mixed/) — chép ảnh đẹp hơn đè lên cùng tên là xong.
    ===================================================================== */
 (() => {

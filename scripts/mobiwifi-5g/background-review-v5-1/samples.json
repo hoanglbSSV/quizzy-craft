@@ -1,0 +1,329 @@
+{
+  "method": "Median RGB per manually selected unobstructed background rectangle; normalized coordinates [left,top,right,bottom]. HSV saturation is diagnostic, not a perceptual or brand specification.",
+  "samples": [
+    {
+      "file": "data-cyan.jpg",
+      "label": "sky-left",
+      "normalizedBox": [
+        0.01,
+        0.015,
+        0.12,
+        0.12
+      ],
+      "pixelBox": [
+        20,
+        30,
+        240,
+        240
+      ],
+      "medianRGB": [
+        56,
+        188,
+        254
+      ],
+      "hex": "#38BCFE",
+      "hsv": [
+        200.0,
+        78.0,
+        99.6
+      ]
+    },
+    {
+      "file": "data-cyan.jpg",
+      "label": "sky-right",
+      "normalizedBox": [
+        0.91,
+        0.02,
+        0.99,
+        0.2
+      ],
+      "pixelBox": [
+        1820,
+        40,
+        1980,
+        400
+      ],
+      "medianRGB": [
+        49,
+        186,
+        255
+      ],
+      "hex": "#31BAFF",
+      "hsv": [
+        200.1,
+        80.8,
+        100.0
+      ]
+    },
+    {
+      "file": "data-cyan.jpg",
+      "label": "footer-blue",
+      "normalizedBox": [
+        0.02,
+        0.9,
+        0.65,
+        0.98
+      ],
+      "pixelBox": [
+        40,
+        1800,
+        1300,
+        1960
+      ],
+      "medianRGB": [
+        5,
+        50,
+        191
+      ],
+      "hex": "#0532BF",
+      "hsv": [
+        225.5,
+        97.4,
+        74.9
+      ]
+    },
+    {
+      "file": "data-cyan.jpg",
+      "label": "edge-blue",
+      "normalizedBox": [
+        0.01,
+        0.65,
+        0.035,
+        0.77
+      ],
+      "pixelBox": [
+        20,
+        1300,
+        70,
+        1540
+      ],
+      "medianRGB": [
+        14,
+        158,
+        254
+      ],
+      "hex": "#0E9EFE",
+      "hsv": [
+        204.0,
+        94.5,
+        99.6
+      ]
+    },
+    {
+      "file": "speed-purple-blue.jpg",
+      "label": "purple-left",
+      "normalizedBox": [
+        0.01,
+        0.13,
+        0.12,
+        0.23
+      ],
+      "pixelBox": [
+        20,
+        260,
+        240,
+        460
+      ],
+      "medianRGB": [
+        94,
+        51,
+        130
+      ],
+      "hex": "#5E3382",
+      "hsv": [
+        272.7,
+        60.8,
+        51.0
+      ]
+    },
+    {
+      "file": "speed-purple-blue.jpg",
+      "label": "blue-right",
+      "normalizedBox": [
+        0.91,
+        0.02,
+        0.99,
+        0.23
+      ],
+      "pixelBox": [
+        1820,
+        40,
+        1980,
+        460
+      ],
+      "medianRGB": [
+        23,
+        85,
+        212
+      ],
+      "hex": "#1755D4",
+      "hsv": [
+        220.3,
+        89.2,
+        83.1
+      ]
+    },
+    {
+      "file": "speed-purple-blue.jpg",
+      "label": "blue-mid-right",
+      "normalizedBox": [
+        0.84,
+        0.46,
+        0.98,
+        0.58
+      ],
+      "pixelBox": [
+        1680,
+        920,
+        1960,
+        1160
+      ],
+      "medianRGB": [
+        43,
+        75,
+        188
+      ],
+      "hex": "#2B4BBC",
+      "hsv": [
+        226.8,
+        77.1,
+        73.7
+      ]
+    },
+    {
+      "file": "speed-purple-blue.jpg",
+      "label": "purple-bottom",
+      "normalizedBox": [
+        0.36,
+        0.9,
+        0.63,
+        0.98
+      ],
+      "pixelBox": [
+        720,
+        1800,
+        1260,
+        1960
+      ],
+      "medianRGB": [
+        103,
+        48,
+        119
+      ],
+      "hex": "#673077",
+      "hsv": [
+        286.5,
+        59.7,
+        46.7
+      ]
+    },
+    {
+      "file": "01-hook-current.jpg",
+      "label": "right-open",
+      "normalizedBox": [
+        0.64,
+        0.48,
+        0.74,
+        0.56
+      ],
+      "pixelBox": [
+        1229,
+        518,
+        1421,
+        605
+      ],
+      "medianRGB": [
+        99,
+        152,
+        208
+      ],
+      "hex": "#6398D0",
+      "hsv": [
+        210.8,
+        52.4,
+        81.6
+      ]
+    },
+    {
+      "file": "01-hook-current.jpg",
+      "label": "left-bottom",
+      "normalizedBox": [
+        0.04,
+        0.88,
+        0.13,
+        0.93
+      ],
+      "pixelBox": [
+        77,
+        950,
+        250,
+        1004
+      ],
+      "medianRGB": [
+        52,
+        102,
+        166
+      ],
+      "hex": "#3466A6",
+      "hsv": [
+        213.7,
+        68.7,
+        65.1
+      ]
+    },
+    {
+      "file": "01-hook-proposal.jpg",
+      "label": "right-open",
+      "normalizedBox": [
+        0.64,
+        0.48,
+        0.74,
+        0.56
+      ],
+      "pixelBox": [
+        1229,
+        518,
+        1421,
+        605
+      ],
+      "medianRGB": [
+        33,
+        172,
+        253
+      ],
+      "hex": "#21ACFD",
+      "hsv": [
+        202.1,
+        87.0,
+        99.2
+      ]
+    },
+    {
+      "file": "01-hook-proposal.jpg",
+      "label": "left-bottom",
+      "normalizedBox": [
+        0.04,
+        0.88,
+        0.13,
+        0.93
+      ],
+      "pixelBox": [
+        77,
+        950,
+        250,
+        1004
+      ],
+      "medianRGB": [
+        35,
+        86,
+        196
+      ],
+      "hex": "#2356C4",
+      "hsv": [
+        221.0,
+        82.1,
+        76.9
+      ]
+    }
+  ]
+}

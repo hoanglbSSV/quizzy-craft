@@ -77,6 +77,6 @@ Cụm “our mutual existence” cho phép cách đọc về quan hệ hoặc s�
 
 ## 6. Quyết định sáng tạo và bước tiếp theo
 
-Chọn concept **The Storm Before Me**: người đứng trên vách đá phía phải, biển và bão chiếm ưu thế, vùng lời bên trái. Xem [art direction và prompt Flow](art-direction.md) và [production brief](production-brief.md).
+Concept hiện hành **Storm Above the City** theo lựa chọn mới của người dùng: nữ thành viên AI band trên sân thượng, thành phố hiện đại có LED và bão, vùng lời bên trái. Xem [prompt hero rooftop](hero-rooftop-prompts.md) và [production brief](production-brief.md). Concept vách đá **The Storm Before Me** đã được thay thế; phần phân tích lời và số đo âm thanh phía trên không đổi.
 
-Đã nhận hero thực tế và lưu tại `images/music/violent-storm/hero.png` (PNG 2752×1536); có đề xuất thử chuyển động nhẹ trong [motion-prompts.md](motion-prompts.md). Việc còn thiếu: dữ liệu âm nhạc chi tiết, timing lời, review trên bản thu và clip nền nếu chọn phương án đó. Có thể dựng preview từ ảnh hiện có; chưa đủ điều kiện xuất bản final.
+Hero vách đá cũ lưu tại `images/music/violent-storm/hero.png` (PNG 2752×1536) chỉ là hồ sơ. Chưa có file identity nữ đã xác nhận hoặc hero rooftop. Việc còn thiếu: ảnh mới, dữ liệu âm nhạc chi tiết, timing lời, review trên bản thu và clip nền nếu chọn phương án đó. Có thể triển khai phần player độc lập; chưa đủ điều kiện xuất bản final.

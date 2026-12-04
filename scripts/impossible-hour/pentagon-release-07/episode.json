@@ -1,0 +1,4546 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "pentagon-release-07",
+  "title": "Pentagon Release 07 Explained: The \"Absolute Silence\" Black Triangle Encounter",
+  "channelId": "the-impossible-hour",
+  "styleVersion": "v2",
+  "language": "en-US",
+  "format": "landscape",
+  "fps": 30,
+  "targetMinutes": 10,
+  "notes": "Kịch bản duyệt 2026-12-04 (script.md v1). Motif tập 07: quan sát lúc chạng vạng – sống núi/hẻm núi vẽ bằng code (ridge-flight), ảnh nhiệt bảng màu iron (thermal-compare), sóng âm phẳng (sound-meter). Khác tập 08 (bàn hồ sơ kraft + radar xanh). Vùng tô (region) trên trang PDF D176/D043/D158/D156 chỉnh khi có file; thư D181 đã căn theo trang gốc.",
+  "visualStyle": "Hoàng hôn khô miền Tây nước Mỹ: trời tím than chuyển cam đỏ ở chân trời, sống núi đen in bóng, ánh viền cam mảnh; điểm nhấn màu cam ảnh nhiệt; vàng dạ quang chỉ dùng cho trích dẫn tài liệu thật (đồng bộ series Pentagon Release). Vật thể: tam giác đen mờ, không đèn, không phản chiếu. Ảnh AI chỉ cho không khí/tái dựng (luôn gắn nhãn), không tạo tài liệu/con dấu/logo giả.",
+  "voiceDirection": "Chỉ đọc lời tiếng Anh Mỹ (en-US). Cùng giọng tập 08: nam trầm phim tài liệu điều tra, chậm ~130–135 từ/phút, tò mò có tiết chế, khách quan, không giọng kinh dị. Cách đọc: AARO = AR-oh; Avalon = AV-uh-lon; Boise = BOY-see; Mackey = MACK-ee; Guam = GWAHM; Rainier = ray-NEER; TR-3B = \"T R three B\"; U-A-P, FBI, CIA đọc từng chữ; U-2 = \"U two\"; A-12 = \"A twelve\"; B-29 = \"B twenty-nine\". Câu trong ngoặc kép đọc chậm, nhấn nhẹ. Không đọc mã cue/tên file. Mỗi đoạn một MP3, cắt lặng đầu/cuối, không chèn nhạc.",
+  "style": {
+    "palette": {
+      "warn": "#FF9A3C",
+      "paper": "#EDE6D3",
+      "placeholder": "#1A1420"
+    },
+    "labels": {
+      "auto": {
+        "illustration": "Illustration",
+        "reconstruction": "Reconstruction"
+      },
+      "delay": 0.2,
+      "fadeIn": 0.3
+    },
+    "look": {
+      "vignette": 0.44,
+      "grain": 0.08,
+      "dust": {
+        "count": 34,
+        "opacity": 0.16,
+        "color": "255,190,140",
+        "dir": "up"
+      }
+    },
+    "timing": {
+      "leadIn": 1,
+      "outro": 3,
+      "defaultGapAfter": 0.45
+    }
+  },
+  "assets": {
+    "d01": {
+      "file": "images/documentary/pentagon-release-07/d01-war-gov-release-07.png",
+      "kind": "document",
+      "source": "official",
+      "credit": "U.S. Department of War · war.gov/ufo",
+      "brief": "Ảnh chụp màn hình trang war.gov/ufo đúng phần \"Release 07\" (ngày 23/10/2026) và danh sách tài liệu bên dưới. Trình duyệt toàn màn hình 1920×1080 trở lên, ẩn thanh dấu trang, không có con trỏ chuột.",
+      "where": [
+        "https://www.war.gov/ufo/ → mục Release 07 (Oct. 23, 2026)"
+      ],
+      "focalPoint": [
+        0.35,
+        0.3
+      ],
+      "status": "ready"
+    },
+    "d02": {
+      "file": "images/documentary/pentagon-release-07/d02-d176-aaro-memo-p1.png",
+      "kind": "document",
+      "source": "official",
+      "credit": "U.S. Department of War · DOW-UAP-D176",
+      "brief": "Trang 1 của PDF DOW-UAP-D176 (AARO Memorandum for Record về vật thể tam giác, 2026) – phần đầu memo với các ô bị bôi đen. Xuất trang PDF thành PNG khổ lớn (≥ 2000px chiều cao, 200 dpi).",
+      "where": [
+        "war.gov/ufo → Release 07 → DOW-UAP-D176-Triangular_UAP_AARO_MFR_2026"
+      ],
+      "focalPoint": [
+        0.5,
+        0.3
+      ],
+      "status": "ready"
+    },
+    "d03": {
+      "file": "images/documentary/pentagon-release-07/d03-d176-acoustic-silence-page.png",
+      "kind": "document",
+      "source": "official",
+      "credit": "U.S. Department of War · DOW-UAP-D176",
+      "brief": "Trang trong D176 có câu \"Absolute acoustic silence persisted throughout the high-velocity phase\" (Ctrl+F \"acoustic\"). Xuất trang đó thành PNG khổ lớn. Đây cũng là trang dùng cho thumbnail.",
+      "where": [
+        "war.gov/ufo → Release 07 → DOW-UAP-D176"
+      ],
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "note": "BÁO AI: số trang + vị trí dòng (trên/giữa/dưới) để căn khung tô. Đồng thời kiểm trong D176: \"at dusk\", cảm biến trên giá ba chân hướng chỗ khác, nhiệt \"warmer than ambient\" (⚠ trong script.md).",
+      "status": "ready"
+    },
+    "d04": {
+      "file": "images/documentary/pentagon-release-07/d04-d043-fbi-fd302-p1.png",
+      "kind": "document",
+      "source": "official",
+      "credit": "FBI · FBI-UAP-D043",
+      "brief": "Trang 1 của PDF FBI-UAP-D043 (FBI FD-302 – lời khai đặc vụ về vật thể tam giác đen, 2026).",
+      "where": [
+        "war.gov/ufo → Release 07 → FBI-UAP-D043-FD_302_Unidentified_Aerial_Object_Observation_Report-2026"
+      ],
+      "focalPoint": [
+        0.5,
+        0.3
+      ],
+      "note": "Kiểm trong D043: cụm \"delta wing drone\" và \"unmanned aerial system\" (⚠ v36), thời lượng \"approximately three seconds\". Báo AI số trang có câu \"delta wing drone\".",
+      "status": "ready"
+    },
+    "d05": {
+      "file": "images/documentary/pentagon-release-07/d05-d043-images-page.png",
+      "kind": "document",
+      "source": "official",
+      "credit": "FBI · FBI-UAP-D043",
+      "brief": "Trang trong D043 có các hình (9 hình sống núi + hình tam giác). Xuất trang đầu tiên có hình thành PNG.",
+      "where": [
+        "war.gov/ufo → Release 07 → FBI-UAP-D043"
+      ],
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "note": "QUAN TRỌNG – kiểm ⚠ v29: 9 hình có phải cùng MỘT ảnh sống núi với hình tam giác đặt vào các vị trí khác nhau không? Nếu là ảnh chụp thật của vật thể → báo AI sửa lời v29 trước khi thu.",
+      "status": "ready"
+    },
+    "d06": {
+      "file": "images/documentary/pentagon-release-07/d06-d181-arnold-letter-1949.png",
+      "kind": "document",
+      "source": "official",
+      "credit": "U.S. Department of War · DOW-UAP-D181",
+      "brief": "Thư viết tay 1/5/1949 từ Avalon (Catalina) gửi Kenneth Arnold – ĐÃ CÓ (chính là file d09 bạn tải cho tập 08, AI đã chép sang đúng tên).",
+      "where": [
+        "war.gov/ufo → Release 07 → DOW-UAP-D181"
+      ],
+      "focalPoint": [
+        0.5,
+        0.4
+      ],
+      "status": "ready"
+    },
+    "d07": {
+      "file": "images/documentary/pentagon-release-07/d07-d158-prince-george-1953.png",
+      "kind": "document",
+      "source": "official",
+      "credit": "U.S. Department of War · DOW-UAP-D158",
+      "brief": "Trang 1 của DOW-UAP-D158 (báo cáo 1953, Prince George, British Columbia – hai quân nhân gác máy bay B-29 thấy ánh sáng hạ xuống).",
+      "where": [
+        "war.gov/ufo → Release 07 → DOW-UAP-D158"
+      ],
+      "focalPoint": [
+        0.5,
+        0.35
+      ],
+      "note": "Kiểm ⚠ v54–v55: hai airmen gác B-29; ánh sáng hạ xuống khoảng 150 ft; hồ sơ không xác định được.",
+      "status": "ready"
+    },
+    "d08": {
+      "file": "images/documentary/pentagon-release-07/d08-d156-guam-balloon-1956.png",
+      "kind": "document",
+      "source": "official",
+      "credit": "U.S. Department of War · DOW-UAP-D156",
+      "brief": "Trang trong DOW-UAP-D156 (Guam 1956, phi công F-86D đuổi theo ánh sáng) có kết luận bóng thám không có đèn (lighted weather balloon).",
+      "where": [
+        "war.gov/ufo → Release 07 → DOW-UAP-D156"
+      ],
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "note": "Kiểm ⚠ v57: năm 1956, F-86D, kết luận \"lighted weather balloon\".",
+      "status": "ready"
+    },
+    "d09": {
+      "file": "images/documentary/pentagon-release-07/d09-d176-further-investigation-page.png",
+      "kind": "document",
+      "source": "official",
+      "credit": "U.S. Department of War · DOW-UAP-D176",
+      "brief": "Trang trong D176 có câu kết luận \"warrants further investigation\" (Ctrl+F \"further investigation\"). Xuất PNG khổ lớn.",
+      "where": [
+        "war.gov/ufo → Release 07 → DOW-UAP-D176"
+      ],
+      "focalPoint": [
+        0.5,
+        0.6
+      ],
+      "note": "Báo AI vị trí dòng để căn khung tô; chép nguyên văn câu đó.",
+      "status": "ready"
+    },
+    "a01": {
+      "file": "images/documentary/pentagon-release-07/a01-b29-bomber.jpeg",
+      "kind": "photo",
+      "source": "photo",
+      "credit": null,
+      "brief": "Ảnh tư liệu máy bay ném bom B-29 Superfortress đậu trên sân bay (thập niên 1940–50), ngang, rõ nét. Ưu tiên ảnh USAF (public domain).",
+      "search": [
+        "B-29 Superfortress on ground USAF photo",
+        "B-29 bomber parked airfield 1950s",
+        "máy bay B-29 trên sân bay"
+      ],
+      "where": [
+        "Wikimedia Commons (ảnh USAF – public domain)",
+        "National Museum of the USAF (nationalmuseum.af.mil)"
+      ],
+      "focalPoint": [
+        0.5,
+        0.55
+      ],
+      "status": "ready"
+    },
+    "a02": {
+      "file": "images/documentary/pentagon-release-07/prepared/a02-f86d-sabre.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "credit": null,
+      "brief": "Ảnh tư liệu tiêm kích F-86D Sabre (\"Sabre Dog\", mũi radar đen) của Không quân Mỹ thập niên 1950, đang bay hoặc đậu.",
+      "search": [
+        "F-86D Sabre Dog USAF photo",
+        "North American F-86D Sabre 1950s"
+      ],
+      "where": [
+        "Wikimedia Commons (ảnh USAF – public domain)",
+        "National Museum of the USAF"
+      ],
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "status": "ready",
+      "note": "Ảnh gốc 674px – đã đóng khung 16:9 ở prepared/."
+    },
+    "a03": {
+      "file": "images/documentary/pentagon-release-08/a06-u2-spy-plane.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "credit": null,
+      "brief": "Ảnh U-2 – ĐÃ CÓ (dùng lại file tập 08).",
+      "where": [
+        "images/documentary/pentagon-release-08/"
+      ],
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "status": "ready"
+    },
+    "a04": {
+      "file": "images/documentary/pentagon-release-08/prepared/a13-mount-rainier.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "credit": null,
+      "brief": "Ảnh núi Rainier – ĐÃ CÓ (dùng lại bản đã đóng khung của tập 08).",
+      "where": [
+        "images/documentary/pentagon-release-08/prepared/"
+      ],
+      "focalPoint": [
+        0.5,
+        0.65
+      ],
+      "status": "ready"
+    },
+    "a05": {
+      "file": "images/documentary/pentagon-release-08/prepared/a14-1947-flying-saucer-headline.jpg",
+      "kind": "archival",
+      "source": "photo",
+      "credit": null,
+      "brief": "Tít báo 1947 \"flying saucer\" – ĐÃ CÓ (dùng lại tập 08).",
+      "where": [
+        "images/documentary/pentagon-release-08/prepared/"
+      ],
+      "focalPoint": [
+        0.5,
+        0.4
+      ],
+      "status": "ready"
+    },
+    "a06": {
+      "file": "images/documentary/pentagon-release-07/prepared/a06-avalon-catalina-1940s.jpg",
+      "kind": "archival",
+      "source": "photo",
+      "credit": null,
+      "brief": "Ảnh cũ thị trấn Avalon trên đảo Catalina (California) thập niên 1940–50: vịnh, nhà sòng bạc Casino tròn, thuyền. Ảnh đen trắng hoặc bưu thiếp màu cũ.",
+      "search": [
+        "Avalon Catalina Island 1940s photo",
+        "Avalon Bay Casino 1949 postcard",
+        "đảo Catalina Avalon ảnh cũ"
+      ],
+      "where": [
+        "Wikimedia Commons",
+        "Los Angeles Public Library Photo Collection (kiểm giấy phép)",
+        "Catalina Island Museum (chỉ dùng nếu được phép)"
+      ],
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "note": "Ảnh gốc 710px – đã đóng khung 16:9 trên nền mờ ở prepared/. Có bản lớn hơn thì thay file gốc và báo AI.",
+      "status": "ready"
+    },
+    "a08": {
+      "file": "images/documentary/pentagon-release-07/prepared/a08-map-western-us.jpg",
+      "kind": "map",
+      "source": "photo",
+      "credit": null,
+      "brief": "Bản đồ miền Tây nước Mỹ tông tối, tối giản (đường biên bang mảnh, không chữ dày đặc), 16:9. KHÔNG đánh dấu địa điểm nào – địa điểm vụ việc bị bôi đen.",
+      "search": [
+        "blank map western United States dark",
+        "western US states outline map",
+        "bản đồ trống miền Tây nước Mỹ"
+      ],
+      "where": [
+        "Wikimedia Commons (bản đồ SVG trống – CC/public domain)",
+        "Natural Earth (naturalearthdata.com – public domain), tự tô tối"
+      ],
+      "focalPoint": [
+        0.4,
+        0.5
+      ],
+      "status": "ready",
+      "note": "Bản đồ gốc nền trắng – đã đảo sang nền tối ở prepared/."
+    },
+    "a10": {
+      "file": "images/documentary/pentagon-release-07/a10-ridge-dusk.png",
+      "kind": "illustration",
+      "source": "ai-image",
+      "credit": null,
+      "brief": "Sống núi đá khô miền Tây nước Mỹ lúc chạng vạng, nhìn ngang từ xa; sống núi in bóng ở 1/3 dưới khung, bên phải có hẻm núi sâu; bầu trời trống chuyển tím than → cam. KHÔNG có vật thể. Ảnh nền chính của tập (chương 1, chữ nhấn, khung đầu clip c01).",
+      "prompt": "Wide shot of a dry rocky mountain ridgeline in the American West at dusk, ridge silhouetted in the lower third, a deep canyon cutting down on the right side, empty clear sky fading from deep indigo at the top to orange-red at the horizon, thin warm rim light on the ridge edge, no aircraft, no objects in the sky, cinematic documentary still, 35mm lens, fine film grain, 16:9, no text, no logos, no watermark",
+      "focalPoint": [
+        0.55,
+        0.45
+      ],
+      "status": "ready"
+    },
+    "a11": {
+      "file": "images/documentary/pentagon-release-07/a11-agents-silhouette.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "credit": null,
+      "brief": "TÁI DỰNG: hai người in bóng từ phía sau trên sườn đồi lúc chạng vạng, một người cầm ống nhòm nhìn về sống núi xa; không thấy mặt, không phù hiệu/logo cơ quan. Người ở 1/3 trái, trời trống bên phải.",
+      "prompt": "Two figures seen from behind standing on a dark hillside at dusk, one raising binoculars toward a distant mountain ridge, silhouettes only, faces not visible, plain dark jackets with no insignia, no logos, a third of the frame on the left, wide empty dusk sky on the right fading indigo to orange, cinematic documentary reconstruction, film grain, 16:9, no text, no watermark",
+      "focalPoint": [
+        0.3,
+        0.55
+      ],
+      "status": "ready"
+    },
+    "a12": {
+      "file": "images/documentary/pentagon-release-07/a12-canyon-morning.png",
+      "kind": "illustration",
+      "source": "ai-image",
+      "credit": null,
+      "brief": "Đáy hẻm núi khô buổi sáng sớm, đá, cây bụi sa mạc nguyên vẹn, ánh sáng lạnh; KHÔNG có mảnh vỡ, vết cháy hay dấu vết gì (minh hoạ \"không tìm thấy gì\").",
+      "prompt": "Floor of a dry desert canyon in the early morning, scattered rocks and intact desert shrubs, cool blue morning light with a soft warm glow on the upper canyon walls, completely undisturbed ground, no debris, no wreckage, no burn marks, no people, quiet and empty, cinematic documentary still, 24mm lens, film grain, 16:9, no text, no logos, no watermark",
+      "focalPoint": [
+        0.5,
+        0.6
+      ],
+      "status": "ready"
+    },
+    "a13": {
+      "file": "images/documentary/pentagon-release-07/a13-secure-site-fence.png",
+      "kind": "illustration",
+      "source": "ai-image",
+      "credit": null,
+      "brief": "Hàng rào an ninh (lưới thép + dây thép gai) của một khu cơ sở không xác định giữa vùng đồi khô lúc chạng vạng, đèn pha xa; KHÔNG biển hiệu, không logo, không chữ.",
+      "prompt": "Security perimeter fence with chain-link and barbed wire crossing dry hills at dusk, a few distant floodlights, an unmarked remote facility far in the background, no signs, no logos, no lettering, moody indigo and orange sky, cinematic documentary still, telephoto compression, film grain, 16:9, no text, no watermark",
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "status": "ready"
+    },
+    "a14": {
+      "file": "images/documentary/pentagon-release-07/a14-avalon-1949-night.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "credit": null,
+      "brief": "TÁI DỰNG: phố nhỏ ven biển kiểu Avalon năm 1949 lúc 8 giờ tối, vài người đứng ở hiên nhà nhìn lên trời (in bóng); nửa trên khung là bầu trời đêm trống (code sẽ vẽ chấm sáng). Cũng dùng làm nền chương 3.",
+      "prompt": "Small seaside town street in 1949 at night, wooden houses with porches, warm porch lights, three people in late-1940s clothing seen from behind looking up at the sky, upper half of the frame an empty dark night sky with faint stars, no objects in the sky, nostalgic archival look, muted colors, film grain, 16:9, no text, no logos, no watermark",
+      "focalPoint": [
+        0.5,
+        0.7
+      ],
+      "status": "ready"
+    },
+    "a15": {
+      "file": "images/documentary/pentagon-release-07/a15-b29-night-guard-1953.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "credit": null,
+      "brief": "TÁI DỰNG: sân bay quân sự đêm 1953, bóng một máy bay ném bom 4 động cơ cánh thẳng kiểu B-29 đậu, hai lính gác in bóng; nửa trên trời đêm trống (code vẽ ánh sáng hạ xuống).",
+      "prompt": "Military airfield at night in 1953, silhouette of a parked four-engine straight-wing propeller bomber, two guards in winter coats seen from behind standing near it, upper half of the frame an empty dark night sky, no lights in the sky, cold blue tones, archival black-and-white tinted look, film grain, 16:9, no text, no insignia, no logos, no watermark",
+      "focalPoint": [
+        0.5,
+        0.75
+      ],
+      "status": "ready"
+    },
+    "c01": {
+      "file": "images/documentary/pentagon-release-07/prepared/c01-ridge-triangle-rise.mp4",
+      "kind": "illustration",
+      "source": "ai-video",
+      "credit": null,
+      "brief": "Clip 5 giây từ ảnh a10: một vật thể tam giác đen mờ (không đèn) chậm rãi nhô lên thẳng đứng từ sau sống núi rồi đứng yên; máy quay gần như cố định.",
+      "prompt": "(dùng ảnh a10 làm khung đầu)",
+      "motionPrompt": "a small matte black triangular object with no lights rises slowly and perfectly vertically from behind the ridge, then stops and hangs completely still, static camera with a very slow push-in, no cuts, no new objects, 5 seconds",
+      "status": "ready",
+      "note": "Đã xoá dấu ✦ (watermark công cụ AI) ở góc phải dưới bằng ffmpeg delogo → prepared/."
+    },
+    "c02": {
+      "file": "images/documentary/pentagon-release-07/prepared/c02-agents-binoculars.mp4",
+      "kind": "reconstruction",
+      "source": "ai-video",
+      "credit": null,
+      "brief": "Clip 5 giây từ ảnh a11: người in bóng nâng ống nhòm, gió nhẹ lay cỏ, máy quay đẩy chậm.",
+      "prompt": "(dùng ảnh a11 làm khung đầu)",
+      "motionPrompt": "slow push-in, the figure on the left slowly raises binoculars, light wind moving dry grass, no cuts, faces never visible, 5 seconds",
+      "status": "ready",
+      "note": "Đã xoá dấu ✦ (watermark công cụ AI) ở góc phải dưới bằng ffmpeg delogo → prepared/."
+    },
+    "c03": {
+      "file": "images/documentary/pentagon-release-07/prepared/c03-canyon-morning.mp4",
+      "kind": "illustration",
+      "source": "ai-video",
+      "credit": null,
+      "brief": "Clip 5 giây từ ảnh a12: máy quay trôi ngang chậm dọc đáy hẻm núi trống.",
+      "prompt": "(dùng ảnh a12 làm khung đầu)",
+      "motionPrompt": "slow lateral dolly along the empty canyon floor, morning light slowly warming, dust motes, no people, no debris appears, no cuts, 5 seconds",
+      "status": "ready",
+      "note": "Đã xoá dấu ✦ (watermark công cụ AI) ở góc phải dưới bằng ffmpeg delogo → prepared/."
+    },
+    "c04": {
+      "file": "images/documentary/pentagon-release-07/prepared/c04-avalon-night-tilt.mp4",
+      "kind": "reconstruction",
+      "source": "ai-video",
+      "credit": null,
+      "brief": "Clip 5 giây từ ảnh a14: máy quay ngẩng chậm từ hiên nhà lên bầu trời đêm.",
+      "prompt": "(dùng ảnh a14 làm khung đầu)",
+      "motionPrompt": "slow tilt up from the porch toward the empty night sky, porch lights flicker softly, no objects appear in the sky, no cuts, 5 seconds",
+      "status": "ready",
+      "note": "Đã xoá dấu ✦ (watermark công cụ AI) ở góc phải dưới bằng ffmpeg delogo → prepared/."
+    },
+    "c05": {
+      "file": "images/documentary/pentagon-release-07/prepared/c05-fence-dusk-pan.mp4",
+      "kind": "illustration",
+      "source": "ai-video",
+      "credit": null,
+      "brief": "Clip 5 giây từ ảnh a13: lia ngang chậm dọc hàng rào an ninh lúc chạng vạng.",
+      "prompt": "(dùng ảnh a13 làm khung đầu)",
+      "motionPrompt": "slow lateral pan along the security fence, distant floodlights steady, light wind, no people, no vehicles, no cuts, 5 seconds",
+      "status": "ready",
+      "note": "Đã xoá dấu ✦ (watermark công cụ AI) ở góc phải dưới bằng ffmpeg delogo → prepared/."
+    }
+  },
+  "voice": [
+    {
+      "id": "v01",
+      "text": "\"Absolute acoustic silence.\"",
+      "file": "audio/documentary/pentagon-release-07/v01.mp3",
+      "status": "missing",
+      "direction": "Mở đầu thì thầm, chậm, tách từng từ: \"Absolute… acoustic… silence.\" Ngừng hẳn sau câu."
+    },
+    {
+      "id": "v02",
+      "text": "Those three words come from a Pentagon memo. They describe something federal agents watched rise above a ridgeline in the American West… this past June.",
+      "file": "audio/documentary/pentagon-release-07/v02.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v03",
+      "text": "On October twenty-third, twenty twenty-six, the Department of War quietly published its seventh batch of UFO files. Twenty-eight documents.",
+      "file": "audio/documentary/pentagon-release-07/v03.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v04",
+      "text": "Most of them are old. Lights over Alaska. Saucers off the California coast. A ranch in Utah.",
+      "file": "audio/documentary/pentagon-release-07/v04.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v05",
+      "text": "But two of them describe something from this year. A matte black triangle… near a sensitive national security site.",
+      "file": "audio/documentary/pentagon-release-07/v05.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v06",
+      "text": "It climbed straight up. It hung in the air. Then it was gone. And the agents say it never made a sound.",
+      "file": "audio/documentary/pentagon-release-07/v06.mp3",
+      "status": "missing",
+      "direction": "Bốn câu ngắn, mỗi câu ngừng nửa nhịp; câu cuối hạ giọng."
+    },
+    {
+      "id": "v07",
+      "text": "Today we open three files. For each one, we'll look at what the documents actually say… why it matters… and where the evidence stops.",
+      "file": "audio/documentary/pentagon-release-07/v07.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v08",
+      "text": "And at the end, I'll show you a handwritten letter from nineteen forty-nine, hidden in this same release… and the two words someone wrote across the bottom, in red ink.",
+      "file": "audio/documentary/pentagon-release-07/v08.mp3",
+      "status": "missing",
+      "direction": "Hạ giọng ở \"in red ink\", như hứa một bí mật."
+    },
+    {
+      "id": "v09",
+      "text": "File one. The silent triangle.",
+      "file": "audio/documentary/pentagon-release-07/v09.mp3",
+      "status": "missing",
+      "direction": "Thẻ chương: chắc, chậm."
+    },
+    {
+      "id": "v10",
+      "text": "The case lives in two documents. A memo from AARO, the Pentagon's UFO office. And a signed FBI interview with the witnesses.",
+      "file": "audio/documentary/pentagon-release-07/v10.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v11",
+      "text": "Both are heavily redacted. No exact date. No place name. Just June, twenty twenty-six… somewhere in the western United States.",
+      "file": "audio/documentary/pentagon-release-07/v11.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v12",
+      "text": "The witnesses were federal agents, watching over a sensitive site at dusk. Not hikers. Not tourists. People trained to notice things.",
+      "file": "audio/documentary/pentagon-release-07/v12.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v13",
+      "text": "Their main sensors, mounted on tripods, were pointed somewhere else. All they had in hand were binoculars… and a handheld thermal scope.",
+      "file": "audio/documentary/pentagon-release-07/v13.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v14",
+      "text": "Then something rose above the ridgeline.",
+      "file": "audio/documentary/pentagon-release-07/v14.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v15",
+      "text": "According to the memo, it climbed straight up for about ten seconds. Slow. Controlled. Perfectly vertical. No tilt. No wobble.",
+      "file": "audio/documentary/pentagon-release-07/v15.mp3",
+      "status": "missing",
+      "direction": "\"Slow. Controlled. Perfectly vertical. No tilt. No wobble.\" – mỗi cụm một nhịp."
+    },
+    {
+      "id": "v16",
+      "text": "It stopped, two to three hundred feet above the ridge… and simply hung there. For about twenty seconds.",
+      "file": "audio/documentary/pentagon-release-07/v16.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v17",
+      "text": "Through the binoculars: a triangle. Matte black. Nonreflective. No windows. No rotors. No exhaust. No visible seams.",
+      "file": "audio/documentary/pentagon-release-07/v17.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v18",
+      "text": "The memo puts its wingspan at thirteen to fifteen feet. About the length of a family car.",
+      "file": "audio/documentary/pentagon-release-07/v18.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v19",
+      "text": "Then, the memo says, it accelerated almost instantly… and dropped into a canyon, out of sight, in two to three seconds.",
+      "file": "audio/documentary/pentagon-release-07/v19.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v20",
+      "text": "And through all of it… \"absolute acoustic silence.\"",
+      "file": "audio/documentary/pentagon-release-07/v20.mp3",
+      "status": "missing",
+      "direction": "Ngừng dài ở \"…\", đọc câu trích rất chậm, gần như thì thầm."
+    },
+    {
+      "id": "v21",
+      "text": "Why does that matter? Because hovering is loud.",
+      "file": "audio/documentary/pentagon-release-07/v21.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v22",
+      "text": "Anything that hangs in the air has to push air down, hard. Helicopters roar. Drones whine. Even a small quadcopter buzzes like a swarm of bees.",
+      "file": "audio/documentary/pentagon-release-07/v22.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v23",
+      "text": "And then there's the heat. Through the thermal scope, the object looked warmer than its surroundings… but evenly. No bright hot spot where an engine should be.",
+      "file": "audio/documentary/pentagon-release-07/v23.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v24",
+      "text": "Silent. No exhaust. No hot engine. Over a place the government considers sensitive enough to black out its name.",
+      "file": "audio/documentary/pentagon-release-07/v24.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v25",
+      "text": "That isn't just a mystery. It's a security problem.",
+      "file": "audio/documentary/pentagon-release-07/v25.mp3",
+      "status": "missing",
+      "direction": "Nhấn \"security problem\"."
+    },
+    {
+      "id": "v26",
+      "text": "But here is where the evidence stops.",
+      "file": "audio/documentary/pentagon-release-07/v26.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v27",
+      "text": "There's no radar data in the file. No instrument measured its speed. The fixed sensors were looking the other way.",
+      "file": "audio/documentary/pentagon-release-07/v27.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v28",
+      "text": "The next morning, a team searched the canyon. No wreckage. No scorched ground. No damaged plants. Nothing.",
+      "file": "audio/documentary/pentagon-release-07/v28.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v29",
+      "text": "The FBI file does include nine images. But they aren't photos of the object. They appear to be one photo of the ridge… with a black triangle placed at different points along its path.",
+      "file": "audio/documentary/pentagon-release-07/v29.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v30",
+      "text": "And the two documents don't agree. The AARO memo describes a sequence of more than thirty seconds. The FBI statement says the whole sighting lasted about three.",
+      "file": "audio/documentary/pentagon-release-07/v30.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v31",
+      "text": "Thirty seconds… or three. Same event.",
+      "file": "audio/documentary/pentagon-release-07/v31.mp3",
+      "status": "missing",
+      "direction": "Ngừng ở \"…\", nhấn \"Same event.\""
+    },
+    {
+      "id": "v32",
+      "text": "That doesn't mean anyone lied. Memory under stress is unreliable. But it does mean we're working from human eyes alone.",
+      "file": "audio/documentary/pentagon-release-07/v32.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v34",
+      "text": "Which leaves the obvious question. What was it?",
+      "file": "audio/documentary/pentagon-release-07/v34.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v35",
+      "text": "File two. What was it?",
+      "file": "audio/documentary/pentagon-release-07/v35.mp3",
+      "status": "missing",
+      "direction": "Thẻ chương: chắc, chậm."
+    },
+    {
+      "id": "v36",
+      "text": "Start with the simplest answer. It comes from the FBI's own file. One agent said the object most resembled… a delta-wing drone.",
+      "file": "audio/documentary/pentagon-release-07/v36.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v37",
+      "text": "A small triangle, no cockpit. That does fit a drone. And drones over American military bases have become a real and growing headache.",
+      "file": "audio/documentary/pentagon-release-07/v37.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v38",
+      "text": "But drones that can hover are noisy. And most fixed-wing drones can't hover at all. This one did both… silently.",
+      "file": "audio/documentary/pentagon-release-07/v38.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v39",
+      "text": "That's where the second theory comes in. A black project. A classified American aircraft.",
+      "file": "audio/documentary/pentagon-release-07/v39.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v40",
+      "text": "America has been here before. According to a CIA history, secret U-2 and A-12 spy flights explained more than half of the UFO reports from the late fifties through the sixties.",
+      "file": "audio/documentary/pentagon-release-07/v40.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v41",
+      "text": "Online, the rumors go further. People talk about a secret triangle-shaped craft called the TR-3B. There is no official evidence it exists.",
+      "file": "audio/documentary/pentagon-release-07/v41.mp3",
+      "status": "missing",
+      "direction": "TR-3B đọc \"T R three B\". Câu cuối khách quan, rõ ràng."
+    },
+    {
+      "id": "v42",
+      "text": "And secret programs are compartmentalized. The people guarding one site would not necessarily be told what's flying over the next ridge.",
+      "file": "audio/documentary/pentagon-release-07/v42.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v43",
+      "text": "But if this was ours… why would the Pentagon's own UFO office investigate it, and then publish it?",
+      "file": "audio/documentary/pentagon-release-07/v43.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v44",
+      "text": "The third possibility is less comfortable. A rival nation, testing something over a sensitive American site… and watching how the guards react.",
+      "file": "audio/documentary/pentagon-release-07/v44.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v45",
+      "text": "And the fourth is the one the internet loves. Something that doesn't fit any of these boxes at all.",
+      "file": "audio/documentary/pentagon-release-07/v45.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v46",
+      "text": "So what did AARO conclude? Nothing.",
+      "file": "audio/documentary/pentagon-release-07/v46.mp3",
+      "status": "missing",
+      "direction": "Ngừng trước \"Nothing.\" – đọc dứt khoát."
+    },
+    {
+      "id": "v47",
+      "text": "The memo says the case warrants further investigation… because its shape and its movement closely match other reports from the western United States.",
+      "file": "audio/documentary/pentagon-release-07/v47.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v48",
+      "text": "Other reports. Plural. The memo, as released, doesn't tell us which ones.",
+      "file": "audio/documentary/pentagon-release-07/v48.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v49",
+      "text": "Earlier releases already include federal agents describing orange orbs… and objects that showed up \"black-hot\" on infrared.",
+      "file": "audio/documentary/pentagon-release-07/v49.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v50",
+      "text": "Which raises a question. How long have trained observers been reporting things like this… and hearing \"we don't know\"?",
+      "file": "audio/documentary/pentagon-release-07/v50.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v51",
+      "text": "The oldest pages in Release Seven suggest… a very long time.",
+      "file": "audio/documentary/pentagon-release-07/v51.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v52",
+      "text": "File three. The letter.",
+      "file": "audio/documentary/pentagon-release-07/v52.mp3",
+      "status": "missing",
+      "direction": "Thẻ chương: chắc, chậm."
+    },
+    {
+      "id": "v53",
+      "text": "More than half of Release Seven is history. Reports from nineteen forty-nine to the nineteen sixties.",
+      "file": "audio/documentary/pentagon-release-07/v53.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v54",
+      "text": "Nineteen fifty-three. Prince George, British Columbia. Two airmen stand guard beside a B-29 bomber.",
+      "file": "audio/documentary/pentagon-release-07/v54.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v55",
+      "text": "They watch a light descend to about one hundred fifty feet. The file never identifies it.",
+      "file": "audio/documentary/pentagon-release-07/v55.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v56",
+      "text": "Two trained guards, protecting a military aircraft, reporting something low and unexplained. Sound familiar?",
+      "file": "audio/documentary/pentagon-release-07/v56.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v58",
+      "text": "But one document stands out. And it isn't typed at all.",
+      "file": "audio/documentary/pentagon-release-07/v58.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v59",
+      "text": "It's a handwritten letter, dated May first, nineteen forty-nine. From Avalon, on Catalina Island, California.",
+      "file": "audio/documentary/pentagon-release-07/v59.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v60",
+      "text": "It's addressed to Kenneth Arnold, in Boise, Idaho.",
+      "file": "audio/documentary/pentagon-release-07/v60.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v61",
+      "text": "Two years earlier, in June nineteen forty-seven, Arnold was the pilot who reported nine shining objects near Mount Rainier. His story gave the world a new phrase: \"flying saucer.\"",
+      "file": "audio/documentary/pentagon-release-07/v61.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v62",
+      "text": "The writer, Percy Mackey, explains that at about eight at night, on April twenty-eighth, his wife and a school teacher saw six objects in the sky. Not in a group. One by one.",
+      "file": "audio/documentary/pentagon-release-07/v62.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v63",
+      "text": "Minutes later, his wife, his daughter and his grandson saw four more. All traveling in the same direction.",
+      "file": "audio/documentary/pentagon-release-07/v63.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v64",
+      "text": "Then he writes: \"If you are still interested in flying disks, saucers, etc… please let me know.\"",
+      "file": "audio/documentary/pentagon-release-07/v64.mp3",
+      "status": "missing",
+      "direction": "Đọc câu trích như đang đọc thư, chậm, ấm."
+    },
+    {
+      "id": "v65",
+      "text": "Flying disks. Saucers. Et cetera. In nineteen forty-nine, there wasn't even an agreed name for these things.",
+      "file": "audio/documentary/pentagon-release-07/v65.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v66",
+      "text": "The letter ended up in an Air Force file. A pencil note says the office never even acknowledged it.",
+      "file": "audio/documentary/pentagon-release-07/v66.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v67",
+      "text": "And at the bottom of the page, in red ink, someone wrote two words.",
+      "file": "audio/documentary/pentagon-release-07/v67.mp3",
+      "status": "missing",
+      "direction": "Hạ giọng, chậm dần."
+    },
+    {
+      "id": "v68",
+      "text": "\"Insufficient data.\"",
+      "file": "audio/documentary/pentagon-release-07/v68.mp3",
+      "status": "missing",
+      "direction": "Rất chậm, tách hai từ: \"Insufficient… data.\""
+    },
+    {
+      "id": "v69",
+      "text": "Look at how the names have changed. Flying disks. Flying saucers. Then, in the early fifties, the Air Force settled on \"unidentified flying object.\" Today, the Pentagon says U-A-P.",
+      "file": "audio/documentary/pentagon-release-07/v69.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v70",
+      "text": "But the pattern hasn't changed in seventy-seven years. Witnesses who are sure of what they saw. An object that leaves no trace. And a file that ends without an answer.",
+      "file": "audio/documentary/pentagon-release-07/v70.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v71",
+      "text": "In nineteen forty-nine: \"insufficient data.\" In twenty twenty-six: \"warrants further investigation.\" Different words… same answer.",
+      "file": "audio/documentary/pentagon-release-07/v71.mp3",
+      "status": "missing",
+      "direction": "Hai vế song song cùng nhịp; ngừng ở \"…\" rồi nhấn \"same answer\"."
+    },
+    {
+      "id": "v72",
+      "text": "So, what does Release Seven really give us?",
+      "file": "audio/documentary/pentagon-release-07/v72.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v73",
+      "text": "No craft. No wreckage. No radar track. No photograph of the object.",
+      "file": "audio/documentary/pentagon-release-07/v73.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v74",
+      "text": "What it gives us is harder to dismiss. Trained federal agents, watching a protected site, describing an object that hovered without the noise every aircraft we know of makes.",
+      "file": "audio/documentary/pentagon-release-07/v74.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v75",
+      "text": "Maybe it was a drone with technology we haven't seen yet. Maybe a secret program. Maybe a misjudged distance, at dusk.",
+      "file": "audio/documentary/pentagon-release-07/v75.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v76",
+      "text": "But for now, the official answer is the same one written in red ink in nineteen forty-nine.",
+      "file": "audio/documentary/pentagon-release-07/v76.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v77",
+      "text": "We don't have enough data.",
+      "file": "audio/documentary/pentagon-release-07/v77.mp3",
+      "status": "missing",
+      "direction": "Chậm, trầm, như câu chốt."
+    },
+    {
+      "id": "v78",
+      "text": "And the Pentagon says more files are coming.",
+      "file": "audio/documentary/pentagon-release-07/v78.mp3",
+      "status": "missing"
+    },
+    {
+      "id": "v79",
+      "text": "So what do you think the silent triangle was? One: a secret American aircraft. Two: a rival nation's surveillance drone. Three: something truly unexplained. Tell me your number in the comments… and I'll see you in the next file.",
+      "file": "audio/documentary/pentagon-release-07/v79.mp3",
+      "status": "missing",
+      "direction": "Rõ ràng, ấm hơn; đọc số One/Two/Three tách bạch."
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01a",
+      "cue": "v01",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "excerpt",
+      "transition": "cut",
+      "sfx": "none",
+      "label": false,
+      "sourceIds": [
+        "D176"
+      ],
+      "params": {
+        "mode": "quote",
+        "tag": "DOW-UAP-D176 · AARO MEMORANDUM FOR RECORD · 2026",
+        "pre": "… ",
+        "mark": "Absolute acoustic silence",
+        "post": " persisted throughout the high-velocity phase …",
+        "small": true,
+        "at": "s+0.1",
+        "markAt": "@Absolute",
+        "markDur": 1.4
+      },
+      "texts": [
+        {
+          "text": "Excerpt · DOW-UAP-D176 (2026)",
+          "style": "note",
+          "at": "@silence"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "paper",
+          "at": "@Absolute"
+        }
+      ]
+    },
+    {
+      "id": "s02a",
+      "cue": "v02",
+      "range": [
+        0,
+        "@They"
+      ],
+      "kind": "document",
+      "asset": "d03",
+      "motion": "slow-push",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D176"
+      ],
+      "texts": [
+        {
+          "text": "A Pentagon memo · DOW-UAP-D176",
+          "style": "pill",
+          "at": "@Pentagon"
+        }
+      ],
+      "region": [
+        0.1,
+        0.44,
+        0.72,
+        0.055
+      ]
+    },
+    {
+      "id": "s02b",
+      "cue": "v02",
+      "range": [
+        "@They",
+        1
+      ],
+      "kind": "clip",
+      "asset": "c01",
+      "motion": "hold",
+      "rate": 0.72,
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "Federal agents",
+          "style": "pill",
+          "at": "@federal",
+          "until": "@ridgeline-0.2"
+        },
+        {
+          "text": "Above a ridgeline · western U.S.",
+          "style": "pill",
+          "at": "@ridgeline",
+          "until": "@June-0.2"
+        },
+        {
+          "text": "June 2026",
+          "style": "pill-warn",
+          "at": "@June"
+        }
+      ]
+    },
+    {
+      "id": "s03a",
+      "cue": "v03",
+      "range": [
+        0,
+        "@files>"
+      ],
+      "kind": "still",
+      "asset": "d01",
+      "motion": "slow-push",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "sourceIds": [
+        "REL"
+      ],
+      "camera": [
+        {
+          "at": "@seventh",
+          "zoom": 1.3,
+          "focal": [
+            0.5,
+            0.36
+          ],
+          "dur": 1.2
+        }
+      ],
+      "texts": [
+        {
+          "text": "Oct. 23, 2026",
+          "style": "pill",
+          "at": "@October",
+          "until": "@Department-0.2"
+        },
+        {
+          "text": "Department of War · war.gov/ufo",
+          "style": "pill",
+          "at": "@Department",
+          "until": "@seventh-0.2"
+        },
+        {
+          "text": "Release 07",
+          "style": "pill-warn",
+          "at": "@seventh"
+        }
+      ]
+    },
+    {
+      "id": "s03b",
+      "cue": "v03",
+      "range": [
+        "@files>",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "dot-field",
+      "transition": "cut",
+      "sfx": "pop",
+      "label": false,
+      "sourceIds": [
+        "REL"
+      ],
+      "params": {
+        "shape": "doc",
+        "total": 28,
+        "at": "s+0.05",
+        "dur": 0.9,
+        "label": "28 DOCUMENTS · ALL PDF"
+      }
+    },
+    {
+      "id": "s04a",
+      "cue": "v04",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "hypotheses",
+      "transition": "slide-left",
+      "sfx": "none",
+      "label": false,
+      "sourceIds": [
+        "REL"
+      ],
+      "params": {
+        "cards": [
+          {
+            "num": "1953",
+            "label": "LIGHTS OVER ALASKA",
+            "sub": "DOW-UAP-D161 · D162",
+            "at": "@Lights"
+          },
+          {
+            "num": "1952",
+            "label": "SAUCERS OFF CALIFORNIA",
+            "sub": "DOW-UAP-D179 · Catalina",
+            "at": "@Saucers"
+          },
+          {
+            "num": "2010",
+            "label": "A RANCH IN UTAH",
+            "sub": "DOW-UAP-D174 · BAASS",
+            "at": "@ranch"
+          }
+        ],
+        "focus": [
+          {
+            "i": 0,
+            "at": "@Lights"
+          },
+          {
+            "i": 1,
+            "at": "@Saucers"
+          },
+          {
+            "i": 2,
+            "at": "@ranch"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Most of them are old",
+          "style": "title",
+          "at": "s+0.1"
+        }
+      ]
+    },
+    {
+      "id": "s05a",
+      "cue": "v05",
+      "range": [
+        0,
+        "@matte"
+      ],
+      "kind": "graphic",
+      "graphic": "dot-field",
+      "transition": "cut",
+      "sfx": "none",
+      "label": false,
+      "sourceIds": [
+        "D176",
+        "D043"
+      ],
+      "params": {
+        "shape": "doc",
+        "total": 28,
+        "at": "s+0",
+        "dur": 0.3,
+        "label": "28 DOCUMENTS",
+        "hi": {
+          "idx": [
+            19,
+            26
+          ],
+          "at": "@two",
+          "label": "2 FROM THIS YEAR · AARO + FBI",
+          "color": "warn"
+        }
+      }
+    },
+    {
+      "id": "s05b",
+      "cue": "v05",
+      "range": [
+        "@matte",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "ridge-flight",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "label": "Illustration",
+      "sourceIds": [
+        "D176"
+      ],
+      "params": {
+        "riseAt": "@matte",
+        "riseDur": 1.4,
+        "track": false
+      },
+      "texts": [
+        {
+          "text": "Matte black · triangular",
+          "style": "pill",
+          "at": "@black",
+          "until": "@near-0.2"
+        },
+        {
+          "text": "Near a sensitive national security site",
+          "style": "pill-warn",
+          "at": "@near"
+        },
+        {
+          "text": "Illustration based on witness statements",
+          "style": "note",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "s06a",
+      "cue": "v06",
+      "range": [
+        0,
+        "@And"
+      ],
+      "kind": "graphic",
+      "graphic": "ridge-flight",
+      "transition": "cut",
+      "sfx": "none",
+      "label": "Illustration",
+      "sourceIds": [
+        "D176"
+      ],
+      "params": {
+        "riseAt": "@climbed",
+        "riseDur": 1.1,
+        "hoverAt": "@hung",
+        "dropAt": "@gone-0.3",
+        "dropDur": 0.7,
+        "track": true,
+        "trace": true
+      }
+    },
+    {
+      "id": "s06b",
+      "cue": "v06",
+      "range": [
+        "@And",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "sound-meter",
+      "transition": "cut",
+      "sfx": "none",
+      "label": false,
+      "params": {
+        "mode": "flat",
+        "flatAt": "@never",
+        "label": "NO SOUND REPORTED"
+      }
+    },
+    {
+      "id": "s07a",
+      "cue": "v07",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "hypotheses",
+      "transition": "slide-up",
+      "sfx": "whoosh",
+      "label": false,
+      "params": {
+        "top": 400,
+        "cards": [
+          {
+            "num": "FILE 01",
+            "label": "THE SILENT TRIANGLE",
+            "sub": "DOW-UAP-D176 · FBI-UAP-D043",
+            "at": "@three"
+          },
+          {
+            "num": "FILE 02",
+            "label": "WHAT WAS IT?",
+            "sub": "4 possibilities · AARO's verdict",
+            "at": "@three+0.25"
+          },
+          {
+            "num": "FILE 03",
+            "label": "THE LETTER",
+            "sub": "DOW-UAP-D181 · 1949",
+            "at": "@three+0.5"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "What the documents say",
+          "style": "title",
+          "at": "@documents",
+          "until": "@why-0.2"
+        },
+        {
+          "text": "Why it matters",
+          "style": "title",
+          "at": "@why",
+          "until": "@where-0.2"
+        },
+        {
+          "text": "Where the evidence stops",
+          "style": "title",
+          "at": "@where",
+          "color": "accent"
+        }
+      ]
+    },
+    {
+      "id": "s08a",
+      "cue": "v08",
+      "range": [
+        0,
+        "@two"
+      ],
+      "kind": "document",
+      "asset": "d06",
+      "motion": "slow-push",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D181"
+      ],
+      "region": [
+        0.53,
+        0.05,
+        0.36,
+        0.13
+      ],
+      "texts": [
+        {
+          "text": "A handwritten letter · 1949",
+          "style": "pill",
+          "at": "@handwritten"
+        }
+      ]
+    },
+    {
+      "id": "s08b",
+      "cue": "v08",
+      "range": [
+        "@two",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "excerpt",
+      "transition": "slide-up",
+      "sfx": "none",
+      "label": false,
+      "sourceIds": [
+        "D181"
+      ],
+      "params": {
+        "mode": "redacted",
+        "tag": "DOW-UAP-D181 · BOTTOM OF THE PAGE",
+        "at": "s+0.1",
+        "lines": [
+          {
+            "bar": 0.8
+          },
+          {
+            "bar": 0.55
+          },
+          {
+            "text": "Insufficient Data",
+            "blur": true
+          },
+          {
+            "bar": 0.35
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Two words · red ink",
+          "style": "pill-warn",
+          "at": "@red"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "riser",
+          "at": "@two"
+        }
+      ]
+    },
+    {
+      "id": "s09a",
+      "cue": "v09",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "asset": "a10",
+      "motion": "drift-right",
+      "transition": "dip-black",
+      "sfx": "impact",
+      "title": "THE SILENT TRIANGLE",
+      "kicker": "FILE 01 · DOW-UAP-D176 · FBI-UAP-D043",
+      "subtitle": "Western United States · June 2026"
+    },
+    {
+      "id": "s10a",
+      "cue": "v10",
+      "range": [
+        0,
+        "@And"
+      ],
+      "kind": "document",
+      "asset": "d02",
+      "motion": "slow-push",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D176"
+      ],
+      "texts": [
+        {
+          "text": "DOW-UAP-D176 · AARO memorandum",
+          "style": "pill",
+          "at": "@memo",
+          "until": "@UFO-0.2"
+        },
+        {
+          "text": "AARO · All-domain Anomaly Resolution Office",
+          "style": "pill-ink",
+          "at": "@UFO"
+        }
+      ]
+    },
+    {
+      "id": "s10b",
+      "cue": "v10",
+      "range": [
+        "@And",
+        1
+      ],
+      "kind": "document",
+      "asset": "d04",
+      "motion": "slow-push",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "sourceIds": [
+        "D043"
+      ],
+      "texts": [
+        {
+          "text": "FBI-UAP-D043 · signed FD-302 interview",
+          "style": "pill",
+          "at": "@signed"
+        }
+      ]
+    },
+    {
+      "id": "s11a",
+      "cue": "v11",
+      "range": [
+        0,
+        "@Just"
+      ],
+      "kind": "graphic",
+      "graphic": "excerpt",
+      "transition": "cut",
+      "sfx": "paper",
+      "label": false,
+      "sourceIds": [
+        "D176",
+        "D043"
+      ],
+      "params": {
+        "mode": "redacted",
+        "tag": "D176 · D043 · WHAT IS BLACKED OUT",
+        "at": "s+0.1",
+        "lines": [
+          {
+            "bar": 0.85,
+            "label": "EXACT DATE",
+            "labelAt": "@date"
+          },
+          {
+            "bar": 0.65,
+            "label": "PLACE NAME",
+            "labelAt": "@place"
+          },
+          {
+            "bar": 0.9
+          },
+          {
+            "bar": 0.5
+          },
+          {
+            "bar": 0.75
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Heavily redacted",
+          "style": "kicker",
+          "at": "@redacted",
+          "pos": "top2"
+        },
+        {
+          "text": "Illustration of redactions",
+          "style": "note",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "s11b",
+      "cue": "v11",
+      "range": [
+        "@Just",
+        1
+      ],
+      "kind": "still",
+      "asset": "a08",
+      "motion": "slow-push",
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "June 2026",
+          "style": "pill",
+          "at": "@June",
+          "until": "@somewhere-0.2"
+        },
+        {
+          "text": "Somewhere in the western U.S. · location redacted",
+          "style": "pill-warn",
+          "at": "@somewhere"
+        }
+      ],
+      "camera": [
+        {
+          "at": "@Just",
+          "zoom": 1.5,
+          "focal": [
+            0.22,
+            0.42
+          ],
+          "dur": 2.5
+        }
+      ]
+    },
+    {
+      "id": "s12a",
+      "cue": "v12",
+      "range": [
+        0,
+        "@Not"
+      ],
+      "kind": "clip",
+      "asset": "c05",
+      "motion": "hold",
+      "rate": 0.85,
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "texts": [
+        {
+          "text": "Witnesses: federal agents",
+          "style": "pill",
+          "at": "@federal",
+          "until": "@sensitive-0.2"
+        },
+        {
+          "text": "A sensitive site · at dusk",
+          "style": "pill-warn",
+          "at": "@sensitive"
+        }
+      ]
+    },
+    {
+      "id": "s12b",
+      "cue": "v12",
+      "range": [
+        "@Not",
+        1
+      ],
+      "kind": "clip",
+      "asset": "c02",
+      "motion": "hold",
+      "rate": 0.9,
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "Not hikers · not tourists",
+          "style": "pill-ink",
+          "at": "@Not",
+          "until": "@People-0.2"
+        },
+        {
+          "text": "Trained to notice",
+          "style": "title",
+          "at": "@trained",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "s13a",
+      "cue": "v13",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "ridge-flight",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "label": "Illustration",
+      "sourceIds": [
+        "D176"
+      ],
+      "params": {
+        "mode": "sensors",
+        "sensorsAt": "@sensors",
+        "riseAt": "@somewhere",
+        "riseDur": 1.6,
+        "handAt": "@binoculars",
+        "track": false
+      },
+      "texts": [
+        {
+          "text": "Schematic · not to scale",
+          "style": "note",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "s14a",
+      "cue": "v14",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "clip",
+      "asset": "c01",
+      "clipFrom": 0,
+      "motion": "hold",
+      "rate": 0.75,
+      "transition": "cut",
+      "sfxCues": [
+        {
+          "id": "low-drone",
+          "at": "@rose"
+        }
+      ]
+    },
+    {
+      "id": "s15a",
+      "cue": "v15",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "ridge-flight",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "label": "Illustration",
+      "sourceIds": [
+        "D176"
+      ],
+      "params": {
+        "riseAt": "@climbed",
+        "riseDur": 3.2,
+        "track": true,
+        "trace": true,
+        "labels": {
+          "rise": "VERTICAL ASCENT · ≈10 S"
+        },
+        "hoverAt": "@wobble>"
+      },
+      "texts": [
+        {
+          "text": "Slow",
+          "style": "title",
+          "at": "@Slow",
+          "until": "@Controlled-0.1"
+        },
+        {
+          "text": "Controlled",
+          "style": "title",
+          "at": "@Controlled",
+          "until": "@Perfectly-0.1"
+        },
+        {
+          "text": "Perfectly vertical",
+          "style": "title",
+          "at": "@Perfectly",
+          "until": "@tilt-0.4"
+        },
+        {
+          "text": "No tilt · no wobble",
+          "style": "title",
+          "at": "@tilt-0.3",
+          "color": "accent"
+        },
+        {
+          "text": "Illustration based on DOW-UAP-D176 · not to scale",
+          "style": "note",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "s16a",
+      "cue": "v16",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "ridge-flight",
+      "transition": "cut",
+      "sfx": "none",
+      "label": "Illustration",
+      "sourceIds": [
+        "D176"
+      ],
+      "params": {
+        "start": "hover",
+        "track": true,
+        "heightAt": "@feet",
+        "audio": true
+      },
+      "texts": [
+        {
+          "text": "≈ 20 S",
+          "style": "number",
+          "at": "@For",
+          "pos": [
+            0.24,
+            0.32
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s17a",
+      "cue": "v17",
+      "range": [
+        0,
+        "@Matte"
+      ],
+      "kind": "clip",
+      "asset": "c02",
+      "clipFrom": 1.5,
+      "motion": "push",
+      "rate": 0.9,
+      "transition": "zoom-in",
+      "texts": [
+        {
+          "text": "A triangle",
+          "style": "pill",
+          "at": "@triangle"
+        }
+      ]
+    },
+    {
+      "id": "s17b",
+      "cue": "v17",
+      "range": [
+        "@Matte",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "ledger",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "label": false,
+      "sourceIds": [
+        "D176",
+        "D043"
+      ],
+      "params": {
+        "columns": [
+          {
+            "head": "WHAT THEY SAW",
+            "items": [
+              {
+                "text": "Triangle",
+                "at": "s+0.1",
+                "mark": "check"
+              },
+              {
+                "text": "Matte black",
+                "at": "@Matte",
+                "mark": "check"
+              },
+              {
+                "text": "Nonreflective",
+                "at": "@Nonreflective",
+                "mark": "check"
+              }
+            ]
+          },
+          {
+            "head": "WHAT THEY DIDN'T",
+            "items": [
+              {
+                "text": "Windows",
+                "at": "@windows",
+                "mark": "x"
+              },
+              {
+                "text": "Rotors",
+                "at": "@rotors",
+                "mark": "x"
+              },
+              {
+                "text": "Exhaust",
+                "at": "@exhaust",
+                "mark": "x"
+              },
+              {
+                "text": "Visible seams",
+                "at": "@seams",
+                "mark": "x"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s18a",
+      "cue": "v18",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "size-compare",
+      "transition": "slide-up",
+      "sfx": "whoosh",
+      "label": false,
+      "sourceIds": [
+        "D176",
+        "D043"
+      ],
+      "params": {
+        "triAt": "s+0.1",
+        "spanAt": "@wingspan",
+        "carAt": "@About",
+        "fbiAt": "@car>"
+      }
+    },
+    {
+      "id": "s19a",
+      "cue": "v19",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "ridge-flight",
+      "transition": "cut",
+      "sfx": "none",
+      "label": "Illustration",
+      "sourceIds": [
+        "D176"
+      ],
+      "params": {
+        "start": "hover",
+        "dropAt": "@dropped",
+        "dropDur": 1,
+        "track": true,
+        "trace": true
+      },
+      "texts": [
+        {
+          "text": "Almost instantly",
+          "style": "title",
+          "at": "@accelerated",
+          "until": "@canyon-0.2"
+        },
+        {
+          "text": "Into a canyon · 2–3 seconds",
+          "style": "pill-warn",
+          "at": "@canyon"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "soft-whoosh",
+          "at": "@dropped"
+        }
+      ]
+    },
+    {
+      "id": "s20a",
+      "cue": "v20",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "sound-meter",
+      "transition": "cut",
+      "sfx": "none",
+      "label": false,
+      "sourceIds": [
+        "D176"
+      ],
+      "params": {
+        "mode": "flat",
+        "flatAt": "@absolute",
+        "label": "\"ABSOLUTE ACOUSTIC SILENCE\" · DOW-UAP-D176"
+      }
+    },
+    {
+      "id": "s21a",
+      "cue": "v21",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a10",
+      "motion": "slow-push",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "texts": [
+        {
+          "text": "Why it matters",
+          "style": "kicker",
+          "at": "s+0.1",
+          "pos": "top2",
+          "color": "warn"
+        },
+        {
+          "text": "Hovering is loud",
+          "style": "title",
+          "at": "@hovering",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "s22a",
+      "cue": "v22",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "sound-meter",
+      "transition": "cut",
+      "sfx": "pop",
+      "label": false,
+      "params": {
+        "mode": "bars",
+        "rows": [
+          {
+            "label": "HELICOPTER",
+            "level": 0.95,
+            "at": "@Helicopters"
+          },
+          {
+            "label": "DRONE",
+            "level": 0.7,
+            "at": "@Drones"
+          },
+          {
+            "label": "SMALL QUADCOPTER",
+            "level": 0.5,
+            "at": "@quadcopter"
+          },
+          {
+            "label": "THE TRIANGLE",
+            "level": 0,
+            "at": "@bees",
+            "hot": true
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "To hover, you push air down",
+          "style": "title",
+          "at": "@push",
+          "until": "@Helicopters-0.2"
+        },
+        {
+          "text": "Illustrative loudness · not measured",
+          "style": "note",
+          "at": "@Helicopters"
+        }
+      ]
+    },
+    {
+      "id": "s23a",
+      "cue": "v23",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "thermal-compare",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "label": "Illustration",
+      "sourceIds": [
+        "D176"
+      ],
+      "params": {
+        "rightAt": "@thermal",
+        "evenAt": "@evenly",
+        "leftAt": "@No"
+      },
+      "texts": [
+        {
+          "text": "The heat",
+          "style": "title",
+          "at": "s+0.1",
+          "until": "@thermal-0.2"
+        },
+        {
+          "text": "Illustration · no thermal image was released",
+          "style": "note",
+          "at": "@thermal"
+        }
+      ]
+    },
+    {
+      "id": "s24a",
+      "cue": "v24",
+      "range": [
+        0,
+        "@Over"
+      ],
+      "kind": "graphic",
+      "graphic": "ridge-flight",
+      "transition": "cut",
+      "sfx": "none",
+      "label": "Illustration",
+      "params": {
+        "start": "hover",
+        "track": false,
+        "audio": true
+      },
+      "texts": [
+        {
+          "text": "Silent",
+          "style": "title",
+          "at": "@Silent",
+          "until": "@No-0.1",
+          "pos": "center"
+        },
+        {
+          "text": "No exhaust",
+          "style": "title",
+          "at": "@No",
+          "until": "@No#2-0.1",
+          "pos": "center"
+        },
+        {
+          "text": "No hot engine",
+          "style": "title",
+          "at": "@No#2",
+          "pos": "center",
+          "color": "accent"
+        }
+      ]
+    },
+    {
+      "id": "s24b",
+      "cue": "v24",
+      "range": [
+        "@Over",
+        1
+      ],
+      "kind": "document",
+      "asset": "d02",
+      "motion": "slow-push",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D176"
+      ],
+      "texts": [
+        {
+          "text": "Site name: blacked out",
+          "style": "pill-warn",
+          "at": "@black"
+        }
+      ]
+    },
+    {
+      "id": "s25a",
+      "cue": "v25",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a13",
+      "motion": "push",
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "Not just a mystery",
+          "style": "title",
+          "at": "@mystery",
+          "until": "@security-0.2"
+        },
+        {
+          "text": "SECURITY",
+          "style": "stamp",
+          "at": "@security"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@security",
+          "amp": 12,
+          "dur": 0.5
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@security"
+        }
+      ]
+    },
+    {
+      "id": "s26a",
+      "cue": "v26",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "clip",
+      "asset": "c03",
+      "motion": "hold",
+      "rate": 0.8,
+      "transition": "dip-black",
+      "texts": [
+        {
+          "text": "Where the evidence stops",
+          "style": "title",
+          "at": "@where",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "s27a",
+      "cue": "v27",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "ledger",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "label": false,
+      "sourceIds": [
+        "D176"
+      ],
+      "params": {
+        "columns": [
+          {
+            "head": "IN THE FILE?",
+            "items": [
+              {
+                "text": "Radar data",
+                "at": "@radar",
+                "mark": "x"
+              },
+              {
+                "text": "Measured speed",
+                "at": "@instrument",
+                "mark": "x"
+              },
+              {
+                "text": "Sensor recording",
+                "at": "@sensors",
+                "mark": "x"
+              }
+            ]
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Fixed sensors were looking the other way",
+          "style": "pill-ink",
+          "at": "@other"
+        }
+      ]
+    },
+    {
+      "id": "s28a",
+      "cue": "v28",
+      "range": [
+        0,
+        "@Nothing"
+      ],
+      "kind": "clip",
+      "asset": "c03",
+      "clipFrom": 0,
+      "motion": "hold",
+      "rate": 0.68,
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D176"
+      ],
+      "texts": [
+        {
+          "text": "Next morning · canyon searched",
+          "style": "pill",
+          "at": "@morning",
+          "until": "@No-0.2"
+        },
+        {
+          "text": "No wreckage",
+          "style": "pill-ink",
+          "at": "@No",
+          "until": "@No#2-0.1"
+        },
+        {
+          "text": "No scorched ground",
+          "style": "pill-ink",
+          "at": "@No#2",
+          "until": "@No#3-0.1"
+        },
+        {
+          "text": "No damaged plants",
+          "style": "pill-ink",
+          "at": "@No#3"
+        }
+      ]
+    },
+    {
+      "id": "s28b",
+      "cue": "v28",
+      "range": [
+        "@Nothing",
+        1
+      ],
+      "kind": "document",
+      "asset": "d03",
+      "motion": "hold",
+      "transition": "cut",
+      "sourceIds": [
+        "D176"
+      ],
+      "region": [
+        0.1,
+        0.512,
+        0.72,
+        0.05
+      ],
+      "texts": [
+        {
+          "text": "Nothing found",
+          "style": "pill-warn",
+          "at": "@Nothing"
+        }
+      ]
+    },
+    {
+      "id": "s29a",
+      "cue": "v29",
+      "range": [
+        0,
+        "@But"
+      ],
+      "kind": "still",
+      "asset": "d05",
+      "motion": "hold",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "sourceIds": [
+        "D043"
+      ],
+      "texts": [
+        {
+          "text": "FBI-UAP-D043 · one of the nine images",
+          "style": "pill",
+          "at": "@nine"
+        }
+      ],
+      "camera": [
+        {
+          "at": "@FBI",
+          "zoom": 2.2,
+          "focal": [
+            0.66,
+            0.42
+          ],
+          "dur": 1.4
+        }
+      ],
+      "callouts": [
+        {
+          "type": "circle",
+          "x": 0.661,
+          "y": 0.416,
+          "r": 0.025,
+          "at": "@nine"
+        }
+      ]
+    },
+    {
+      "id": "s29b",
+      "cue": "v29",
+      "range": [
+        "@But",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "ridge-flight",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "label": "Illustration",
+      "sourceIds": [
+        "D043"
+      ],
+      "params": {
+        "mode": "nine",
+        "at": "@But",
+        "step": 0.12,
+        "sameAt": "@ridge"
+      },
+      "texts": [
+        {
+          "text": "Not photos of the object",
+          "style": "title",
+          "at": "@aren't",
+          "until": "@ridge-0.2"
+        },
+        {
+          "text": "Same background · shape moved",
+          "style": "pill-warn",
+          "at": "@placed"
+        },
+        {
+          "text": "Illustration of how the nine images are described",
+          "style": "note",
+          "at": "@But+0.3"
+        }
+      ]
+    },
+    {
+      "id": "s30a",
+      "cue": "v30",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "scale-bars",
+      "transition": "slide-up",
+      "sfx": "whoosh",
+      "label": false,
+      "sourceIds": [
+        "D176"
+      ],
+      "params": {
+        "orient": "horizontal",
+        "unit": "S",
+        "max": 35,
+        "ticks": [
+          0,
+          10,
+          20,
+          30
+        ],
+        "rows": [
+          {
+            "label": "AARO MEMO",
+            "value": 30,
+            "valueLabel": "30+ SECONDS",
+            "at": "@AARO"
+          },
+          {
+            "label": "FBI STATEMENT",
+            "value": 3,
+            "valueLabel": "≈ 3 SECONDS",
+            "at": "@FBI",
+            "hot": true
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "They don't agree",
+          "style": "title",
+          "at": "s+0.1"
+        }
+      ]
+    },
+    {
+      "id": "s31a",
+      "cue": "v31",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a10",
+      "motion": "push",
+      "transition": "cut",
+      "texts": [
+        {
+          "text": "30 S",
+          "style": "number",
+          "at": "@Thirty",
+          "pos": [
+            0.3,
+            0.45
+          ]
+        },
+        {
+          "text": "3 S",
+          "style": "number",
+          "at": "@three",
+          "pos": [
+            0.7,
+            0.45
+          ]
+        },
+        {
+          "text": "Same event",
+          "style": "pill-warn",
+          "at": "@Same"
+        }
+      ]
+    },
+    {
+      "id": "s32a",
+      "cue": "v32",
+      "range": [
+        0,
+        "@But"
+      ],
+      "kind": "clip",
+      "asset": "c02",
+      "motion": "hold",
+      "rate": 0.8,
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "Nobody lied",
+          "style": "pill",
+          "at": "@lied",
+          "until": "@Memory-0.2"
+        },
+        {
+          "text": "Memory under stress is unreliable",
+          "style": "pill-ink",
+          "at": "@Memory"
+        }
+      ]
+    },
+    {
+      "id": "s32b",
+      "cue": "v32",
+      "range": [
+        "@But",
+        1
+      ],
+      "kind": "still",
+      "asset": "a11",
+      "motion": "hold",
+      "transition": "cut",
+      "camera": [
+        {
+          "at": "@human",
+          "zoom": 1.4,
+          "focal": [
+            0.3,
+            0.45
+          ],
+          "dur": 1.4
+        }
+      ],
+      "texts": [
+        {
+          "text": "Human eyes alone",
+          "style": "title",
+          "at": "@human",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "s34a",
+      "cue": "v34",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "clip",
+      "asset": "c01",
+      "clipFrom": 1.8,
+      "motion": "push",
+      "rate": 0.7,
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "What was it?",
+          "style": "title",
+          "at": "@What",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "s35a",
+      "cue": "v35",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "asset": "a13",
+      "motion": "drift-left",
+      "transition": "dip-black",
+      "sfx": "impact",
+      "title": "WHAT WAS IT?",
+      "kicker": "FILE 02 · FOUR POSSIBILITIES",
+      "subtitle": "And what AARO concluded"
+    },
+    {
+      "id": "s36a",
+      "cue": "v36",
+      "range": [
+        0,
+        "@One"
+      ],
+      "kind": "graphic",
+      "graphic": "hypotheses",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "label": false,
+      "params": {
+        "cards": [
+          {
+            "num": "01",
+            "label": "A DRONE",
+            "sub": "The FBI file's own words",
+            "at": "s+0.1"
+          },
+          {
+            "num": "02",
+            "label": "A BLACK PROJECT",
+            "sub": "Classified U.S. aircraft",
+            "at": "s+0.3"
+          },
+          {
+            "num": "03",
+            "label": "A RIVAL NATION",
+            "sub": "Foreign surveillance",
+            "at": "s+0.5"
+          },
+          {
+            "num": "04",
+            "label": "UNEXPLAINED",
+            "sub": "Fits no box",
+            "at": "s+0.7"
+          }
+        ],
+        "focus": [
+          {
+            "i": 0,
+            "at": "@simplest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s36b",
+      "cue": "v36",
+      "range": [
+        "@One",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "excerpt",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "label": false,
+      "sourceIds": [
+        "D043"
+      ],
+      "params": {
+        "mode": "quote",
+        "tag": "FBI-UAP-D043 · FD-302 · 2026",
+        "pre": "… nonreflective, dark black triangular object most resembling a ",
+        "mark": "delta wing drone",
+        "post": " …",
+        "small": true,
+        "at": "s+0.1",
+        "markAt": "@delta",
+        "markDur": 1.2
+      },
+      "texts": [
+        {
+          "text": "Excerpt · FBI-UAP-D043 (2026)",
+          "style": "note",
+          "at": "@delta"
+        }
+      ]
+    },
+    {
+      "id": "s37a",
+      "cue": "v37",
+      "range": [
+        0,
+        "@And"
+      ],
+      "kind": "graphic",
+      "graphic": "ledger",
+      "transition": "cut",
+      "sfx": "pop",
+      "label": false,
+      "params": {
+        "columns": [
+          {
+            "head": "FITS A DRONE",
+            "items": [
+              {
+                "text": "Small · 9–15 ft",
+                "at": "@small",
+                "mark": "check"
+              },
+              {
+                "text": "No cockpit",
+                "at": "@cockpit",
+                "mark": "check"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s37b",
+      "cue": "v37",
+      "range": [
+        "@And",
+        1
+      ],
+      "kind": "still",
+      "asset": "a13",
+      "motion": "drift-left",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "texts": [
+        {
+          "text": "Drones over U.S. military bases",
+          "style": "pill",
+          "at": "@drones",
+          "until": "@real-0.2"
+        },
+        {
+          "text": "A real and growing problem",
+          "style": "pill-warn",
+          "at": "@real"
+        }
+      ]
+    },
+    {
+      "id": "s38a",
+      "cue": "v38",
+      "range": [
+        0,
+        "@This"
+      ],
+      "kind": "graphic",
+      "graphic": "ledger",
+      "transition": "cut",
+      "sfx": "none",
+      "label": false,
+      "params": {
+        "columns": [
+          {
+            "head": "HOVERING DRONE",
+            "items": [
+              {
+                "text": "Hovers",
+                "at": "@hover",
+                "mark": "check"
+              },
+              {
+                "text": "Quiet",
+                "at": "@noisy",
+                "mark": "x"
+              }
+            ]
+          },
+          {
+            "head": "FIXED-WING DRONE",
+            "items": [
+              {
+                "text": "Hovers",
+                "at": "@most",
+                "mark": "x"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s38b",
+      "cue": "v38",
+      "range": [
+        "@This",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "ridge-flight",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "label": "Illustration",
+      "params": {
+        "start": "hover",
+        "track": true,
+        "audio": true,
+        "labels": {
+          "hover": "HOVER · SILENT (REPORTED)"
+        }
+      },
+      "texts": [
+        {
+          "text": "Both… silently",
+          "style": "title",
+          "at": "@both"
+        }
+      ]
+    },
+    {
+      "id": "s39a",
+      "cue": "v39",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "hypotheses",
+      "transition": "cut",
+      "sfx": "pop",
+      "label": false,
+      "params": {
+        "cards": [
+          {
+            "num": "01",
+            "label": "A DRONE",
+            "sub": "The FBI file's own words",
+            "at": "s+0"
+          },
+          {
+            "num": "02",
+            "label": "A BLACK PROJECT",
+            "sub": "Classified U.S. aircraft",
+            "at": "s+0"
+          },
+          {
+            "num": "03",
+            "label": "A RIVAL NATION",
+            "sub": "Foreign surveillance",
+            "at": "s+0"
+          },
+          {
+            "num": "04",
+            "label": "UNEXPLAINED",
+            "sub": "Fits no box",
+            "at": "s+0"
+          }
+        ],
+        "focus": [
+          {
+            "i": 0,
+            "at": "s+0"
+          },
+          {
+            "i": 1,
+            "at": "@second"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Black project = a secret, classified program",
+          "style": "pill-ink",
+          "at": "@classified"
+        }
+      ]
+    },
+    {
+      "id": "s40a",
+      "cue": "v40",
+      "range": [
+        0,
+        "@explained"
+      ],
+      "kind": "still",
+      "asset": "a03",
+      "motion": "push",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "sourceIds": [
+        "CIA97"
+      ],
+      "texts": [
+        {
+          "text": "America has been here before",
+          "style": "title",
+          "at": "s+0.1",
+          "until": "@According-0.2"
+        },
+        {
+          "text": "Secret U-2 and A-12 spy flights",
+          "style": "pill",
+          "at": "@secret"
+        }
+      ]
+    },
+    {
+      "id": "s40b",
+      "cue": "v40",
+      "range": [
+        "@explained",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "dot-field",
+      "transition": "cut",
+      "sfx": "pop",
+      "label": false,
+      "sourceIds": [
+        "CIA97"
+      ],
+      "params": {
+        "shape": "doc",
+        "total": 20,
+        "at": "@explained",
+        "dur": 0.8,
+        "label": "UFO REPORTS · LATE 1950s–1960s",
+        "hi": {
+          "n": 11,
+          "at": "@half",
+          "label": "MORE THAN HALF: SECRET SPY FLIGHTS",
+          "color": "warn"
+        }
+      },
+      "texts": [
+        {
+          "text": "Each square ≈ 5% of reports · per a CIA history (G. Haines, 1997)",
+          "style": "note",
+          "at": "@half"
+        }
+      ]
+    },
+    {
+      "id": "s41a",
+      "cue": "v41",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a10",
+      "motion": "slow-push",
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "Online rumors",
+          "style": "kicker",
+          "at": "@rumors",
+          "pos": "top2",
+          "color": "warn"
+        },
+        {
+          "text": "\"TR-3B\"",
+          "style": "title",
+          "at": "@called",
+          "pos": "center"
+        },
+        {
+          "text": "No official evidence it exists",
+          "style": "pill-warn",
+          "at": "@official"
+        }
+      ]
+    },
+    {
+      "id": "s42a",
+      "cue": "v42",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "compartments",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "label": false,
+      "params": {
+        "at": "s+0.1",
+        "aAt": "@guarding",
+        "bAt": "@flying",
+        "wallAt": "@told",
+        "aLabel": "GUARDING ONE SITE",
+        "bLabel": "OVER THE NEXT RIDGE?"
+      },
+      "texts": [
+        {
+          "text": "Compartmentalized",
+          "style": "title",
+          "at": "@compartmentalized"
+        }
+      ]
+    },
+    {
+      "id": "s43a",
+      "cue": "v43",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "d01",
+      "motion": "slow-push",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "REL"
+      ],
+      "camera": [
+        {
+          "at": "@publish",
+          "zoom": 1.3,
+          "focal": [
+            0.5,
+            0.36
+          ],
+          "dur": 1
+        }
+      ],
+      "texts": [
+        {
+          "text": "If it was ours…",
+          "style": "pill",
+          "at": "s+0.1",
+          "until": "@investigate-0.2"
+        },
+        {
+          "text": "Investigated by AARO",
+          "style": "pill",
+          "at": "@investigate",
+          "until": "@publish-0.2"
+        },
+        {
+          "text": "…and published",
+          "style": "pill-warn",
+          "at": "@publish"
+        }
+      ]
+    },
+    {
+      "id": "s44a",
+      "cue": "v44",
+      "range": [
+        0,
+        "@watching"
+      ],
+      "kind": "graphic",
+      "graphic": "hypotheses",
+      "transition": "cut",
+      "sfx": "none",
+      "label": false,
+      "params": {
+        "cards": [
+          {
+            "num": "01",
+            "label": "A DRONE",
+            "sub": "The FBI file's own words",
+            "at": "s+0"
+          },
+          {
+            "num": "02",
+            "label": "A BLACK PROJECT",
+            "sub": "Classified U.S. aircraft",
+            "at": "s+0"
+          },
+          {
+            "num": "03",
+            "label": "A RIVAL NATION",
+            "sub": "Foreign surveillance",
+            "at": "s+0"
+          },
+          {
+            "num": "04",
+            "label": "UNEXPLAINED",
+            "sub": "Fits no box",
+            "at": "s+0"
+          }
+        ],
+        "focus": [
+          {
+            "i": 1,
+            "at": "s+0"
+          },
+          {
+            "i": 2,
+            "at": "@third"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s44b",
+      "cue": "v44",
+      "range": [
+        "@watching",
+        1
+      ],
+      "kind": "clip",
+      "asset": "c05",
+      "clipFrom": 1.5,
+      "motion": "push",
+      "rate": 0.8,
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "Watching how the guards react",
+          "style": "pill-warn",
+          "at": "@watching"
+        }
+      ]
+    },
+    {
+      "id": "s45a",
+      "cue": "v45",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "hypotheses",
+      "transition": "cut",
+      "sfx": "none",
+      "label": false,
+      "params": {
+        "cards": [
+          {
+            "num": "01",
+            "label": "A DRONE",
+            "sub": "The FBI file's own words",
+            "at": "s+0"
+          },
+          {
+            "num": "02",
+            "label": "A BLACK PROJECT",
+            "sub": "Classified U.S. aircraft",
+            "at": "s+0"
+          },
+          {
+            "num": "03",
+            "label": "A RIVAL NATION",
+            "sub": "Foreign surveillance",
+            "at": "s+0"
+          },
+          {
+            "num": "04",
+            "label": "UNEXPLAINED",
+            "sub": "Fits no box",
+            "at": "s+0"
+          }
+        ],
+        "focus": [
+          {
+            "i": 2,
+            "at": "s+0"
+          },
+          {
+            "i": 3,
+            "at": "@fourth"
+          },
+          {
+            "i": -1,
+            "at": "@Something"
+          }
+        ],
+        "outAt": "@boxes",
+        "outLabel": "OUTSIDE EVERY BOX"
+      }
+    },
+    {
+      "id": "s46a",
+      "cue": "v46",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a10",
+      "motion": "push",
+      "transition": "dip-black",
+      "texts": [
+        {
+          "text": "AARO's conclusion",
+          "style": "kicker",
+          "at": "@conclude",
+          "pos": "top2",
+          "color": "warn"
+        },
+        {
+          "text": "NOTHING",
+          "style": "stamp",
+          "at": "@Nothing"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@Nothing",
+          "amp": 14,
+          "dur": 0.6
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@Nothing"
+        }
+      ]
+    },
+    {
+      "id": "s47a",
+      "cue": "v47",
+      "range": [
+        0,
+        "@because"
+      ],
+      "kind": "document",
+      "asset": "d09",
+      "motion": "slow-push",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D176"
+      ],
+      "texts": [
+        {
+          "text": "\"warrants further investigation\"",
+          "style": "pill-warn",
+          "at": "@warrants"
+        }
+      ]
+    },
+    {
+      "id": "s47b",
+      "cue": "v47",
+      "range": [
+        "@because",
+        1
+      ],
+      "kind": "still",
+      "asset": "a08",
+      "motion": "slow-push",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "sourceIds": [
+        "D176"
+      ],
+      "texts": [
+        {
+          "text": "Same shape · same movement",
+          "style": "pill",
+          "at": "@shape",
+          "until": "@match-0.2"
+        },
+        {
+          "text": "Matches other western U.S. reports",
+          "style": "pill-warn",
+          "at": "@match"
+        }
+      ]
+    },
+    {
+      "id": "s48a",
+      "cue": "v48",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "excerpt",
+      "transition": "cut",
+      "sfx": "paper",
+      "label": false,
+      "sourceIds": [
+        "D176"
+      ],
+      "params": {
+        "mode": "redacted",
+        "tag": "D176 · \"OTHER REPORTED INCIDENTS\"",
+        "at": "s+0.1",
+        "lines": [
+          {
+            "bar": 0.7,
+            "label": "REPORT ?",
+            "labelAt": "@reports"
+          },
+          {
+            "bar": 0.55,
+            "label": "REPORT ?",
+            "labelAt": "@Plural"
+          },
+          {
+            "bar": 0.8,
+            "label": "REPORT ?",
+            "labelAt": "@Plural+0.4"
+          },
+          {
+            "text": "not identified in the released memo",
+            "markAt": "@which"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Which ones?",
+          "style": "title",
+          "at": "@which"
+        }
+      ]
+    },
+    {
+      "id": "s49a",
+      "cue": "v49",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "hypotheses",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "label": false,
+      "sourceIds": [
+        "R01"
+      ],
+      "params": {
+        "cards": [
+          {
+            "num": "MAY 2026 RELEASE",
+            "label": "ORANGE ORBS",
+            "sub": "Federal agents · 2023 sighting",
+            "at": "@orange"
+          },
+          {
+            "num": "AUG. 2026 RELEASE",
+            "label": "\"BLACK-HOT\" OBJECTS",
+            "sub": "Infrared video recorded by an agent",
+            "at": "@objects"
+          }
+        ],
+        "focus": [
+          {
+            "i": 0,
+            "at": "@orange"
+          },
+          {
+            "i": 1,
+            "at": "@objects"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Earlier releases",
+          "style": "title",
+          "at": "@Earlier"
+        }
+      ]
+    },
+    {
+      "id": "s50a",
+      "cue": "v50",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "timeline",
+      "asset": "a10",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "items": [
+        {
+          "date": "2026",
+          "label": "Silent triangle",
+          "text": "AARO · FBI",
+          "at": "s+0.1"
+        },
+        {
+          "date": "2023",
+          "label": "Orange orbs",
+          "text": "Federal agents",
+          "at": "@trained"
+        },
+        {
+          "date": "?",
+          "label": "\"We don't know\"",
+          "text": "",
+          "at": "@hearing"
+        }
+      ]
+    },
+    {
+      "id": "s51a",
+      "cue": "v51",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "timeline",
+      "asset": "a15",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D158",
+        "D181"
+      ],
+      "items": [
+        {
+          "date": "2026",
+          "label": "Silent triangle",
+          "text": "AARO · FBI",
+          "at": "s+0.1"
+        },
+        {
+          "date": "1953",
+          "label": "Prince George",
+          "text": "Airmen guarding a B-29",
+          "at": "@oldest"
+        },
+        {
+          "date": "1949",
+          "label": "Catalina Island",
+          "text": "A letter",
+          "at": "@very"
+        }
+      ]
+    },
+    {
+      "id": "s52a",
+      "cue": "v52",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "asset": "a14",
+      "motion": "drift-right",
+      "transition": "dip-black",
+      "sfx": "impact",
+      "title": "THE LETTER",
+      "kicker": "FILE 03 · DOW-UAP-D181 · 1949",
+      "subtitle": "And the oldest pages in Release 07"
+    },
+    {
+      "id": "s53a",
+      "cue": "v53",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "dot-field",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "label": false,
+      "sourceIds": [
+        "REL"
+      ],
+      "params": {
+        "shape": "doc",
+        "total": 28,
+        "at": "s+0.05",
+        "dur": 0.4,
+        "label": "RELEASE 07 · 28 DOCUMENTS",
+        "hi": {
+          "idx": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            27
+          ],
+          "at": "@history",
+          "label": "17 FROM 1949 TO 1964",
+          "color": "warn"
+        }
+      }
+    },
+    {
+      "id": "s54a",
+      "cue": "v54",
+      "range": [
+        0,
+        "@Two"
+      ],
+      "kind": "document",
+      "asset": "d07",
+      "motion": "slow-push",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "sourceIds": [
+        "D158"
+      ],
+      "texts": [
+        {
+          "text": "1953 · DOW-UAP-D158",
+          "style": "pill",
+          "at": "s+0.2",
+          "until": "@Prince-0.2"
+        },
+        {
+          "text": "Prince George, British Columbia",
+          "style": "pill-warn",
+          "at": "@Prince"
+        }
+      ],
+      "region": [
+        0.22,
+        0.1,
+        0.62,
+        0.1
+      ]
+    },
+    {
+      "id": "s54b",
+      "cue": "v54",
+      "range": [
+        "@Two",
+        1
+      ],
+      "kind": "still",
+      "asset": "a01",
+      "motion": "push",
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "Two airmen on guard · B-29 bomber",
+          "style": "pill",
+          "at": "@airmen"
+        }
+      ]
+    },
+    {
+      "id": "s55a",
+      "cue": "v55",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "sky-dots",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "label": "Reconstruction",
+      "bg": "a15",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "D158"
+      ],
+      "params": {
+        "mode": "descend",
+        "at": "@light",
+        "dur": 2.2,
+        "levelAt": "@hundred",
+        "label": "NEVER IDENTIFIED",
+        "levelLabel": "≈ 150 FT"
+      },
+      "texts": [
+        {
+          "text": "Illustration based on DOW-UAP-D158",
+          "style": "note",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "s56a",
+      "cue": "v56",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "then-now",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "label": false,
+      "sourceIds": [
+        "D158"
+      ],
+      "params": {
+        "left": {
+          "year": "1953",
+          "quote": "Two airmen guarding a B-29",
+          "sub": "DOW-UAP-D158",
+          "at": "@Two"
+        },
+        "right": {
+          "year": "2026",
+          "quote": "Federal agents guarding a sensitive site",
+          "sub": "DOW-UAP-D176",
+          "at": "@reporting"
+        },
+        "common": [
+          {
+            "text": "SOMETHING LOW · UNEXPLAINED",
+            "at": "@low"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Sound familiar?",
+          "style": "title",
+          "at": "@Sound"
+        }
+      ]
+    },
+    {
+      "id": "s58a",
+      "cue": "v58",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "document",
+      "asset": "d06",
+      "motion": "slow-pull",
+      "transition": "zoom-in",
+      "sfx": "paper",
+      "sourceIds": [
+        "D181"
+      ],
+      "texts": [
+        {
+          "text": "Not typed · handwritten",
+          "style": "pill-warn",
+          "at": "@typed"
+        }
+      ]
+    },
+    {
+      "id": "s59a",
+      "cue": "v59",
+      "range": [
+        0,
+        "@From"
+      ],
+      "kind": "document",
+      "asset": "d06",
+      "motion": "hold",
+      "transition": "cut",
+      "sourceIds": [
+        "D181"
+      ],
+      "region": [
+        0.53,
+        0.05,
+        0.36,
+        0.13
+      ],
+      "texts": [
+        {
+          "text": "May 1, 1949",
+          "style": "pill-warn",
+          "at": "@May"
+        }
+      ]
+    },
+    {
+      "id": "s59b",
+      "cue": "v59",
+      "range": [
+        "@From",
+        1
+      ],
+      "kind": "still",
+      "asset": "a06",
+      "motion": "slow-push",
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "Avalon · Catalina Island · California",
+          "style": "pill",
+          "at": "@Avalon"
+        }
+      ]
+    },
+    {
+      "id": "s60a",
+      "cue": "v60",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "document",
+      "asset": "d06",
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D181"
+      ],
+      "region": [
+        0.12,
+        0.18,
+        0.32,
+        0.075
+      ],
+      "texts": [
+        {
+          "text": "To: Kenneth Arnold · Boise, Idaho",
+          "style": "pill-warn",
+          "at": "@Kenneth"
+        }
+      ]
+    },
+    {
+      "id": "s61a",
+      "cue": "v61",
+      "range": [
+        0,
+        "@His"
+      ],
+      "kind": "graphic",
+      "graphic": "sky-dots",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "label": "Illustration",
+      "bg": "a04",
+      "bgDim": 0.2,
+      "params": {
+        "mode": "formation",
+        "count": 9,
+        "at": "@nine",
+        "dur": 4
+      },
+      "texts": [
+        {
+          "text": "June 24, 1947 · Mount Rainier, Washington",
+          "style": "pill",
+          "at": "@June"
+        },
+        {
+          "text": "Illustration based on Arnold's account",
+          "style": "note",
+          "at": "@nine"
+        }
+      ]
+    },
+    {
+      "id": "s61b",
+      "cue": "v61",
+      "range": [
+        "@His",
+        1
+      ],
+      "kind": "still",
+      "asset": "a05",
+      "motion": "slow-push",
+      "transition": "cut",
+      "texts": [
+        {
+          "text": "\"Flying saucer\"",
+          "style": "pill-warn",
+          "at": "@flying"
+        }
+      ]
+    },
+    {
+      "id": "s62a",
+      "cue": "v62",
+      "range": [
+        0,
+        "@saw"
+      ],
+      "kind": "document",
+      "asset": "d06",
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D181"
+      ],
+      "region": [
+        0.16,
+        0.295,
+        0.69,
+        0.15
+      ],
+      "texts": [
+        {
+          "text": "Percy E. Mackey · Avalon",
+          "style": "pill",
+          "at": "@Percy",
+          "until": "@April-0.2"
+        },
+        {
+          "text": "April 28, 1949 · ≈ 8 p.m.",
+          "style": "pill-warn",
+          "at": "@April"
+        }
+      ]
+    },
+    {
+      "id": "s62b",
+      "cue": "v62",
+      "range": [
+        "@saw",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "sky-dots",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "label": "Reconstruction",
+      "bg": "a14",
+      "bgDim": 0.2,
+      "sourceIds": [
+        "D181"
+      ],
+      "params": {
+        "mode": "singly",
+        "groups": [
+          {
+            "n": 6,
+            "at": "@six",
+            "label": "OBJECTS · ONE BY ONE"
+          }
+        ],
+        "step": 0.45
+      }
+    },
+    {
+      "id": "s63a",
+      "cue": "v63",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "sky-dots",
+      "transition": "cut",
+      "sfx": "none",
+      "label": "Reconstruction",
+      "bg": "a14",
+      "bgDim": 0.2,
+      "sourceIds": [
+        "D181"
+      ],
+      "params": {
+        "mode": "singly",
+        "groups": [
+          {
+            "n": 6,
+            "at": "s+0",
+            "label": "OBJECTS"
+          },
+          {
+            "n": 4,
+            "at": "@four",
+            "label": "OBJECTS · TEN IN ALL"
+          }
+        ],
+        "step": 0.3,
+        "dirAt": "@same"
+      }
+    },
+    {
+      "id": "s64a",
+      "cue": "v64",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "document",
+      "asset": "d06",
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D181"
+      ],
+      "region": [
+        0.16,
+        0.635,
+        0.7,
+        0.055
+      ],
+      "texts": [
+        {
+          "text": "\"flying disks, saucers etc.\"",
+          "style": "pill-warn",
+          "at": "@flying"
+        }
+      ]
+    },
+    {
+      "id": "s65a",
+      "cue": "v65",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "hypotheses",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "label": false,
+      "params": {
+        "cards": [
+          {
+            "num": "1949",
+            "label": "FLYING DISKS",
+            "sub": "",
+            "at": "@Flying"
+          },
+          {
+            "num": "1949",
+            "label": "SAUCERS",
+            "sub": "",
+            "at": "@Saucers"
+          },
+          {
+            "num": "1949",
+            "label": "ET CETERA",
+            "sub": "",
+            "at": "@Et"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "No agreed name yet",
+          "style": "title",
+          "at": "@agreed"
+        }
+      ]
+    },
+    {
+      "id": "s66a",
+      "cue": "v66",
+      "range": [
+        0,
+        "@pencil"
+      ],
+      "kind": "document",
+      "asset": "d06",
+      "motion": "slow-pull",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D181"
+      ],
+      "texts": [
+        {
+          "text": "Filed by the U.S. Air Force",
+          "style": "pill",
+          "at": "@Air"
+        }
+      ]
+    },
+    {
+      "id": "s66b",
+      "cue": "v66",
+      "range": [
+        "@pencil",
+        1
+      ],
+      "kind": "document",
+      "asset": "d06",
+      "motion": "hold",
+      "transition": "cut",
+      "sourceIds": [
+        "D181"
+      ],
+      "region": [
+        0.05,
+        0.795,
+        0.33,
+        0.08
+      ],
+      "texts": [
+        {
+          "text": "\"did not acknowledge this ltr\"",
+          "style": "pill-warn",
+          "at": "@acknowledged"
+        }
+      ]
+    },
+    {
+      "id": "s67a",
+      "cue": "v67",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "excerpt",
+      "transition": "slide-up",
+      "sfx": "none",
+      "label": false,
+      "sourceIds": [
+        "D181"
+      ],
+      "params": {
+        "mode": "redacted",
+        "tag": "DOW-UAP-D181 · BOTTOM OF THE PAGE · RED INK",
+        "at": "s+0.1",
+        "lines": [
+          {
+            "bar": 0.8
+          },
+          {
+            "bar": 0.55
+          },
+          {
+            "text": "Insufficient Data",
+            "blur": true
+          },
+          {
+            "bar": 0.35
+          }
+        ]
+      },
+      "sfxCues": [
+        {
+          "id": "riser",
+          "at": "s+0.1"
+        }
+      ]
+    },
+    {
+      "id": "s68a",
+      "cue": "v68",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "document",
+      "asset": "d06",
+      "motion": "hold",
+      "transition": "flash",
+      "sfx": "impact",
+      "sourceIds": [
+        "D181"
+      ],
+      "region": [
+        0.6,
+        0.935,
+        0.36,
+        0.05
+      ],
+      "shake": [
+        {
+          "at": "@Insufficient",
+          "amp": 10,
+          "dur": 0.5
+        }
+      ]
+    },
+    {
+      "id": "s69a",
+      "cue": "v69",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "timeline",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "items": [
+        {
+          "date": "1947",
+          "label": "Flying disks · flying saucers",
+          "text": "",
+          "at": "@disks"
+        },
+        {
+          "date": "EARLY 1950s",
+          "label": "Unidentified flying object",
+          "text": "U.S. Air Force",
+          "at": "@unidentified"
+        },
+        {
+          "date": "2020s",
+          "label": "UAP",
+          "text": "Unidentified anomalous phenomena",
+          "at": "@Today"
+        }
+      ]
+    },
+    {
+      "id": "s70a",
+      "cue": "v70",
+      "range": [
+        0,
+        "@Witnesses"
+      ],
+      "kind": "clip",
+      "asset": "c04",
+      "motion": "hold",
+      "rate": 0.8,
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "1949 → 2026",
+          "style": "pill-warn",
+          "at": "@pattern"
+        }
+      ]
+    },
+    {
+      "id": "s70b",
+      "cue": "v70",
+      "range": [
+        "@Witnesses",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "ledger",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "label": false,
+      "params": {
+        "columns": [
+          {
+            "head": "THE SAME PATTERN",
+            "items": [
+              {
+                "text": "Witnesses sure of what they saw",
+                "at": "@Witnesses",
+                "mark": "check"
+              },
+              {
+                "text": "No physical trace",
+                "at": "@trace",
+                "mark": "check"
+              },
+              {
+                "text": "A file with no answer",
+                "at": "@answer",
+                "mark": "check"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s71a",
+      "cue": "v71",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "then-now",
+      "transition": "cut",
+      "sfx": "none",
+      "label": false,
+      "sourceIds": [
+        "D181",
+        "D176"
+      ],
+      "params": {
+        "left": {
+          "year": "1949",
+          "quote": "Insufficient Data",
+          "hand": true,
+          "sub": "DOW-UAP-D181 · red ink",
+          "at": "@insufficient"
+        },
+        "right": {
+          "year": "2026",
+          "quote": "\"warrants further investigation\"",
+          "sub": "DOW-UAP-D176 · AARO",
+          "at": "@warrants"
+        },
+        "mergeAt": "@same",
+        "mergeText": "SAME ANSWER"
+      },
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@same"
+        }
+      ]
+    },
+    {
+      "id": "s72a",
+      "cue": "v72",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "dot-field",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false,
+      "sourceIds": [
+        "REL"
+      ],
+      "params": {
+        "shape": "doc",
+        "total": 28,
+        "at": "s+0.1",
+        "dur": 0.8,
+        "label": "RELEASE 07 · 28 DOCUMENTS"
+      },
+      "texts": [
+        {
+          "text": "What does it really give us?",
+          "style": "title",
+          "at": "@really"
+        }
+      ]
+    },
+    {
+      "id": "s73a",
+      "cue": "v73",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "ledger",
+      "transition": "cut",
+      "sfx": "none",
+      "label": false,
+      "params": {
+        "columns": [
+          {
+            "head": "RELEASE 07 HAS",
+            "items": [
+              {
+                "text": "No craft",
+                "at": "@craft",
+                "mark": "x"
+              },
+              {
+                "text": "No wreckage",
+                "at": "@wreckage",
+                "mark": "x"
+              },
+              {
+                "text": "No radar track",
+                "at": "@radar",
+                "mark": "x"
+              },
+              {
+                "text": "No photo of the object",
+                "at": "@photograph",
+                "mark": "x"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s74a",
+      "cue": "v74",
+      "range": [
+        0,
+        "@describing"
+      ],
+      "kind": "clip",
+      "asset": "c02",
+      "motion": "hold",
+      "rate": 0.78,
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "Harder to dismiss",
+          "style": "title",
+          "at": "@harder",
+          "until": "@Trained-0.2"
+        },
+        {
+          "text": "Trained federal agents · a protected site",
+          "style": "pill",
+          "at": "@Trained"
+        }
+      ]
+    },
+    {
+      "id": "s74b",
+      "cue": "v74",
+      "range": [
+        "@describing",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "ridge-flight",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "label": "Illustration",
+      "params": {
+        "start": "hover",
+        "track": false,
+        "audio": true
+      },
+      "texts": [
+        {
+          "text": "Without the noise",
+          "style": "title",
+          "at": "@noise"
+        }
+      ]
+    },
+    {
+      "id": "s75a",
+      "cue": "v75",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "hypotheses",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "label": false,
+      "params": {
+        "cards": [
+          {
+            "num": "MAYBE",
+            "label": "NEW DRONE TECH",
+            "sub": "Something we haven't seen yet",
+            "at": "@drone"
+          },
+          {
+            "num": "MAYBE",
+            "label": "A SECRET PROGRAM",
+            "sub": "Compartmentalized",
+            "at": "@secret"
+          },
+          {
+            "num": "MAYBE",
+            "label": "MISJUDGED DISTANCE",
+            "sub": "By eye · at dusk",
+            "at": "@misjudged"
+          }
+        ],
+        "focus": [
+          {
+            "i": 0,
+            "at": "@drone"
+          },
+          {
+            "i": 1,
+            "at": "@secret"
+          },
+          {
+            "i": 2,
+            "at": "@misjudged"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s76a",
+      "cue": "v76",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "document",
+      "asset": "d06",
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D181"
+      ],
+      "region": [
+        0.6,
+        0.935,
+        0.36,
+        0.05
+      ],
+      "texts": [
+        {
+          "text": "The official answer · 1949",
+          "style": "pill",
+          "at": "@official"
+        }
+      ]
+    },
+    {
+      "id": "s77a",
+      "cue": "v77",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a10",
+      "motion": "slow-pull",
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "Not enough data",
+          "style": "title",
+          "at": "@enough",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "s78a",
+      "cue": "v78",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "d01",
+      "motion": "slow-pull",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "REL"
+      ],
+      "texts": [
+        {
+          "text": "More files · released on a rolling basis",
+          "style": "pill-warn",
+          "at": "@more"
+        }
+      ]
+    },
+    {
+      "id": "s79a",
+      "cue": "v79",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "hypotheses",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "label": false,
+      "params": {
+        "numbers": true,
+        "top": 330,
+        "cards": [
+          {
+            "num": "1",
+            "label": "SECRET U.S. AIRCRAFT",
+            "sub": "",
+            "at": "@One"
+          },
+          {
+            "num": "2",
+            "label": "RIVAL NATION'S DRONE",
+            "sub": "",
+            "at": "@Two"
+          },
+          {
+            "num": "3",
+            "label": "TRULY UNEXPLAINED",
+            "sub": "",
+            "at": "@Three"
+          }
+        ],
+        "focus": [
+          {
+            "i": 0,
+            "at": "@One"
+          },
+          {
+            "i": 1,
+            "at": "@Two"
+          },
+          {
+            "i": 2,
+            "at": "@Three"
+          },
+          {
+            "i": -1,
+            "at": "@Tell"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "What was the silent triangle?",
+          "style": "title",
+          "at": "s+0.1",
+          "until": "@Tell-0.2"
+        },
+        {
+          "text": "Comment 1 · 2 · 3",
+          "style": "title",
+          "at": "@Tell",
+          "color": "accent"
+        }
+      ]
+    }
+  ],
+  "music": {
+    "status": "ready",
+    "file": "audio/documentary/pentagon-release-07/prepared/bed.wav",
+    "preset": "ambient-bed",
+    "volume": 1,
+    "target": "audio/documentary/pentagon-release-07/music/music-bed.mp3",
+    "rights": "Nhạc + SFX từ Pixabay (Pixabay Content License): music/music-bed.mp3, sfx/desert-wind, helicopter-flyby, paper-letter – điền tên bài/tác giả trong mô tả khi đăng.",
+    "brief": "Nhạc nền không lời dài ≥ 10 phút (hoặc 3–4 phút loop được), 70–85 BPM, không khí điều tra lúc chạng vạng: pad trầm ấm hơn tập 08, tiếng gió/khí quyển nhẹ, pulse thưa, đôi chỗ lặng hẳn (đoạn \"absolute acoustic silence\" sẽ hạ nhạc gần như tắt). Tránh kinh dị/jump-scare, tránh trống dồn. Cách nhanh: dùng lại music/music-bed.mp3 của tập 08 cho đồng bộ series – báo AI để dựng lại bed với đoạn khác/tempo khác.",
+    "search": [
+      "investigative documentary ambient underscore",
+      "desert dusk ambient drone no vocals",
+      "cinematic tension minimal pulse",
+      "true crime documentary score calm"
+    ],
+    "where": [
+      "YouTube Audio Library (lọc Ambient/Cinematic, giấy phép không cần ghi nguồn)",
+      "Pixabay Music",
+      "Epidemic Sound / Artlist (nếu có tài khoản)"
+    ],
+    "prompt": "Instrumental investigative documentary underscore, 76 BPM, warm low analog pads, distant desert wind texture, sparse soft pulse, occasional near-silent breaks, no drums build-ups, no vocals, no horror stingers, seamless loop"
+  },
+  "soundIdeas": [
+    {
+      "name": "SFX (không bắt buộc)",
+      "brief": "Engine tự tổng hợp whoosh / impact / pop / riser / paper nên KHÔNG cần tải SFX. Nếu muốn chất liệu thật, tải vài âm nền dưới đây, đặt vào audio/documentary/pentagon-release-07/sfx/ (tên tuỳ ý) và báo AI để trộn vào nhạc nền."
+    },
+    {
+      "name": "Gió sa mạc lúc chạng vạng (File 01)",
+      "brief": "Gió nhẹ qua đồi khô, côn trùng đêm rất xa; 30–60 giây loop. Dùng dưới các cảnh sống núi; tắt hẳn ở câu \"absolute acoustic silence\".",
+      "search": [
+        "desert wind dusk ambience",
+        "night desert ambience crickets distant",
+        "gió sa mạc ban đêm"
+      ]
+    },
+    {
+      "name": "Tiếng trực thăng / drone (v22)",
+      "brief": "1 đoạn trực thăng bay qua, 1 đoạn drone quadcopter vo ve (2–3 giây mỗi đoạn) để minh hoạ \"hovering is loud\".",
+      "search": [
+        "helicopter flyby sound effect",
+        "quadcopter drone buzz sound effect"
+      ]
+    },
+    {
+      "name": "Giấy cũ / thư tay (File 03)",
+      "brief": "Lật trang giấy cũ, mở phong bì.",
+      "search": [
+        "old paper letter handling",
+        "envelope open paper rustle"
+      ]
+    }
+  ],
+  "captions": {
+    "mode": "none",
+    "file": null
+  },
+  "sources": {
+    "REL": {
+      "title": "U.S. Department of War",
+      "locator": "war.gov/ufo · Release 07 (Oct. 23, 2026)",
+      "url": "https://www.war.gov/ufo/"
+    },
+    "D176": {
+      "title": "DOW-UAP-D176",
+      "locator": "AARO Memorandum for Record · triangular UAP · 2026",
+      "url": "https://www.war.gov/ufo/"
+    },
+    "D043": {
+      "title": "FBI-UAP-D043",
+      "locator": "FBI FD-302 · unidentified aerial object observation · 2026",
+      "url": "https://www.war.gov/ufo/"
+    },
+    "D181": {
+      "title": "DOW-UAP-D181",
+      "locator": "Letter to Kenneth Arnold, Avalon, May 1, 1949",
+      "url": "https://www.war.gov/ufo/"
+    },
+    "D158": {
+      "title": "DOW-UAP-D158",
+      "locator": "Prince George, British Columbia · 1953",
+      "url": "https://www.war.gov/ufo/"
+    },
+    "D156": {
+      "title": "DOW-UAP-D156",
+      "locator": "Light seen by F-86D pilot, Guam · 1956",
+      "url": "https://www.war.gov/ufo/"
+    },
+    "R01": {
+      "title": "Earlier UAP releases",
+      "locator": "war.gov/ufo · May & Aug. 2026 releases",
+      "url": "https://www.war.gov/ufo/"
+    },
+    "CIA97": {
+      "title": "Gerald K. Haines, \"CIA's Role in the Study of UFOs, 1947–90\"",
+      "locator": "Studies in Intelligence, 1997",
+      "url": "https://www.cia.gov/resources/csi/"
+    }
+  }
+}

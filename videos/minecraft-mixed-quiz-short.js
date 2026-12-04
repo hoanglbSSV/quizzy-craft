@@ -1,9 +1,9 @@
 /* =====================================================================
    Shorts "Minecraft Brain Challenge" — 4 câu, dọc 1080x1920, ≤ 58s (cả ba thể loại trong một video ngắn)
-   Dùng lại engine mixed/, ảnh, thoại q-/a- của bản 5 phút. Hai file thoại riêng được cắt từ hook.mp3 / outro.mp3:
+   Dùng lại engine quiz/mixed/, ảnh, thoại q-/a- của bản 5 phút. Hai file thoại riêng được cắt từ hook.mp3 / outro.mp3:
      short-hook.mp3  = "How sharp are your Minecraft eyes?" (2,1s)     short-outro.mp3 = "Subscribe for more Minecraft challenges!" (2,8s)
-   Chụp thử:  node tools/render.mjs --page=mixed/index.html --data=videos/minecraft-mixed-quiz-short.js --formats=shorts --fps=10 --snap=6,14
-   Render:    node tools/render.mjs --page=mixed/index.html --data=videos/minecraft-mixed-quiz-short.js --formats=shorts --fps=30
+   Chụp thử:  node tools/render.mjs --page=quiz/mixed/index.html --data=videos/minecraft-mixed-quiz-short.js --formats=shorts --fps=10 --snap=6,14
+   Render:    node tools/render.mjs --page=quiz/mixed/index.html --data=videos/minecraft-mixed-quiz-short.js --formats=shorts --fps=30
    Thời lượng: hook 4 + Creeper (8+3,6) + TNT (8+4) + block (7,5+3,6) + Skeleton (8+3,6) + outro 5 = 55,3s.
    ===================================================================== */
 (() => {

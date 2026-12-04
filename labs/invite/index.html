@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Thiệp mời cưới – 9:16</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="paper" class="layer"></div>
+
+  <!-- thế giới phong cảnh: 3 dải thị sai của lake.png + vọng đình -->
+  <div id="world" class="layer">
+    <div id="lakeFar" class="band"></div>
+    <div id="lakeMid" class="band"></div>
+    <div id="lakeNear" class="band"></div>
+    <div id="gazebo"><img src="assets/gazebo.png" alt=""></div>
+  </div>
+  <div id="coupleWrap" class="layer">
+    <div id="coupleShadow"></div>
+    <img id="couple" src="assets/couple.png" alt="">
+  </div>
+
+  <div id="bloom" class="layer"></div>
+
+  <!-- cửa: hai cánh cùng một ảnh, cắt đôi ở giữa (dấu sáp bị tách làm đôi khi cửa mở) -->
+  <div id="doors" class="layer">
+    <div id="doorL" class="door"></div>
+    <div id="doorR" class="door"></div>
+  </div>
+
+  <!-- cảnh giấy: ngày giờ, địa điểm, phong thư (hiện bằng mặt nạ loang tròn) -->
+  <div id="ps" class="layer">
+    <div id="psBg" class="layer"></div>
+    <img id="venue" src="assets/venue.png" alt="">
+    <img id="envelope" src="assets/envelope.png" alt="">
+  </div>
+
+  <canvas id="fx" width="1080" height="1920" class="layer"></canvas>
+
+  <div id="ui" class="layer">
+    <!-- 1. Trân trọng kính mời -->
+    <div id="b1" class="blk">
+      <div id="kicker" class="t cap light" style="top:338px"></div>
+      <div id="rule1" class="rule light" style="top:408px"></div>
+      <div id="invite1" class="t ital light big" style="top:434px"></div>
+      <div id="invite2" class="t ital light big" style="top:574px"></div>
+    </div>
+
+    <!-- 2. Tên đôi uyên ương -->
+    <div id="b2" class="blk">
+      <div id="family" class="t cap ink2" style="top:232px"></div>
+      <div id="bride" class="t name" style="top:282px"></div>
+      <div id="amp" class="t amp" style="top:436px">&amp;</div>
+      <div id="groom" class="t name" style="top:540px"></div>
+    </div>
+
+    <!-- 3. Ngày giờ, địa điểm -->
+    <div id="b3" class="blk">
+      <div id="dayName" class="t cap ink2" style="top:248px"></div>
+      <div id="day" class="t numeral" style="top:290px"></div>
+      <div id="monthYear" class="t cap ink" style="top:640px"></div>
+      <div id="rule3" class="rule gold" style="top:728px"></div>
+      <div id="time" class="t ital mid" style="top:756px"></div>
+      <div id="venueName" class="t serif600" style="top:850px"></div>
+      <div id="addr1" class="t sans" style="top:944px"></div>
+      <div id="addr2" class="t sans" style="top:988px"></div>
+    </div>
+
+    <!-- 4. Lời kết + RSVP -->
+    <div id="b4" class="blk">
+      <div id="close1" class="t ital small" style="top:716px"></div>
+      <div id="close2" class="t ital small" style="top:782px"></div>
+      <div id="rule4" class="rule gold" style="top:882px"></div>
+      <div id="rsvpLabel" class="t cap ink2 sm" style="top:914px"></div>
+      <div id="rsvpPhone" class="t phone" style="top:962px"></div>
+    </div>
+  </div>
+
+  <div id="vig" class="layer"></div>
+  <div id="grain" class="layer"></div>
+  <div id="fade" class="layer"></div>
+</div>
+
+<!-- Thanh review NGOÀI khung video: chỉ hiện khi xem trực tiếp -->
+<div id="review">
+  <button id="rvPlay">❚❚</button>
+  <input id="rvBar" type="range" min="0" max="24" step="0.01" value="0">
+  <span id="rvTime">0.00 / 24.00</span>
+  <span id="rvJump"></span>
+</div>
+
+<script src="invite-demo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

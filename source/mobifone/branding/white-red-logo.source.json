@@ -1,0 +1,12 @@
+{
+  "sourceUrl": "https://hanoi.mobifone.vn/styles/img/MBF_QuyChuanLogo_160219-03.png",
+  "verifiedOn": "2026-11-17",
+  "width": 698,
+  "height": 129,
+  "sourceSha256": "d4a3e8ff08107c63ec6c0524920555020b74d596d3b677f415839e1dbdf1399f",
+  "runtimeAsset": "mobiwifi/assets/mobifone-logo-white-red.png",
+  "localSource": "source/mobifone/branding/web/mbf-quychuan.png",
+  "runtimeMatchesOfficial": true,
+  "localSourceMatchesOfficial": true,
+  "note": "Existing white/red asset verified against official website; preserve appearance and proportions."
+}

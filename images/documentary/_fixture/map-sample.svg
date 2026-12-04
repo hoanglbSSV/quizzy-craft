@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#1d3345"/>
+  <g stroke="#2b4a63" stroke-width="2" opacity=".7">
+    <path d="M0 270H1920M0 540H1920M0 810H1920M480 0V1080M960 0V1080M1440 0V1080"/>
+  </g>
+  <path d="M180 220 L620 160 L900 300 L840 560 L520 720 L260 640 L120 420Z" fill="#6c7a5a" stroke="#93a07c" stroke-width="4"/>
+  <path d="M1020 360 L1440 300 L1760 460 L1700 760 L1320 900 L1060 760Z" fill="#7a6a56" stroke="#a89479" stroke-width="4"/>
+  <text x="60" y="1030" font-family="Arial" font-size="30" fill="#7fa1ba">FIXTURE MAP - synthetic shapes, not real geography</text>
+</svg>

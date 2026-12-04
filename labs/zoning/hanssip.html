@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Bản đồ vị trí – "Bạn đang ở đây" (mô hình nhà giả 3D bằng SVG)</title>
+<link rel="stylesheet" href="../../promo/mobiwifi/assets/fonts.css">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#111}
+  #stage{position:relative;overflow:hidden;font-family:'Inter',sans-serif}
+  #stage img{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+  #ov{position:absolute;left:0;top:0;width:100%;height:100%}
+  .lbl{font-weight:800;font-size:6.2px;text-anchor:middle;fill:#fff;paint-order:stroke;stroke:#0B1C5C;stroke-width:2.2px;stroke-linejoin:round}
+  .leg{font-weight:700;font-size:6px;fill:#12214f}
+  .legT{font-weight:800;font-size:6px;letter-spacing:.08em;fill:#5a6aa0}
+  .ribbon{font-weight:800;font-size:7px;letter-spacing:.05em;fill:#fff;text-anchor:middle}
+</style>
+</head>
+<body>
+<div id="stage"><img id="base" alt=""><svg id="ov"></svg></div>
+<script>document.write('<script src="' + (new URLSearchParams(location.search).get('data') || 'zones-hanssip.js') + '"><\/script>');</script>
+<script>
+(() => {
+  const Z = window.ZONING, NS = 'http://www.w3.org/2000/svg', ov = document.getElementById('ov'), stage = document.getElementById('stage');
+  const zoom = Z.zoom || 2;
+  stage.style.width = Z.width * zoom + 'px'; stage.style.height = Z.height * zoom + 'px';
+  ov.setAttribute('viewBox', `0 0 ${Z.width} ${Z.height}`);
+  document.getElementById('base').src = Z.image;
+
+  /* ---------- tiện ích hình học ---------- */
+  const el = (t, a = {}, p = ov) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
+  const P = (pts) => pts.map((p) => p.join(',')).join(' ');
+  const poly = (g, pts, a) => el('polygon', { points: P(pts), ...a }, g);
+  const lerp = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+  const mid = (a, b) => lerp(a, b, .5);
+  const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+  const quadPt = (q, u, v) => lerp(lerp(q[0], q[1], u), lerp(q[3], q[2], u), v);   // u dọc cạnh q0→q1, v từ cạnh q0q1 sang q3q2
+  const subQuad = (q, u0, u1, v0, v1) => [quadPt(q, u0, v0), quadPt(q, u1, v0), quadPt(q, u1, v1), quadPt(q, u0, v1)];
+  const area = (q) => q.reduce((s, p, i) => { const n = q[(i + 1) % q.length]; return s + p[0] * n[1] - n[0] * p[1]; }, 0) / 2;
+  const centroid = (pts) => { let a = 0, cx = 0, cy = 0; pts.forEach((p, i) => { const q = pts[(i + 1) % pts.length], f = p[0] * q[1] - q[0] * p[1]; a += f; cx += (p[0] + q[0]) * f; cy += (p[1] + q[1]) * f; }); a *= 3; return Math.abs(a) < 1e-6 ? pts[0] : [cx / a, cy / a]; };
+  const inPoly = (pt, pg) => { let c = false; for (let i = 0, j = pg.length - 1; i < pg.length; j = i++) if ((pg[i][1] > pt[1]) !== (pg[j][1] > pt[1]) && pt[0] < (pg[j][0] - pg[i][0]) * (pt[1] - pg[i][1]) / (pg[j][1] - pg[i][1]) + pg[i][0]) c = !c; return c; };
+  const mix = (hex, to, t) => { const n = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)), a = n(hex), b = n(to); return '#' + a.map((v, i) => Math.round(v + (b[i] - v) * Math.max(0, Math.min(1, t))).toString(16).padStart(2, '0')).join(''); };
+  const rngOf = (s) => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  // tứ giác có cạnh q0→q1 là cạnh DÀI; đa giác khác 4 điểm → lấy khung bao
+  const quadOf = (pts) => {
+    let q = pts.length === 4 ? pts : (() => { const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys); return [[x0, y0], [x1, y0], [x1, y1], [x0, y1]]; })();
+    return dist(q[0], q[1]) >= dist(q[1], q[2]) ? q : [q[1], q[2], q[3], q[0]];
+  };
+  const outN = (fp, i) => { const a = fp[i], b = fp[(i + 1) % fp.length], dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy) || 1, s = Math.sign(area(fp)) || 1; return [s * dy / L, -s * dx / L]; };
+
+  /* ---------- loại & biểu tượng ---------- */
+  const STYLE = {
+    lot:     { name: 'Lô nhà',               icon: 'house' },
+    school:  { name: 'Trường học',           icon: 'school' },
+    admin:   { name: 'Hành chính / dịch vụ', icon: 'admin' },
+    play:    { name: 'Khu vui chơi',         icon: 'play' },
+    park:    { name: 'Công viên / cây xanh', icon: 'tree' },
+    parking: { name: 'Bãi đỗ xe',            icon: 'P' },
+  };
+  const ICON = {
+    house:  (g) => el('path', { d: 'M3 12L12 4l9 8M5.5 10.5V20h13v-9.5M10 20v-5h4v5' }, g),
+    school: (g) => el('path', { d: 'M2 9l10-5 10 5-10 5zM6 11.5V16c3 2.5 9 2.5 12 0v-4.5M22 9v6' }, g),
+    admin:  (g) => el('path', { d: 'M3 9l9-5 9 5M5 10.5V18M9.7 10.5V18M14.3 10.5V18M19 10.5V18M3 20.5h18' }, g),
+    play:   (g) => el('path', { d: 'M4 21L8 3h8l4 18M10 3v13M14 3v13M8.5 16h7' }, g),
+    tree:   (g) => { el('circle', { cx: 12, cy: 9, r: 6, fill: '#fff', stroke: 'none' }, g); el('path', { d: 'M12 14v7' }, g); },
+    P:      (g) => { const t = el('text', { x: 12, y: 18, 'text-anchor': 'middle', 'font-size': 19, 'font-weight': 800, fill: '#fff', stroke: 'none', 'font-family': 'Inter' }, g); t.textContent = 'P'; },
+  };
+  const badge = (parent, x, y, r, color, icon) => {
+    const g = el('g', { transform: `translate(${x} ${y})` }, parent);
+    el('circle', { r, fill: color, stroke: '#fff', 'stroke-width': r * .22 }, g);
+    const k = (r * 1.25) / 24, ig = el('g', { transform: `scale(${k}) translate(-12 -12)`, fill: 'none', stroke: '#fff', 'stroke-width': 2.3, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, g);
+    ICON[icon](ig); return g;
+  };
+
+  /* ---------- defs ---------- */
+  const defs = el('defs');
+  const mkF = (id, a, f) => { const e = el('filter', { id, ...a }, defs); f(e); };
+  mkF('blur', { x: '-30%', y: '-30%', width: '160%', height: '160%' }, (e) => el('feGaussianBlur', { stdDeviation: 1.6 }, e));
+  mkF('glow', { x: '-30%', y: '-60%', width: '160%', height: '220%' }, (e) => el('feGaussianBlur', { stdDeviation: 3.2 }, e));
+  mkF('drop', { x: '-40%', y: '-40%', width: '180%', height: '200%' }, (e) => el('feDropShadow', { dx: 0, dy: 2, stdDeviation: 2, 'flood-color': '#000', 'flood-opacity': .4 }, e));
+  const tg = el('radialGradient', { id: 'tg', cx: .35, cy: .3, r: .8 }, defs);
+  el('stop', { offset: 0, 'stop-color': '#A6E85A' }, tg); el('stop', { offset: .55, 'stop-color': '#47A93A' }, tg); el('stop', { offset: 1, 'stop-color': '#1F6B2C' }, tg);
+
+  el('rect', { width: Z.width, height: Z.height, fill: '#fff', opacity: Z.fade ?? .25 });   // làm nhạt ảnh nền
+
+  const zs = Z.zones.filter((z) => z.pts.length > 2).map((z) => ({ ...z, type: z.type || 'lot', c: centroid(z.pts) }));
+  const FH = Z.floorH || 2.3;                       // chiều cao một tầng (pixel ảnh)
+  const ROOFS = Z.roofs || ['#D9382B', '#2F6FDB'];  // mái nhà phố xen kẽ đỏ / xanh như phối cảnh
+  const H_OF = (z) => z.type === 'lot' ? (z.floors || 4) * FH : (z.type === 'school' || z.type === 'admin') ? (z.floors || 3) * 2.8 : 0;
+
+  /* ---------- 1) nền từng vùng (phẳng) ---------- */
+  zs.forEach((z) => {
+    const g = el('g');
+    const flat = z.type === 'play' || z.type === 'park' || z.type === 'parking';
+    poly(g, z.pts, { fill: z.color, 'fill-opacity': flat ? .38 : .5, stroke: '#fff', 'stroke-width': flat ? 1.4 : 1.1, 'stroke-linejoin': 'round', 'stroke-dasharray': flat ? '4 2.5' : '' });
+    if (z.type === 'parking') {                      // vạch kẻ chỗ đỗ
+      const q = quadOf(z.pts), n = Math.max(2, Math.floor(dist(q[0], q[1]) / 5.2));
+      for (let i = 0; i <= n; i++) [[.08, .42], [.58, .92]].forEach(([a, b]) => el('line', { x1: quadPt(q, i / n, a)[0], y1: quadPt(q, i / n, a)[1], x2: quadPt(q, i / n, b)[0], y2: quadPt(q, i / n, b)[1], stroke: '#fff', 'stroke-width': .6, opacity: .9 }, g));
+    }
+  });
+
+  /* ---------- 2) bóng đổ ---------- */
+  const sg = el('g', { filter: 'url(#blur)', opacity: .34 });
+  const shadow = (fp, H) => { poly(sg, fp.map(([x, y]) => [x + H * .55, y + H * .18]), { fill: '#0b1233' }); poly(sg, fp, { fill: '#0b1233' }); };
+
+  /* ---------- 3) mô hình 3D: danh sách vẽ xa → gần ---------- */
+  const items = [], add = (key, fn) => items.push({ key, fn });
+  const U = (p, h) => [p[0], p[1] - h];
+  const shadeRoof = (roof, nx, ny) => { const l = .5 - .3 * nx + .2 * ny; return l > .5 ? mix(roof, '#ffffff', (l - .5) * 1.1) : mix(roof, '#0d1230', (.5 - l) * 1.1); };
+
+  // tường + cửa sổ cho các cạnh quay về phía người xem
+  function walls(g, fp, H, F) {
+    fp.forEach((a, i) => {
+      const [nx, ny] = outN(fp, i); if (ny <= .12) return;
+      const b = fp[(i + 1) % fp.length], dx = b[0] - a[0], dy = b[1] - a[1], w = Math.hypot(dx, dy);
+      poly(g, [a, b, U(b, H), U(a, H)], { fill: mix('#F4F1E7', '#5d6585', (1 - ny) * .4 + (nx > 0 ? .1 : 0)), stroke: '#a9a79c', 'stroke-width': .3, 'stroke-linejoin': 'round' });
+      if (w < 2.6) return;
+      const K = Math.max(1, Math.floor(w / 3.4)), pt = (s, t) => [a[0] + dx * s, a[1] + dy * s - H * t];
+      for (let f = 0; f < F; f++) for (let k = 0; k < K; k++) {
+        const c = .08 + .84 * (k + .5) / K, hw = .84 / K * .27, t0 = (f + .3) / F, t1 = (f + .74) / F;
+        poly(g, [pt(c - hw, t0), pt(c + hw, t0), pt(c + hw, t1), pt(c - hw, t1)], { fill: f === 0 ? '#4F86B8' : '#7DB3E2', stroke: 'none' });
+      }
+    });
+  }
+  // mái hai dốc (nhà phố)
+  function gable(g, fp, H, r, roof) {
+    const [a, b, c, d] = fp, A = U(a, H), B = U(b, H), C = U(c, H), D = U(d, H), m1 = U(mid(a, b), H + r), m2 = U(mid(d, c), H + r), ctr = centroid(fp);
+    [[[A, m1, m2, D], mid(a, d)], [[m1, B, C, m2], mid(b, c)]].map(([f, e]) => [f, e, Math.hypot(e[0] - ctr[0], e[1] - ctr[1]) || 1])
+      .sort((p, q) => p[1][1] - q[1][1]).forEach(([f, e, L]) => poly(g, f, { fill: shadeRoof(roof, (e[0] - ctr[0]) / L, (e[1] - ctr[1]) / L), stroke: mix(roof, '#0d1230', .45), 'stroke-width': .3, 'stroke-linejoin': 'round' }));
+    [[0, [A, B, m1]], [2, [C, D, m2]]].forEach(([i, tri]) => { if (outN(fp, i)[1] > .12) poly(g, tri, { fill: '#EFEBDF', stroke: '#a9a79c', 'stroke-width': .3, 'stroke-linejoin': 'round' }); });
+  }
+  // mái bằng (giống phối cảnh: mái tô đỏ/xanh, có gờ sáng)
+  function flatRoof(g, fp, H, roof) {
+    poly(g, fp.map((p) => U(p, H)), { fill: roof, stroke: '#fff', 'stroke-width': .45, 'stroke-linejoin': 'round' });
+    poly(g, subQuad(fp, .14, .86, .1, .9).map((p) => U(p, H)), { fill: mix(roof, '#ffffff', .2), stroke: mix(roof, '#0d1230', .3), 'stroke-width': .25 });
+    const a = U(mid(fp[0], fp[1]), H), b = U(mid(fp[3], fp[2]), H);
+    el('line', { x1: a[0], y1: a[1], x2: b[0], y2: b[1], stroke: mix(roof, '#0d1230', .35), 'stroke-width': .3 }, g);
+  }
+  // mái chóp bốn mặt (trường học / hành chính)
+  function hip(g, fp, H, r, roof) {
+    const [a, b, c, d] = fp, A = U(a, H), B = U(b, H), C = U(c, H), D = U(d, H), r1 = U(quadPt(fp, .16, .5), H + r), r2 = U(quadPt(fp, .84, .5), H + r), ctr = centroid(fp);
+    [[[A, B, r2, r1], mid(a, b)], [[D, C, r2, r1], mid(d, c)], [[A, D, r1], mid(a, d)], [[B, C, r2], mid(b, c)]].map(([f, e]) => [f, e, Math.hypot(e[0] - ctr[0], e[1] - ctr[1]) || 1])
+      .sort((p, q) => p[1][1] - q[1][1]).forEach(([f, e, L]) => poly(g, f, { fill: shadeRoof(roof, (e[0] - ctr[0]) / L, (e[1] - ctr[1]) / L), stroke: mix(roof, '#0d1230', .45), 'stroke-width': .35, 'stroke-linejoin': 'round' }));
+  }
+  const tree = (x, y, r) => add(y, (g) => {
+    el('ellipse', { cx: x + r * .6, cy: y + r * .2, rx: r * 1.15, ry: r * .5, fill: '#0b1233', opacity: .28 }, g);
+    el('line', { x1: x, y1: y, x2: x, y2: y - r * 1.1, stroke: '#6b4a2b', 'stroke-width': r * .36, 'stroke-linecap': 'round' }, g);
+    el('circle', { cx: x, cy: y - r * 1.65, r, fill: 'url(#tg)' }, g);
+  });
+  const box = (x, y, w, d, h, col) => add(y + d / 2, (g) => {   // hộp nhỏ: xe, kết cấu đồ chơi…
+    poly(g, [[x - w / 2, y + d / 2], [x + w / 2, y + d / 2], [x + w / 2, y + d / 2 - h], [x - w / 2, y + d / 2 - h]], { fill: mix(col, '#0d1230', .35) });
+    poly(g, [[x - w / 2, y - d / 2 - h], [x + w / 2, y - d / 2 - h], [x + w / 2, y + d / 2 - h], [x - w / 2, y + d / 2 - h]], { fill: col, stroke: mix(col, '#0d1230', .4), 'stroke-width': .25 });
+  });
+
+  zs.forEach((z, zi) => {
+    const q = quadOf(z.pts), H = H_OF(z), rnd = rngOf((z.num || zi + 1) * 7919);
+    if (z.type === 'lot' && z.pts.length === 4) {
+      // chia dãy nhà phố: mỗi căn là một khối có mái + cửa sổ từng tầng
+      const roof = z.roof || ROOFS[zi % ROOFS.length], n = Math.max(1, Math.round(dist(q[0], q[1]) / (z.unitW || 7))), F = z.floors || 4, gap = .07 / n;
+      for (let i = 0; i < n; i++) {
+        const fp = subQuad(q, i / n + gap, (i + 1) / n - gap, .1, .9);
+        shadow(fp, H);
+        add(Math.max(...fp.map((p) => p[1])), (g) => { walls(g, fp, H, F); (z.roofStyle === 'gable' ? gable(g, fp, H, 2.2, roof) : flatRoof(g, fp, H, roof)); });
+      }
+    } else if (z.type === 'school' || z.type === 'admin') {
+      const fp = subQuad(q, .06, .94, .2, .72), roof = z.roof || (z.type === 'school' ? '#D9382B' : '#2F6FDB');
+      shadow(fp, H);
+      add(Math.max(...fp.map((p) => p[1])), (g) => { walls(g, fp, H, z.floors || 3); hip(g, fp, H, 3.6, roof); });
+      [[.12, .9], [.88, .9]].forEach(([u, v]) => { const p = quadPt(q, u, v); tree(p[0], p[1], 2.4); });
+    } else if (z.type === 'park') {
+      const xs = z.pts.map((p) => p[0]), ys = z.pts.map((p) => p[1]), step = z.treeGap || 16;
+      for (let y = Math.min(...ys) + 5; y < Math.max(...ys); y += step) for (let x = Math.min(...xs) + 5; x < Math.max(...xs); x += step) {
+        const p = [x + (rnd() - .5) * 7, y + (rnd() - .5) * 7]; if (inPoly(p, z.pts)) tree(p[0], p[1], 2.6 + rnd() * 1.2);
+      }
+    } else if (z.type === 'play') {
+      const at = (u, v) => quadPt(q, u, v);
+      const [sx, sy] = at(.28, .55), [lx, ly] = at(.62, .5), [wx, wy] = at(.82, .7);
+      add(sy, (g) => {          // xích đu
+        el('path', { d: `M${sx - 4.5} ${sy}L${sx - 2.2} ${sy - 7}H${sx + 2.2}L${sx + 4.5} ${sy}`, fill: 'none', stroke: '#E8372C', 'stroke-width': .9, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, g);
+        [-1.3, 1.3].forEach((o) => el('line', { x1: sx + o, y1: sy - 7, x2: sx + o, y2: sy - 2.6, stroke: '#444', 'stroke-width': .35 }, g));
+        el('rect', { x: sx - 2.2, y: sy - 2.8, width: 4.4, height: 1, rx: .4, fill: '#FFC21A' }, g);
+      });
+      add(ly, (g) => {          // cầu trượt
+        poly(g, [[lx + 1, ly - 7], [lx + 9, ly], [lx + 6.6, ly + .6], [lx - .2, ly - 4]], { fill: '#38CFFF', stroke: '#1b8fb8', 'stroke-width': .3 });
+        poly(g, [[lx - 2.2, ly - 8], [lx + 2.2, ly - 8], [lx + 2.2, ly], [lx - 2.2, ly]], { fill: '#FFC21A', stroke: '#b08400', 'stroke-width': .3 });
+        poly(g, [[lx - 3, ly - 8], [lx, ly - 11.5], [lx + 3, ly - 8]], { fill: '#E8372C' });
+      });
+      add(wy, (g) => {          // bập bênh
+        el('line', { x1: wx - 5, y1: wy - 1.2, x2: wx + 5, y2: wy - 3.6, stroke: '#7C4DFF', 'stroke-width': 1.1, 'stroke-linecap': 'round' }, g);
+        poly(g, [[wx - 1.6, wy], [wx, wy - 3.2], [wx + 1.6, wy]], { fill: '#444' });
+      });
+      [[.08, .85], [.93, .2]].forEach(([u, v]) => { const p = at(u, v); tree(p[0], p[1], 2.6); });
+    } else if (z.type === 'parking') {
+      const n = Math.max(2, Math.floor(dist(q[0], q[1]) / 5.2)), cols = ['#E8372C', '#2F6FDB', '#F4F1E7', '#FFC21A', '#333a4d'];
+      for (let i = 0; i < n; i++) [.25, .75].forEach((v) => { if (rnd() < .5) { const p = quadPt(q, (i + .5) / n, v); box(p[0], p[1], 3, 5, 1.8, cols[Math.floor(rnd() * cols.length)]); } });
+    } else {                        // đa giác khác → khối đùn đơn giản
+      const fp = z.pts; shadow(fp, H || 4);
+      add(Math.max(...fp.map((p) => p[1])), (g) => { walls(g, fp, H || 4, 2); poly(g, fp.map((p) => U(p, H || 4)), { fill: mix(z.color, '#fff', .2), stroke: '#fff', 'stroke-width': .6 }); });
+    }
+  });
+  items.sort((a, b) => a.key - b.key).forEach((it) => it.fn(el('g')));
+
+  /* ---------- 4) nhãn ---------- */
+  zs.forEach((z) => {
+    const H = H_OF(z), [cx, cy0] = z.label || z.c, cy = cy0 - H * .55, g = el('g', { filter: 'url(#drop)' });
+    if (z.type !== 'lot') {
+      badge(g, cx, cy - 3.4, 6.6, z.color, STYLE[z.type].icon);
+      el('text', { class: 'lbl', x: cx, y: cy + 9 }, g).textContent = z.name;
+    } else {
+      el('text', { class: 'lbl', x: cx, y: cy + (z.here ? 9 : 2.2) }, g).textContent = z.name;   // lô có ghim: nhãn nằm dưới mũi ghim
+    }
+  });
+
+  /* ---------- 5) ghim "Bạn đang ở đây" ---------- */
+  const here = zs.find((z) => z.here);
+  if (here) {
+    const H = H_OF(here);
+    poly(ov, here.pts, { fill: 'none', stroke: '#FFD400', 'stroke-width': 4, 'stroke-linejoin': 'round', filter: 'url(#glow)', opacity: .95 });
+    poly(ov, here.pts, { fill: 'none', stroke: '#FFD400', 'stroke-width': 1.6, 'stroke-linejoin': 'round' });
+    const [px, py0] = here.label || here.c, py = py0 - H * .55, top = Math.min(...here.pts.map((p) => p[1])) - H - 2;
+    const g = el('g', { filter: 'url(#drop)' });
+    [[6, .9], [13, .35]].forEach(([r, o], i) => {
+      const e = el('ellipse', { cx: px, cy: py, rx: r, ry: r * .45, fill: 'none', stroke: '#E8372C', 'stroke-width': 1.4, opacity: o }, g);
+      el('animate', { attributeName: 'rx', values: `${r};${r + 10};${r}`, dur: '1.8s', repeatCount: 'indefinite', begin: i * .3 + 's' }, e);
+    });
+    const pg = el('g', { transform: `translate(${px} ${py}) scale(.62)` }, g);
+    el('path', { d: 'M0 0C-9 -14 -17 -22 -17 -34a17 17 0 1 1 34 0C17 -22 9 -14 0 0Z', fill: '#E8372C', stroke: '#fff', 'stroke-width': 3 }, pg);
+    el('circle', { cx: 0, cy: -34, r: 7, fill: '#fff' }, pg);
+    if (Z.hereText) {
+      const w = Z.hereText.length * 4.9 + 14, ry = Math.min(top - 8, py - 28), rg = el('g', { transform: `translate(${px} ${ry})` }, g);
+      el('rect', { x: -w / 2, y: -8, width: w, height: 16, rx: 8, fill: '#E8372C', stroke: '#fff', 'stroke-width': 1.5 }, rg);
+      el('path', { d: 'M-4 7.5L0 13l4-5.5', fill: '#E8372C' }, rg);
+      el('text', { class: 'ribbon', y: 2.8 }, rg).textContent = Z.hereText;
+    }
+  }
+
+  /* ---------- 6) chú giải ---------- */
+  const types = [...new Set(zs.map((z) => z.type))];
+  if (types.length) {
+    const lp = Z.legendPos || [8, null], rowH = 14, w = 108, h = 18 + types.length * rowH, ly = lp[1] ?? (Z.height - 40 - h);
+    const g = el('g', { transform: `translate(${lp[0]} ${ly})`, filter: 'url(#drop)' });
+    el('rect', { width: w, height: h, rx: 6, fill: '#fff', 'fill-opacity': .94, stroke: '#d5dcf0', 'stroke-width': .8 }, g);
+    el('text', { class: 'legT', x: 8, y: 11 }, g).textContent = 'CHÚ GIẢI';
+    types.forEach((k, i) => {
+      const y = 18 + i * rowH + 6, z = zs.find((q) => q.type === k);
+      badge(g, 14, y + 1, 5, z.color, STYLE[k].icon);
+      el('text', { class: 'leg', x: 24, y: y + 3 }, g).textContent = STYLE[k].name;
+    });
+  }
+
+  window.__ready = document.getElementById('base').decode ? document.getElementById('base').decode().catch(() => {}) : Promise.resolve();
+})();
+</script>
+</body>
+</html>

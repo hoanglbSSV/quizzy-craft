@@ -1,6 +1,6 @@
 /* =====================================================================
    VIDEO SHORTS (≤ 58s, dọc 1080x1920): "Guess the Minecraft Block!" — 4 câu trích từ bản 10 phút
-   Trang dựng: zoom.html  —  node tools/render.mjs --page=zoom.html --data=videos/minecraft-zoom-short.js --formats=shorts
+   Trang dựng: quiz/zoom.html  —  node tools/render.mjs --page=quiz/zoom.html --data=videos/minecraft-zoom-short.js --formats=shorts
    Dùng lại ảnh + thoại q/a của bản dài (q03, a03, q09, a09, q21, a21, q28, a28) + 2 file riêng: short-hook.mp3, short-outro.mp3.
    Thời lượng: hook 5,8 + 4 × hỏi 8 + đáp (4 / 3,7 / 4,2 / 4) + outro 4,3 = 58s (chỉnh theo độ dài thoại thật). Đồng hồ đếm 6s từ giây 2; zoom ra ở giây 4,4 và 6,2.
    ===================================================================== */

@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Chấm điểm phân khu</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;display:flex;height:100vh;font:14px/1.4 'Segoe UI',Arial,sans-serif;background:#14161c;color:#e8ebf5;overflow:hidden}
+  #wrap{flex:1;position:relative;min-width:0}
+  #cv{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair;display:block}
+  #hud{position:absolute;left:10px;bottom:10px;padding:6px 10px;border-radius:8px;background:rgba(10,12,20,.82);font-size:12.5px;pointer-events:none}
+  aside{width:350px;overflow:auto;padding:14px;background:#222633;border-left:1px solid #384056}
+  h3{margin:14px 0 6px;font-size:13px;letter-spacing:.06em;color:#9fb0d8;text-transform:uppercase}
+  h3:first-child{margin-top:0}
+  .zone{display:flex;align-items:center;gap:6px;padding:6px;border-radius:8px;border:2px solid transparent;background:#2b3042;margin-bottom:6px}
+  .zone.act{border-color:#5ab0ff;background:#323a55}
+  .zone input[type=text]{flex:1;min-width:0;padding:5px 7px;border-radius:6px;border:1px solid #475070;background:#171a25;color:#fff;font-weight:600}
+  .zone input[type=color]{width:34px;height:30px;border:0;background:none;padding:0}
+  .zone .n{width:22px;height:22px;border-radius:50%;background:#fff;color:#111;font-weight:800;text-align:center;line-height:22px;font-size:12px;flex:none}
+  .zone small{color:#9aa6c8;flex:none}
+  button{padding:7px 10px;border-radius:7px;border:1px solid #4a5578;background:#34405f;color:#fff;cursor:pointer;font-size:13px}
+  button:hover{background:#40507a}
+  button.p{background:#1d6fe0;border-color:#4a95ff}
+  button.on{background:#e08a1d;border-color:#ffc26b}
+  .row{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+  label.f{display:block;margin:5px 0 2px;color:#aab6d6;font-size:12.5px}
+  input.t{width:100%;padding:6px 8px;border-radius:6px;border:1px solid #475070;background:#171a25;color:#fff}
+  .help{font-size:12.5px;color:#aeb9d8;background:#1a1d29;border-radius:8px;padding:9px 10px}
+  .help b{color:#fff}
+  textarea{width:100%;height:120px;margin-top:6px;border-radius:6px;border:1px solid #475070;background:#101320;color:#bfe3ff;font:12px Consolas,monospace}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="cv"></canvas><div id="hud">đang tải…</div></div>
+<aside>
+  <h3>Cách dùng</h3>
+  <div class="help">
+    <b>Click</b> lên ảnh: thêm điểm vào phân khu đang chọn (click gần một cạnh thì chèn vào cạnh đó).<br>
+    <b>Kéo</b> điểm để chỉnh · <b>Chuột phải</b> hoặc <b>Alt+click</b> lên điểm: xoá · <b>Backspace</b>: xoá điểm cuối · <b>Ctrl+Z</b>: hoàn tác.<br>
+    <b>Giữ Shift</b> khi click: khoá ngang/dọc so với điểm trước.<br>
+    <b>Lăn chuột</b>: phóng to/thu nhỏ · <b>giữ Space + kéo</b> (hoặc chuột giữa): di chuyển ảnh.<br>
+    Ảnh phối cảnh nhìn từ trên: cạnh nhà chạy theo hướng phối cảnh, hãy click bám theo mép thật của khối nhà/đường.
+  </div>
+
+  <h3>Phân khu</h3>
+  <div id="zones"></div>
+  <div class="row">
+    <button class="p" id="add">+ Thêm phân khu</button>
+    <button id="lab">Đặt vị trí nhãn</button>
+    <button id="clr">Xoá hết điểm vùng này</button>
+  </div>
+
+  <h3>Tiêu đề &amp; hiển thị</h3>
+  <label class="f">Tiêu đề lớn</label><input class="t" id="tBig">
+  <label class="f">Dòng phụ</label><input class="t" id="tSub">
+  <label class="f">Ghi chú nhỏ (để trống nếu không cần)</label><input class="t" id="tNote">
+  <label class="f">Độ tối phần ngoài phân khu: <span id="dimV"></span></label><input type="range" id="dim" min="0" max="0.7" step="0.02" style="width:100%">
+  <label><input type="checkbox" id="prev" checked> Xem trước kiểu phủ (làm tối ngoài vùng)</label>
+
+  <h3>Lưu</h3>
+  <div class="row">
+    <button class="p" id="dl">Tải zones.js</button>
+    <button id="cp">Sao chép mã</button>
+    <button id="img">Chọn ảnh khác…</button>
+  </div>
+  <input type="file" id="file" accept="image/*" hidden>
+  <div class="help">Tải file về, đặt vào thư mục <b>labs/zoning/</b>, rồi chụp:<br><b>node labs/zoning/tools/zoning-snap.mjs --data=labs/zoning/&lt;tên-file&gt;.js --out=out/zoning/ten.png</b><br>Ảnh nền phải nằm trong <b>labs/zoning/assets/</b> (đường dẫn ghi trong file).</div>
+  <textarea id="out" readonly placeholder="Mã sẽ hiện ở đây sau khi bấm Sao chép"></textarea>
+</aside>
+
+<script>
+// nạp dữ liệu ban đầu: ?data=zones-xxx.js (mặc định zones-test.js)
+document.write('<script src="' + (new URLSearchParams(location.search).get('data') || 'zones-test.js') + '"><\/script>');
+</script>
+<script>
+(() => {
+  const Z = JSON.parse(JSON.stringify(window.ZONING || { image: 'assets/base-test.jpg', width: 2048, height: 1200, title: { big: '', sub: '', note: '' }, dim: .38, zones: [] }));
+  Z.zones.forEach((z, i) => { z.num = i + 1; z.pts = z.pts || []; });
+  const COLORS = ['#FFC21A', '#2EE6A6', '#38CFFF', '#FF6B8B', '#B58CFF', '#FF9A3D'];
+  const cv = document.getElementById('cv'), hud = document.getElementById('hud'), $ = (id) => document.getElementById(id);
+  const img = new Image();
+  let active = 0, labelMode = false, V = { s: 1, x: 0, y: 0 }, hist = [], drag = null, pan = null, space = false, mouse = [0, 0];
+  const ctx = cv.getContext('2d');
+
+  /* ---------- tiện ích ---------- */
+  const snap = () => { hist.push(JSON.stringify(Z.zones)); if (hist.length > 100) hist.shift(); };
+  const undo = () => { if (!hist.length) return; Z.zones = JSON.parse(hist.pop()); active = Math.min(active, Z.zones.length - 1); buildPanel(); draw(); };
+  const toScr = (p) => [p[0] * V.s + V.x, p[1] * V.s + V.y];
+  const toImg = (sx, sy) => [(sx - V.x) / V.s, (sy - V.y) / V.s];
+  const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+  const segD = (p, a, b) => { const dx = b[0] - a[0], dy = b[1] - a[1], L = dx * dx + dy * dy || 1, t = Math.max(0, Math.min(1, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / L)); return [dist(p, [a[0] + t * dx, a[1] + t * dy]), t]; };
+  const az = () => Z.zones[active];
+
+  function fit() {
+    const r = cv.parentElement.getBoundingClientRect(); cv.width = r.width; cv.height = r.height;
+    V.s = Math.min(cv.width / Z.width, cv.height / Z.height) * .98; V.x = (cv.width - Z.width * V.s) / 2; V.y = (cv.height - Z.height * V.s) / 2; draw();
+  }
+
+  /* ---------- vẽ ---------- */
+  const poly = (c, pts) => { if (!pts.length) return; c.moveTo(pts[0][0], pts[0][1]); for (let i = 1; i < pts.length; i++) c.lineTo(pts[i][0], pts[i][1]); c.closePath(); };
+  function draw() {
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = '#0c0e14'; ctx.fillRect(0, 0, cv.width, cv.height);
+    ctx.setTransform(V.s, 0, 0, V.s, V.x, V.y);
+    if (img.complete && img.naturalWidth) ctx.drawImage(img, 0, 0, Z.width, Z.height);
+    const pv = $('prev').checked, k = 1 / V.s;
+    if (pv && Z.zones.some((z) => z.pts.length > 2)) { ctx.fillStyle = `rgba(4,16,51,${Z.dim})`; ctx.beginPath(); ctx.rect(0, 0, Z.width, Z.height); Z.zones.forEach((z) => { if (z.pts.length > 2) poly(ctx, z.pts); }); ctx.fill('evenodd'); }
+    Z.zones.forEach((z, zi) => {
+      const on = zi === active;
+      if (z.pts.length > 1) {
+        ctx.beginPath(); poly(ctx, z.pts);
+        ctx.fillStyle = z.color + (pv ? '44' : '30'); if (z.pts.length > 2) ctx.fill();
+        ctx.lineJoin = 'round'; ctx.lineWidth = (on ? 4 : 3) * k; ctx.strokeStyle = on ? '#fff' : z.color; ctx.stroke();
+        if (on) { ctx.lineWidth = 2 * k; ctx.strokeStyle = z.color; ctx.stroke(); }
+      }
+      if (on) z.pts.forEach((p, i) => {
+        ctx.beginPath(); ctx.arc(p[0], p[1], (i === 0 ? 8 : 6) * k, 0, 7); ctx.fillStyle = i === 0 ? '#fff' : z.color; ctx.fill(); ctx.lineWidth = 2 * k; ctx.strokeStyle = '#000'; ctx.stroke();
+      });
+      const lb = z.label; if (lb) {
+        ctx.beginPath(); ctx.arc(lb[0], lb[1], 13 * k, 0, 7); ctx.fillStyle = z.color; ctx.fill(); ctx.lineWidth = 3 * k; ctx.strokeStyle = '#fff'; ctx.stroke();
+        ctx.fillStyle = '#0A164D'; ctx.font = `800 ${15 * k}px Segoe UI,Arial`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(z.num, lb[0], lb[1] + k);
+      }
+    });
+    document.querySelectorAll('#zones .zone small').forEach((e, i) => { if (Z.zones[i]) e.textContent = Z.zones[i].pts.length + 'đ'; });
+    const z = az();
+    hud.textContent = `ảnh ${Z.width}×${Z.height} · con trỏ (${Math.round(mouse[0])}, ${Math.round(mouse[1])}) · phóng ${Math.round(V.s * 100)}%` + (z ? ` · "${z.name}": ${z.pts.length} điểm` : '') + (labelMode ? ' · ĐANG ĐẶT NHÃN: click vị trí nhãn' : '');
+  }
+
+  /* ---------- chuột ---------- */
+  const hitPt = (sx, sy) => { const z = az(); if (!z) return -1; for (let i = z.pts.length - 1; i >= 0; i--) { const s = toScr(z.pts[i]); if (Math.hypot(s[0] - sx, s[1] - sy) < 11) return i; } return -1; };
+  const pos = (e) => { const r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  cv.addEventListener('contextmenu', (e) => { e.preventDefault(); const [sx, sy] = pos(e), i = hitPt(sx, sy); if (i >= 0) { snap(); az().pts.splice(i, 1); draw(); } });
+  cv.addEventListener('mousedown', (e) => {
+    const [sx, sy] = pos(e);
+    if (e.button === 1 || (e.button === 0 && space)) { pan = { sx, sy, x: V.x, y: V.y }; e.preventDefault(); return; }
+    if (e.button !== 0 || !az()) return;
+    const i = hitPt(sx, sy);
+    if (e.altKey && i >= 0) { snap(); az().pts.splice(i, 1); draw(); return; }
+    if (labelMode) { snap(); az().label = toImg(sx, sy).map(Math.round); labelMode = false; $('lab').classList.remove('on'); draw(); return; }
+    if (i >= 0) { snap(); drag = i; return; }
+    let p = toImg(sx, sy); const pts = az().pts;
+    if (e.shiftKey && pts.length) { const q = pts[pts.length - 1]; if (Math.abs(p[0] - q[0]) > Math.abs(p[1] - q[1])) p[1] = q[1]; else p[0] = q[0]; }
+    p = p.map(Math.round); snap();
+    let at = pts.length, best = 9 / V.s;                       // click sát một cạnh → chèn vào cạnh đó
+    if (pts.length > 2) for (let j = 0; j < pts.length; j++) { const [d] = segD(p, pts[j], pts[(j + 1) % pts.length]); if (d < best) { best = d; at = j + 1; } }
+    pts.splice(at, 0, p); drag = at; draw();
+  });
+  addEventListener('mousemove', (e) => {
+    const [sx, sy] = pos(e); mouse = toImg(sx, sy);
+    if (pan) { V.x = pan.x + sx - pan.sx; V.y = pan.y + sy - pan.sy; }
+    else if (drag != null && az()) { let p = mouse.slice(); const pts = az().pts; if (e.shiftKey && pts.length > 1) { const q = pts[(drag - 1 + pts.length) % pts.length]; if (Math.abs(p[0] - q[0]) > Math.abs(p[1] - q[1])) p[1] = q[1]; else p[0] = q[0]; } pts[drag] = p.map(Math.round); }
+    draw();
+  });
+  addEventListener('mouseup', () => { drag = null; pan = null; });
+  cv.addEventListener('wheel', (e) => {
+    e.preventDefault(); const [sx, sy] = pos(e), f = e.deltaY < 0 ? 1.18 : 1 / 1.18, ns = Math.max(.15, Math.min(12, V.s * f));
+    V.x = sx - (sx - V.x) * ns / V.s; V.y = sy - (sy - V.y) * ns / V.s; V.s = ns; draw();
+  }, { passive: false });
+  addEventListener('keydown', (e) => {
+    if (/INPUT|TEXTAREA/.test(document.activeElement.tagName) && e.key !== 'Escape') return;
+    if (e.code === 'Space') { space = true; cv.style.cursor = 'grab'; e.preventDefault(); }
+    else if (e.key === 'Backspace' && az()) { e.preventDefault(); snap(); az().pts.pop(); draw(); }
+    else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); undo(); }
+    else if (e.key === 'Escape') { labelMode = false; $('lab').classList.remove('on'); draw(); }
+  });
+  addEventListener('keyup', (e) => { if (e.code === 'Space') { space = false; cv.style.cursor = 'crosshair'; } });
+  addEventListener('resize', fit);
+
+  /* ---------- bảng điều khiển ---------- */
+  function buildPanel() {
+    const box = $('zones'); box.innerHTML = '';
+    Z.zones.forEach((z, i) => {
+      const d = document.createElement('div'); d.className = 'zone' + (i === active ? ' act' : '');
+      d.innerHTML = `<span class="n">${z.num}</span><input type="text" value="${z.name.replace(/"/g, '&quot;')}"><input type="color" value="${z.color}"><small>${z.pts.length}đ</small><button title="Xoá phân khu">✕</button>`;
+      d.addEventListener('mousedown', (e) => { if (e.target.tagName === 'DIV' || e.target.className === 'n' || e.target.tagName === 'SMALL') { active = i; buildPanel(); draw(); } });
+      const [, name, color, , del] = d.children;
+      name.addEventListener('focus', () => { active = i; [...box.children].forEach((c, j) => c.classList.toggle('act', j === i)); draw(); });
+      name.addEventListener('input', () => { z.name = name.value; });
+      color.addEventListener('input', () => { z.color = color.value; draw(); });
+      del.addEventListener('click', () => { snap(); Z.zones.splice(i, 1); Z.zones.forEach((q, k) => { q.num = k + 1; }); active = Math.max(0, Math.min(active, Z.zones.length - 1)); buildPanel(); draw(); });
+      box.appendChild(d);
+    });
+  }
+  $('add').onclick = () => { snap(); Z.zones.push({ num: Z.zones.length + 1, name: 'PHÂN KHU ' + (Z.zones.length + 1), color: COLORS[Z.zones.length % COLORS.length], pts: [], label: null }); active = Z.zones.length - 1; buildPanel(); draw(); };
+  $('lab').onclick = () => { labelMode = !labelMode; $('lab').classList.toggle('on', labelMode); draw(); };
+  $('clr').onclick = () => { if (az()) { snap(); az().pts = []; buildPanel(); draw(); } };
+  $('prev').onchange = draw;
+  [['tBig', 'big'], ['tSub', 'sub'], ['tNote', 'note']].forEach(([id, k]) => { $(id).value = (Z.title || {})[k] || ''; $(id).oninput = () => { Z.title = Z.title || {}; Z.title[k] = $(id).value; }; });
+  $('dim').value = Z.dim; $('dimV').textContent = Z.dim; $('dim').oninput = () => { Z.dim = +$('dim').value; $('dimV').textContent = Z.dim; draw(); };
+
+  const code = () => {
+    const L = (z) => {
+      const lb = z.label || (() => { const xs = z.pts.map((p) => p[0]), ys = z.pts.map((p) => p[1]); return [Math.round((Math.min(...xs) + Math.max(...xs)) / 2), Math.round(Math.min(...ys) - 70)]; })();
+      return `    { num: ${z.num}, name: ${JSON.stringify(z.name)}, color: '${z.color}',\n      pts: ${JSON.stringify(z.pts)},\n      label: ${JSON.stringify(lb)} },`;
+    };
+    return `// Phân khu — tạo bằng labs/zoning/picker.html (toạ độ theo pixel ảnh nền ${Z.width}×${Z.height}).\nwindow.ZONING = {\n  image: ${JSON.stringify(Z.image)}, width: ${Z.width}, height: ${Z.height},\n  title: ${JSON.stringify(Z.title)},\n  dim: ${Z.dim},\n  zones: [\n${Z.zones.filter((z) => z.pts.length > 2).map(L).join('\n')}\n  ],\n};\n`;
+  };
+  $('cp').onclick = async () => { const t = code(); $('out').value = t; try { await navigator.clipboard.writeText(t); $('cp').textContent = 'Đã sao chép ✓'; setTimeout(() => { $('cp').textContent = 'Sao chép mã'; }, 1500); } catch { $('out').select(); } };
+  $('dl').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([code()], { type: 'text/javascript' })); a.download = 'zones-moi.js'; a.click(); };
+  $('img').onclick = () => $('file').click();
+  $('file').onchange = () => { const f = $('file').files[0]; if (!f) return; Z.image = 'assets/' + f.name; img.src = URL.createObjectURL(f); };
+
+  /* ---------- khởi động ---------- */
+  img.onload = () => { Z.width = img.naturalWidth; Z.height = img.naturalHeight; fit(); };
+  img.src = Z.image;
+  buildPanel(); fit();
+})();
+</script>
+</body>
+</html>

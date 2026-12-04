@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Equal apparent size does not establish equal physical size</title>
+  <desc id="desc">Original explanatory diagram. A smaller nearby object and a larger distant object fit inside the same viewing angle from a camera. This is not a measured reconstruction of any sighting.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0.9" y2="1"><stop stop-color="#171d25"/><stop offset="1" stop-color="#0e1013"/></linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="120" y="143" fill="#d4ae62" font-size="26" letter-spacing="5">IMAGE GEOMETRY</text>
+    <text x="120" y="219" fill="#f2efe8" font-size="58" font-weight="700">Same apparent size. Different real size.</text>
+    <path d="M260 470 L1510 240 L1510 700 Z" fill="#d4ae62" opacity="0.055"/>
+    <path d="M260 470 L1510 240 M260 470 L1510 700" fill="none" stroke="#a8a69e" stroke-width="3" stroke-dasharray="10 12"/>
+    <path d="M260 470 H1570" fill="none" stroke="#56616d" stroke-width="2"/>
+    <path d="M390 446 A133 133 0 0 1 390 494" fill="none" stroke="#d4ae62" stroke-width="5"/>
+    <g fill="#f2efe8" stroke="#0e1013" stroke-width="3">
+      <rect x="182" y="435" width="66" height="64" rx="10"/>
+      <path d="M248 450 L274 436 V504 L248 490 Z"/>
+    </g>
+    <text x="155" y="552" fill="#a8a69e" font-size="30">Camera</text>
+    <path d="M780 374 V566 M760 374 H800 M760 566 H800" fill="none" stroke="#d4ae62" stroke-width="5"/>
+    <rect x="736" y="374" width="88" height="192" rx="40" fill="#d4ae62" fill-opacity="0.17" stroke="#d4ae62" stroke-width="3"/>
+    <path d="M1510 240 V700 M1484 240 H1536 M1484 700 H1536" fill="none" stroke="#93afc1" stroke-width="5"/>
+    <rect x="1405" y="240" width="210" height="460" rx="90" fill="#93afc1" fill-opacity="0.12" stroke="#93afc1" stroke-width="3"/>
+    <text x="620" y="657" fill="#d4ae62" font-size="35" font-weight="600">Smaller / nearer</text>
+    <text x="1325" y="765" fill="#b7ccd8" font-size="35" font-weight="600">Larger / farther</text>
+    <text x="120" y="814" fill="#a8a69e" font-size="29">Illustrative geometry only. Positions and sizes are not sighting measurements.</text>
+  </g>
+</svg>

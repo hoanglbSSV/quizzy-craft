@@ -1,0 +1,4057 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "pentagon-release-08",
+  "title": "Pentagon Release 08 Explained: The Underground \"Exotic Material\" Vault & Mach 2.5 Radar Track",
+  "channelId": "the-impossible-hour",
+  "styleVersion": "v2",
+  "language": "en-US",
+  "format": "landscape",
+  "fps": 30,
+  "targetMinutes": 11,
+  "notes": "Kịch bản đã duyệt 2026-12-03 (bản v1 + phần phụ 1947 theo lựa chọn 2). Motif: bàn hồ sơ mật + radar; bút dạ quang vàng trên trích dẫn thật. Tư liệu chính thức tải từ war.gov/ufo. Vị trí khung tô/callout trên trang PDF và giây zoom của video 2026 sẽ chỉnh khi có file.",
+  "visualStyle": "Bàn hồ sơ mật về đêm: giấy kraft, đèn bàn ấm, bóng than chì; radar xanh lá lạnh làm điểm nhấn; màu đỏ nhận diện kênh cho dấu đóng; vàng bút dạ quang cho trích dẫn. Ảnh AI chỉ dùng cho không khí/tái dựng (luôn gắn nhãn), không tạo tài liệu/con dấu/logo giả trông như thật.",
+  "voiceDirection": "Chỉ đọc lời tiếng Anh Mỹ (en-US). Một giọng nam trầm kiểu phim tài liệu điều tra, nhịp chậm ~130–135 từ/phút, tò mò có tiết chế, khách quan, không giọng kinh dị/trailer. Đọc số đúng như chữ viết. Cách đọc: Bigelow = BIG-uh-loh; Agoura = uh-GOR-uh; Point Mugu = muh-GOO; Rainier = ray-NEER; CENTCOM = SENT-com; UAP, CIA, DIA đọc từng chữ; U-2 = \"U two\"; SR-71 = \"S R seventy-one\". Không đọc mã cue/tên file. Xuất mỗi đoạn một MP3, cắt lặng đầu/cuối, không chèn nhạc.",
+  "style": {
+    "palette": {
+      "warn": "#FFD84A",
+      "paper": "#EDE6D3",
+      "placeholder": "#1A1712"
+    },
+    "labels": {
+      "auto": {
+        "illustration": "Illustration",
+        "reconstruction": "Reconstruction"
+      },
+      "delay": 0.2,
+      "fadeIn": 0.3
+    },
+    "look": {
+      "vignette": 0.38,
+      "grain": 0.08
+    },
+    "timing": {
+      "leadIn": 1,
+      "outro": 3,
+      "defaultGapAfter": 0.45
+    }
+  },
+  "assets": {
+    "d01": {
+      "file": "images/documentary/pentagon-release-08/d01-war-gov-release-08.png",
+      "kind": "document",
+      "source": "official",
+      "credit": "U.S. Department of War · war.gov/ufo",
+      "brief": "Ảnh chụp màn hình trang war.gov/ufo đúng phần tiêu đề \"Release 08: Cleared for Release – Nov. 20, 2026\" và danh sách tài liệu bên dưới. Chụp trình duyệt toàn màn hình 1920×1080 (hoặc lớn hơn), ẩn thanh dấu trang, không có con trỏ chuột.",
+      "where": [
+        "https://www.war.gov/ufo/ → mục \"Release 08: Cleared for Release – Nov. 20, 2026\" → Documents / Videos"
+      ],
+      "focalPoint": [
+        0.35,
+        0.3
+      ],
+      "status": "ready"
+    },
+    "d02": {
+      "file": "images/documentary/pentagon-release-08/d02-d172-cover.png",
+      "kind": "document",
+      "source": "official",
+      "credit": "U.S. Department of War · DOW-UAP-D172",
+      "brief": "Trang bìa (trang 1) của PDF DOW-UAP-D172 – báo cáo 10 tháng của BAASS, 30/7/2009, 538 trang. Xuất trang PDF thành PNG khổ lớn (≥ 2000px chiều cao, 200 dpi), đặt giữa nền tối 16:9 hoặc để nguyên trang dọc – AI sẽ căn.",
+      "where": [
+        "https://www.war.gov/ufo/ → mục \"Release 08: Cleared for Release – Nov. 20, 2026\" → Documents / Videos"
+      ],
+      "focalPoint": [
+        0.5,
+        0.35
+      ],
+      "status": "ready"
+    },
+    "d03": {
+      "file": "images/documentary/pentagon-release-08/d03-d172-exotic-tissue-page.png",
+      "kind": "document",
+      "source": "official",
+      "credit": "U.S. Department of War · DOW-UAP-D172",
+      "brief": "Trang trong D172 có câu chứa cụm \"exotic material or tissue\" (tìm bằng Ctrl+F trong PDF). Xuất trang đó thành PNG khổ lớn. BÁO AI số trang + vị trí dòng (trên/giữa/dưới) để căn khung tô vàng.",
+      "where": [
+        "https://www.war.gov/ufo/ → mục \"Release 08: Cleared for Release – Nov. 20, 2026\" → Documents / Videos"
+      ],
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "note": "Đồng thời kiểm tra: diện tích 5.000 sq ft, tường/sàn/trần dày 3 ft, 15–20 ft đất phủ (⚠ trong script).",
+      "status": "ready"
+    },
+    "d04": {
+      "file": "images/documentary/pentagon-release-08/d04-d172-vault-plan-page.png",
+      "kind": "document",
+      "source": "official",
+      "credit": "U.S. Department of War · DOW-UAP-D172",
+      "brief": "Trang D172 mô tả cơ sở ngầm (kích thước, độ dày tường). Nếu có bản vẽ/sơ đồ hầm thì ưu tiên trang có bản vẽ. Xuất PNG khổ lớn.",
+      "where": [
+        "https://www.war.gov/ufo/ → mục \"Release 08: Cleared for Release – Nov. 20, 2026\" → Documents / Videos"
+      ],
+      "focalPoint": [
+        0.5,
+        0.45
+      ],
+      "status": "ready"
+    },
+    "d05": {
+      "file": "images/documentary/pentagon-release-08/d05-d165-radar-slide.jpg",
+      "kind": "document",
+      "source": "official",
+      "credit": "U.S. Department of War · DOW-UAP-D165",
+      "brief": "Trang/slide trong DOW-UAP-D165 (bản trình bày radar 2023) có hình đường bay hoặc bảng 8 lần phát hiện. Xuất PNG khổ lớn.",
+      "where": [
+        "https://www.war.gov/ufo/ → mục \"Release 08: Cleared for Release – Nov. 20, 2026\" → Documents / Videos"
+      ],
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "status": "ready"
+    },
+    "d06": {
+      "file": "images/documentary/pentagon-release-08/d06-d165-caveat-page.jpg",
+      "kind": "document",
+      "source": "official",
+      "credit": "U.S. Department of War · DOW-UAP-D165",
+      "brief": "Trang D165 có câu phản biện: chu kỳ quét radar 12 giây \"is not sufficient to independently establish that all eight reported detections originated from the same object\". Xuất PNG; báo AI vị trí câu và chép lại NGUYÊN VĂN câu đó (AI sẽ dùng đúng chữ trên màn hình).",
+      "where": [
+        "https://www.war.gov/ufo/ → mục \"Release 08: Cleared for Release – Nov. 20, 2026\" → Documents / Videos"
+      ],
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "status": "ready"
+    },
+    "d08": {
+      "file": "images/documentary/pentagon-release-08/d08-cia-1952-briefing.png",
+      "kind": "document",
+      "source": "official",
+      "credit": "U.S. Department of War · CIA records, Release 08",
+      "brief": "Trang trong bản brief CIA/OSI ngày 14/8/1952 có số ~1.500 báo cáo và 250 vụ tháng 7/1952. Xuất PNG khổ lớn.",
+      "where": [
+        "https://www.war.gov/ufo/ → mục \"Release 08: Cleared for Release – Nov. 20, 2026\" → Documents / Videos"
+      ],
+      "focalPoint": [
+        0.5,
+        0.45
+      ],
+      "note": "Ghi lại giúp mã tài liệu (CIA-UAP-D0xx) và đoạn nói về \"psychological warfare\"/phòng không.",
+      "status": "ready"
+    },
+    "c01": {
+      "file": "images/documentary/pentagon-release-08/c01-centcom-2020.mp4",
+      "kind": "archival",
+      "source": "official",
+      "credit": "U.S. Department of War · CENTCOM video (2020)",
+      "brief": "Video CENTCOM năm 2020 (hồng ngoại, ~20 giây) trong Release 08 – tải nguyên bản, KHÔNG cắt, không thêm chữ. Giữ mp4 H.264.",
+      "where": [
+        "https://www.war.gov/ufo/ → mục \"Release 08: Cleared for Release – Nov. 20, 2026\" → Documents / Videos"
+      ],
+      "note": "Sau khi có file, AI sẽ xem để đặt vòng tròn bám vật thể.",
+      "status": "ready"
+    },
+    "c02": {
+      "file": "images/documentary/pentagon-release-08/c02-centcom-2023.mp4",
+      "kind": "archival",
+      "source": "official",
+      "credit": "U.S. Department of War · CENTCOM video (2023)",
+      "brief": "Video CENTCOM năm 2023 (EO/IR, ~13 giây) – tải nguyên bản.",
+      "where": [
+        "https://www.war.gov/ufo/ → mục \"Release 08: Cleared for Release – Nov. 20, 2026\" → Documents / Videos"
+      ],
+      "status": "ready"
+    },
+    "c03": {
+      "file": "images/documentary/pentagon-release-08/c03-centcom-2026.mp4",
+      "kind": "archival",
+      "source": "official",
+      "credit": "U.S. Department of War · CENTCOM video (2026)",
+      "brief": "Video CENTCOM năm 2026 (~54 giây, nhiều vật thể đi phải → trái, có đoạn zoom và mất dấu) – tải nguyên bản. Báo AI giây bắt đầu đoạn zoom vào 2 vật thể.",
+      "where": [
+        "https://www.war.gov/ufo/ → mục \"Release 08: Cleared for Release – Nov. 20, 2026\" → Documents / Videos"
+      ],
+      "status": "ready"
+    },
+    "a01": {
+      "file": "images/documentary/pentagon-release-08/a01-pentagon-aerial.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "credit": null,
+      "brief": "Ảnh Lầu Năm Góc chụp từ trên cao (toàn cảnh hình ngũ giác), ngang, độ phân giải cao.",
+      "search": [
+        "Pentagon aerial view",
+        "The Pentagon building from above",
+        "Lầu Năm Góc nhìn từ trên cao"
+      ],
+      "where": [
+        "Wikimedia Commons (ảnh DoD/US Navy – public domain)",
+        "DVIDS (dvidshub.net)"
+      ],
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "status": "ready"
+    },
+    "a02": {
+      "file": "images/documentary/pentagon-release-08/a02-dia-seal.webp",
+      "kind": "photo",
+      "source": "photo",
+      "credit": null,
+      "brief": "Con dấu (seal) của Defense Intelligence Agency – bản PNG nền trong/đen, nét sắc.",
+      "search": [
+        "Defense Intelligence Agency seal png",
+        "DIA seal svg"
+      ],
+      "where": [
+        "Wikimedia Commons (seal của cơ quan liên bang – public domain, không dùng để ngụ ý được bảo trợ)"
+      ],
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "status": "ready"
+    },
+    "a03": {
+      "file": "images/documentary/pentagon-release-08/a03-robert-bigelow.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "credit": null,
+      "brief": "Chân dung Robert Bigelow (người sáng lập Bigelow Aerospace), ảnh có giấy phép dùng lại; mặt nằm hơi lệch phải để chừa chỗ tên bên trái dưới.",
+      "search": [
+        "Robert Bigelow portrait",
+        "Robert Bigelow Bigelow Aerospace founder"
+      ],
+      "where": [
+        "Wikimedia Commons",
+        "NASA Image Library (ảnh sự kiện NASA–Bigelow, public domain)"
+      ],
+      "focalPoint": [
+        0.6,
+        0.4
+      ],
+      "status": "ready"
+    },
+    "a04": {
+      "file": "images/documentary/pentagon-release-08/a04-bigelow-aerospace-site.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "credit": null,
+      "brief": "Ảnh khu/toà nhà Bigelow Aerospace ở North Las Vegas (bên ngoài, ban ngày hoặc hoàng hôn).",
+      "search": [
+        "Bigelow Aerospace North Las Vegas facility",
+        "Bigelow Aerospace headquarters building"
+      ],
+      "where": [
+        "Wikimedia Commons",
+        "Flickr (lọc giấy phép CC BY/CC BY-SA)"
+      ],
+      "focalPoint": [
+        0.5,
+        0.55
+      ],
+      "status": "ready"
+    },
+    "a05": {
+      "file": "images/documentary/pentagon-release-08/a05-kelly-johnson.webp",
+      "kind": "photo",
+      "source": "photo",
+      "credit": null,
+      "brief": "Ảnh tư liệu Clarence \"Kelly\" Johnson (kỹ sư trưởng Lockheed), ưu tiên ảnh đen trắng thập niên 1950–60, mặt rõ, lệch phải.",
+      "search": [
+        "Clarence Kelly Johnson Lockheed portrait",
+        "Kelly Johnson Skunk Works photo"
+      ],
+      "where": [
+        "Wikimedia Commons",
+        "San Diego Air & Space Museum Archives trên Flickr (no known copyright restrictions)"
+      ],
+      "focalPoint": [
+        0.6,
+        0.4
+      ],
+      "status": "ready"
+    },
+    "a06": {
+      "file": "images/documentary/pentagon-release-08/a06-u2-spy-plane.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "credit": null,
+      "brief": "Ảnh máy bay do thám U-2 đang bay (ảnh USAF/NASA), nền trời.",
+      "search": [
+        "Lockheed U-2 in flight USAF photo",
+        "U-2 Dragon Lady flight"
+      ],
+      "where": [
+        "Wikimedia Commons (ảnh USAF – public domain)",
+        "af.mil"
+      ],
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "status": "ready"
+    },
+    "a07": {
+      "file": "images/documentary/pentagon-release-08/prepared/a07-sr71-blackbird.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "credit": null,
+      "brief": "Ảnh SR-71 Blackbird đang bay, nền trời tối hoặc trên mây – ảnh dùng 3 lần nên chọn ảnh có khoảng trời trống phía trên để đặt chữ.",
+      "search": [
+        "SR-71 Blackbird in flight NASA",
+        "SR-71 Blackbird USAF photo"
+      ],
+      "where": [
+        "NASA Image Library (images.nasa.gov) – public domain",
+        "Wikimedia Commons"
+      ],
+      "focalPoint": [
+        0.5,
+        0.55
+      ],
+      "status": "ready"
+    },
+    "a08": {
+      "file": "images/documentary/pentagon-release-08/a08-concorde.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "credit": null,
+      "brief": "Ảnh Concorde đang bay (nhìn ngang), ảnh CC có ghi tác giả.",
+      "search": [
+        "Concorde in flight",
+        "Concorde supersonic airliner flying"
+      ],
+      "where": [
+        "Wikimedia Commons (ghi tác giả + giấy phép CC)"
+      ],
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "status": "ready"
+    },
+    "a12": {
+      "file": "images/documentary/pentagon-release-08/prepared/a12-lenticular-cloud.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "credit": null,
+      "brief": "Ảnh thật một đám mây thấu kính (lenticular cloud) hình đĩa trên núi/đồi, ưu tiên lúc hoàng hôn, mây nằm giữa-trên khung.",
+      "search": [
+        "lenticular cloud",
+        "altocumulus lenticularis sunset",
+        "mây thấu kính"
+      ],
+      "where": [
+        "Wikimedia Commons",
+        "Unsplash/Pexels (giấy phép miễn phí)"
+      ],
+      "focalPoint": [
+        0.5,
+        0.4
+      ],
+      "status": "ready"
+    },
+    "a13": {
+      "file": "images/documentary/pentagon-release-08/prepared/a13-mount-rainier.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "credit": null,
+      "brief": "Ảnh núi Rainier (bang Washington) nhìn từ xa, có nhiều khoảng trời phía trên (đồ hoạ 9 đĩa bay bay ngang trời sẽ đặt lên).",
+      "search": [
+        "Mount Rainier from distance sky",
+        "Mount Rainier aerial"
+      ],
+      "where": [
+        "Wikimedia Commons",
+        "NPS (nps.gov/mora – ảnh public domain)"
+      ],
+      "focalPoint": [
+        0.5,
+        0.65
+      ],
+      "status": "ready"
+    },
+    "a14": {
+      "file": "images/documentary/pentagon-release-08/prepared/a14-1947-flying-saucer-headline.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "credit": null,
+      "brief": "Ảnh/scan trang báo Mỹ mùa hè 1947 có tít \"flying saucer\" / \"flying disc\". Ưu tiên báo đã vào public domain hoặc ảnh có giấy phép.",
+      "search": [
+        "1947 newspaper flying saucer headline",
+        "flying disc 1947 newspaper front page",
+        "Chronicling America 1947 flying saucers"
+      ],
+      "where": [
+        "Library of Congress (loc.gov) – kiểm tra rights",
+        "Wikimedia Commons"
+      ],
+      "focalPoint": [
+        0.5,
+        0.4
+      ],
+      "note": "Báo 1947 có thể còn bản quyền – chọn bản có ghi \"no known restrictions\" hoặc bỏ shot này (AI thay bằng chữ).",
+      "status": "ready"
+    },
+    "a15": {
+      "file": "images/documentary/pentagon-release-08/a15-case-files-desk.png",
+      "kind": "illustration",
+      "source": "ai-image",
+      "credit": null,
+      "brief": "Mặt bàn gỗ tối nhìn từ trên xuống chéo, vài tập hồ sơ giấy kraft cũ, kẹp giấy, đèn bàn chiếu một vệt sáng ấm. Nửa trên khung tối, trống để đặt chữ/đồ hoạ. Dùng làm nền cho đồ hoạ \"4 tập hồ sơ\" (4 lần).",
+      "prompt": "Overhead three-quarter view of a dark wooden desk at night, a few worn kraft-paper case folders and loose blank papers, paper clips, a single desk lamp casting a warm pool of light in the lower right, the upper half of the frame falls into deep shadow and stays empty, papers are blank with no readable writing, dark investigative documentary look, charcoal shadows, warm desk-lamp highlights, subtle cool radar-green ambient, fine film grain, 16:9, no text, no logos, no watermark",
+      "focalPoint": [
+        0.6,
+        0.65
+      ],
+      "status": "ready"
+    },
+    "a16": {
+      "file": "images/documentary/pentagon-release-08/a16-empty-vault.png",
+      "kind": "illustration",
+      "source": "ai-image",
+      "credit": null,
+      "brief": "Minh hoạ một hầm bê tông ngầm TRỐNG: tường bê tông dày, kệ thép rỗng, cửa hầm thép nặng mở hé, đèn lạnh. Không có vật thể lạ, không biểu tượng quân đội (vì hầm chưa từng được xác nhận là đã xây).",
+      "prompt": "Interior of an empty underground concrete storage vault, thick poured-concrete walls, rows of empty steel shelving, a heavy steel vault door slightly open in the background, cold overhead fluorescent light, dust in the air, nothing stored on the shelves, no symbols or insignia, wide 24mm lens, dark investigative documentary look, charcoal shadows, warm desk-lamp highlights, subtle cool radar-green ambient, fine film grain, 16:9, no text, no logos, no watermark",
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "status": "ready"
+    },
+    "a17": {
+      "file": "images/documentary/pentagon-release-08/a17-stratosphere-dusk.png",
+      "kind": "illustration",
+      "source": "ai-image",
+      "credit": null,
+      "brief": "Bầu trời rất cao lúc chạng vạng nhìn ngang tầng bình lưu: mây nằm xa bên dưới, đường chân trời cong nhẹ, trời trên xanh đậm gần đen. Không máy bay, không vật thể. Nền cho chương radar (3 lần).",
+      "prompt": "View from 65,000 feet at dusk, layer of clouds far below, a faint curve of the horizon, deep navy-to-black sky above with a thin orange band at the horizon, empty sky with no aircraft or objects, cinematic, fine film grain, 16:9, no text, no logos, no watermark",
+      "focalPoint": [
+        0.5,
+        0.6
+      ],
+      "status": "ready"
+    },
+    "a18": {
+      "file": "images/documentary/pentagon-release-08/a18-ranch-1953-silhouette.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "credit": null,
+      "brief": "Tái dựng: bóng lưng một người đàn ông thập niên 1950 (mũ phớt, áo khoác) đứng trên trang trại đồi khô California lúc hoàng hôn, nhìn về trời phía tây. Không lộ mặt (không phải chân dung Kelly Johnson). Người nhỏ ở 1/3 phải dưới, trời rộng phía trên.",
+      "prompt": "A lone man in 1950s clothing (fedora, work jacket) seen from behind, standing on a dry hillside ranch in Southern California at late afternoon, looking toward the western sky, golden hour, oak trees and chaparral hills, the man small in the lower right third, wide empty sky above, face not visible, archival 1950s color film look, grain, 16:9, no text, no logos, no watermark",
+      "focalPoint": [
+        0.7,
+        0.7
+      ],
+      "status": "ready"
+    },
+    "a19": {
+      "file": "images/documentary/pentagon-release-08/a19-dusk-sky-hills.png",
+      "kind": "illustration",
+      "source": "ai-image",
+      "credit": null,
+      "brief": "Bầu trời hoàng hôn trống phía trên dãy đồi thấp (đồi ở 1/4 dưới khung), không có vật thể nào – AI sẽ tự vẽ vật thể hình elip bằng code.",
+      "prompt": "Wide empty western sky at sunset over low rolling dry hills in Southern California, hills only in the bottom quarter, soft gradient sky from amber to dusky blue, no clouds in the upper half, no objects in the sky, archival 1950s color film look, grain, 16:9, no text, no logos, no watermark",
+      "focalPoint": [
+        0.5,
+        0.4
+      ],
+      "status": "ready"
+    },
+    "a20": {
+      "file": "images/documentary/pentagon-release-08/a20-gulf-night-warship.png",
+      "kind": "illustration",
+      "source": "ai-image",
+      "credit": null,
+      "brief": "Minh hoạ biển đêm Trung Đông, bóng một tàu chiến ở rất xa (bóng đen, không số hiệu, không cờ), bầu trời mờ sương. Dùng cho thẻ chương 3 và câu \"near a U.S. Navy vessel\".",
+      "prompt": "Night seascape in the Persian Gulf, a distant naval warship silhouette on the horizon with no hull numbers or flags, hazy sky, calm dark water with faint reflections, monochrome thermal-camera inspired grey tones, long lens, fine grain, 16:9, no text, no logos, no watermark",
+      "focalPoint": [
+        0.55,
+        0.55
+      ],
+      "status": "ready"
+    },
+    "a21": {
+      "file": "images/documentary/pentagon-release-08/a21-1950s-air-defense-room.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "credit": null,
+      "brief": "Tái dựng phòng radar phòng không thập niên 1950: màn radar tròn phát sáng xanh, người vận hành ngồi quay lưng, bàn vẽ ô lưới. Không phù hiệu/biểu tượng thật.",
+      "prompt": "A 1950s air-defense radar room, round glowing green radar scopes, operators seen from behind in shirt sleeves, a large plotting table with grid lines, cigarette smoke haze, dim room, no insignia, no readable text, archival 1950s photo look, grain, 16:9, no text, no logos, no watermark",
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "status": "ready"
+    },
+    "a22": {
+      "file": "images/documentary/pentagon-release-08/a22-1950s-sky-watchers.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "credit": null,
+      "brief": "Tái dựng: đám đông người Mỹ thập niên 1950 trên phố nhìn lên trời lúc chạng vạng, mặt không rõ nét, nửa trên khung là trời tối để đặt chữ lớn.",
+      "prompt": "A crowd of 1950s American townspeople on a small-town street at dusk, all looking up at the sky, faces soft and indistinct, period clothing and cars, the upper half of the frame is darkening sky, archival 1950s photo look, grain, 16:9, no text, no logos, no watermark",
+      "focalPoint": [
+        0.5,
+        0.7
+      ],
+      "status": "ready"
+    },
+    "c04": {
+      "file": "images/documentary/pentagon-release-08/c04-desk-push.mp4",
+      "kind": "illustration",
+      "source": "ai-video",
+      "credit": null,
+      "brief": "Clip 5 giây từ ảnh a15: máy quay đẩy chậm vào chồng hồ sơ dưới đèn bàn, bụi bay trong vệt sáng.",
+      "prompt": "(dùng ảnh a15 làm khung đầu)",
+      "motionPrompt": "slow push-in toward the folders under the lamp, dust particles drifting in the light beam, no cuts, no new objects, 5 seconds",
+      "status": "ready"
+    },
+    "c05": {
+      "file": "images/documentary/pentagon-release-08/c05-vault-push.mp4",
+      "kind": "illustration",
+      "source": "ai-video",
+      "credit": null,
+      "brief": "Clip 5 giây từ ảnh a16: máy quay trôi chậm vào giữa hầm trống, đèn huỳnh quang chớp nhẹ một lần.",
+      "prompt": "(dùng ảnh a16 làm khung đầu)",
+      "motionPrompt": "slow dolly forward between the empty shelves, one subtle fluorescent light flicker, dust drifting, no cuts, no new objects, 5 seconds",
+      "status": "ready"
+    },
+    "c06": {
+      "file": "images/documentary/pentagon-release-08/c06-above-clouds.mp4",
+      "kind": "illustration",
+      "source": "ai-video",
+      "credit": null,
+      "brief": "Clip 5 giây từ ảnh a17: trôi ngang chậm trên tầng mây lúc chạng vạng.",
+      "prompt": "(dùng ảnh a17 làm khung đầu)",
+      "motionPrompt": "slow lateral drift to the right above the cloud layer, clouds moving slowly below, no aircraft, no cuts, 5 seconds",
+      "status": "ready"
+    },
+    "c08": {
+      "file": "images/documentary/pentagon-release-08/c08-1950s-radar-scope.mp4",
+      "kind": "reconstruction",
+      "source": "ai-video",
+      "credit": null,
+      "brief": "Clip 5 giây từ ảnh a21: đẩy chậm vào màn radar tròn, vạch quét xoay, vài chấm sáng.",
+      "prompt": "(dùng ảnh a21 làm khung đầu)",
+      "motionPrompt": "slow push-in toward the nearest glowing radar scope, the sweep line rotating, a few blips appearing, smoke drifting, no cuts, 5 seconds",
+      "status": "ready"
+    }
+  },
+  "voice": [
+    {
+      "id": "v01",
+      "text": "Exotic material… or tissue.",
+      "file": "audio/documentary/pentagon-release-08/v01.mp3",
+      "status": "ready",
+      "direction": "Mở đầu thì thầm, chậm, ngừng hẳn ở dấu \"…\" rồi mới đọc \"or tissue\"."
+    },
+    {
+      "id": "v02",
+      "text": "That phrase sits inside a five-hundred-thirty-eight-page report, written for a secret Pentagon program, and released to the public for the first time… just two weeks ago.",
+      "file": "audio/documentary/pentagon-release-08/v02.mp3",
+      "status": "ready",
+      "direction": "Đều, chắc; nhấn nhẹ \"secret\" và \"first time\"."
+    },
+    {
+      "id": "v03",
+      "text": "On November twentieth, twenty twenty-six, the Pentagon, now calling itself the Department of War, published its eighth batch of UFO files.",
+      "file": "audio/documentary/pentagon-release-08/v03.mp3",
+      "status": "ready",
+      "direction": "Giọng bản tin điều tra, rõ ngày tháng."
+    },
+    {
+      "id": "v04",
+      "text": "Forty documents. Three military videos.",
+      "file": "audio/documentary/pentagon-release-08/v04.mp3",
+      "status": "ready",
+      "direction": "Hai nhịp ngắn, ngừng giữa hai câu."
+    },
+    {
+      "id": "v05",
+      "text": "Inside them, a plan for an underground vault in Las Vegas. A radar track moving at two and a half times the speed of sound.",
+      "file": "audio/documentary/pentagon-release-08/v05.mp3",
+      "status": "ready",
+      "direction": "Tăng nhịp nhẹ ở câu thứ hai."
+    },
+    {
+      "id": "v06",
+      "text": "And a sighting by the man who would build America's fastest spy plane.",
+      "file": "audio/documentary/pentagon-release-08/v06.mp3",
+      "status": "ready",
+      "direction": "Hạ giọng, gợi tò mò."
+    },
+    {
+      "id": "v07",
+      "text": "Today we open four files. For each one, we'll look at what the document actually says… and where the evidence stops.",
+      "file": "audio/documentary/pentagon-release-08/v07.mp3",
+      "status": "ready",
+      "direction": "Thân mật, như mời người xem ngồi xuống bàn."
+    },
+    {
+      "id": "v08",
+      "text": "And at the end, I'll show you the one thing the Pentagon says it did not black out.",
+      "file": "audio/documentary/pentagon-release-08/v08.mp3",
+      "status": "ready",
+      "direction": "Chậm dần, nhấn \"did not\"."
+    },
+    {
+      "id": "v09",
+      "text": "File one. The vault.",
+      "file": "audio/documentary/pentagon-release-08/v09.mp3",
+      "status": "ready",
+      "direction": "Thẻ chương: hai nhịp, ngừng giữa.",
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v10",
+      "text": "In two thousand eight, the Defense Intelligence Agency funded a little-known program to study advanced aerospace threats. Behind the scenes, its focus was far stranger.",
+      "file": "audio/documentary/pentagon-release-08/v10.mp3",
+      "status": "ready",
+      "direction": "Kể chuyện, câu cuối hạ giọng."
+    },
+    {
+      "id": "v11",
+      "text": "The contract went to a company in Nevada: Bigelow Aerospace, owned by billionaire Robert Bigelow.",
+      "file": "audio/documentary/pentagon-release-08/v11.mp3",
+      "status": "ready",
+      "direction": "Bigelow = BIG-uh-loh."
+    },
+    {
+      "id": "v12",
+      "text": "In July two thousand nine, Bigelow's team delivered a ten-month report. Buried inside was a proposal.",
+      "file": "audio/documentary/pentagon-release-08/v12.mp3",
+      "status": "ready",
+      "direction": "Câu thứ hai chậm, bí ẩn."
+    },
+    {
+      "id": "v13",
+      "text": "A five-thousand-square-foot facility, built underground at Bigelow's site in North Las Vegas. Walls, floor and ceiling three feet thick. Fifteen to twenty feet of earth on top.",
+      "file": "audio/documentary/pentagon-release-08/v13.mp3",
+      "status": "ready",
+      "direction": "Đọc như liệt kê thông số, ngắt rõ từng ý."
+    },
+    {
+      "id": "v14",
+      "text": "Its purpose? To store, in the report's own words… \"exotic material or tissue.\"",
+      "file": "audio/documentary/pentagon-release-08/v14.mp3",
+      "status": "ready",
+      "direction": "Ngừng sau \"Its purpose?\"; đọc cụm trích dẫn chậm, rõ."
+    },
+    {
+      "id": "v15",
+      "text": "Material they hoped to recover.",
+      "file": "audio/documentary/pentagon-release-08/v15.mp3",
+      "status": "ready",
+      "direction": "Ngắn, thấp giọng."
+    },
+    {
+      "id": "v16",
+      "text": "Stop and think about that. A government contractor, paid by a defense intelligence agency, drew up plans to store biological material of unknown origin.",
+      "file": "audio/documentary/pentagon-release-08/v16.mp3",
+      "status": "ready",
+      "direction": "Chậm lại, nghiêm túc."
+    },
+    {
+      "id": "v17",
+      "text": "Why plan a vault… unless you believed there might be something to put in it?",
+      "file": "audio/documentary/pentagon-release-08/v17.mp3",
+      "status": "ready",
+      "direction": "Câu hỏi tu từ, không cường điệu."
+    },
+    {
+      "id": "v18",
+      "text": "But here is where the evidence stops.",
+      "file": "audio/documentary/pentagon-release-08/v18.mp3",
+      "status": "ready",
+      "direction": "Điểm lật: dứt khoát."
+    },
+    {
+      "id": "v19",
+      "text": "There is no public record that this vault was ever built. Later Bigelow reports released by the Pentagon don't mention it at all.",
+      "file": "audio/documentary/pentagon-release-08/v19.mp3",
+      "status": "ready",
+      "direction": "Bình thản, khách quan."
+    },
+    {
+      "id": "v20",
+      "text": "And planning for something is not proof it exists. Agencies plan for scenarios all the time. A proposal tells us what they were preparing for, not what they found.",
+      "file": "audio/documentary/pentagon-release-08/v20.mp3",
+      "status": "ready",
+      "direction": "Giọng phân tích, nhấn \"not proof\", \"not what they found\"."
+    },
+    {
+      "id": "v21",
+      "text": "Still… someone thought it was worth writing down.",
+      "file": "audio/documentary/pentagon-release-08/v21.mp3",
+      "status": "ready",
+      "direction": "Khép chương, nhỏ dần."
+    },
+    {
+      "id": "v22",
+      "text": "File two. The track.",
+      "file": "audio/documentary/pentagon-release-08/v22.mp3",
+      "status": "ready",
+      "direction": "Thẻ chương.",
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v23",
+      "text": "Twenty twenty-three. Somewhere over North America, a civilian air-surveillance radar picks up something it can't explain.",
+      "file": "audio/documentary/pentagon-release-08/v23.mp3",
+      "status": "ready",
+      "direction": "Mở cảnh, nhịp vừa."
+    },
+    {
+      "id": "v24",
+      "text": "Eight detections. In eighty-four seconds.",
+      "file": "audio/documentary/pentagon-release-08/v24.mp3",
+      "status": "ready",
+      "direction": "Hai nhịp, có khoảng ngừng."
+    },
+    {
+      "id": "v25",
+      "text": "The altitude: between fifty-five thousand and seventy thousand feet. That's nearly twice as high as a passenger jet cruises.",
+      "file": "audio/documentary/pentagon-release-08/v25.mp3",
+      "status": "ready",
+      "direction": "Rõ số."
+    },
+    {
+      "id": "v26",
+      "text": "Connect the dots, and they stretch across thirty-eight and a half miles.",
+      "file": "audio/documentary/pentagon-release-08/v26.mp3",
+      "status": "ready",
+      "direction": "Nhịp vừa."
+    },
+    {
+      "id": "v27",
+      "text": "Now do the maths. Thirty-eight and a half miles in eighty-four seconds… is about one thousand six hundred fifty miles per hour.",
+      "file": "audio/documentary/pentagon-release-08/v27.mp3",
+      "status": "ready",
+      "direction": "Như đang tính nhẩm cùng người xem; ngừng ở \"…\"."
+    },
+    {
+      "id": "v28",
+      "text": "Roughly Mach two point five.",
+      "file": "audio/documentary/pentagon-release-08/v28.mp3",
+      "status": "ready",
+      "direction": "Câu chốt, chắc, ngắn."
+    },
+    {
+      "id": "v29",
+      "text": "For comparison, Concorde cruised at about Mach two. Only a handful of aircraft have ever flown faster, at those heights.",
+      "file": "audio/documentary/pentagon-release-08/v29.mp3",
+      "status": "ready",
+      "direction": "Concorde = KON-kord."
+    },
+    {
+      "id": "v30",
+      "text": "And then, about forty-eight seconds in… the path bends. Thirty-nine degrees, counterclockwise.",
+      "file": "audio/documentary/pentagon-release-08/v30.mp3",
+      "status": "ready",
+      "direction": "Chậm, nhấn \"bends\"."
+    },
+    {
+      "id": "v31",
+      "text": "No name. No identity. Just a line of dots… high, fast, and turning.",
+      "file": "audio/documentary/pentagon-release-08/v31.mp3",
+      "status": "ready",
+      "direction": "Ba nhịp ngắn cuối câu."
+    },
+    {
+      "id": "v32",
+      "text": "But this is the part most headlines left out.",
+      "file": "audio/documentary/pentagon-release-08/v32.mp3",
+      "status": "ready",
+      "direction": "Điểm lật, hạ giọng."
+    },
+    {
+      "id": "v33",
+      "text": "That radar sweeps once every twelve seconds. Between each sweep, the screen is blind.",
+      "file": "audio/documentary/pentagon-release-08/v33.mp3",
+      "status": "ready",
+      "direction": "Giải thích rõ ràng."
+    },
+    {
+      "id": "v34",
+      "text": "The analysis in the file says it plainly. The data is not enough to prove that all eight detections came from the same object.",
+      "file": "audio/documentary/pentagon-release-08/v34.mp3",
+      "status": "ready",
+      "direction": "Khách quan, đọc như trích dẫn."
+    },
+    {
+      "id": "v35",
+      "text": "Eight separate returns, from different targets, could draw the same line. Radar can also produce false tracks and reflections.",
+      "file": "audio/documentary/pentagon-release-08/v35.mp3",
+      "status": "ready",
+      "direction": "Phân tích."
+    },
+    {
+      "id": "v36",
+      "text": "So the speed is only real if the object is real. One object, Mach two point five. Or several things, and no record at all.",
+      "file": "audio/documentary/pentagon-release-08/v36.mp3",
+      "status": "ready",
+      "direction": "Hai vế đối lập, ngắt rõ."
+    },
+    {
+      "id": "v37",
+      "text": "The file doesn't answer that. It only tells us someone saw it… and couldn't close the case.",
+      "file": "audio/documentary/pentagon-release-08/v37.mp3",
+      "status": "ready",
+      "direction": "Khép chương."
+    },
+    {
+      "id": "v38",
+      "text": "File three. The videos.",
+      "file": "audio/documentary/pentagon-release-08/v38.mp3",
+      "status": "ready",
+      "direction": "Thẻ chương.",
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v39",
+      "text": "The release includes three clips, submitted by U.S. Central Command to the Pentagon's UAP office. They come from military sensors over the Middle East.",
+      "file": "audio/documentary/pentagon-release-08/v39.mp3",
+      "status": "ready",
+      "direction": "UAP đọc từng chữ: U-A-P."
+    },
+    {
+      "id": "v40",
+      "text": "The first, from twenty twenty, is twenty seconds of infrared. A spot of contrast drifts in from the right edge and crosses the frame.",
+      "file": "audio/documentary/pentagon-release-08/v40.mp3",
+      "status": "ready",
+      "direction": "Như đang mô tả hình trên màn."
+    },
+    {
+      "id": "v41",
+      "text": "The second, from twenty twenty-three, lasts thirteen seconds. Again, a small area of contrast.",
+      "file": "audio/documentary/pentagon-release-08/v41.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "v42",
+      "text": "The third is the newest, filmed this year. Fifty-four seconds. The sensor pans to follow several objects moving right to left.",
+      "file": "audio/documentary/pentagon-release-08/v42.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "v43",
+      "text": "It zooms in on two of them… then loses contact. Then finds them again.",
+      "file": "audio/documentary/pentagon-release-08/v43.mp3",
+      "status": "ready",
+      "direction": "Hơi hồi hộp."
+    },
+    {
+      "id": "v44",
+      "text": "According to the release, one of these encounters happened near a U.S. Navy vessel.",
+      "file": "audio/documentary/pentagon-release-08/v44.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "v45",
+      "text": "What are they? The documents don't say. No size. No speed. No identity.",
+      "file": "audio/documentary/pentagon-release-08/v45.mp3",
+      "status": "ready",
+      "direction": "Ba nhịp cuối rất ngắn."
+    },
+    {
+      "id": "v46",
+      "text": "Which is why some of the most revealing files in this batch… are also the oldest.",
+      "file": "audio/documentary/pentagon-release-08/v46.mp3",
+      "status": "ready",
+      "direction": "Chuyển chương, chậm."
+    },
+    {
+      "id": "v47",
+      "text": "File four. The engineer.",
+      "file": "audio/documentary/pentagon-release-08/v47.mp3",
+      "status": "ready",
+      "direction": "Thẻ chương.",
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v48",
+      "text": "December sixteenth, nineteen fifty-three. Around five in the afternoon. A man stands on his ranch near Agoura, California.",
+      "file": "audio/documentary/pentagon-release-08/v48.mp3",
+      "status": "ready",
+      "direction": "Agoura = uh-GOR-uh. Giọng kể chuyện cũ."
+    },
+    {
+      "id": "v49",
+      "text": "He sees a dark, elliptical object hanging in the western sky. It doesn't move. For several minutes.",
+      "file": "audio/documentary/pentagon-release-08/v49.mp3",
+      "status": "ready",
+      "direction": "Chậm, để khoảng lặng."
+    },
+    {
+      "id": "v50",
+      "text": "Then it accelerates west… and is gone.",
+      "file": "audio/documentary/pentagon-release-08/v50.mp3",
+      "status": "ready",
+      "direction": "Nhanh hơn ở \"accelerates\", dừng ở \"gone\"."
+    },
+    {
+      "id": "v51",
+      "text": "At almost the same time, a Lockheed flight crew off the coast near Point Mugu reports a dark, elongated object. It also moves west, and disappears.",
+      "file": "audio/documentary/pentagon-release-08/v51.mp3",
+      "status": "ready",
+      "direction": "Mugu = muh-GOO."
+    },
+    {
+      "id": "v52",
+      "text": "The man on the ranch was Clarence \"Kelly\" Johnson. Lockheed's chief engineer.",
+      "file": "audio/documentary/pentagon-release-08/v52.mp3",
+      "status": "ready",
+      "direction": "Hé lộ danh tính, nhấn \"Kelly Johnson\"."
+    },
+    {
+      "id": "v53",
+      "text": "Within a few years, he would lead the design of the U-2 spy plane. Later, the SR-71 Blackbird. Still the fastest crewed jet ever flown.",
+      "file": "audio/documentary/pentagon-release-08/v53.mp3",
+      "status": "ready",
+      "direction": "U-2 = \"U two\"; SR-71 = \"S R seventy-one\"."
+    },
+    {
+      "id": "v54",
+      "text": "His report even includes a sketch of what he saw.",
+      "file": "audio/documentary/pentagon-release-08/v54.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "v55",
+      "text": "The Air Force's verdict? A lenticular cloud.",
+      "file": "audio/documentary/pentagon-release-08/v55.mp3",
+      "status": "ready",
+      "direction": "Ngừng sau dấu hỏi; \"lenticular\" = len-TIK-yuh-ler."
+    },
+    {
+      "id": "v56",
+      "text": "A cloud. Seen by the man who would design aircraft to fly above the clouds faster than anything else in the sky.",
+      "file": "audio/documentary/pentagon-release-08/v56.mp3",
+      "status": "ready",
+      "direction": "Hơi mỉa nhẹ, không giễu cợt."
+    },
+    {
+      "id": "v57",
+      "text": "Could he have been wrong? Of course. Experts misread the sky too. But it's a strange case to close with a single word.",
+      "file": "audio/documentary/pentagon-release-08/v57.mp3",
+      "status": "ready",
+      "direction": "Cân bằng, công bằng."
+    },
+    {
+      "id": "v58",
+      "text": "Before we close, two even older files show where all of this began.",
+      "file": "audio/documentary/pentagon-release-08/v58.mp3",
+      "status": "ready",
+      "direction": "Chuyển sang phần phụ.",
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v59",
+      "text": "June, nineteen forty-seven. A pilot flying near Mount Rainier, in Washington State, reports nine discs moving in formation across the mountains.",
+      "file": "audio/documentary/pentagon-release-08/v59.mp3",
+      "status": "ready",
+      "direction": "Rainier = ray-NEER."
+    },
+    {
+      "id": "v60",
+      "text": "The file puts their speed at around one thousand miles per hour. Months before any aircraft had officially broken the sound barrier.",
+      "file": "audio/documentary/pentagon-release-08/v60.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "v61",
+      "text": "That same summer, American newspapers made a new phrase famous… flying saucer.",
+      "file": "audio/documentary/pentagon-release-08/v61.mp3",
+      "status": "ready",
+      "direction": "Ngừng trước \"flying saucer\"."
+    },
+    {
+      "id": "v62",
+      "text": "Five years later, the reports had become a flood. And the CIA started paying attention.",
+      "file": "audio/documentary/pentagon-release-08/v62.mp3",
+      "status": "ready",
+      "direction": "CIA đọc từng chữ."
+    },
+    {
+      "id": "v63",
+      "text": "Six CIA documents from nineteen fifty-two. One briefing counts around fifteen hundred flying saucer reports in the United States. Two hundred fifty in July alone.",
+      "file": "audio/documentary/pentagon-release-08/v63.mp3",
+      "status": "ready",
+      "direction": "Rõ số."
+    },
+    {
+      "id": "v64",
+      "text": "The Air Force could not explain about one in five.",
+      "file": "audio/documentary/pentagon-release-08/v64.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "v65",
+      "text": "But the CIA's real fear wasn't little green men. It was people.",
+      "file": "audio/documentary/pentagon-release-08/v65.mp3",
+      "status": "ready",
+      "direction": "Điểm lật cuối: dừng trước \"It was people.\""
+    },
+    {
+      "id": "v66",
+      "text": "They worried a hostile power, meaning the Soviet Union, could use a wave of saucer reports as a psychological weapon… to confuse America's air defenses at the worst possible moment.",
+      "file": "audio/documentary/pentagon-release-08/v66.mp3",
+      "status": "ready",
+      "direction": "Câu dài, ngắt ở các dấu phẩy."
+    },
+    {
+      "id": "v67",
+      "text": "So, what does Release Eight really give us?",
+      "file": "audio/documentary/pentagon-release-08/v67.mp3",
+      "status": "ready",
+      "direction": "Mở phần kết, chậm."
+    },
+    {
+      "id": "v68",
+      "text": "A vault that was planned, but maybe never built. A radar track that may or may not be one object. Three videos with no answers. And a legendary engineer, overruled by a cloud.",
+      "file": "audio/documentary/pentagon-release-08/v68.mp3",
+      "status": "ready",
+      "direction": "Liệt kê bốn ý, mỗi ý một nhịp."
+    },
+    {
+      "id": "v69",
+      "text": "No smoking gun. No craft. No body.",
+      "file": "audio/documentary/pentagon-release-08/v69.mp3",
+      "status": "ready",
+      "direction": "Ba nhịp ngắn, dứt khoát."
+    },
+    {
+      "id": "v70",
+      "text": "But remember that one line I promised? The Department says its redactions protect witnesses and the locations of facilities. And that nothing was redacted about the nature, or the existence, of any UAP encounter.",
+      "file": "audio/documentary/pentagon-release-08/v70.mp3",
+      "status": "ready",
+      "direction": "Trả lời câu treo đầu video, nhấn \"nothing\"."
+    },
+    {
+      "id": "v71",
+      "text": "In other words… this is what they say they know. And more files are coming.",
+      "file": "audio/documentary/pentagon-release-08/v71.mp3",
+      "status": "ready"
+    },
+    {
+      "id": "v72",
+      "text": "So which file is hardest to explain? One, the vault. Two, the track. Three, the videos. Four, the engineer. Tell me your number in the comments… and I'll see you in the next file.",
+      "file": "audio/documentary/pentagon-release-08/v72.mp3",
+      "status": "ready",
+      "direction": "Ấm, gần gũi; ngắt rõ bốn lựa chọn."
+    }
+  ],
+  "shots": [
+    {
+      "id": "p01a",
+      "cue": "v01",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "excerpt",
+      "transition": "cut",
+      "sfx": "none",
+      "label": false,
+      "sourceIds": [
+        "D172"
+      ],
+      "params": {
+        "mode": "quote",
+        "tag": "DOW-UAP-D172 · BAASS TEN-MONTH REPORT · 2009",
+        "pre": "… ",
+        "mark": "exotic material or tissue",
+        "post": " …",
+        "at": "s+0.1",
+        "markAt": "@exotic",
+        "markDur": 1.6
+      },
+      "texts": [
+        {
+          "text": "Excerpt · DOW-UAP-D172 (2009)",
+          "style": "note",
+          "at": "@tissue"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "paper",
+          "at": "@exotic"
+        }
+      ]
+    },
+    {
+      "id": "p02a",
+      "cue": "v02",
+      "range": [
+        0,
+        "@secret"
+      ],
+      "kind": "document",
+      "asset": "d02",
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D172"
+      ],
+      "texts": [
+        {
+          "text": "538 PAGES",
+          "style": "number",
+          "at": "@report",
+          "pos": [
+            0.5,
+            0.58
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p02b",
+      "cue": "v02",
+      "range": [
+        "@secret",
+        1
+      ],
+      "kind": "still",
+      "asset": "a01",
+      "motion": "push",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "texts": [
+        {
+          "text": "A secret Pentagon program",
+          "style": "pill",
+          "at": "@secret",
+          "until": "@released-0.25"
+        },
+        {
+          "text": "First official public release",
+          "style": "pill-warn",
+          "at": "@released"
+        }
+      ]
+    },
+    {
+      "id": "p03a",
+      "cue": "v03",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "d01",
+      "motion": "slow-push",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "REL"
+      ],
+      "camera": [
+        {
+          "at": "@eighth",
+          "zoom": 1.3,
+          "focal": [
+            0.35,
+            0.28
+          ],
+          "dur": 1.2
+        }
+      ],
+      "texts": [
+        {
+          "text": "Nov. 20, 2026",
+          "style": "pill",
+          "at": "@November",
+          "until": "@Department-0.25"
+        },
+        {
+          "text": "Department of War · war.gov/ufo",
+          "style": "pill",
+          "at": "@Department",
+          "until": "@eighth-0.25"
+        },
+        {
+          "text": "Release 08",
+          "style": "pill-warn",
+          "at": "@eighth"
+        }
+      ]
+    },
+    {
+      "id": "p04a",
+      "cue": "v04",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "dot-field",
+      "transition": "cut",
+      "sfx": "pop",
+      "label": false,
+      "bg": "a15",
+      "bgDim": 0.8,
+      "params": {
+        "shape": "doc",
+        "total": 40,
+        "at": "@Forty",
+        "dur": 1,
+        "label": "40 DOCUMENTS",
+        "extra": {
+          "n": 3,
+          "shape": "play",
+          "at": "@Three",
+          "label": "3 MILITARY VIDEOS"
+        }
+      }
+    },
+    {
+      "id": "p05a",
+      "cue": "v05",
+      "range": [
+        0,
+        "@radar"
+      ],
+      "kind": "graphic",
+      "graphic": "vault-section",
+      "transition": "flash",
+      "sfx": "none",
+      "params": {
+        "at": "@plan",
+        "undergroundAt": "@underground",
+        "wallsAt": "@vault",
+        "earthAt": "@vault+0.4",
+        "compact": true
+      }
+    },
+    {
+      "id": "p05b",
+      "cue": "v05",
+      "range": [
+        "@radar",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "radar-track",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "params": {
+        "label": "CIVILIAN AIR-SURVEILLANCE RADAR · 2023",
+        "note": "Illustration · positions schematic",
+        "mode": "track",
+        "t0": "@radar",
+        "step": 0.3,
+        "connectAt": "@moving",
+        "stampText": "MACH 2.5",
+        "stampAt": "@speed"
+      }
+    },
+    {
+      "id": "p06a",
+      "cue": "v06",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a07",
+      "motion": "push",
+      "transition": "dissolve-fast",
+      "camera": [
+        {
+          "at": "@fastest",
+          "zoom": 1.3,
+          "focal": [
+            0.5,
+            0.55
+          ],
+          "dur": 1.4
+        }
+      ],
+      "texts": [
+        {
+          "text": "A sighting · 1953",
+          "style": "pill",
+          "at": "@sighting",
+          "until": "@fastest-0.25"
+        },
+        {
+          "text": "America's fastest spy plane",
+          "style": "pill-warn",
+          "at": "@fastest"
+        }
+      ]
+    },
+    {
+      "id": "p07a",
+      "cue": "v07",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "case-files",
+      "transition": "dip-black",
+      "sfx": "paper",
+      "bg": "a15",
+      "bgDim": 0.55,
+      "params": {
+        "folders": [
+          {
+            "num": "01",
+            "label": "THE VAULT",
+            "sub": "DOW-UAP-D172",
+            "at": "@four+0.00"
+          },
+          {
+            "num": "02",
+            "label": "THE TRACK",
+            "sub": "DOW-UAP-D165",
+            "at": "@four+0.25"
+          },
+          {
+            "num": "03",
+            "label": "THE VIDEOS",
+            "sub": "CENTCOM · 3 CLIPS",
+            "at": "@four+0.50"
+          },
+          {
+            "num": "04",
+            "label": "THE ENGINEER",
+            "sub": "DOW-UAP-D206 · 1953",
+            "at": "@four+0.75"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "What the documents say",
+          "style": "title",
+          "at": "@says",
+          "until": "@where-0.25"
+        },
+        {
+          "text": "Where the evidence stops",
+          "style": "title",
+          "at": "@where",
+          "color": "accent"
+        }
+      ]
+    },
+    {
+      "id": "p08a",
+      "cue": "v08",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "excerpt",
+      "transition": "slide-up",
+      "sfx": "whoosh",
+      "label": "Illustration",
+      "params": {
+        "mode": "redacted",
+        "tag": "RELEASE 08 · REDACTIONS",
+        "at": "s+0.1",
+        "lines": [
+          {
+            "bar": 0.9
+          },
+          {
+            "bar": 0.75
+          },
+          {
+            "bar": 0.95
+          },
+          {
+            "text": "nothing was redacted about the nature or existence of any UAP encounter",
+            "blur": true
+          },
+          {
+            "bar": 0.6
+          },
+          {
+            "bar": 0.85
+          },
+          {
+            "bar": 0.4
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "The one line they did not black out",
+          "style": "pill-warn",
+          "at": "@black"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "riser",
+          "at": "@one"
+        }
+      ]
+    },
+    {
+      "id": "p09a",
+      "cue": "v09",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "asset": "a04",
+      "motion": "drift-right",
+      "transition": "dip-black",
+      "sfx": "impact",
+      "title": "THE VAULT",
+      "kicker": "FILE 01 · DOW-UAP-D172",
+      "subtitle": "Bigelow Aerospace · North Las Vegas · 2009"
+    },
+    {
+      "id": "p10a",
+      "cue": "v10",
+      "range": [
+        0,
+        "@Behind"
+      ],
+      "kind": "still",
+      "asset": "a02",
+      "motion": "slow-push",
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "2008",
+          "style": "kicker",
+          "at": "s+0.2",
+          "pos": "top2"
+        },
+        {
+          "text": "Defense Intelligence Agency",
+          "style": "pill",
+          "at": "@Defense",
+          "until": "@program-0.25"
+        },
+        {
+          "text": "AAWSAP · Advanced Aerospace Weapon System Applications Program",
+          "style": "pill-ink",
+          "at": "@program"
+        }
+      ]
+    },
+    {
+      "id": "p10b",
+      "cue": "v10",
+      "range": [
+        "@Behind",
+        1
+      ],
+      "kind": "clip",
+      "asset": "c04",
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "rate": 0.9,
+      "texts": [
+        {
+          "text": "Far stranger",
+          "style": "title",
+          "at": "@stranger",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "p11a",
+      "cue": "v11",
+      "range": [
+        0,
+        "@owned"
+      ],
+      "kind": "still",
+      "asset": "a04",
+      "motion": "push",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "texts": [
+        {
+          "text": "Bigelow Aerospace · North Las Vegas, Nevada",
+          "style": "pill",
+          "at": "@Bigelow"
+        }
+      ]
+    },
+    {
+      "id": "p11b",
+      "cue": "v11",
+      "range": [
+        "@owned",
+        1
+      ],
+      "kind": "still",
+      "asset": "a03",
+      "motion": "slow-push",
+      "transition": "zoom-in",
+      "texts": [
+        {
+          "text": "Robert Bigelow",
+          "style": "lower",
+          "at": "@Robert",
+          "sub": "Founder, Bigelow Aerospace"
+        }
+      ]
+    },
+    {
+      "id": "p12a",
+      "cue": "v12",
+      "range": [
+        0,
+        "@Buried"
+      ],
+      "kind": "document",
+      "asset": "d02",
+      "motion": "hold",
+      "region": [
+        0.395,
+        0.795,
+        0.27,
+        0.05
+      ],
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D172"
+      ],
+      "texts": [
+        {
+          "text": "July 30, 2009 · 538 pages",
+          "style": "pill",
+          "at": "@July"
+        },
+        {
+          "text": "Ten-month report",
+          "style": "pill-ink",
+          "at": "@report",
+          "pos": "top2"
+        }
+      ]
+    },
+    {
+      "id": "p12b",
+      "cue": "v12",
+      "range": [
+        "@Buried",
+        1
+      ],
+      "kind": "document",
+      "asset": "d04",
+      "motion": "hold",
+      "transition": "cut",
+      "sfx": "paper",
+      "sourceIds": [
+        "D172"
+      ],
+      "region": [
+        0.14,
+        0.27,
+        0.72,
+        0.06
+      ],
+      "texts": [
+        {
+          "text": "The proposal",
+          "style": "pill-warn",
+          "at": "@proposal"
+        }
+      ]
+    },
+    {
+      "id": "p13a",
+      "cue": "v13",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "vault-section",
+      "transition": "slide-up",
+      "sfx": "whoosh",
+      "sourceIds": [
+        "D172"
+      ],
+      "params": {
+        "at": "s+0.1",
+        "areaAt": "@facility",
+        "undergroundAt": "@underground",
+        "wallsAt": "@Walls",
+        "earthAt": "@earth",
+        "areaLabel": "5,000 SQ FT",
+        "wallLabel": "WALLS · FLOOR · CEILING: 3 FT",
+        "earthLabel": "15–20 FT OF EARTH",
+        "siteLabel": "NORTH LAS VEGAS"
+      },
+      "texts": [
+        {
+          "text": "Illustration · dimensions as described in DOW-UAP-D172",
+          "style": "note",
+          "at": "s+0.5"
+        }
+      ]
+    },
+    {
+      "id": "p14a",
+      "cue": "v14",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "document",
+      "asset": "d03",
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D172"
+      ],
+      "region": [
+        0.16,
+        0.413,
+        0.25,
+        0.04
+      ],
+      "texts": [
+        {
+          "text": "Its purpose?",
+          "style": "pill",
+          "at": "s+0.1",
+          "until": "@exotic-0.25"
+        },
+        {
+          "text": "“Exotic material or tissue”",
+          "style": "pill-warn",
+          "at": "@exotic"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@tissue",
+          "amp": 8,
+          "dur": 0.5
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@tissue"
+        }
+      ]
+    },
+    {
+      "id": "p15a",
+      "cue": "v15",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "clip",
+      "asset": "c05",
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "rate": 0.72,
+      "texts": [
+        {
+          "text": "Material they hoped to recover",
+          "style": "title",
+          "at": "@hoped"
+        }
+      ]
+    },
+    {
+      "id": "p16a",
+      "cue": "v16",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "chain",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "bg": "a15",
+      "bgDim": 0.72,
+      "params": {
+        "nodes": [
+          {
+            "label": "DIA",
+            "sub": "Defense intelligence agency",
+            "at": "@defense"
+          },
+          {
+            "label": "BIGELOW",
+            "sub": "Government contractor",
+            "at": "@contractor+0.2"
+          },
+          {
+            "label": "VAULT PLAN",
+            "sub": "Underground storage",
+            "at": "@drew"
+          },
+          {
+            "label": "UNKNOWN ORIGIN",
+            "sub": "Biological material",
+            "at": "@biological",
+            "hot": true
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Stop and think about that",
+          "style": "title",
+          "at": "s+0.1",
+          "until": "@government-0.25"
+        }
+      ]
+    },
+    {
+      "id": "p17a",
+      "cue": "v17",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a16",
+      "motion": "push",
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "Why plan a vault…",
+          "style": "title",
+          "at": "@Why",
+          "until": "@unless-0.25",
+          "pos": "center"
+        },
+        {
+          "text": "…unless something might go in it?",
+          "style": "title",
+          "at": "@unless",
+          "pos": "center"
+        }
+      ]
+    },
+    {
+      "id": "p18a",
+      "cue": "v18",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a15",
+      "motion": "slow-push",
+      "transition": "flash",
+      "sfx": "riser",
+      "label": false,
+      "texts": [
+        {
+          "text": "Where the evidence stops",
+          "style": "title",
+          "at": "@evidence",
+          "pos": "center",
+          "color": "accent"
+        }
+      ],
+      "flashAt": "@stops"
+    },
+    {
+      "id": "p19a",
+      "cue": "v19",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "vault-section",
+      "transition": "cut",
+      "sfx": "none",
+      "params": {
+        "at": "s-10",
+        "areaAt": "s-10",
+        "undergroundAt": "s-10",
+        "wallsAt": "s-10",
+        "earthAt": "s-10",
+        "areaLabel": "5,000 SQ FT",
+        "wallLabel": "WALLS · FLOOR · CEILING: 3 FT",
+        "earthLabel": "15–20 FT OF EARTH",
+        "siteLabel": "NORTH LAS VEGAS",
+        "plannedAt": "@record",
+        "stampText": "NO RECORD IT WAS BUILT",
+        "stampAt": "@built"
+      },
+      "texts": [
+        {
+          "text": "Later Bigelow reports: not mentioned",
+          "style": "pill",
+          "at": "@Later"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@built"
+        }
+      ]
+    },
+    {
+      "id": "p20a",
+      "cue": "v20",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "ledger",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "params": {
+        "columns": [
+          {
+            "head": "WHAT THE FILE SHOWS",
+            "items": [
+              {
+                "text": "A plan",
+                "at": "@planning",
+                "mark": "check"
+              },
+              {
+                "text": "What they prepared for",
+                "at": "@preparing",
+                "mark": "check"
+              }
+            ]
+          },
+          {
+            "head": "WHAT IT DOESN'T",
+            "items": [
+              {
+                "text": "Proof it exists",
+                "at": "@proof",
+                "mark": "x"
+              },
+              {
+                "text": "What they found",
+                "at": "@found",
+                "mark": "x"
+              }
+            ]
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Scenario planning is routine",
+          "style": "pill-ink",
+          "at": "@Agencies",
+          "until": "@proposal-0.25"
+        }
+      ]
+    },
+    {
+      "id": "p21a",
+      "cue": "v21",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "document",
+      "asset": "d04",
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D172"
+      ],
+      "region": [
+        0.165,
+        0.56,
+        0.7,
+        0.155
+      ],
+      "texts": [
+        {
+          "text": "Worth writing down",
+          "style": "pill-warn",
+          "at": "@worth"
+        }
+      ]
+    },
+    {
+      "id": "p22a",
+      "cue": "v22",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "asset": "a17",
+      "motion": "drift-left",
+      "transition": "dip-black",
+      "sfx": "impact",
+      "title": "THE TRACK",
+      "kicker": "FILE 02 · DOW-UAP-D165",
+      "subtitle": "Civilian air-surveillance radar · 2023"
+    },
+    {
+      "id": "p23a",
+      "cue": "v23",
+      "range": [
+        0,
+        "@civilian"
+      ],
+      "kind": "clip",
+      "asset": "c06",
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "Unresolved radar detection · U.S. · 2023",
+          "style": "pill",
+          "at": "@Somewhere"
+        }
+      ]
+    },
+    {
+      "id": "p23b",
+      "cue": "v23",
+      "range": [
+        "@civilian",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "radar-track",
+      "transition": "zoom-in",
+      "sfx": "tick",
+      "sourceIds": [
+        "D165"
+      ],
+      "params": {
+        "label": "CIVILIAN AIR-SURVEILLANCE RADAR · 2023",
+        "note": "Illustration · positions schematic",
+        "mode": "track",
+        "t0": "@something",
+        "step": 99
+      }
+    },
+    {
+      "id": "p24a",
+      "cue": "v24",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "radar-track",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "D165"
+      ],
+      "params": {
+        "label": "CIVILIAN AIR-SURVEILLANCE RADAR · 2023",
+        "note": "Illustration · positions schematic",
+        "mode": "track",
+        "t0": "@detections",
+        "step": 0.2,
+        "counterAt": "@seconds"
+      },
+      "texts": [
+        {
+          "text": "8 detections · 84 seconds",
+          "style": "title",
+          "at": "@detections"
+        }
+      ]
+    },
+    {
+      "id": "p25a",
+      "cue": "v25",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "scale-bars",
+      "transition": "slide-up",
+      "sfx": "whoosh",
+      "bg": "a17",
+      "bgDim": 0.6,
+      "params": {
+        "orient": "vertical",
+        "unit": "FT",
+        "max": 80000,
+        "ticks": [
+          0,
+          20000,
+          40000,
+          60000,
+          80000
+        ],
+        "rows": [
+          {
+            "label": "PASSENGER JET (CRUISE)",
+            "value": 35000,
+            "valueLabel": "≈ 35,000 FT",
+            "at": "@passenger"
+          },
+          {
+            "label": "THE TRACK",
+            "band": [
+              55000,
+              70000
+            ],
+            "valueLabel": "55,000–70,000 FT",
+            "at": "@between",
+            "hot": true
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Altitude",
+          "style": "title",
+          "at": "@altitude",
+          "pos": "top"
+        },
+        {
+          "text": "Typical airliner cruise ≈ 30,000–40,000 ft",
+          "style": "note",
+          "at": "@passenger"
+        }
+      ]
+    },
+    {
+      "id": "p26a",
+      "cue": "v26",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "radar-track",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "sourceIds": [
+        "D165"
+      ],
+      "params": {
+        "label": "CIVILIAN AIR-SURVEILLANCE RADAR · 2023",
+        "note": "Illustration · positions schematic",
+        "mode": "track",
+        "t0": "s-5",
+        "step": 0.1,
+        "counterAt": "s-5",
+        "connectAt": "@Connect",
+        "distAt": "@stretch",
+        "distLabel": "38.5 MILES"
+      }
+    },
+    {
+      "id": "p27a",
+      "cue": "v27",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "speed-math",
+      "transition": "slide-up",
+      "sfx": "whoosh",
+      "params": {
+        "steps": [
+          {
+            "text": "38.5 MILES",
+            "at": "@miles"
+          },
+          {
+            "text": "÷ 84 SECONDS",
+            "at": "@seconds"
+          },
+          {
+            "text": "× 3,600 SECONDS PER HOUR",
+            "at": "@seconds+0.9"
+          }
+        ],
+        "result": {
+          "text": "≈ 1,650 MPH",
+          "at": "@about"
+        }
+      },
+      "texts": [
+        {
+          "text": "Now do the maths",
+          "style": "kicker",
+          "at": "@maths",
+          "pos": "top2"
+        },
+        {
+          "text": "Minimum average ground speed – only if all 8 returns are one object",
+          "style": "note",
+          "at": "@about"
+        }
+      ]
+    },
+    {
+      "id": "p28a",
+      "cue": "v28",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a17",
+      "motion": "push",
+      "transition": "flash",
+      "sfx": "impact",
+      "label": false,
+      "texts": [
+        {
+          "text": "MACH 2.5",
+          "style": "stamp",
+          "at": "@Mach"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@Mach",
+          "amp": 14,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "id": "p29a",
+      "cue": "v29",
+      "range": [
+        0,
+        "@Only"
+      ],
+      "kind": "still",
+      "asset": "a08",
+      "motion": "drift-right",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "texts": [
+        {
+          "text": "Concorde · cruise ≈ Mach 2",
+          "style": "pill",
+          "at": "@Concorde"
+        }
+      ]
+    },
+    {
+      "id": "p29b",
+      "cue": "v29",
+      "range": [
+        "@Only",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "scale-bars",
+      "transition": "cut",
+      "sfx": "none",
+      "params": {
+        "orient": "horizontal",
+        "unit": "MACH",
+        "max": 3.5,
+        "ticks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          {
+            "label": "PASSENGER JET",
+            "value": 0.85,
+            "valueLabel": "MACH 0.85",
+            "at": "s+0"
+          },
+          {
+            "label": "CONCORDE",
+            "value": 2,
+            "valueLabel": "MACH 2",
+            "at": "s+0.25"
+          },
+          {
+            "label": "THE 2023 TRACK",
+            "value": 2.5,
+            "valueLabel": "≈ MACH 2.5",
+            "at": "@faster",
+            "hot": true
+          },
+          {
+            "label": "SR-71 BLACKBIRD",
+            "value": 3.2,
+            "valueLabel": "MACH 3+",
+            "at": "@heights"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Approximate cruise speeds · track speed only if one object",
+          "style": "note",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "p30a",
+      "cue": "v30",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "radar-track",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "D165"
+      ],
+      "params": {
+        "label": "CIVILIAN AIR-SURVEILLANCE RADAR · 2023",
+        "note": "Illustration · positions schematic",
+        "mode": "track",
+        "t0": "s-5",
+        "step": 0.1,
+        "counterAt": "s-5",
+        "connectAt": "s-5",
+        "turnAt": "@bends",
+        "angleAt": "@counterclockwise",
+        "angleLabel": "39°"
+      },
+      "texts": [
+        {
+          "text": "≈ 48 seconds in",
+          "style": "pill",
+          "at": "@seconds"
+        }
+      ]
+    },
+    {
+      "id": "p31a",
+      "cue": "v31",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "radar-track",
+      "transition": "zoom-in",
+      "sfx": "none",
+      "sourceIds": [
+        "D165"
+      ],
+      "params": {
+        "label": "CIVILIAN AIR-SURVEILLANCE RADAR · 2023",
+        "note": "Illustration · positions schematic",
+        "mode": "track",
+        "t0": "s-5",
+        "step": 0.1,
+        "counterAt": "s-5",
+        "connectAt": "s-5",
+        "turnAt": "s-5",
+        "zoom": 1.45,
+        "zoomAt": "s+0",
+        "flicker": true
+      },
+      "texts": [
+        {
+          "text": "Unidentified",
+          "style": "pill-warn",
+          "at": "@identity",
+          "until": "@high-0.25"
+        },
+        {
+          "text": "High",
+          "style": "pill",
+          "at": "@high",
+          "until": "@fast-0.25"
+        },
+        {
+          "text": "Fast",
+          "style": "pill",
+          "at": "@fast",
+          "until": "@turning-0.25"
+        },
+        {
+          "text": "Turning",
+          "style": "pill",
+          "at": "@turning"
+        }
+      ]
+    },
+    {
+      "id": "p32a",
+      "cue": "v32",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "document",
+      "asset": "d05",
+      "motion": "hold",
+      "transition": "flash",
+      "sfx": "riser",
+      "sourceIds": [
+        "D165"
+      ],
+      "region": [
+        0.325,
+        0.66,
+        0.215,
+        0.165
+      ],
+      "texts": [
+        {
+          "text": "What most headlines left out",
+          "style": "pill-warn",
+          "at": "@headlines"
+        }
+      ]
+    },
+    {
+      "id": "p33a",
+      "cue": "v33",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "radar-track",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "sourceIds": [
+        "D165"
+      ],
+      "params": {
+        "label": "CIVILIAN AIR-SURVEILLANCE RADAR · 2023",
+        "note": "Illustration · positions schematic",
+        "mode": "gaps",
+        "t0": "s-5",
+        "step": 0.1,
+        "counterAt": "s-5",
+        "connectAt": "s-5",
+        "turnAt": "s-5",
+        "gapAt": "@sweeps",
+        "blindAt": "@blind"
+      },
+      "texts": [
+        {
+          "text": "1 sweep every 12 seconds",
+          "style": "title",
+          "at": "@sweeps"
+        }
+      ]
+    },
+    {
+      "id": "p34a",
+      "cue": "v34",
+      "range": [
+        0,
+        "@data"
+      ],
+      "kind": "document",
+      "asset": "d06",
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "D165"
+      ],
+      "region": [
+        0.555,
+        0.67,
+        0.43,
+        0.145
+      ]
+    },
+    {
+      "id": "p34b",
+      "cue": "v34",
+      "range": [
+        "@data",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "excerpt",
+      "transition": "cut",
+      "sfx": "paper",
+      "label": false,
+      "sourceIds": [
+        "D165"
+      ],
+      "params": {
+        "mode": "quote",
+        "tag": "DOW-UAP-D165 · ANALYSIS",
+        "pre": "“The 12-second radar sweep interval is ",
+        "mark": "not sufficient to independently establish",
+        "post": " that all eight reported detections originated from the same object or represent a continuous track.”",
+        "at": "s+0",
+        "markAt": "@not",
+        "markDur": 1.4,
+        "small": true
+      },
+      "texts": [
+        {
+          "text": "Excerpt · DOW-UAP-D165 (2023)",
+          "style": "note",
+          "at": "s+0.4"
+        }
+      ]
+    },
+    {
+      "id": "p35a",
+      "cue": "v35",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "radar-track",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "D165"
+      ],
+      "params": {
+        "label": "CIVILIAN AIR-SURVEILLANCE RADAR · 2023",
+        "note": "Illustration · positions schematic",
+        "mode": "split",
+        "t0": "s-5",
+        "step": 0.1,
+        "counterAt": "s-5",
+        "connectAt": "s-5",
+        "turnAt": "s-5",
+        "splitAt": "@different",
+        "ghostAt": "@false"
+      },
+      "texts": [
+        {
+          "text": "Different targets?",
+          "style": "pill",
+          "at": "@different",
+          "until": "@false-0.25"
+        },
+        {
+          "text": "False tracks · reflections",
+          "style": "pill-warn",
+          "at": "@false"
+        }
+      ]
+    },
+    {
+      "id": "p36a",
+      "cue": "v36",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "ledger",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "params": {
+        "big": true,
+        "columns": [
+          {
+            "head": "ONE OBJECT",
+            "items": [
+              {
+                "text": "MACH 2.5",
+                "at": "@One",
+                "mark": "check"
+              }
+            ]
+          },
+          {
+            "head": "SEVERAL TARGETS",
+            "items": [
+              {
+                "text": "NO RECORD AT ALL",
+                "at": "@several",
+                "mark": "x"
+              }
+            ]
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "The speed is only real if the object is real",
+          "style": "title",
+          "at": "s+0.1",
+          "until": "@One-0.25"
+        }
+      ]
+    },
+    {
+      "id": "p37a",
+      "cue": "v37",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "radar-track",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "D165"
+      ],
+      "params": {
+        "label": "CIVILIAN AIR-SURVEILLANCE RADAR · 2023",
+        "note": "Illustration · positions schematic",
+        "mode": "track",
+        "t0": "s-5",
+        "step": 0.1,
+        "counterAt": "s-5",
+        "connectAt": "s-5",
+        "turnAt": "s-5",
+        "stampText": "UNRESOLVED",
+        "stampAt": "@close"
+      },
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@close"
+        }
+      ]
+    },
+    {
+      "id": "p38a",
+      "cue": "v38",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "asset": "a20",
+      "motion": "drift-right",
+      "transition": "dip-black",
+      "sfx": "impact",
+      "title": "THE VIDEOS",
+      "kicker": "FILE 03 · CENTCOM · 3 VIDEOS",
+      "subtitle": "Military sensors · Middle East · 2020 / 2023 / 2026"
+    },
+    {
+      "id": "p39a",
+      "cue": "v39",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "chain",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "sourceIds": [
+        "REL"
+      ],
+      "params": {
+        "nodes": [
+          {
+            "label": "CENTCOM",
+            "sub": "U.S. Central Command",
+            "at": "@Central"
+          },
+          {
+            "label": "AARO",
+            "sub": "Pentagon's UAP office",
+            "at": "@office"
+          },
+          {
+            "label": "RELEASE 08",
+            "sub": "war.gov/ufo",
+            "at": "@office+0.9",
+            "hot": true
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "3 clips",
+          "style": "title",
+          "at": "@three",
+          "until": "@They-0.25"
+        },
+        {
+          "text": "Military sensors · Middle East",
+          "style": "title",
+          "at": "@They"
+        }
+      ]
+    },
+    {
+      "id": "p40a",
+      "cue": "v40",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "clip",
+      "asset": "c01",
+      "clipFrom": 0,
+      "motion": "hold",
+      "camera": [
+        {
+          "at": "@contrast",
+          "zoom": 1.3,
+          "focal": [
+            0.45,
+            0.42
+          ],
+          "dur": 2
+        }
+      ],
+      "transition": "cut",
+      "sfx": "tick",
+      "label": false,
+      "showCredit": true,
+      "texts": [
+        {
+          "text": "Video 1 · 2020 · infrared · 20 s",
+          "style": "pill-ink",
+          "at": "@first",
+          "pos": "top2"
+        },
+        {
+          "text": "A spot of contrast",
+          "style": "pill",
+          "at": "@contrast"
+        },
+        {
+          "text": "Source: U.S. Department of War · war.gov/ufo",
+          "style": "note",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "p41a",
+      "cue": "v41",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "clip",
+      "asset": "c02",
+      "clipFrom": 0,
+      "motion": "hold",
+      "transition": "cut",
+      "sfx": "tick",
+      "label": false,
+      "texts": [
+        {
+          "text": "Video 2 · 2023 · EO/IR · 13 s",
+          "style": "pill-ink",
+          "at": "@second",
+          "pos": "top2"
+        },
+        {
+          "text": "A small area of contrast",
+          "style": "pill",
+          "at": "@small"
+        },
+        {
+          "text": "Source: U.S. Department of War · war.gov/ufo",
+          "style": "note",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "p42a",
+      "cue": "v42",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "clip",
+      "asset": "c03",
+      "clipFrom": 0,
+      "motion": "hold",
+      "transition": "cut",
+      "sfx": "tick",
+      "label": false,
+      "texts": [
+        {
+          "text": "Video 3 · 2026 · 54 s",
+          "style": "pill-ink",
+          "at": "@third",
+          "pos": "top2"
+        },
+        {
+          "text": "Several objects · right to left",
+          "style": "pill",
+          "at": "@several"
+        },
+        {
+          "text": "Source: U.S. Department of War · war.gov/ufo",
+          "style": "note",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "p43a",
+      "cue": "v43",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "clip",
+      "asset": "c03",
+      "clipFrom": 21,
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "label": false,
+      "texts": [
+        {
+          "text": "Zoom on two contrasts",
+          "style": "pill",
+          "at": "@zooms",
+          "until": "@loses-0.25"
+        },
+        {
+          "text": "Contact lost",
+          "style": "pill-warn",
+          "at": "@loses",
+          "until": "@finds-0.25"
+        },
+        {
+          "text": "Reacquired",
+          "style": "pill",
+          "at": "@finds"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "tick",
+          "at": "@loses"
+        }
+      ],
+      "flashAt": "@loses"
+    },
+    {
+      "id": "p44a",
+      "cue": "v44",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a20",
+      "motion": "slow-push",
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "Near a U.S. Navy vessel",
+          "style": "pill-warn",
+          "at": "@Navy"
+        },
+        {
+          "text": "Illustration · per the Department of War release",
+          "style": "note",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "p45a",
+      "cue": "v45",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "ledger",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "params": {
+        "fields": true,
+        "columns": [
+          {
+            "head": "WHAT THE FILES SAY",
+            "items": [
+              {
+                "text": "SIZE",
+                "value": "—",
+                "at": "@size"
+              },
+              {
+                "text": "SPEED",
+                "value": "—",
+                "at": "@speed"
+              },
+              {
+                "text": "IDENTITY",
+                "value": "—",
+                "at": "@identity"
+              }
+            ]
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "What are they?",
+          "style": "title",
+          "at": "@What",
+          "until": "@documents-0.25"
+        },
+        {
+          "text": "The documents don't say",
+          "style": "title",
+          "at": "@documents"
+        }
+      ]
+    },
+    {
+      "id": "p46a",
+      "cue": "v46",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "case-files",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "bg": "a15",
+      "bgDim": 0.6,
+      "params": {
+        "folders": [
+          {
+            "num": "01",
+            "label": "THE VAULT",
+            "sub": "DOW-UAP-D172",
+            "at": "s-5"
+          },
+          {
+            "num": "02",
+            "label": "THE TRACK",
+            "sub": "DOW-UAP-D165",
+            "at": "s-5"
+          },
+          {
+            "num": "03",
+            "label": "THE VIDEOS",
+            "sub": "CENTCOM · 3 CLIPS",
+            "at": "s-5"
+          },
+          {
+            "num": "04",
+            "label": "THE ENGINEER",
+            "sub": "DOW-UAP-D206 · 1953",
+            "at": "s-5"
+          }
+        ],
+        "focus": [
+          {
+            "i": 3,
+            "at": "@oldest"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "The oldest files",
+          "style": "title",
+          "at": "@oldest"
+        }
+      ]
+    },
+    {
+      "id": "p47a",
+      "cue": "v47",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "asset": "a19",
+      "motion": "slow-push",
+      "transition": "dip-black",
+      "sfx": "impact",
+      "title": "THE ENGINEER",
+      "kicker": "FILE 04 · DOW-UAP-D206 · 1953",
+      "subtitle": "Lockheed · Agoura & Point Mugu, California"
+    },
+    {
+      "id": "p48a",
+      "cue": "v48",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a18",
+      "motion": "slow-push",
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "Dec. 16, 1953",
+          "style": "title",
+          "at": "s+0.2",
+          "until": "@Around-0.25"
+        },
+        {
+          "text": "≈ 5:00 p.m.",
+          "style": "pill",
+          "at": "@Around",
+          "until": "@ranch-0.25"
+        },
+        {
+          "text": "A ranch near Agoura, California",
+          "style": "pill",
+          "at": "@ranch"
+        }
+      ]
+    },
+    {
+      "id": "p49a",
+      "cue": "v49",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "sky-sighting",
+      "transition": "cut",
+      "sfx": "none",
+      "bg": "a19",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "D206"
+      ],
+      "params": {
+        "mode": "hover",
+        "at": "@dark",
+        "holdAt": "@move",
+        "holdLabel": "STATIONARY · SEVERAL MINUTES"
+      },
+      "texts": [
+        {
+          "text": "Dark · elliptical",
+          "style": "pill",
+          "at": "@elliptical"
+        },
+        {
+          "text": "Illustration based on the witness description",
+          "style": "note",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "p50a",
+      "cue": "v50",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "sky-sighting",
+      "transition": "cut",
+      "sfx": "none",
+      "bg": "a19",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "D206"
+      ],
+      "params": {
+        "mode": "hover",
+        "at": "s-10",
+        "holdAt": "s-10",
+        "exitAt": "@accelerates",
+        "holdLabel": "STATIONARY · SEVERAL MINUTES"
+      },
+      "texts": [
+        {
+          "text": "West",
+          "style": "pill-warn",
+          "at": "@west",
+          "until": "@gone-0.25"
+        },
+        {
+          "text": "Gone",
+          "style": "pill",
+          "at": "@gone"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "whoosh",
+          "at": "@accelerates"
+        }
+      ]
+    },
+    {
+      "id": "p51a",
+      "cue": "v51",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "two-sightings",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "sourceIds": [
+        "D206"
+      ],
+      "params": {
+        "aAt": "s+0.3",
+        "bAt": "@Point",
+        "westAt": "@west"
+      },
+      "texts": [
+        {
+          "text": "Dark · elongated object",
+          "style": "pill",
+          "at": "@elongated"
+        },
+        {
+          "text": "Schematic · not to scale",
+          "style": "note",
+          "at": "s+0.4"
+        }
+      ]
+    },
+    {
+      "id": "p52a",
+      "cue": "v52",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a05",
+      "motion": "slow-push",
+      "transition": "zoom-in",
+      "sfx": "impact",
+      "texts": [
+        {
+          "text": "Clarence “Kelly” Johnson",
+          "style": "lower",
+          "at": "@Clarence",
+          "sub": "Lockheed's chief engineer"
+        }
+      ]
+    },
+    {
+      "id": "p53a",
+      "cue": "v53",
+      "range": [
+        0,
+        "@Later"
+      ],
+      "kind": "still",
+      "asset": "a06",
+      "motion": "drift-left",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "texts": [
+        {
+          "text": "U-2 · first flight 1955",
+          "style": "pill",
+          "at": "@spy"
+        }
+      ]
+    },
+    {
+      "id": "p53b",
+      "cue": "v53",
+      "range": [
+        "@Later",
+        1
+      ],
+      "kind": "still",
+      "asset": "a07",
+      "motion": "push",
+      "transition": "cut",
+      "texts": [
+        {
+          "text": "SR-71 Blackbird · Mach 3+",
+          "style": "pill",
+          "at": "@Blackbird",
+          "until": "@fastest-0.25"
+        },
+        {
+          "text": "Fastest crewed jet ever flown",
+          "style": "pill-warn",
+          "at": "@fastest"
+        }
+      ]
+    },
+    {
+      "id": "p54a",
+      "cue": "v54",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "sky-sighting",
+      "transition": "dissolve-fast",
+      "sfx": "paper",
+      "bg": "a19",
+      "bgDim": 0.35,
+      "sourceIds": [
+        "D206"
+      ],
+      "params": {
+        "mode": "hover",
+        "at": "s+0",
+        "holdAt": "@sketch",
+        "holdLabel": "SKETCHED IN HIS REPORT"
+      },
+      "texts": [
+        {
+          "text": "Johnson's sketch · in DOW-UAP-D206",
+          "style": "pill",
+          "at": "@sketch"
+        },
+        {
+          "text": "Illustration · original sketch not shown",
+          "style": "note",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "p55a",
+      "cue": "v55",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a12",
+      "motion": "push",
+      "transition": "flash",
+      "sfx": "none",
+      "sourceIds": [
+        "D206"
+      ],
+      "texts": [
+        {
+          "text": "The Air Force's verdict",
+          "style": "pill",
+          "at": "@Air",
+          "until": "@lenticular-0.25"
+        },
+        {
+          "text": "“Lenticular cloud”",
+          "style": "pill-warn",
+          "at": "@lenticular"
+        },
+        {
+          "text": "Example of a lenticular cloud",
+          "style": "note",
+          "at": "@lenticular"
+        }
+      ],
+      "flashAt": "@lenticular",
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@lenticular"
+        }
+      ]
+    },
+    {
+      "id": "p56a",
+      "cue": "v56",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a07",
+      "motion": "slow-pull",
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "CLOUD?",
+          "style": "stamp",
+          "at": "s+0",
+          "until": "@Seen-0.25"
+        },
+        {
+          "text": "Above the clouds · faster than anything",
+          "style": "title",
+          "at": "@above"
+        }
+      ]
+    },
+    {
+      "id": "p57a",
+      "cue": "v57",
+      "range": [
+        0,
+        "@But"
+      ],
+      "kind": "still",
+      "asset": "a05",
+      "motion": "slow-pull",
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "Could he have been wrong?",
+          "style": "pill",
+          "at": "@Could",
+          "until": "@Experts-0.25"
+        },
+        {
+          "text": "Experts misread the sky too",
+          "style": "pill-ink",
+          "at": "@Experts"
+        }
+      ]
+    },
+    {
+      "id": "p57b",
+      "cue": "v57",
+      "range": [
+        "@But",
+        1
+      ],
+      "kind": "still",
+      "asset": "a12",
+      "motion": "slow-push",
+      "transition": "dissolve-slow",
+      "texts": [
+        {
+          "text": "A strange case to close with one word",
+          "style": "pill-warn",
+          "at": "@strange"
+        }
+      ]
+    },
+    {
+      "id": "p58a",
+      "cue": "v58",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "asset": "a22",
+      "motion": "drift-left",
+      "transition": "dip-black",
+      "sfx": "impact",
+      "title": "WHERE IT BEGAN",
+      "kicker": "BONUS FILES · 1947 & 1952",
+      "subtitle": "Also in Release 08"
+    },
+    {
+      "id": "p59a",
+      "cue": "v59",
+      "range": [
+        0,
+        "@reports"
+      ],
+      "kind": "still",
+      "asset": "a13",
+      "motion": "slow-push",
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "June 1947",
+          "style": "title",
+          "at": "s+0.2",
+          "until": "@pilot-0.25"
+        },
+        {
+          "text": "Mount Rainier · Washington State",
+          "style": "pill",
+          "at": "@Mount"
+        }
+      ]
+    },
+    {
+      "id": "p59b",
+      "cue": "v59",
+      "range": [
+        "@reports",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "sky-sighting",
+      "transition": "cut",
+      "sfx": "none",
+      "bg": "a13",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "F47"
+      ],
+      "params": {
+        "mode": "formation",
+        "count": 9,
+        "at": "@nine",
+        "dur": 4.5
+      },
+      "texts": [
+        {
+          "text": "9 discs · in formation",
+          "style": "pill",
+          "at": "@formation"
+        },
+        {
+          "text": "Illustration of the reported description",
+          "style": "note",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "p60a",
+      "cue": "v60",
+      "range": [
+        0,
+        "@Months"
+      ],
+      "kind": "still",
+      "asset": "a17",
+      "motion": "push",
+      "transition": "dissolve-fast",
+      "label": false,
+      "sourceIds": [
+        "F47"
+      ],
+      "texts": [
+        {
+          "text": "≈ 1,000 MPH",
+          "style": "number",
+          "at": "@speed",
+          "pos": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "text": "Reported estimate in the 1947 file",
+          "style": "note",
+          "at": "@speed"
+        }
+      ]
+    },
+    {
+      "id": "p60b",
+      "cue": "v60",
+      "range": [
+        "@Months",
+        1
+      ],
+      "kind": "timeline",
+      "asset": "a13",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "items": [
+        {
+          "date": "JUNE 1947",
+          "label": "Nine discs reported",
+          "text": "≈ 1,000 mph (reported)",
+          "at": "s+0.1"
+        },
+        {
+          "date": "OCT. 1947",
+          "label": "Sound barrier officially broken",
+          "text": "Bell X-1",
+          "at": "@officially"
+        }
+      ]
+    },
+    {
+      "id": "p61a",
+      "cue": "v61",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a14",
+      "motion": "slow-push",
+      "transition": "zoom-in",
+      "sfx": "paper",
+      "camera": [
+        {
+          "at": "@flying",
+          "zoom": 1.4,
+          "focal": [
+            0.5,
+            0.35
+          ],
+          "dur": 1
+        }
+      ],
+      "texts": [
+        {
+          "text": "Summer 1947",
+          "style": "pill",
+          "at": "@summer",
+          "until": "@flying-0.25"
+        },
+        {
+          "text": "“Flying saucer”",
+          "style": "pill-warn",
+          "at": "@flying"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@flying",
+          "amp": 6,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "p62a",
+      "cue": "v62",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "clip",
+      "asset": "c08",
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "rate": 0.72,
+      "texts": [
+        {
+          "text": "1952",
+          "style": "title",
+          "at": "@later"
+        },
+        {
+          "text": "The CIA starts paying attention",
+          "style": "pill",
+          "at": "@CIA"
+        }
+      ]
+    },
+    {
+      "id": "p63a",
+      "cue": "v63",
+      "range": [
+        0,
+        "@One"
+      ],
+      "kind": "document",
+      "asset": "d08",
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "CIA52"
+      ],
+      "region": [
+        0.19,
+        0.225,
+        0.72,
+        0.17
+      ],
+      "texts": [
+        {
+          "text": "6 CIA documents · 1952",
+          "style": "pill",
+          "at": "@documents"
+        }
+      ]
+    },
+    {
+      "id": "p63b",
+      "cue": "v63",
+      "range": [
+        "@One",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "dot-field",
+      "transition": "cut",
+      "sfx": "pop",
+      "sourceIds": [
+        "CIA52"
+      ],
+      "params": {
+        "shape": "dot",
+        "total": 1500,
+        "at": "@counts",
+        "dur": 1.6,
+        "label": "≈ 1,500 REPORTS · U.S.",
+        "hi": {
+          "n": 250,
+          "at": "@July",
+          "label": "250 IN JULY 1952 ALONE"
+        }
+      },
+      "texts": [
+        {
+          "text": "CIA briefing · Aug. 14, 1952",
+          "style": "note",
+          "at": "s+0.3"
+        }
+      ]
+    },
+    {
+      "id": "p64a",
+      "cue": "v64",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "unit-grid",
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "sourceIds": [
+        "CIA52"
+      ],
+      "params": {
+        "value": 20,
+        "at": "@explain",
+        "title": "UNEXPLAINED",
+        "legend": "Each square = 1% of reports",
+        "label": "about 1 in 5 – per the Air Force",
+        "color": "accent"
+      }
+    },
+    {
+      "id": "p65a",
+      "cue": "v65",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a22",
+      "motion": "push",
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "Not little green men",
+          "style": "title",
+          "at": "@little",
+          "until": "@people-0.25"
+        },
+        {
+          "text": "PEOPLE",
+          "style": "stamp",
+          "at": "@people"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@people",
+          "amp": 12,
+          "dur": 0.5
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@people"
+        }
+      ]
+    },
+    {
+      "id": "p66a",
+      "cue": "v66",
+      "range": [
+        0,
+        "@psychological"
+      ],
+      "kind": "still",
+      "asset": "a21",
+      "motion": "slow-push",
+      "transition": "dissolve-fast",
+      "texts": [
+        {
+          "text": "A hostile power · the Soviet Union",
+          "style": "pill",
+          "at": "@Soviet"
+        }
+      ]
+    },
+    {
+      "id": "p66b",
+      "cue": "v66",
+      "range": [
+        "@psychological",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "radar-track",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "CIA52"
+      ],
+      "params": {
+        "label": "AIR DEFENSE · 1952 · ILLUSTRATION",
+        "note": "Illustration of a concern described in 1952 CIA documents",
+        "mode": "flood",
+        "t0": "s+99",
+        "step": 99,
+        "floodAt": "@wave",
+        "floodDur": 3
+      },
+      "texts": [
+        {
+          "text": "A psychological weapon?",
+          "style": "title",
+          "at": "s+0.1"
+        },
+        {
+          "text": "Confuse air defenses",
+          "style": "pill-warn",
+          "at": "@confuse"
+        }
+      ]
+    },
+    {
+      "id": "p67a",
+      "cue": "v67",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "case-files",
+      "transition": "dip-black",
+      "sfx": "none",
+      "bg": "a15",
+      "bgDim": 0.6,
+      "params": {
+        "folders": [
+          {
+            "num": "01",
+            "label": "THE VAULT",
+            "sub": "DOW-UAP-D172",
+            "at": "s+0.20"
+          },
+          {
+            "num": "02",
+            "label": "THE TRACK",
+            "sub": "DOW-UAP-D165",
+            "at": "s+0.35"
+          },
+          {
+            "num": "03",
+            "label": "THE VIDEOS",
+            "sub": "CENTCOM · 3 CLIPS",
+            "at": "s+0.50"
+          },
+          {
+            "num": "04",
+            "label": "THE ENGINEER",
+            "sub": "DOW-UAP-D206 · 1953",
+            "at": "s+0.65"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "What does Release 08 give us?",
+          "style": "title",
+          "at": "@what"
+        }
+      ]
+    },
+    {
+      "id": "p68a",
+      "cue": "v68",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "case-files",
+      "transition": "cut",
+      "sfx": "none",
+      "bg": "a15",
+      "bgDim": 0.6,
+      "params": {
+        "folders": [
+          {
+            "num": "01",
+            "label": "THE VAULT",
+            "sub": "DOW-UAP-D172",
+            "at": "s-5",
+            "stamp": "PLANNED",
+            "stampAt": "@planned"
+          },
+          {
+            "num": "02",
+            "label": "THE TRACK",
+            "sub": "DOW-UAP-D165",
+            "at": "s-5",
+            "stamp": "ONE OBJECT?",
+            "stampAt": "@object"
+          },
+          {
+            "num": "03",
+            "label": "THE VIDEOS",
+            "sub": "CENTCOM · 3 CLIPS",
+            "at": "s-5",
+            "stamp": "NO ANSWERS",
+            "stampAt": "@answers"
+          },
+          {
+            "num": "04",
+            "label": "THE ENGINEER",
+            "sub": "DOW-UAP-D206 · 1953",
+            "at": "s-5",
+            "stamp": "CLOUD?",
+            "stampAt": "@cloud"
+          }
+        ]
+      },
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@planned"
+        },
+        {
+          "id": "impact",
+          "at": "@object"
+        },
+        {
+          "id": "impact",
+          "at": "@answers"
+        },
+        {
+          "id": "impact",
+          "at": "@cloud"
+        }
+      ]
+    },
+    {
+      "id": "p69a",
+      "cue": "v69",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "clip",
+      "asset": "c04",
+      "clipFrom": 0,
+      "rate": 0.7,
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "label": false,
+      "texts": [
+        {
+          "text": "No smoking gun",
+          "style": "title",
+          "at": "@smoking",
+          "until": "@craft-0.25",
+          "pos": "center"
+        },
+        {
+          "text": "NO CRAFT",
+          "style": "stamp",
+          "at": "@craft",
+          "until": "@body-0.25"
+        },
+        {
+          "text": "NO BODY",
+          "style": "stamp",
+          "at": "@body"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@smoking"
+        },
+        {
+          "id": "impact",
+          "at": "@craft"
+        },
+        {
+          "id": "impact",
+          "at": "@body"
+        }
+      ]
+    },
+    {
+      "id": "p70a",
+      "cue": "v70",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "excerpt",
+      "transition": "slide-up",
+      "sfx": "whoosh",
+      "label": false,
+      "sourceIds": [
+        "REL"
+      ],
+      "params": {
+        "mode": "redacted",
+        "tag": "RELEASE 08 · WHAT WAS REDACTED (PARAPHRASE)",
+        "at": "s+0.1",
+        "lines": [
+          {
+            "bar": 0.85,
+            "label": "WITNESS IDENTITIES",
+            "labelAt": "@witnesses"
+          },
+          {
+            "bar": 0.7,
+            "label": "FACILITY LOCATIONS",
+            "labelAt": "@facilities"
+          },
+          {
+            "bar": 0.9
+          },
+          {
+            "text": "nothing was redacted about the nature or existence of any UAP encounter",
+            "blur": true,
+            "revealAt": "@nothing",
+            "markAt": "@nature"
+          },
+          {
+            "bar": 0.6
+          },
+          {
+            "bar": 0.8
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Remember that one line?",
+          "style": "kicker",
+          "at": "s+0.2",
+          "pos": "top2"
+        },
+        {
+          "text": "Paraphrase of the Department of War release note",
+          "style": "note",
+          "at": "s+0.4"
+        }
+      ]
+    },
+    {
+      "id": "p71a",
+      "cue": "v71",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "d01",
+      "motion": "slow-pull",
+      "transition": "dissolve-fast",
+      "sourceIds": [
+        "REL"
+      ],
+      "texts": [
+        {
+          "text": "What they say they know",
+          "style": "pill",
+          "at": "@what",
+          "until": "@more-0.25"
+        },
+        {
+          "text": "More files · released on a rolling basis",
+          "style": "pill-warn",
+          "at": "@more"
+        }
+      ]
+    },
+    {
+      "id": "p72a",
+      "cue": "v72",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "case-files",
+      "transition": "dissolve-slow",
+      "sfx": "none",
+      "bg": "a15",
+      "bgDim": 0.6,
+      "params": {
+        "folders": [
+          {
+            "num": "01",
+            "label": "THE VAULT",
+            "sub": "DOW-UAP-D172",
+            "at": "s+0.2"
+          },
+          {
+            "num": "02",
+            "label": "THE TRACK",
+            "sub": "DOW-UAP-D165",
+            "at": "s+0.2"
+          },
+          {
+            "num": "03",
+            "label": "THE VIDEOS",
+            "sub": "CENTCOM · 3 CLIPS",
+            "at": "s+0.2"
+          },
+          {
+            "num": "04",
+            "label": "THE ENGINEER",
+            "sub": "DOW-UAP-D206 · 1953",
+            "at": "s+0.2"
+          }
+        ],
+        "numbers": true,
+        "focus": [
+          {
+            "i": 0,
+            "at": "@vault"
+          },
+          {
+            "i": 1,
+            "at": "@track"
+          },
+          {
+            "i": 2,
+            "at": "@videos"
+          },
+          {
+            "i": 3,
+            "at": "@engineer"
+          },
+          {
+            "i": -1,
+            "at": "@Tell"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Which is hardest to explain?",
+          "style": "title",
+          "at": "@which",
+          "until": "@Tell-0.25"
+        },
+        {
+          "text": "Comment 1 · 2 · 3 · 4",
+          "style": "title",
+          "at": "@Tell",
+          "color": "accent"
+        }
+      ]
+    }
+  ],
+  "music": {
+    "status": "ready",
+    "file": "audio/documentary/pentagon-release-08/prepared/bed.wav",
+    "preset": "ambient-bed",
+    "volume": 1,
+    "target": "audio/documentary/pentagon-release-08/music/music-bed.mp3",
+    "rights": "Nhạc + SFX do người dùng cung cấp (music/music-bed.mp3, sfx/*); chưa ghi nguồn/giấy phép – điền trước khi đăng.",
+    "brief": "Một file nhạc nền dài ≥ 11 phút (hoặc 3–4 phút loop được), KHÔNG lời, nhịp chậm 70–90 BPM, không khí phim tài liệu điều tra: pad trầm, pulse nhẹ kiểu đồng hồ, piano/synth thưa, đôi chỗ dâng nhẹ. Tránh nhạc kinh dị (jump-scare, tiếng rít), tránh trống dồn dập. Có file thì đổi music.status thành \"ready\", điền music.file và music.rights (nguồn + giấy phép).",
+    "search": [
+      "investigative documentary background music",
+      "dark ambient tension underscore no vocals",
+      "cinematic suspense pulse minimal",
+      "true crime documentary score",
+      "cold war espionage ambient"
+    ],
+    "where": [
+      "YouTube Audio Library (lọc \"Ambient\"/\"Cinematic\", giấy phép không cần ghi nguồn)",
+      "Pixabay Music",
+      "Epidemic Sound / Artlist (nếu có tài khoản)"
+    ],
+    "prompt": "Instrumental investigative documentary underscore, 80 BPM, low analog synth pads, soft ticking pulse, sparse felt piano, subtle tension swells every minute, no drums build-ups, no vocals, no horror stingers, seamless loop"
+  },
+  "soundIdeas": [
+    {
+      "name": "SFX (không bắt buộc)",
+      "brief": "Engine đã tự tổng hợp whoosh / impact / pop / tick / riser / paper nên KHÔNG cần tải SFX. Nếu muốn chất liệu thật, có thể tải vài âm nền dưới đây để AI trộn vào nhạc nền (đặt vào cùng thư mục audio của tập, tên tuỳ ý, báo AI)."
+    },
+    {
+      "name": "Âm nền radar (chương 2)",
+      "brief": "Tiếng radar ping/sonar nhẹ, hum thiết bị phòng điều khiển, 30–60 giây loop.",
+      "search": [
+        "radar ping ambience",
+        "control room hum loop",
+        "air traffic control room ambience"
+      ]
+    },
+    {
+      "name": "Âm giấy / máy đánh chữ (chương hồ sơ)",
+      "brief": "Lật giấy, kẹp hồ sơ, máy đánh chữ xa (rất nhỏ).",
+      "search": [
+        "paper folder handling",
+        "file folder open close",
+        "distant typewriter"
+      ]
+    },
+    {
+      "name": "Âm phim hồng ngoại (chương 3)",
+      "brief": "Nhiễu tín hiệu số nhẹ, tiếng \"blip\" mất/bắt lại tín hiệu.",
+      "search": [
+        "digital signal glitch subtle",
+        "sensor lock beep",
+        "thermal camera interface sound"
+      ]
+    }
+  ],
+  "captions": {
+    "mode": "none",
+    "file": null
+  },
+  "sources": {
+    "REL": {
+      "title": "U.S. Department of War",
+      "locator": "war.gov/ufo · Release 08 (Nov. 20, 2026)",
+      "url": "https://www.war.gov/ufo/"
+    },
+    "D172": {
+      "title": "DOW-UAP-D172",
+      "locator": "BAASS Ten-Month Report, July 2009",
+      "url": "https://www.war.gov/ufo/"
+    },
+    "D165": {
+      "title": "DOW-UAP-D165",
+      "locator": "2023 radar detections analysis",
+      "url": "https://www.war.gov/ufo/"
+    },
+    "D206": {
+      "title": "DOW-UAP-D206",
+      "locator": "Lockheed sighting report, Jan. 20, 1954",
+      "url": "https://www.war.gov/ufo/"
+    },
+    "CIA52": {
+      "title": "CIA records, 1952",
+      "locator": "Release 08",
+      "url": "https://www.war.gov/ufo/"
+    },
+    "F47": {
+      "title": "June 1947 Mount Rainier report",
+      "locator": "Release 08",
+      "url": "https://www.war.gov/ufo/"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "status": "Static review proposal only. Not applied to production; motion/audio not validated.",
+  "surfaces": {
+    "hook": "radial-gradient(ellipse 52% 64% at 78% 54%,rgba(49,186,255,0.94),rgba(14,158,254,0.47) 48%,transparent 78%),radial-gradient(ellipse 55% 90% at 0% 65%,rgba(94,51,130,0.44),transparent 78%),linear-gradient(112deg,#1755D4 0%,#096FE8 40%,#0E9EFE 72%,#1755D4 100%)",
+    "hero": "radial-gradient(ellipse 52% 64% at 52% 66%,rgba(49,186,255,0.86),rgba(14,158,254,0.43) 48%,transparent 78%),radial-gradient(ellipse 55% 90% at 0% 65%,rgba(94,51,130,0.28),transparent 78%),linear-gradient(112deg,#1755D4 0%,#096FE8 40%,#0E9EFE 72%,#1755D4 100%)",
+    "studio": "radial-gradient(ellipse 52% 64% at 52% 58%,rgba(49,186,255,0.7),rgba(14,158,254,0.35) 48%,transparent 78%),radial-gradient(ellipse 55% 90% at 0% 65%,rgba(94,51,130,0.28),transparent 78%),linear-gradient(112deg,#1755D4 0%,#096FE8 40%,#0E9EFE 72%,#1755D4 100%)",
+    "price": "radial-gradient(ellipse 52% 64% at 24% 54%,rgba(49,186,255,0.86),rgba(14,158,254,0.43) 48%,transparent 78%),radial-gradient(ellipse 55% 90% at 0% 65%,rgba(94,51,130,0.24),transparent 78%),linear-gradient(112deg,#1755D4 0%,#096FE8 40%,#0E9EFE 72%,#1755D4 100%)",
+    "options": "radial-gradient(ellipse 52% 64% at 50% 34%,rgba(49,186,255,0.7),rgba(14,158,254,0.35) 48%,transparent 78%),radial-gradient(ellipse 55% 90% at 0% 65%,rgba(94,51,130,0.3),transparent 78%),linear-gradient(112deg,#1755D4 0%,#096FE8 40%,#0E9EFE 72%,#1755D4 100%)",
+    "offers": "radial-gradient(ellipse 52% 64% at 24% 58%,rgba(49,186,255,0.82),rgba(14,158,254,0.41) 48%,transparent 78%),radial-gradient(ellipse 55% 90% at 0% 65%,rgba(94,51,130,0.32),transparent 78%),linear-gradient(112deg,#1755D4 0%,#096FE8 40%,#0E9EFE 72%,#1755D4 100%)",
+    "end": "radial-gradient(ellipse 44% 70% at 24% 47%,rgba(49,186,255,.94),rgba(14,158,254,.45) 48%,transparent 80%),radial-gradient(ellipse 55% 70% at 0% 100%,rgba(94,51,130,.4),transparent 78%),linear-gradient(112deg,#0E9EFE 0%,#096FE8 43%,#1755D4 72%,#2B4BBC 100%)"
+  },
+  "css": "#glow{background:radial-gradient(ellipse at var(--gx,990px) var(--gy,640px),rgba(49,186,255,.20) 0,rgba(14,158,254,.08) 32%,transparent 60%)}\n#glow.end{background:radial-gradient(ellipse at var(--gx,990px) var(--gy,640px),rgba(49,186,255,.18) 0,rgba(14,158,254,.06) 30%,transparent 58%)}",
+  "scenes": [
+    {
+      "id": "01-hook",
+      "time": 2.96,
+      "label": "00–03s · Hook"
+    },
+    {
+      "id": "02-reveal",
+      "time": 5.8,
+      "label": "03–07s · Cắm điện"
+    },
+    {
+      "id": "03-speed",
+      "time": 8.8,
+      "label": "07–10s · Tốc độ"
+    },
+    {
+      "id": "04-devices",
+      "time": 12.2,
+      "label": "10–13s · Kết nối"
+    },
+    {
+      "id": "05-price",
+      "time": 14.6,
+      "label": "13–16s · Giá"
+    },
+    {
+      "id": "06-options",
+      "time": 18.5,
+      "label": "16–20s · Hai phương án"
+    },
+    {
+      "id": "07-offers",
+      "time": 24.5,
+      "label": "20–26s · Ưu đãi"
+    },
+    {
+      "id": "08-end",
+      "time": 28.8,
+      "label": "26–30s · Khung kết"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MobiWifi · Rà soát nền V5.1</title>
+<link rel="stylesheet" href="../../../mobiwifi/assets/fonts.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#172a43;font:15px/1.65 Inter,Arial,sans-serif}main{max-width:1540px;margin:auto;padding:32px 28px}h1{font-size:32px;line-height:1.2;letter-spacing:-.03em;margin:0 0 14px}h2{font-size:19px;margin:0 0 12px}p{margin:8px 0}a{color:#1755d4}.notice{padding:13px 18px;border-left:4px solid #1755d4;background:#e8efff;margin:20px 0}.refs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:22px 0}.reference{background:white;border:1px solid #dce2ee;border-radius:12px;padding:16px;display:flex;gap:20px;align-items:center}.reference img{width:140px;height:140px;object-fit:contain}.swatches{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}.swatch{font-size:12px;line-height:1.4}.swatch i{display:block;width:75px;height:32px;border-radius:6px;margin-bottom:5px}.nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}button{padding:10px 14px;border:1px solid #cdd7e9;border-radius:8px;background:white;color:#172a43;font:600 13px Inter,Arial;cursor:pointer}button[aria-pressed=true]{background:#1755d4;color:white;border-color:#1755d4}.frames{display:grid;grid-template-columns:1fr 1fr;gap:18px}figure{margin:0;border:1px solid #dce2ee;border-radius:12px;background:white;overflow:hidden}figcaption{padding:12px 15px;font-size:13px;font-weight:700;display:flex;justify-content:space-between;gap:10px}figcaption span{font-weight:500;color:#607087}figure img{display:block;width:100%;aspect-ratio:16/9}.solo{grid-template-columns:1fr}.solo .before{display:none}.bar{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:28px}.small{font-size:13px;color:#526580}footer{border-top:1px solid #dce2ee;margin-top:24px;padding-top:16px;display:flex;flex-wrap:wrap;gap:22px}button:focus-visible,a:focus-visible{outline:3px solid #31baff;outline-offset:3px}@media(max-width:850px){main{padding:24px 16px}.refs,.frames{grid-template-columns:1fr}.reference img{width:110px;height:110px}h1{font-size:26px}}
+</style>
+<main>
+<h1>Nền cần giữ màu tươi và phân vùng sáng–sâu rõ hơn.</h1>
+<p>V5 hiện tại pha nhiều xanh xám/lavender nhạt. Hai ảnh gốc có cyan sáng, xanh royal và tím có sắc rõ. Bảng dưới giữ nguyên máy, logo, chữ, dây và bố cục để nhìn riêng tác động của nền.</p>
+<div class="notice"><strong>Đề xuất V5.1 chưa áp vào production.</strong> Cột hiện tại chụp runtime thật; cột đề xuất thay riêng gradient/glow trong phiên Chrome cô lập. Ảnh tĩnh chưa xác nhận chuyển động hoặc VO.</div>
+<section class="refs" aria-label="Hai ảnh khách cung cấp">
+<div class="reference"><a href="../../../source/mobifone/references/client-background/data-cyan.jpg"><img src="../../../source/mobifone/references/client-background/data-cyan.jpg" alt="Ảnh tham khảo DATA có nền cyan tươi và xanh royal"></a><div><h2>DATA · Cyan sáng</h2><div class="swatches"><div class="swatch"><i style="background:#38bcfe"></i>#38BCFE</div><div class="swatch"><i style="background:#0e9efe"></i>#0E9EFE</div><div class="swatch"><i style="background:#0532bf"></i>#0532BF</div></div><p class="small">Màu đo ở vùng nền trống; nhấn ảnh để xem bản gốc.</p></div></div>
+<div class="reference"><a href="../../../source/mobifone/references/client-background/speed-purple-blue.jpg"><img src="../../../source/mobifone/references/client-background/speed-purple-blue.jpg" alt="Ảnh tham khảo MobiWifi có nền xanh royal chuyển tím"></a><div><h2>MobiWifi · Xanh / tím</h2><div class="swatches"><div class="swatch"><i style="background:#1755d4"></i>#1755D4</div><div class="swatch"><i style="background:#2b4bbc"></i>#2B4BBC</div><div class="swatch"><i style="background:#5e3382"></i>#5E3382</div></div><p class="small">Giữ chiều sâu bằng xanh/tím, tránh pha trắng toàn nền.</p></div></div>
+</section>
+<div class="bar"><h2 id="sceneTitle">00–03s · Hook</h2><button id="mode" aria-pressed="false">Xem lớn đề xuất</button></div>
+<nav id="scenes" class="nav" aria-label="Chọn cảnh"></nav>
+<div class="frames" id="frames">
+<figure class="before"><figcaption>V5 hiện tại <span class="time"></span></figcaption><img id="before" alt="Ảnh runtime V5 hiện tại"></figure>
+<figure><figcaption>Đề xuất V5.1 · Chưa áp production <span class="time"></span></figcaption><img id="after" alt="Mockup thay gradient và glow để so sánh màu nền"></figure>
+</div>
+<p class="small">Cùng vùng nền trống ở hook 2,96s: V5 #6398D0 (HSV S≈52%) → đề xuất #21ACFD (S≈87%). Phép đo cục bộ giải thích độ tươi; không phải tiêu chuẩn cho toàn bộ pixel video.</p>
+<footer><a href="../background-correction-v5-1.md">Brief hiệu chỉnh cho Claude</a><a href="proposal.json">Gradient đề xuất</a><a href="samples.json">Tọa độ và màu đo</a><a href="../../../mobiwifi/index.html?t=2.96">Runtime hiện tại</a></footer>
+</main>
+<script>
+const scenes=[['01-hook',2.96,'00–03s · Hook'],['02-reveal',5.8,'03–07s · Cắm điện'],['03-speed',8.8,'07–10s · Tốc độ'],['04-devices',12.2,'10–13s · Kết nối'],['05-price',14.6,'13–16s · Giá'],['06-options',18.5,'16–20s · Phương án'],['07-offers',24.5,'20–26s · Ưu đãi'],['08-end',28.8,'26–30s · Khung kết']];
+const $=id=>document.getElementById(id);
+$('scenes').innerHTML=scenes.map((s,i)=>`<button data-i="${i}" aria-pressed="${i===0}">${s[2]}</button>`).join('');
+function select(i){const [id,t,label]=scenes[i];$('sceneTitle').textContent=label;$('before').src=`assets/${id}-current.jpg`;$('after').src=`assets/${id}-proposal.jpg`;document.querySelectorAll('.time').forEach(e=>e.textContent=`t = ${t.toFixed(2)}s`);document.querySelectorAll('[data-i]').forEach((e,j)=>e.setAttribute('aria-pressed',String(i===j)));}
+$('scenes').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)select(Number(b.dataset.i));});
+$('mode').addEventListener('click',()=>{const solo=$('frames').classList.toggle('solo');$('mode').setAttribute('aria-pressed',String(solo));$('mode').textContent=solo?'Xem hai bản cạnh nhau':'Xem lớn đề xuất';});
+select(0);
+</script>
+</html>

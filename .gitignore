@@ -7,11 +7,22 @@ node_modules/
 !.env.example
 .claude/settings.local.json
 
-# Intermediate render files; keep completed videos and audio
-out/*.silent.mp4
+# Render output (video, ảnh chụp thử, đoạn render dở, dữ liệu compile): dựng lại được từ mã + nguồn
+out/
+labs/mv/*/out/
+labs/mv/*/work/
+
+# Media nặng: giữ trên máy / lưu trữ riêng, không đưa vào git
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.zip
+*.rar
 
 # Logs and operating system files
 *.log
+__pycache__/
 .DS_Store
 Thumbs.db
-out/

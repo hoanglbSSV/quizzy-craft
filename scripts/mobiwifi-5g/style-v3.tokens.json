@@ -1,0 +1,36 @@
+{
+  "status": "historical-v3-superseded-by-v1-background-refresh",
+  "supersededBy": "scripts/mobiwifi-5g/style-v1-refresh.md",
+  "currentBackgroundSource": "promo/mobiwifi/mobiwifi-launch.js: MOBI.surfaces",
+  "duration": 30,
+  "landingPage": "https://hanoi.mobifone.vn/wifi5g/",
+  "brandSamples": {
+    "blue": "#0061AF",
+    "red": "#ED1C24",
+    "note": "Sampled from official website PNG logo pixels, not a published full brand specification."
+  },
+  "supportColors": {
+    "paper": "#F4F8FC", "white": "#FFFFFF", "paleBlue": "#DCECF8",
+    "ink": "#13334C", "hookGraphite": "#101820", "blueShadow": "#004B8D",
+    "signalHighlight": "#27B8EF"
+  },
+  "backgroundStates": [
+    {"start": 0, "end": 3, "family": "neutral-graphite", "main": "#101820"},
+    {"start": 3, "end": 26, "family": "light-studio", "main": "#F4F8FC"},
+    {"start": 26, "end": 30, "family": "brand-blue", "main": "#0061AF"}
+  ],
+  "sceneBoundaries": [0, 3, 7, 10, 13, 16, 20, 26, 30],
+  "logo": {
+    "file": "promo/mobiwifi/assets/mobifone-logo-white-red.png",
+    "source": "https://hanoi.mobifone.vn/styles/img/MBF_QuyChuanLogo_160219-03.png",
+    "onLight": "Keep original white/red logo on a blue backplate with padding; do not recolor logo."
+  },
+  "roles": {
+    "primaryTextOnLight": "ink", "largeNumber": "blue", "offerBadge": "red",
+    "giftBox": "red", "giftRibbon": "white", "cta": "red", "signal": ["blue", "signalHighlight", "white"]
+  },
+  "avoid": ["purple-dominant backgrounds", "magenta gradients", "muddy teal backgrounds", "gold trim and gold stars", "scene-by-scene hue changes"],
+  "preserve": ["Inter font", "existing cable geometry", "8-scene V2 timing", "counter animations", "product staging and light-ribbon transitions"],
+  "endFrame": {"elementsReadableBy": 26.7, "singlePulseCompleteBy": 27.1, "stableHoldFrom": 27.1, "stableHoldUntil": 30},
+  "implementationWarning": "V2 has hardcoded CSS backgrounds, SVG gradients, inline colors and Canvas drawing colors; tokens alone cannot recolor the complete film."
+}

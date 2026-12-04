@@ -1,0 +1,471 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "fosa-demo",
+  "title": "Demo 90s – Fosa de las Marianas (đồ hoạ động)",
+  "channelId": "the-impossible-hour",
+  "styleVersion": "v2",
+  "language": "es-419",
+  "format": "landscape",
+  "fps": 30,
+  "notes": "Demo quy trình mới: đoạn v05–v07 + v09–v11 của fosa-marianas, dùng lại VO + ảnh gốc, thêm đồ hoạ động/chữ nhấn/chú thích căn theo từ.",
+  "assets": {
+    "col1": {
+      "file": "images/documentary/fosa-marianas/v16-columna-1.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null,
+      "brief": "Cột nước nhìn ngang gần mặt biển: tia nắng xuyên xuống, xanh đậm, không sinh vật",
+      "prompt": "Underwater view just below the ocean surface, god rays piercing deep blue water, empty, cinematic, 16:9, no text",
+      "search": [
+        "underwater sunlight rays deep blue"
+      ]
+    },
+    "col2": {
+      "file": "images/documentary/fosa-marianas/v16-columna-2.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null,
+      "brief": "Nước biển sâu gần như đen, vài hạt trôi",
+      "prompt": "Deep ocean water at 1000 meters, almost black, faint particles of marine snow, cinematic, 16:9, no text"
+    },
+    "col3": {
+      "file": "images/documentary/fosa-marianas/v16-columna-3.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null,
+      "brief": "Bóng tối hoàn toàn ở đáy biển sâu, rất ít chi tiết",
+      "prompt": "Total darkness of the hadal zone, faint marine snow, ultra dark, cinematic, 16:9, no text"
+    },
+    "challenger": {
+      "file": "images/documentary/fosa-marianas/v07-deepsea-challenger.jpg",
+      "kind": "illustration",
+      "status": "ready",
+      "credit": null,
+      "brief": "Tàu lặn Deepsea Challenger (thẳng đứng, màu vàng) chìm trong nước xanh",
+      "focalPoint": [
+        0.42,
+        0.55
+      ],
+      "search": [
+        "Deepsea Challenger submersible"
+      ],
+      "prompt": "Vertical yellow-green deep-sea submersible descending in blue water, light rays, realistic, 16:9, no text"
+    }
+  },
+  "voice": [
+    {
+      "id": "v05",
+      "text": "Para entender lo que significa ese abismo, primero hay que ponerle números.\n\nEl punto más profundo de la fosa se llama Challenger Deep, y está a casi once mil metros bajo la superficie.",
+      "file": "audio/documentary/fosa-marianas/v05.mp3",
+      "status": "ready",
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v06",
+      "text": "Si pusieras el monte Everest en el fondo, su cima todavía quedaría a más de dos mil metros bajo el agua. Tendrías que apilar más de trece Burj Khalifa, o más de treinta torres Eiffel, para llegar desde abajo hasta la superficie.\n\nEs la misma altura a la que vuela un avión comercial… pero hacia abajo, hacia la oscuridad.",
+      "file": "audio/documentary/fosa-marianas/v06.mp3",
+      "status": "ready",
+      "gapAfter": 1.5
+    },
+    {
+      "id": "v07",
+      "text": "El veintiséis de marzo de dos mil doce, un hombre decidió ir hasta allí. Solo. Era James Cameron, el director de Titanic y de Avatar.",
+      "file": "audio/documentary/fosa-marianas/v07.mp3",
+      "status": "ready",
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v09",
+      "text": "Pero ¿por qué cuesta tanto llegar? La respuesta tiene un nombre: presión.",
+      "file": "audio/documentary/fosa-marianas/v09.mp3",
+      "status": "ready",
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v10",
+      "text": "Cada diez metros que bajas, el agua suma el peso de una atmósfera más. En el fondo de la fosa, la presión es más de mil veces la que sientes ahora mismo. Es como tener más de una tonelada de peso sobre cada centímetro cuadrado de tu cuerpo. Más o menos, el tamaño de la uña de tu dedo meñique.",
+      "file": "audio/documentary/fosa-marianas/v10.mp3",
+      "status": "ready",
+      "gapAfter": 0.9
+    },
+    {
+      "id": "v11",
+      "text": "Por eso, si bajas un vaso de espuma hasta esas profundidades, vuelve del tamaño de un dedal. Cualquier cosa con aire dentro queda aplastada. Y por eso los submarinos que van allí no son largos y elegantes, sino esferas gruesas de metal: la forma que mejor reparte la fuerza del agua.",
+      "file": "audio/documentary/fosa-marianas/v11.mp3",
+      "status": "ready",
+      "gapAfter": 0.9
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "cue": "v05",
+      "range": [
+        0,
+        "@El punto"
+      ],
+      "kind": "still",
+      "asset": "col1",
+      "motion": "sink",
+      "transition": "cut",
+      "label": false,
+      "texts": [
+        {
+          "text": "Capítulo 1",
+          "style": "kicker",
+          "pos": "top2",
+          "at": "s+0.4"
+        },
+        {
+          "text": "Demasiado profundo",
+          "style": "title",
+          "pos": "center",
+          "at": "s+0.6"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "cue": "v05",
+      "range": [
+        "@El punto",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "depth-dive",
+      "transition": "slide-up",
+      "sfx": "whoosh",
+      "params": {
+        "from": 0,
+        "to": 10935,
+        "t0": "@El punto",
+        "t1": "@metros>",
+        "counterLabel": "bajo la superficie",
+        "finalLabel": "Challenger Deep",
+        "finalAt": "@Challenger",
+        "marks": [
+          {
+            "depth": 10935,
+            "label": "Challenger Deep"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Ilustración · profundidad aproximada",
+          "style": "note",
+          "at": "s+0.6"
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "cue": "v06",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "height-compare",
+      "transition": "dissolve-fast",
+      "params": {
+        "total": 10935,
+        "unit": "m",
+        "surface": "SUPERFICIE",
+        "bottom": "FONDO",
+        "tickStep": 2000,
+        "darkAt": "@oscuridad",
+        "items": [
+          {
+            "type": "mountain",
+            "label": "Monte Everest",
+            "value": 8849,
+            "at": "@Everest",
+            "note": {
+              "text": "de agua sobre la cima",
+              "at": "@dos mil"
+            }
+          },
+          {
+            "type": "stack",
+            "label": "Burj Khalifa",
+            "value": 828,
+            "count": 13,
+            "at": "@trece"
+          },
+          {
+            "type": "stack",
+            "label": "Torre Eiffel",
+            "value": 330,
+            "count": 33,
+            "at": "@treinta",
+            "shape": "tower"
+          },
+          {
+            "type": "arrow",
+            "label": "altura de vuelo de un avión",
+            "at": "@avión",
+            "flipAt": "@hacia abajo",
+            "flipLabel": "… pero hacia abajo"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Si pusieras el Everest en el fondo…",
+          "style": "title",
+          "at": "s+0.2",
+          "until": "@Tendrías"
+        },
+        {
+          "text": "Ilustración a escala aproximada",
+          "style": "note",
+          "at": "s+0.6"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "pop",
+          "at": "@Everest"
+        },
+        {
+          "id": "tick",
+          "at": "@trece"
+        },
+        {
+          "id": "whoosh",
+          "at": "@hacia abajo"
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "cue": "v07",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "challenger",
+      "motion": "push",
+      "transition": "zoom-in",
+      "sfx": "tick",
+      "camera": [
+        {
+          "at": "@Solo",
+          "zoom": 1.18,
+          "focal": [
+            0.4,
+            0.55
+          ],
+          "dur": 1.2
+        }
+      ],
+      "texts": [
+        {
+          "text": "26 de marzo de 2012",
+          "style": "title",
+          "at": "@veintiséis",
+          "until": "@James-0.2"
+        },
+        {
+          "text": "SOLO",
+          "style": "pill-warn",
+          "at": "@Solo",
+          "until": "@James-0.2"
+        },
+        {
+          "text": "James Cameron",
+          "sub": "Director de Titanic y Avatar",
+          "style": "lower",
+          "at": "@James"
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "cue": "v09",
+      "range": [
+        0,
+        "@Presión-0.2"
+      ],
+      "kind": "still",
+      "asset": "col2",
+      "motion": "push",
+      "transition": "dissolve-fast",
+      "label": false,
+      "texts": [
+        {
+          "text": "¿Por qué cuesta tanto llegar?",
+          "style": "title",
+          "pos": "center",
+          "at": "s+0.15"
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "cue": "v09",
+      "range": [
+        "@Presión-0.2",
+        1
+      ],
+      "kind": "still",
+      "asset": "col3",
+      "motion": "push",
+      "transition": "flash",
+      "label": false,
+      "texts": [
+        {
+          "text": "Presión",
+          "style": "stamp",
+          "at": "@Presión"
+        }
+      ],
+      "shake": [
+        {
+          "at": "@Presión",
+          "amp": 16,
+          "dur": 0.6
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@Presión"
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "cue": "v10",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "presion",
+      "bg": "col2",
+      "bgDim": 0.6,
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "params": {
+        "start": "@Cada",
+        "fondo": "@En el fondo",
+        "mil": "@mil veces",
+        "ton": "@tonelada",
+        "cm": "@centímetro",
+        "una": "@uña"
+      },
+      "texts": [
+        {
+          "text": "Cada 10 metros: +1 atmósfera",
+          "style": "title",
+          "at": "s+0.2",
+          "until": "@En el fondo-0.2"
+        },
+        {
+          "text": "En el fondo de la fosa",
+          "style": "title",
+          "at": "@En el fondo",
+          "until": "@tonelada-0.3"
+        },
+        {
+          "text": "1 tonelada sobre cada cm²",
+          "style": "title",
+          "at": "@tonelada"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "impact",
+          "at": "@centímetro"
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "cue": "v11",
+      "range": [
+        0,
+        "@Y por eso"
+      ],
+      "kind": "graphic",
+      "graphic": "vaso",
+      "bg": "col3",
+      "bgDim": 0.5,
+      "transition": "slide-left",
+      "sfx": "whoosh",
+      "params": {
+        "cup": "@vaso",
+        "down": "@profundidades",
+        "small": "@dedal",
+        "air": "@aire",
+        "crush": "@aplastada"
+      },
+      "texts": [
+        {
+          "text": "Todo lo que tiene aire se aplasta",
+          "style": "title",
+          "at": "@Cualquier"
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "cue": "v11",
+      "range": [
+        "@Y por eso",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "esfera",
+      "bg": "col3",
+      "bgDim": 0.5,
+      "transition": "dissolve-fast",
+      "params": {
+        "sub": "@submarinos",
+        "largos": "@largos",
+        "esf": "@esferas",
+        "reparte": "@reparte"
+      },
+      "texts": [
+        {
+          "text": "Por eso: esferas",
+          "style": "title",
+          "at": "@esferas"
+        }
+      ],
+      "sfxCues": [
+        {
+          "id": "pop",
+          "at": "@esferas"
+        }
+      ]
+    }
+  ],
+  "music": {
+    "preset": "ambient-bed",
+    "file": "audio/documentary/fosa-marianas/bed.wav",
+    "status": "ready",
+    "volume": 1,
+    "rights": "Nhạc/âm thanh do chủ kênh tự cung cấp; chủ kênh chịu trách nhiệm về quyền sử dụng.",
+    "start": 70.632
+  },
+  "captions": {
+    "mode": "none",
+    "file": null
+  },
+  "sources": {},
+  "visualStyle": "Nền V2 (đen/đỏ), biến tấu tập này: xanh nước sâu tối dần theo độ sâu, bụi biển trôi chậm, lưới kỹ thuật mờ trên đồ hoạ.",
+  "voiceDirection": "Giọng trầm, chậm, nghỉ rõ trước các con số và trước từ chốt (\"Solo.\", \"Presión.\").",
+  "style": {
+    "look": {
+      "dust": {
+        "count": 110,
+        "opacity": 0.3,
+        "color": "190,220,240"
+      }
+    }
+  }
+}

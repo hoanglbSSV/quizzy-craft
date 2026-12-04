@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="640" viewBox="0 0 440 640" role="img" aria-labelledby="title desc">
+  <title id="title">Thiết bị minh họa cho storyboard MobiWifi 5G</title>
+  <desc id="desc">Router generic do code tạo cho bản sample, không mô tả model MobiWifi 5G thực tế. Thân trắng, đèn cyan, có dây nguồn.</desc>
+  <defs>
+    <linearGradient id="front" x1="0" x2="1"><stop stop-color="#d5e4ef"/><stop offset=".22" stop-color="#ffffff"/><stop offset=".7" stop-color="#eef5fa"/><stop offset="1" stop-color="#b6cbdc"/></linearGradient>
+    <linearGradient id="side" x1="0" x2="1"><stop stop-color="#afc2d3"/><stop offset="1" stop-color="#7991ae"/></linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#bbd3e5"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#020725" stop-opacity=".65"/><stop offset="1" stop-color="#020725" stop-opacity="0"/></radialGradient>
+    <filter id="led"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <ellipse cx="218" cy="549" rx="171" ry="34" fill="url(#shadow)"/>
+  <path d="M278 519 C315 546 333 560 356 573 S383 595 401 604" fill="none" stroke="#a5bed5" stroke-width="8" stroke-linecap="round"/>
+  <path d="M278 518 C315 545 333 559 356 572 S383 594 401 603" fill="none" stroke="#eef4f8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M118 120 Q118 97 143 93 L275 73 Q294 71 310 83 L327 96 Q337 104 337 124 L337 480 Q337 502 314 511 L282 527 L141 535 Q115 532 115 509 Z" fill="url(#side)"/>
+  <path d="M115 129 Q115 111 138 109 L270 99 Q292 99 292 124 L292 508 Q292 532 269 534 L141 541 Q115 538 115 513 Z" fill="url(#front)"/>
+  <path d="M121 115 L151 94 L278 79 Q289 78 300 85 L320 101 L284 116 L145 128 Q128 129 121 115Z" fill="url(#top)"/>
+  <path d="M146 108 L277 94 M147 114 L277 100" fill="none" stroke="#8da6bc" stroke-width="2" opacity=".5"/>
+  <path d="M125 146 L125 496" stroke="white" stroke-width="3" opacity=".75"/>
+  <path d="M305 147 L305 469 M315 146 L315 465 M324 142 L324 459" stroke="#70899f" stroke-width="3" opacity=".4"/>
+  <circle cx="206" cy="410" r="13" fill="#38cfff" opacity=".7" filter="url(#led)"/>
+  <circle cx="206" cy="410" r="5" fill="#20bde3"/>
+  <path d="M194 383 Q206 374 218 383 M198 388 Q206 382 214 388" stroke="#7090a7" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <circle cx="206" cy="394" r="2" fill="#7090a7"/>
+  <text x="205" y="253" text-anchor="middle" font-family="Arial,sans-serif" font-size="48" font-weight="700" fill="#4c6b89">5G</text>
+  <path d="M155 509 L251 505" stroke="#a9bccb" stroke-width="2" opacity=".8"/>
+</svg>

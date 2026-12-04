@@ -1,0 +1,189 @@
+{
+  "version": "1.0-draft",
+  "date": "2026-11-17",
+  "title": "MobiWifi 5G — Một sợi kết nối được giải phóng",
+  "language": "vi",
+  "duration": 30,
+  "fps": 30,
+  "totalFrames": 900,
+  "stage": {
+    "width": 1920,
+    "height": 1080,
+    "aspectRatioStatus": "assumed-landscape-based-on-motion-references",
+    "safeArea": { "left": 96, "right": 96, "top": 72, "bottom": 72 },
+    "cornerLogoBox": { "x": 1560, "y": 72, "width": 264, "height": 64 }
+  },
+  "referencePolicy": {
+    "excluded": ["Hai ảnh chụp Facebook cũ trong đầu hội thoại"],
+    "color": "https://www.facebook.com/reel/528912213227057",
+    "motion": [
+      "https://www.facebook.com/reel/8662685717099875",
+      "https://www.facebook.com/reel/3847428615532433"
+    ],
+    "localManifest": "source/mobifone/references/manifest.json"
+  },
+  "designTokens": {
+    "paletteStatus": "creative-proposal-from-video-samples-not-official-brand-spec",
+    "colors": {
+      "night": "#0A0F53",
+      "indigo": "#0F0877",
+      "violet": "#280D75",
+      "cyan": "#38CFFF",
+      "magenta": "#D946D8",
+      "white": "#F7FAFF",
+      "ink": "#0A164D"
+    },
+    "fontFamily": "Inter",
+    "fontStatus": "local-proposal-replace-with-brand-font-when-supplied",
+    "fontWeights": { "headline": 800, "number": 900, "body": 600, "finePrint": 500 },
+    "perspectivePx": 1400,
+    "maxMainRibbons": 3,
+    "maxDecorativeParticles": 45,
+    "seed": 20261117
+  },
+  "assets": {
+    "placeholderAuthorization": "User confirmed sample device and sample landing URL are acceptable for the draft on 2026-11-17.",
+    "product": {
+      "status": "authorized-sample",
+      "path": "source/mobifone/sample/router-sample.svg",
+      "isActualProduct": false,
+      "rotationLimitDegrees": 3
+    },
+    "landingPage": {
+      "status": "authorized-sample",
+      "url": "https://example.com/mobiwifi-5g",
+      "display": "example.com/mobiwifi-5g",
+      "generateQr": false
+    },
+    "logo": { "status": "official-website-default-asset-campaign-variant-pending", "path": "source/mobifone/branding/mobifone-logo.svg", "sourceMetadata": "source/mobifone/branding/source.json", "useOn": "Light backplate or bright background zone so the original blue/red remain legible" },
+    "voice": { "status": "not-recorded", "timingStatus": "editorial-budgets-not-measured" },
+    "music": { "status": "not-selected", "suggestedBpm": 112, "referenceAudioAnalyzed": false }
+  },
+  "scenes": [
+    {
+      "id": "s01", "start": 0, "end": 5, "startFrame": 0, "endFrameExclusive": 150,
+      "purpose": "Vướng víu trước khi có giải pháp",
+      "text": ["INTERNET", "SAO PHẢI PHỨC TẠP?"],
+      "layout": { "headline": { "x": 140, "y": 145, "width": 1500, "height": 200 }, "knotCenter": { "x": 980, "y": 650 } },
+      "events": [
+        { "start": 0, "end": 0.65, "action": "Line chạy ngang, chững ở ba điểm" },
+        { "start": 0.65, "end": 2.6, "action": "Tách 6–8 cáp và tạo nút; WiFi yếu/loading vào lần lượt" },
+        { "start": 2.6, "end": 4.6, "action": "Nút siết một nhịp; giữ headline đọc rõ" },
+        { "start": 4.6, "end": 5, "action": "Tích sáng cyan tại tâm cho reveal" }
+      ],
+      "transitionOut": "Cùng path cáp mở thành sóng trong s02"
+    },
+    {
+      "id": "s02", "start": 5, "end": 7, "startFrame": 150, "endFrameExclusive": 210,
+      "purpose": "Reveal MobiWifi 5G",
+      "text": ["MOBIWIFI 5G", "CẮM ĐIỆN, CÓ WIFI NGAY!"],
+      "layout": { "productCenter": { "x": 990, "y": 640 }, "productMaxBox": { "width": 340, "height": 430 } },
+      "events": [
+        { "start": 5, "end": 5.15, "action": "Cáp dừng một nhịp" },
+        { "start": 5.15, "end": 5.85, "action": "Điểm điều khiển mở nút, đổi sắc thành cyan/magenta" },
+        { "start": 5.85, "end": 6.45, "action": "Dải sáng mask reveal packshot có thật hoặc sample được chỉ định" },
+        { "start": 5.9, "end": 6.35, "action": "Tên sản phẩm vào" },
+        { "start": 6.35, "end": 6.75, "action": "Lợi ích cắm điện vào" },
+        { "start": 6.45, "end": 7, "action": "Thiết bị settle; sóng đầu lan sau máy" }
+      ],
+      "transitionOut": "Giữ cùng product instance và tên sản phẩm sang s03"
+    },
+    {
+      "id": "s03", "start": 7, "end": 12, "startFrame": 210, "endFrameExclusive": 360,
+      "purpose": "Giải pháp dễ dùng",
+      "text": ["MOBIWIFI 5G", "INTERNET KHÔNG DÂY", "THẾ HỆ MỚI", "CẮM ĐIỆN, CÓ WIFI NGAY!"],
+      "layout": { "productCenter": { "x": 1320, "y": 610 }, "productMaxBox": { "width": 360, "height": 470 }, "textBox": { "x": 140, "y": 290, "width": 880, "height": 360 } },
+      "events": [
+        { "start": 7, "end": 7.6, "action": "Đầu nguồn nối vào thiết bị; đèn trạng thái sáng" },
+        { "start": 7.6, "end": 8.5, "action": "Máy dịch phải; text bên trái ổn định" },
+        { "start": 8.5, "end": 11.4, "action": "Giữ thông điệp; 3 ellipse sóng chạy lệch pha" },
+        { "start": 11.4, "end": 12, "action": "Dải sóng dẫn mắt về vùng số ở bên trái" }
+      ],
+      "transitionOut": "Giữ máy bên phải; điểm sáng vào vùng 400"
+    },
+    {
+      "id": "s04", "start": 12, "end": 15, "startFrame": 360, "endFrameExclusive": 450,
+      "purpose": "Lợi ích tốc độ",
+      "text": ["TỐC ĐỘ LÊN ĐẾN", "400", "Mbps"],
+      "finePrintDraft": "Tốc độ tùy gói cước và điều kiện phủ sóng.",
+      "layout": { "numberBox": { "x": 140, "y": 345, "width": 900, "height": 320 }, "productCenter": { "x": 1320, "y": 610 } },
+      "events": [
+        { "start": 12, "end": 12.35, "action": "Điểm sáng chạy vào vùng số" },
+        { "start": 12.2, "end": 12.85, "action": "Counter 0→400; chữ số tabular; đơn vị và LÊN ĐẾN cố định" },
+        { "start": 12.85, "end": 14.65, "action": "Giữ số 400" },
+        { "start": 14.65, "end": 15, "action": "Điểm sáng tách thành ba nhánh" }
+      ],
+      "transitionOut": "Ba nhánh trở thành kết nối thiết bị"
+    },
+    {
+      "id": "s05", "start": 15, "end": 19, "startFrame": 450, "endFrameExclusive": 570,
+      "purpose": "Đa thiết bị và linh hoạt vị trí đặt",
+      "text": ["KẾT NỐI NHIỀU THIẾT BỊ", "LINH HOẠT MỌI VỊ TRÍ"],
+      "finePrintDraft": "Sử dụng tại khu vực có vùng phủ 5G phù hợp.",
+      "layout": { "productCenter": { "x": 960, "y": 650 }, "productMaxBox": { "width": 290, "height": 370 }, "phone": { "x": 450, "y": 640 }, "laptop": { "x": 1470, "y": 600 }, "tablet": { "x": 1230, "y": 850 } },
+      "events": [
+        { "start": 15, "end": 16.2, "action": "Máy về tâm; icon và nhánh vào lệch 0.15s" },
+        { "start": 16.2, "end": 18.3, "action": "Máy dịch 60–80px giữa vị trí đặt minh họa; nối path theo máy" },
+        { "start": 18.3, "end": 19, "action": "Icon thu gọn; nhánh sóng tạo viền panel giá" }
+      ],
+      "transitionOut": "Sóng tạo panel; máy dịch trái"
+    },
+    {
+      "id": "s06", "start": 19, "end": 22, "startFrame": 570, "endFrameExclusive": 660,
+      "purpose": "Giá theo kịch bản khách hàng",
+      "text": ["CHỈ TỪ", "137.000Đ", "/THÁNG"],
+      "finePrintDraft": "Giá quy đổi theo chu kỳ đăng ký; áp dụng theo gói cước.",
+      "layout": { "productCenter": { "x": 430, "y": 640 }, "productMaxBox": { "width": 330, "height": 430 }, "pricePanel": { "x": 900, "y": 250, "width": 850, "height": 440 } },
+      "events": [
+        { "start": 19, "end": 19.55, "action": "Máy dịch trái; panel scale 0.82→1, rotateY 14→0 độ" },
+        { "start": 19.6, "end": 21.7, "action": "Giá đọc ngay, không counter; một sheen mép" },
+        { "start": 21.7, "end": 22.2, "action": "Panel giá thu về x=900,y=240,w=850,h=240; cỡ số khoảng 112px, nhường vùng ưu đãi" }
+      ],
+      "transitionOut": "Giữ giá và sản phẩm; mở hai hàng ưu đãi"
+    },
+    {
+      "id": "s07", "start": 22, "end": 25, "startFrame": 660, "endFrameExclusive": 750,
+      "purpose": "Ưu đãi hai thời hạn",
+      "text": ["ĐĂNG KÝ 6 THÁNG → TẶNG 1 THÁNG", "ĐĂNG KÝ 12 THÁNG → TẶNG 2 THÁNG"],
+      "carryOverText": ["CHỈ TỪ", "137.000Đ", "/THÁNG"],
+      "layout": { "pricePanel": { "x": 900, "y": 240, "width": 850, "height": 240 }, "offerOne": { "x": 860, "y": 560, "width": 900, "height": 145 }, "offerTwo": { "x": 860, "y": 735, "width": 900, "height": 145 } },
+      "events": [
+        { "start": 22, "end": 22.3, "action": "Hàng 6+1 mở; highlight số tháng tặng" },
+        { "start": 22.15, "end": 22.45, "action": "Hàng 12+2 mở" },
+        { "start": 22.6, "end": 24.8, "action": "Giữ cả hai ưu đãi đọc đồng thời" }
+      ],
+      "transitionOut": "Viền panel hội tụ thành dải sáng sau máy"
+    },
+    {
+      "id": "s08", "start": 25, "end": 30, "startFrame": 750, "endFrameExclusive": 900,
+      "purpose": "Đăng ký và kiểm tra vùng phủ",
+      "text": ["MobiWifi 5G", "ĐĂNG KÝ NGAY!", "KIỂM TRA VÙNG PHỦ MIỄN PHÍ", "example.com/mobiwifi-5g"],
+      "layout": { "productCenter": { "x": 470, "y": 630 }, "productMaxBox": { "width": 360, "height": 460 }, "mainLogoBox": { "x": 930, "y": 210, "width": 600, "height": 130 }, "ctaBox": { "x": 930, "y": 430, "width": 820, "height": 100 }, "coverageTextY": 560, "urlY": 690, "cornerLogoVisible": false },
+      "events": [
+        { "start": 25, "end": 25.75, "action": "Thu panel; lắp end frame; giảm chi tiết nền" },
+        { "start": 25.75, "end": 26, "action": "CTA và URL hoàn chỉnh, đọc được" },
+        { "start": 26, "end": 26.8, "action": "Một pulse CTA 1→1.025→1" },
+        { "start": 26.8, "end": 30, "action": "Giữ nguyên text/URL; glow nền rất chậm" }
+      ],
+      "transitionOut": "Giữ end frame tới frame 899; không fade đen"
+    }
+  ],
+  "voiceCues": [
+    { "id": "v01", "start": 0.4, "end": 4.6, "text": "Internet chậm, lắp đặt lâu, phải kéo cáp, khoan tường?", "original": "Internet chậm, lắp đặt lâu, phải kéo cáp, khoan tường?" },
+    { "id": "v02", "start": 5.1, "end": 9.05, "text": "Đã có MobiWifi 5G – Internet không dây thế hệ mới!", "original": "Đã có MobiWifi 5G – Internet không dây thế hệ mới!", "note": "Chạy xuyên ranh giới hình 7s" },
+    { "id": "v03", "start": 9.15, "end": 11.7, "text": "Cắm điện là có WiFi ngay!", "original": "Cắm điện là có WiFi ngay!" },
+    { "id": "v04", "start": 12.05, "end": 14.8, "text": "Tốc độ lên đến bốn trăm mê ga bít mỗi giây!", "original": "Tận hưởng tốc độ kết nối lên đến 400 Mbps!", "note": "Đề xuất rút gọn VO; giữ nội dung tốc độ công bố" },
+    { "id": "v05", "start": 15.15, "end": 18.7, "text": "Kết nối nhiều thiết bị, linh hoạt vị trí đặt.", "original": "Kết nối nhiều thiết bị, linh hoạt vị trí đặt." },
+    { "id": "v06", "start": 19.15, "end": 21.65, "text": "Chỉ từ một trăm ba mươi bảy nghìn đồng mỗi tháng!", "original": "Chỉ từ 137 nghìn đồng mỗi tháng!" },
+    { "id": "v07", "start": 21.75, "end": 25.2, "text": "Đăng ký sáu tháng tặng một tháng, mười hai tháng tặng hai tháng!", "original": "Đăng ký 6 tháng tặng 1 tháng, 12 tháng tặng 2 tháng!", "note": "Audio dẫn hình 0.25s; kết qua cảnh CTA 0.2s" },
+    { "id": "v08", "start": 25.45, "end": 29.45, "text": "Đăng ký tư vấn, kiểm tra vùng phủ miễn phí ngay hôm nay!", "original": "Đăng ký tư vấn, kiểm tra vùng phủ miễn phí ngay hôm nay!" }
+  ],
+  "reviewTimes": [2.2, 5.8, 9.5, 13.7, 17.2, 20.6, 23.4, 28.5],
+  "unresolvedForRelease": [
+    "Thiết bị sample cần thay bằng đúng packshot/model chiến dịch",
+    "URL sample cần thay bằng URL landing page thực tế",
+    "Logo/brand kit được chỉ định",
+    "Chốt câu điều kiện về giá quy đổi, gói tốc độ và vùng phủ",
+    "Đo và căn VO/nhạc thật"
+  ]
+}

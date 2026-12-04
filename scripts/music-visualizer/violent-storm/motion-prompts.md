@@ -1,5 +1,7 @@
 # VIOLENT STORM — chuyển động nền nhẹ cho Flow
 
+> **Cập nhật concept:** dùng [prompt rooftop hiện hành](hero-rooftop-prompts.md) cho nữ thành viên, tóc/mép áo, LED và mây. Prompt biển/vách đá trong tài liệu này là phương án cũ. Phần xử lý lỗi audio và các nguyên tắc kiểm tra loop vẫn là tài liệu tham khảo.
+
 Ngày: 13/11/2026. Đề xuất sáng tạo: thử một clip cinemagraph từ hero đã chọn, không cần tạo video AI cho toàn bộ bài. Người dùng đã thử và Flow báo `Audio generation failed`; chưa có clip đạt kiểm tra hoặc seamless loop thực tế.
 
 ## 0. Cách thử lại sau lỗi Audio generation failed

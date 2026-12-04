@@ -1,0 +1,134 @@
+/* MobiWifi 5G — BẢN DỌC 1080×1920 (từ style.css) — nền mesh xanh đậm loang đậm–nhạt (sang, công nghệ), chữ trắng/cyan; logo sản phẩm chính thức. */
+:root{
+  --night:#040A3E;--paper:#F4F8FC;--paleBlue:#DCECF8;--white:#F7FAFF;--ink:#0A164D;--blue:#0061AF;--blueShadow:#004B8D;--signal:#38CFFF;--red:#ED1C24;--edge:#A9CDE6;
+  --card:linear-gradient(145deg,#FFFFFF,#EBF4FB);
+  --cardShadow:3px 3px 0 #B5D2E6,6px 6px 0 #94BBD6,0 25px 60px rgba(22,59,91,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;background:#0a1016;overflow:hidden;font-family:'Inter',sans-serif;font-variant-numeric:tabular-nums;color:var(--ink)}
+#stage{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;transform-origin:0 0;background:var(--night)}
+.layer{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
+svg.layer{overflow:visible}
+
+/* ---------- nền theo cảnh ---------- */
+.bgl{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+.bgl svg{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#tech{filter:blur(.6px);-webkit-mask-image:radial-gradient(ellipse 65% 55% at 50% 44%,rgba(0,0,0,.12) 20%,rgba(0,0,0,.6) 65%,#000 100%);mask-image:radial-gradient(ellipse 65% 55% at 50% 44%,rgba(0,0,0,.12) 20%,rgba(0,0,0,.6) 65%,#000 100%)}
+/* aurora: 3 vầng sáng lớn trôi chậm, tạo cảm giác loang đậm–nhạt; vị trí do app.js tính theo thời gian */
+#aurora{overflow:hidden}
+.blob{position:absolute;left:0;top:0;border-radius:50%;will-change:transform}
+.blob.b1{width:1000px;height:1300px;margin:-650px 0 0 -500px;background:radial-gradient(closest-side,rgba(34,128,255,.34),rgba(34,128,255,.12) 55%,transparent)}
+.blob.b2{width:800px;height:1000px;margin:-500px 0 0 -400px;background:radial-gradient(closest-side,rgba(56,207,255,.16),rgba(56,207,255,.05) 55%,transparent)}
+.blob.b3{width:900px;height:1100px;margin:-550px 0 0 -450px;background:radial-gradient(closest-side,rgba(112,64,235,.20),rgba(112,64,235,.06) 55%,transparent)}
+/* halo quanh thiết bị: tâm/kích thước/độ sáng do app.js đặt (--gx --gy --gw --gh) */
+#glow{opacity:0;background:radial-gradient(ellipse var(--gw,640px) var(--gh,480px) at var(--gx,990px) var(--gy,640px),rgba(150,226,255,.88) 0,rgba(56,160,255,.52) 32%,rgba(30,115,255,.18) 62%,transparent 100%)}
+#grid{opacity:0;
+  background-image:linear-gradient(#DDF2FF 1px,transparent 1px),linear-gradient(90deg,#DDF2FF 1px,transparent 1px);background-size:96px 96px;
+  -webkit-mask-image:radial-gradient(ellipse 60% 55% at 50% 58%,#000 20%,transparent 78%);mask-image:radial-gradient(ellipse 60% 55% at 50% 58%,#000 20%,transparent 78%)}
+#vignette{background:radial-gradient(ellipse at center,rgba(0,0,0,0) 56%,rgba(2,5,36,.78) 100%);opacity:1}
+#flash{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0;pointer-events:none;background:radial-gradient(circle at var(--gx,990px) var(--gy,640px),rgba(255,255,255,.95) 0,rgba(150,205,250,.35) 18%,transparent 42%)}
+#beat{background:#fff;opacity:0}
+#curtain{position:absolute;left:0;top:0;width:260px;height:1920px;opacity:0;pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(39,184,239,0) 14%,rgba(39,184,239,.38) 47%,rgba(255,255,255,.95) 53%,transparent 86%);filter:blur(6px)}
+
+/* ---------- sản phẩm ---------- */
+#prodWrap{perspective:1500px}
+#prod{position:absolute;left:0;top:0;width:1180px;height:891px;transform-origin:50% 50%;will-change:transform;opacity:0}
+#prodImg{display:block;width:1180px;height:891px;filter:drop-shadow(0 3px 2px rgba(7,28,44,.14)) drop-shadow(0 26px 22px rgba(7,28,44,.38))}
+.led{position:absolute;width:70px;height:70px;margin:-35px 0 0 -35px;border-radius:50%;opacity:0;
+  background:radial-gradient(circle,rgba(150,225,250,.95) 0,rgba(39,184,239,.5) 34%,rgba(39,184,239,0) 70%)}
+.led.g{background:radial-gradient(circle,rgba(150,255,220,.95) 0,rgba(60,230,170,.5) 34%,rgba(60,230,170,0) 70%)}
+
+/* ---------- chữ ---------- */
+#ui{overflow:visible;color:var(--ink)}
+.abs{position:absolute;white-space:nowrap}
+.kw{position:absolute;overflow:hidden;padding:.28em .1em .12em;margin:-.28em -.1em -.12em;line-height:1.08;white-space:nowrap}
+.kw>span{display:inline-block;will-change:transform}
+.h{font-weight:800;letter-spacing:-.01em;text-shadow:none}
+.mag,.cy{display:inline-block;padding:.3em .06em .14em;margin:-.3em -.06em -.14em;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.mag{background-image:linear-gradient(90deg,#0061AF,#0069B8)}      /* xanh MobiFone #0061AF (khách: không dùng teal) */
+.cy{background-image:linear-gradient(90deg,#0061AF,#0082CA)}        /* chữ trên thẻ sáng: xanh rõ, không pha tím xám */
+.cardNum{color:var(--blue)}
+.on-dark{color:var(--white)}
+.on-dark .cy{background-image:linear-gradient(90deg,#38CFFF,#9FE6FF)}   /* cyan → cyan nhạt: giữ tương phản trên nền xanh */
+.speedValue{color:var(--white)}
+.heroBenefit .pill{color:var(--white);background:rgba(10,15,83,.72);border-color:#38CFFF;box-shadow:0 12px 28px rgba(0,0,0,.2)}
+.heroBenefit .pill i{background:#38CFFF;box-shadow:0 0 0 6px rgba(56,207,255,.16)}
+.kw,.kw .h{text-shadow:none}
+.note{font-weight:500;font-size:26px;line-height:1.3;color:rgba(19,51,76,.8)}
+.pill{display:inline-flex;align-items:center;gap:16px;height:64px;padding:0 30px 0 24px;border-radius:32px;font-weight:700;font-size:34px;letter-spacing:.01em;color:var(--blue);
+  background:#fff;border:2px solid #ACD2EC;box-shadow:0 10px 28px rgba(0,97,175,.1);white-space:nowrap}
+.pill i{width:14px;height:14px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 6px rgba(0,97,175,.1)}
+
+/* hook (vùng chữ trái là xanh sâu: chữ trắng, dấu ? cyan) */
+.hk{position:absolute;left:0;width:1080px;text-align:center;font-weight:800;font-size:80px;line-height:1;white-space:nowrap;opacity:0;transform-origin:50% 60%;letter-spacing:-.015em;color:#fff}
+.hk .q{color:var(--signal)}
+
+/* ---------- panel 2.5D (mặt thẻ trắng, cạnh xanh nhạt) ---------- */
+.persp{position:absolute;perspective:1400px}
+.panel{position:absolute;left:0;top:0;right:0;bottom:0;border-radius:30px;
+  background:var(--card);border:2px solid var(--edge);
+  box-shadow:2px 2px 0 #BCD7E9,4px 4px 0 #B1D0E5,6px 6px 0 #A6C8DF,8px 8px 0 #9BC0DA,10px 10px 0 #90B8D5,12px 12px 0 #86B0D0,
+    0 44px 90px rgba(22,59,91,.18);
+  transform-style:preserve-3d;will-change:transform}
+.panel .clip{position:absolute;inset:0;border-radius:28px;overflow:hidden}
+.sheen{position:absolute;top:-20%;bottom:-20%;left:0;width:150px;opacity:0;transform:skewX(-20deg);background:linear-gradient(90deg,transparent,rgba(39,184,239,.26),transparent)}
+.panel::after{content:"";position:absolute;left:18px;right:18px;top:0;height:2px;background:linear-gradient(90deg,transparent,rgba(0,97,175,.35),transparent);opacity:.7}
+
+/* ---------- 2 phương án: hai thẻ trắng cùng kích cỡ, cùng bóng ---------- */
+.opt{position:absolute;border-radius:28px;padding:30px 36px;will-change:transform;color:var(--ink);
+  background:var(--card);border:2px solid var(--edge);box-shadow:var(--cardShadow)}
+.opt::after{content:"";position:absolute;inset:-4px;border:3px solid var(--signal);border-radius:inherit;pointer-events:none;
+  opacity:var(--option-focus,0);box-shadow:0 0 24px rgba(56,207,255,.5)}
+.opt .oi{position:absolute;right:30px;top:24px;width:160px;height:107px}
+.opt .ot{color:var(--blue);display:block;padding:.3em 0 .1em;margin-top:82px;font-weight:800;font-size:54px;line-height:1.05;letter-spacing:-.01em}
+.opt .os{font-weight:700;font-size:30px;line-height:1.25;margin-top:10px}
+.opt.R .os{font-size:28px;font-weight:600}
+.opt .tag{position:absolute;left:36px;top:30px;font-weight:800;font-size:24px;letter-spacing:.16em}
+.opt .tag{color:var(--blue)}
+
+/* ---------- thẻ ưu đãi: viền xanh nhạt, mặt trắng, nhãn tặng đỏ ---------- */
+.offer{position:absolute;display:flex;align-items:center;justify-content:space-between;padding:0 16px 0 28px;border-radius:26px;will-change:transform;color:var(--ink);
+  background:linear-gradient(145deg,#FFFFFF,#EEF6FC);border:2px solid #B2D2E8;
+  box-shadow:3px 3px 0 #B5D2E6,6px 6px 0 #94BBD6,0 18px 36px rgba(22,59,91,.12)}
+.offer .reg{display:flex;align-items:baseline;gap:10px;font-weight:700;font-size:30px;white-space:nowrap}
+.offer .reg b{font-weight:800;font-size:62px;line-height:1;color:var(--blue)}
+.offer .arrow{font-size:34px;color:var(--blue);font-weight:800;margin:0 2px}
+.offer .gift{display:flex;align-items:baseline;gap:9px;padding:8px 16px 10px;border-radius:20px;font-weight:800;font-size:26px;white-space:nowrap;color:#fff;
+  background:linear-gradient(130deg,#ED1C24,#CF1421);border:2px solid #fff;box-shadow:0 5px 0 #A40F19,0 10px 20px rgba(237,28,36,.13)}
+.offer .gift b{font-size:68px;line-height:1;font-weight:800;display:inline-block;transform-origin:50% 70%}
+
+/* ---------- logo / CTA ---------- */
+.logoImg{position:absolute;display:block}
+.productBrand{transform-origin:50% 50%}
+.productBrand img{display:block;width:100%;height:auto}
+.heroProductBrand{left:310px;top:200px;width:460px}
+.endProductBrand{left:340px;top:255px;width:400px}
+/* logo đặt thẳng lên nền: wrapper chỉ để định vị/animate — không nền, viền, bóng */
+.brandLockup{position:absolute;background:none;border:0;border-radius:0;box-shadow:none;padding:0}
+.brandLockup .logoImg{position:relative;width:100%;height:auto}
+.cornerLogo{left:340px;top:70px;width:400px}
+.endColumn{position:absolute;left:160px;top:1050px;width:760px;display:flex;flex-direction:column;align-items:stretch;text-align:center;color:#fff}
+.endLogo{position:absolute;left:340px;top:70px;width:400px;padding:0}
+.endCtaRow{position:relative;width:100%;height:96px;margin-top:0;transform-origin:50% 50%}
+.cta{position:relative;width:100%;height:96px;display:flex;align-items:center;justify-content:center;gap:30px;overflow:hidden;isolation:isolate;border-radius:24px;font-weight:800;font-size:48px;letter-spacing:.005em;white-space:nowrap;color:#fff;
+  background:linear-gradient(115deg,#F62732,#ED1C24 52%,#D31426);border:2px solid rgba(255,255,255,.9);
+  box-shadow:0 5px 0 #A81124,0 16px 40px rgba(6,18,68,.23),0 0 32px rgba(237,28,36,var(--cta-glow,.10))}
+.cta::before{content:"";position:absolute;left:0;top:-30%;width:140px;height:160%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.23),transparent);transform:translateX(var(--cta-sweep,-200px)) skewX(-22deg);pointer-events:none}
+.ctaLabel,.ctaArrow{position:relative;z-index:1}
+.ctaArrow{display:flex;align-items:center;justify-content:center;width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.15);flex:none}
+.ctaArrow svg{width:31px;height:31px;transform:translateX(var(--cta-arrow,0px))}
+.endCoverage{position:relative;width:100%;margin-top:30px;font-size:32px;line-height:1.3;font-weight:700;letter-spacing:-.015em;white-space:nowrap}
+.endUrl{position:relative;width:100%;height:76px;margin-top:40px;display:flex;align-items:center;justify-content:center;gap:17px;border-radius:19px;border:1px solid rgba(215,235,255,.38);background:rgba(28,52,118,.34);box-shadow:inset 0 1px 0 rgba(255,255,255,.06);font-size:36px;font-weight:600;letter-spacing:-.015em;white-space:nowrap}
+.endUrl svg{width:30px;height:30px;flex:none;color:#CDEBFF}
+/* ---------- thanh review (ngoài khung) ---------- */
+#review{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;gap:14px;padding:0 16px;background:#0b0c28;color:#cfd4ff;font:500 13px/1.2 'Inter',sans-serif;z-index:9;border-top:1px solid #2a2d6a}
+#review button{width:34px;height:30px;border:0;border-radius:6px;background:#2a2d6a;color:#fff;cursor:pointer}
+#rvBar{width:34vw}
+#rvTime{font-variant-numeric:tabular-nums;min-width:96px}
+#rvJump a{color:#7fdcff;margin-right:8px;cursor:pointer;text-decoration:none}
+#rvStatus{margin-left:auto;color:#ffb86b;text-align:right;max-width:34vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body.render #review{display:none}
+
+/* bản dọc: pill lợi ích cảnh giới thiệu gọn hơn */
+.heroBenefit .pill{font-size:30px;height:58px;padding:0 26px 0 20px}

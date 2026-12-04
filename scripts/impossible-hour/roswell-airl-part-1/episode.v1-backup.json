@@ -1,0 +1,4413 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "roswell-airl-part-1",
+  "title": "She Said the Roswell Alien Spoke Without a Voice | Part 1",
+  "channelId": "the-impossible-hour",
+  "styleVersion": "v2",
+  "language": "en-US",
+  "format": "landscape",
+  "fps": 30,
+  "targetMinutes": 12,
+  "notes": "Đã nhận 80 file VO và 24 tư liệu hình từ người dùng. Bản dựng dùng ảnh PNG thực tế, bìa sách đặt nguyên khung, 4 đoạn máy quay từ ảnh đã duyệt, sơ đồ cho chi tiết giải phẫu khác ảnh tham chiếu. Không thay lời thoại. Mốc từ theo words.json; nhạc và SFX được phối từ đầu vào người dùng. Nguồn tải/giấy phép chưa được người dùng điền.",
+  "visualStyle": "Mô-típ cuộc đối thoại im lặng: đường âm thanh phẳng, liên kết ý nghĩ mang tính khái niệm, chuỗi thẻ nguồn trên nền đen than và giấy ngà ấm. Giữ màu đỏ nhận diện kênh, thêm xanh radar nhạt làm điểm nhấn. Nhân vật tái dựng là bóng người vô danh. Không tạo tài liệu, con dấu hay logo quân đội giả, không trình bày cuộc tiếp xúc là sự kiện đã xác thực. Các cảnh alien dùng tạo hình v3 theo ảnh cận mặt người dùng: da xám xanh có chi tiết hữu cơ, đầu cao, mặt góc cạnh, mắt đen phản sáng nhỏ, mũi thấp và đường miệng khép mảnh. Ưu tiên cảm giác cảnh quay thật, ánh sáng có nguồn, chất liệu và bóng tiếp xúc vật lý. Đây là diễn giải tạo hình theo ảnh tham chiếu, có chi tiết khác mô tả giải phẫu trong lời kể về sách; không coi là ảnh bằng chứng hoặc bản phục dựng chính xác.",
+  "voiceDirection": "Chỉ đọc lời thoại tiếng Anh Mỹ (en-US). Một giọng nam trầm, ấm, gần gũi, nhịp chậm vừa khoảng 130–140 từ/phút. Ngắt tự nhiên, tò mò có tiết chế, không gào, không nhập vai các nhân vật. Giữ cách đọc tên nhất quán: Roswell = ROZ-well; Spencer = SPEN-ser; MacElroy = mak-EL-roy; Airl = AIR-ul (quy ước sản xuất tạm thời, chưa xác thực cách phát âm). Không đọc mã cue, tên file, tiêu đề hay chỉ dẫn hình ảnh. Xuất từng đoạn thành MP3 sạch, cắt khoảng lặng thừa, tách riêng nhạc.",
+  "style": {
+    "palette": {
+      "warn": "#7CFFB2",
+      "paper": "#E8E3D6",
+      "placeholder": "#18201F"
+    },
+    "labels": {
+      "auto": {
+        "illustration": "Illustration",
+        "reconstruction": "Reconstruction"
+      },
+      "delay": 0,
+      "fadeIn": 0.25
+    },
+    "look": {
+      "vignette": 0.3,
+      "dust": {
+        "count": 22,
+        "opacity": 0.1,
+        "color": "190,220,205",
+        "dir": "up"
+      }
+    },
+    "timing": {
+      "leadIn": 1.2,
+      "outro": 3,
+      "defaultGapAfter": 0.3
+    }
+  },
+  "assets": {
+    "a01": {
+      "file": "images/documentary/roswell-airl-part-1/a01-silent-room.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "status": "ready",
+      "credit": null,
+      "brief": "Toàn cảnh phòng đối thoại tối, y tá trưởng thành ngồi bên trái quay lưng/không lộ mặt, alien ngồi bên phải. Dùng a17 mới làm tham chiếu bắt buộc: da xám xanh có vân, mặt góc cạnh, mắt đen phản sáng, cổ gầy có nếp gấp; thân nhỏ nhưng không tạo cảm giác em bé hoặc đồ chơi. Hai nhân vật và ghế có trọng lượng, bóng tiếp xúc và cùng nguồn sáng thực tế. Giữ khoảng trống giữa hai ghế cho đồ họa, không thêm thiết bị khám hay phù hiệu.",
+      "focalPoint": [
+        0.5,
+        0.52
+      ],
+      "prompt": "A wide eye-level live-action view of a plain dim 1940s-style interview room, two simple full-size wooden chairs facing each other, An anonymous adult female flight nurse in a plain restrained 1940s-style uniform, shown from behind or in indistinct profile with her face unidentifiable, no readable insignia or logos seated on the left, and the alien seated on the right. Use the newly approved a17 portrait as the strict alien identity reference, alongside the user-supplied close-up. Preserve a large open gap between the two chairs for later diagram overlays. The nurse's normal adult size establishes the alien's short stature without infant-like proportions. A single soft practical source from high camera-left lights both subjects and the room consistently; chair feet meet the floor, hands rest naturally, subtle body weight in the seat and contact shadows beneath both chairs. A 35mm lens look, enough depth of field to keep the two figures materially believable. No medical examination equipment, no legible papers or official emblems.\n\nUse the separately attached close-up alien image supplied by the user as the appearance reference, not the screenshot of the old image gallery. Preserve the reference head silhouette and facial proportions: a tall enlarged cranium, a narrow angular lower face tapering to a small chin, pronounced orbital contours and cheekbones, large oblique almond-shaped glossy black eyes with small irregular environmental reflections, no visible eye whites, no external ears or hair. Match the very shallow nasal structure with tiny nostril-like depressions and the faint thin closed mouth crease visible in that reference; keep these understated and completely still. The skin is muted cool gray-green with uneven pigmentation, fine mottling, tiny pores, subtle shallow veins, fine wrinkles around the eye sockets and temples, and natural folds on the long slender neck. Skin has a mostly matte, slightly translucent organic response to light; only the eyes have a wet sheen. It must feel like a physically present nonhuman organism with weight and anatomy, with subtle natural asymmetry and an unreadable, serious expression.\n\nThe nonhuman body is approximately 1.2 meters tall, with a narrow ribcage, restrained visible collarbones, bony shoulders, a long thin neck, slender elongated limbs and low muscle mass. This is a mature nonhuman entity, not a human infant or a cute toddler. Exactly three long articulated digits in total on each visible hand, no additional thumb; exactly three digits on each visible foot. Keep the anatomy coherent, non-graphic and unsexualized; no human genital anatomy, wounds, exposed organs or excessive emaciation.\n\nPhotorealistic live-action cinematic reconstruction with believable practical creature-effects realism, photographed in a real physical environment. Use one motivated soft light source, physically consistent shadows, subtle reflected fill and grounded contact shadows; preserve fine surface detail without oversharpening. Restrained cool gray-green skin, charcoal surroundings and muted warm practical light where present; no luminous green rim lighting. Fine restrained film grain, natural contrast and plausible lens depth of field. Do not copy any logo, video play button, player controls, border or caption from the reference. Avoid a cartoon, animation, game character, stylized 3D render, toy, collectible, smooth vinyl, glossy plastic, rubber mannequin, doll eyes, oversized round baby head, cute expression, glowing eyes, glowing skin, fantasy armor or a horror-monster redesign. Landscape 16:9, no text, no logos, no watermark. This is an imagined scene, not an authentic historical photograph."
+    },
+    "a02": {
+      "file": "images/documentary/roswell-airl-part-1/a02-pencil-and-notebook.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "status": "ready",
+      "credit": null,
+      "brief": "Cận đôi tay người trưởng thành cầm bút chì trên sổ ghi chép. Chữ viết làm mờ hoàn toàn, không đọc được nội dung. Tay và sổ ở góc dưới bên phải; phía trên tối, thoáng để đặt chữ.",
+      "focalPoint": [
+        0.65,
+        0.62
+      ],
+      "prompt": "Close-up of anonymous adult hands holding a pencil above a notebook, ambiguous handwritten marks entirely out of focus, no readable transcript, subject in lower right with dark negative space above. Cinematic archival-inspired reconstruction, charcoal shadows, warm ivory paper, restrained pale radar-green rim light, fine film grain, no fake archival border, 16:9, no text, no logos, no watermark."
+    },
+    "a03": {
+      "file": "images/documentary/roswell-airl-part-1/a03-parcel-on-desk.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "status": "ready",
+      "credit": null,
+      "brief": "Bưu kiện giấy nâu không nhãn trên bàn tối, cạnh một lá thư gấp bằng giấy ngà, ánh đèn bàn ấm. Bưu kiện ở phần dưới khung hình. Không địa chỉ, tem, chữ đọc được hay dấu quân đội. Chọn bưu kiện đã mở để dùng tiếp cho clip c02.",
+      "focalPoint": [
+        0.53,
+        0.62
+      ],
+      "prompt": "Plain already-open unmarked brown paper parcel on a dark desk beside a folded letter, ivory paper, lamplight, no address, postage, readable text or military seal, parcel low in frame. Cinematic archival-inspired reconstruction, charcoal shadows, warm ivory paper, restrained pale radar-green rim light, fine film grain, no fake archival border, 16:9, no text, no logos, no watermark."
+    },
+    "a04": {
+      "file": "images/documentary/roswell-airl-part-1/a04-dark-starfield.png",
+      "kind": "illustration",
+      "source": "ai-image",
+      "status": "ready",
+      "credit": null,
+      "brief": "Bầu trời đêm gần như đen với những ngôi sao thưa, sát dưới là đường chân trời sa mạc mỏng. Vùng giữa rộng và tối. Không tàu bay hay chòm sao tự bịa.",
+      "focalPoint": [
+        0.5,
+        0.42
+      ],
+      "prompt": "A restrained deep black night sky with sparse stars above a thin anonymous desert horizon, large uncluttered dark center, no craft or invented constellations. Cinematic archival-inspired reconstruction, charcoal shadows, warm ivory paper, restrained pale radar-green rim light, fine film grain, no fake archival border, 16:9, no text, no logos, no watermark."
+    },
+    "a05": {
+      "file": "images/documentary/roswell-airl-part-1/a05-new-mexico-landscape.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "credit": null,
+      "brief": "Tìm ảnh thật phong cảnh sa mạc New Mexico có nguồn và thông tin tác giả. Chỉ dùng để giới thiệu bối cảnh địa lý; không gọi đây là vị trí rơi UFO và không gán một trang trại chưa xác minh thành hiện trường Roswell.",
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "search": [
+        "New Mexico desert landscape Wikimedia Commons license",
+        "New Mexico desert National Park Service photo"
+      ],
+      "assemblyNote": "Ảnh phong cảnh sa mạc người dùng cung cấp, địa điểm cụ thể chưa xác minh; chỉ dùng như ảnh bối cảnh."
+    },
+    "a06": {
+      "file": "images/documentary/roswell-airl-part-1/a06-roswell-news-1947.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "credit": null,
+      "brief": "Ảnh tư liệu người đàn ông bên mảnh vỡ do người dùng cung cấp; không phải trang báo. Chưa có hồ sơ xác minh nguồn ảnh gốc.",
+      "focalPoint": [
+        0.5,
+        0.35
+      ],
+      "search": [
+        "Roswell Daily Record July 8 1947 authentic newspaper archive",
+        "Roswell 1947 photograph National Archives"
+      ]
+    },
+    "a07": {
+      "file": "images/documentary/roswell-airl-part-1/prepared/a07-cover-layout.png",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "credit": null,
+      "brief": "Ảnh chụp thật hoặc ảnh bìa được cung cấp của sách Alien Interview, Lawrence R. Spencer, ISBN 9780615204604. Kiểm tra đúng ấn bản và điều kiện sử dụng. Không dùng AI vẽ lại bìa hay trang tuyên bố miễn trừ.",
+      "focalPoint": [
+        0.5,
+        0.5
+      ],
+      "search": [
+        "Alien Interview Lawrence R Spencer 2008 ISBN 9780615204604 cover Lulu",
+        "Alien Interview cover photograph supplied edition"
+      ],
+      "originalFile": "images/documentary/roswell-airl-part-1/a07-alien-interview-cover.jpg"
+    },
+    "a08": {
+      "file": "images/documentary/roswell-airl-part-1/a08-rotary-phone.png",
+      "kind": "illustration",
+      "source": "ai-image",
+      "status": "ready",
+      "credit": null,
+      "brief": "Điện thoại bàn quay số kiểu cũ trên bàn gỗ trong phòng tối, không người, không nhãn hiệu. Đặt điện thoại lệch trái, bên phải chừa khoảng trống. Đây là đạo cụ minh họa câu chuyện.",
+      "focalPoint": [
+        0.33,
+        0.6
+      ],
+      "prompt": "A plain rotary telephone on a wooden desk in a dim interior, no people, no visible brand, telephone on left with open negative space to right, generic storytelling prop rather than historical evidence. Cinematic archival-inspired reconstruction, charcoal shadows, warm ivory paper, restrained pale radar-green rim light, fine film grain, no fake archival border, 16:9, no text, no logos, no watermark."
+    },
+    "a09": {
+      "file": "images/documentary/roswell-airl-part-1/a09-nurse-silhouette.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "status": "ready",
+      "credit": null,
+      "brief": "Bóng nữ y tá trưởng thành trong đồng phục trơn kiểu thập niên 1940, đứng cạnh ô cửa tối, nhìn từ sau lưng hoặc qua vai. Nhân vật ở bên phải, chừa trống bên trái; không lộ gương mặt, phù hiệu hay chân dung một người thật cụ thể.",
+      "focalPoint": [
+        0.7,
+        0.48
+      ],
+      "prompt": "An anonymous adult female flight-nurse figure in a plain period-appropriate 1940s uniform, shown from behind or as an indistinct silhouette, face not identifiable, no readable insignia, standing by a dim plain doorway, shoulder and rear view, empty space on left, no identifiable real-person portrait. Cinematic archival-inspired reconstruction, charcoal shadows, warm ivory paper, restrained pale radar-green rim light, fine film grain, no fake archival border, 16:9, no text, no logos, no watermark."
+    },
+    "a10": {
+      "file": "images/documentary/roswell-airl-part-1/a10-typed-pages.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "status": "ready",
+      "credit": null,
+      "brief": "Những tờ giấy cũ và một lá thư gấp trên bàn. Các dòng giống chữ đánh máy phải mờ, không đọc được. Không dấu mật, con dấu, chữ ký hay tiêu đề cơ quan. Chỉ minh họa tập giấy được kể trong sách, không dựng bản sao tài liệu thật.",
+      "focalPoint": [
+        0.5,
+        0.57
+      ],
+      "prompt": "Old paper sheets and a folded letter on a desk, type-like marks blurred beyond reading, no classification marks, stamps, signatures or letterhead, a visual metaphor for described papers rather than a facsimile. Cinematic archival-inspired reconstruction, charcoal shadows, warm ivory paper, restrained pale radar-green rim light, fine film grain, no fake archival border, 16:9, no text, no logos, no watermark."
+    },
+    "a11": {
+      "file": "images/documentary/roswell-airl-part-1/a11-empty-chair.png",
+      "kind": "illustration",
+      "source": "ai-image",
+      "status": "ready",
+      "credit": null,
+      "brief": "Một chiếc ghế trống bên kia bàn tối, điện thoại đặt lệch một bên, ánh đèn bàn yếu. Khung hình có khoảng đen rộng. Không người hoặc biểu tượng tang lễ.",
+      "focalPoint": [
+        0.58,
+        0.54
+      ],
+      "prompt": "An empty plain chair across a dark desk, telephone off to one side, low lamplight, no person or memorial symbolism, large black negative space. Cinematic archival-inspired reconstruction, charcoal shadows, warm ivory paper, restrained pale radar-green rim light, fine film grain, no fake archival border, 16:9, no text, no logos, no watermark."
+    },
+    "a12": {
+      "file": "images/documentary/roswell-airl-part-1/a12-desert-road-night.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "status": "ready",
+      "credit": null,
+      "brief": "Đường sa mạc New Mexico vào ban đêm, ánh đèn xe ở rất xa, đường chân trời tối và dịu. Không bảng tên căn cứ hay chi tiết định vị khiến người xem tưởng là hiện trường đã xác thực.",
+      "focalPoint": [
+        0.5,
+        0.55
+      ],
+      "prompt": "A generic New Mexico desert road at night, distant vehicle lights, no identifiable base signs or invented location evidence, cinematic muted horizon. Cinematic archival-inspired reconstruction, charcoal shadows, warm ivory paper, restrained pale radar-green rim light, fine film grain, no fake archival border, 16:9, no text, no logos, no watermark."
+    },
+    "a13": {
+      "file": "images/documentary/roswell-airl-part-1/a13-distant-encounter-sit.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "status": "ready",
+      "credit": null,
+      "brief": "Cảnh sa mạc đêm nhìn từ xa, alien ngồi trên đất ở nửa phải, dùng đúng tỷ lệ đầu/thân và màu da từ a17 mới. Dáng gầy có sức nặng, bóng tiếp xúc với đất, ánh sáng yếu có nguồn rõ. Không phóng lớn thành chân dung, không nhân vật hoạt hình. Địa hình và vài mảnh vụn mơ hồ chỉ gợi bối cảnh tưởng tượng; không thi thể, không thiết kế phi thuyền rõ, không dấu quân đội.",
+      "focalPoint": [
+        0.64,
+        0.56
+      ],
+      "prompt": "An imagined distant night-time desert encounter, a wide 35mm environmental composition. The same alien from the newly approved a17 portrait sits quietly on the ground in the right half of the frame, small within the landscape. Preserve the same head silhouette, gray-green skin and mature thin body proportions; do not exaggerate facial details beyond what this camera distance would resolve. A weak off-camera vehicle lamp from the left creates believable contact shadow and a small patch of illumination on sand and stones. Sparse indistinct scattered debris remains secondary and out of focus. No identifiable spacecraft design, bodies, readable military markings, searchlights or supernatural glow.\n\nUse the separately attached close-up alien image supplied by the user as the appearance reference, not the screenshot of the old image gallery. Preserve the reference head silhouette and facial proportions: a tall enlarged cranium, a narrow angular lower face tapering to a small chin, pronounced orbital contours and cheekbones, large oblique almond-shaped glossy black eyes with small irregular environmental reflections, no visible eye whites, no external ears or hair. Match the very shallow nasal structure with tiny nostril-like depressions and the faint thin closed mouth crease visible in that reference; keep these understated and completely still. The skin is muted cool gray-green with uneven pigmentation, fine mottling, tiny pores, subtle shallow veins, fine wrinkles around the eye sockets and temples, and natural folds on the long slender neck. Skin has a mostly matte, slightly translucent organic response to light; only the eyes have a wet sheen. It must feel like a physically present nonhuman organism with weight and anatomy, with subtle natural asymmetry and an unreadable, serious expression.\n\nThe nonhuman body is approximately 1.2 meters tall, with a narrow ribcage, restrained visible collarbones, bony shoulders, a long thin neck, slender elongated limbs and low muscle mass. This is a mature nonhuman entity, not a human infant or a cute toddler. Exactly three long articulated digits in total on each visible hand, no additional thumb; exactly three digits on each visible foot. Keep the anatomy coherent, non-graphic and unsexualized; no human genital anatomy, wounds, exposed organs or excessive emaciation.\n\nPhotorealistic live-action cinematic reconstruction with believable practical creature-effects realism, photographed in a real physical environment. Use one motivated soft light source, physically consistent shadows, subtle reflected fill and grounded contact shadows; preserve fine surface detail without oversharpening. Restrained cool gray-green skin, charcoal surroundings and muted warm practical light where present; no luminous green rim lighting. Fine restrained film grain, natural contrast and plausible lens depth of field. Do not copy any logo, video play button, player controls, border or caption from the reference. Avoid a cartoon, animation, game character, stylized 3D render, toy, collectible, smooth vinyl, glossy plastic, rubber mannequin, doll eyes, oversized round baby head, cute expression, glowing eyes, glowing skin, fantasy armor or a horror-monster redesign. Landscape 16:9, no text, no logos, no watermark. This is an imagined scene, not an authentic historical photograph."
+    },
+    "a14": {
+      "file": "images/documentary/roswell-airl-part-1/a14-medical-bag.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "status": "ready",
+      "credit": null,
+      "brief": "Cận vừa một túi y tế da cũ màu nâu sẫm/đen, dáng hộp có miệng mở bằng khung cứng, hai quai ngắn và khóa gài kim loại đơn giản, đặt ở góc dưới-trái trên nền đất sa mạc. Da có thớ, nếp gấp tại đường khâu, cạnh sờn và bụi mịn; túi hơi lún, có bóng tiếp xúc với đất. Phần sau là sa mạc đêm mờ và khoảng tối rộng phía trên. Ánh đèn pin ngoài khung từ trên-trái chiếu cả túi và đất cùng hướng. Hình có cảm giác chụp đạo cụ thật, không giống túi du lịch/bao thể thao bóng nhựa, không quai đeo dài, bánh xe, logo hay chữ. Không yêu cầu đúng một mẫu quân trang lịch sử chưa kiểm chứng.",
+      "focalPoint": [
+        0.36,
+        0.68
+      ],
+      "prompt": "Photorealistic live-action prop photograph: a small plain worn dark-brown leather medical satchel with a rigid hinged top frame, a box-shaped body, two short stitched leather handles and a simple dull metal clasp. It suggests an older civilian medical bag without claiming to reproduce a specific verified military issue model. Set it directly on compacted sandy desert soil in the lower-left foreground, centered near x=0.36, y=0.68. The leather has visible irregular grain, stitched seams, realistic folds at the base and handle joints, modest scuffed edges and a light uneven dust deposit. The bag has believable weight: its base sits flat with slight compression and a narrow contact shadow, a few grains of sand against the edge. One weak off-camera flashlight from upper-left casts a physically consistent shadow onto the same ground; restrained reflected fill reveals the dark leather without making it glow. A 50mm lens look, the bag and nearby ground in focus, the night-time desert background softly out of focus, wide dark negative space above. Natural dark brown, charcoal and dusty earth colors, fine restrained film grain and believable exposure. No travel duffel, cylindrical sports bag, long shoulder strap, rolling luggage, giant modern zipper, shiny synthetic leather, pristine showroom product, illustration, 3D render, plastic toy, dramatic neon rim light, medical cross, military emblem, label, readable text, hands, wounds or watermark. Landscape 16:9. This is a staged illustrative prop, not a documented Roswell artifact."
+    },
+    "a15": {
+      "file": "images/documentary/roswell-airl-part-1/a15-base-corridor.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "status": "ready",
+      "credit": null,
+      "brief": "Hành lang cơ quan đơn sơ kiểu thập niên 1940 với một ô cửa sáng yếu. Không biển hiệu chính thức, không khẳng định đây là hành lang căn cứ Roswell thật. Ánh sáng dịu, tương phản vừa phải.",
+      "focalPoint": [
+        0.58,
+        0.5
+      ],
+      "prompt": "An anonymous sparse 1940s institutional corridor with one dim doorway, no official signs, no real-world base reconstruction claim, low contrast light. Cinematic archival-inspired reconstruction, charcoal shadows, warm ivory paper, restrained pale radar-green rim light, fine film grain, no fake archival border, 16:9, no text, no logos, no watermark."
+    },
+    "a16": {
+      "file": "images/documentary/roswell-airl-part-1/a16-facing-chairs-side.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "status": "ready",
+      "credit": null,
+      "brief": "Góc ngang hai ghế đối diện, y tá bên trái, alien bên phải, giữ đúng phòng/đèn/trang phục của a01 mới và khuôn mặt/da/tỷ lệ alien của a17 mới. Da có vân nhỏ và nếp gấp, mắt đen phản sáng nhẹ, tay chân gầy có khớp, mỗi bàn tay/chân lộ ra có đúng ba ngón. Cả hai ngồi tĩnh với trọng lượng tự nhiên, không chạm nhau, không lộ mặt y tá và không giống nhân vật 3D.",
+      "focalPoint": [
+        0.5,
+        0.52
+      ],
+      "prompt": "A side view of two plain wooden chairs facing one another in exactly the same room and lighting as the newly approved a01 image. An anonymous adult female flight nurse in a plain restrained 1940s-style uniform, shown from behind or in indistinct profile with her face unidentifiable, no readable insignia or logos listens on the left, the alien from the newly approved a17 portrait sits on the right. Preserve its elongated head, angular facial profile, subdued nose and closed mouth crease, textured gray-green skin and long neck folds. Its slender hands rest naturally with three distinct digits each; the feet are grounded. Both figures are quiet and still, no touching and no readable documents. A 50mm normal-lens look at seated eye height, restrained focus falloff, physically consistent shadows from one soft source high to camera-left. Match the established chairs, wardrobe and character scale rather than redesigning them.\n\nUse the separately attached close-up alien image supplied by the user as the appearance reference, not the screenshot of the old image gallery. Preserve the reference head silhouette and facial proportions: a tall enlarged cranium, a narrow angular lower face tapering to a small chin, pronounced orbital contours and cheekbones, large oblique almond-shaped glossy black eyes with small irregular environmental reflections, no visible eye whites, no external ears or hair. Match the very shallow nasal structure with tiny nostril-like depressions and the faint thin closed mouth crease visible in that reference; keep these understated and completely still. The skin is muted cool gray-green with uneven pigmentation, fine mottling, tiny pores, subtle shallow veins, fine wrinkles around the eye sockets and temples, and natural folds on the long slender neck. Skin has a mostly matte, slightly translucent organic response to light; only the eyes have a wet sheen. It must feel like a physically present nonhuman organism with weight and anatomy, with subtle natural asymmetry and an unreadable, serious expression.\n\nThe nonhuman body is approximately 1.2 meters tall, with a narrow ribcage, restrained visible collarbones, bony shoulders, a long thin neck, slender elongated limbs and low muscle mass. This is a mature nonhuman entity, not a human infant or a cute toddler. Exactly three long articulated digits in total on each visible hand, no additional thumb; exactly three digits on each visible foot. Keep the anatomy coherent, non-graphic and unsexualized; no human genital anatomy, wounds, exposed organs or excessive emaciation.\n\nPhotorealistic live-action cinematic reconstruction with believable practical creature-effects realism, photographed in a real physical environment. Use one motivated soft light source, physically consistent shadows, subtle reflected fill and grounded contact shadows; preserve fine surface detail without oversharpening. Restrained cool gray-green skin, charcoal surroundings and muted warm practical light where present; no luminous green rim lighting. Fine restrained film grain, natural contrast and plausible lens depth of field. Do not copy any logo, video play button, player controls, border or caption from the reference. Avoid a cartoon, animation, game character, stylized 3D render, toy, collectible, smooth vinyl, glossy plastic, rubber mannequin, doll eyes, oversized round baby head, cute expression, glowing eyes, glowing skin, fantasy armor or a horror-monster redesign. Landscape 16:9, no text, no logos, no watermark. This is an imagined scene, not an authentic historical photograph."
+    },
+    "a17": {
+      "file": "images/documentary/roswell-airl-part-1/a17-airl-portrait.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "status": "ready",
+      "credit": null,
+      "brief": "Chân dung từ đỉnh đầu đến ngực, gần chính diện hơi xoay 10–15 độ, nhân vật lệch phải, không đưa tay lên ngực. Dùng ảnh alien cận mặt thứ hai người dùng gửi làm chuẩn: đầu cao lớn, mặt dưới góc cạnh thu nhỏ về cằm, hốc mắt rõ, mắt hạnh nhân đen bóng có phản chiếu nhỏ. Da xám xanh có đốm màu nhẹ, lỗ chân lông nhỏ, nếp nhăn quanh mắt và nếp gấp cổ, không nhẵn bóng như nhựa. Mũi rất thấp và đường miệng khép mảnh theo ảnh mẫu; không tai ngoài, không tóc. Chiếu sáng mềm từ trên-trái, bóng đổ thật, nền gần đen. Không chép logo hoặc nút phát trong ảnh tham chiếu. Đây là ảnh chuẩn tạo hình mới, cần làm trước.",
+      "focalPoint": [
+        0.63,
+        0.45
+      ],
+      "prompt": "A restrained near-frontal head-and-upper-chest portrait of the same alien as the user-supplied close-up reference, turned only 10 to 15 degrees. Include the full crown of the tall head, neck, collarbones and upper shoulders; hands completely outside the frame. Place the face slightly right of center around x=0.63, with dark negative space on the left for later graphics. Near-black physical background. A single large soft source above and to camera left reveals the orbital folds, mottled forehead, cheek contours and neck texture, with a small weak reflected fill from below. An 85mm portrait-lens look, moderate depth of field with both eyes and the facial skin in focus. Serious, quiet, physically present, not a beauty portrait.\n\nUse the separately attached close-up alien image supplied by the user as the appearance reference, not the screenshot of the old image gallery. Preserve the reference head silhouette and facial proportions: a tall enlarged cranium, a narrow angular lower face tapering to a small chin, pronounced orbital contours and cheekbones, large oblique almond-shaped glossy black eyes with small irregular environmental reflections, no visible eye whites, no external ears or hair. Match the very shallow nasal structure with tiny nostril-like depressions and the faint thin closed mouth crease visible in that reference; keep these understated and completely still. The skin is muted cool gray-green with uneven pigmentation, fine mottling, tiny pores, subtle shallow veins, fine wrinkles around the eye sockets and temples, and natural folds on the long slender neck. Skin has a mostly matte, slightly translucent organic response to light; only the eyes have a wet sheen. It must feel like a physically present nonhuman organism with weight and anatomy, with subtle natural asymmetry and an unreadable, serious expression.\n\nThe nonhuman body is approximately 1.2 meters tall, with a narrow ribcage, restrained visible collarbones, bony shoulders, a long thin neck, slender elongated limbs and low muscle mass. This is a mature nonhuman entity, not a human infant or a cute toddler. Exactly three long articulated digits in total on each visible hand, no additional thumb; exactly three digits on each visible foot. Keep the anatomy coherent, non-graphic and unsexualized; no human genital anatomy, wounds, exposed organs or excessive emaciation.\n\nPhotorealistic live-action cinematic reconstruction with believable practical creature-effects realism, photographed in a real physical environment. Use one motivated soft light source, physically consistent shadows, subtle reflected fill and grounded contact shadows; preserve fine surface detail without oversharpening. Restrained cool gray-green skin, charcoal surroundings and muted warm practical light where present; no luminous green rim lighting. Fine restrained film grain, natural contrast and plausible lens depth of field. Do not copy any logo, video play button, player controls, border or caption from the reference. Avoid a cartoon, animation, game character, stylized 3D render, toy, collectible, smooth vinyl, glossy plastic, rubber mannequin, doll eyes, oversized round baby head, cute expression, glowing eyes, glowing skin, fantasy armor or a horror-monster redesign. Landscape 16:9, no text, no logos, no watermark. This is an imagined scene, not an authentic historical photograph."
+    },
+    "a18": {
+      "file": "images/documentary/roswell-airl-part-1/a18-airl-seated.png",
+      "kind": "reconstruction",
+      "source": "ai-image",
+      "status": "ready",
+      "credit": null,
+      "brief": "Toàn thân alien ngồi trên ghế đơn, lấy a17 mới làm chuẩn. Giữ đầu cao, mặt góc cạnh, da xám xanh có chi tiết nhỏ, cổ gầy có nếp gấp, xương đòn và khớp vừa phải, không thân em bé bụng tròn. Bàn chân đặt trên sàn để thấy trọng lượng; bàn tay tựa nhẹ trên đùi, mỗi tay/chân có đúng ba ngón tách rõ. Giữ bóng và chất liệu như cảnh quay thật, không tư thế người mẫu, không thước đo hoặc ảnh quét y khoa.",
+      "focalPoint": [
+        0.58,
+        0.54
+      ],
+      "prompt": "A full-body live-action view of the alien from the newly approved a17 portrait seated in a plain adult-size wooden chair in the same interview room. Preserve the identical elongated head, angular face, glossy black almond eyes and finely textured muted gray-green skin. The ribcage is narrow and the abdomen lean rather than rounded like a toddler; collarbones and joints are subtly visible without grotesque emaciation. The feet rest on the floor and carry weight; the forearms rest lightly on the thighs with hands visible and fingers naturally separated. Exactly three visible digits per hand and per foot, with coherent joints and realistic contact shadows. A 50mm lens at seated chest height, full head, hands and feet inside frame, single soft side light, no posing, height ruler, medical scan or examination props.\n\nUse the separately attached close-up alien image supplied by the user as the appearance reference, not the screenshot of the old image gallery. Preserve the reference head silhouette and facial proportions: a tall enlarged cranium, a narrow angular lower face tapering to a small chin, pronounced orbital contours and cheekbones, large oblique almond-shaped glossy black eyes with small irregular environmental reflections, no visible eye whites, no external ears or hair. Match the very shallow nasal structure with tiny nostril-like depressions and the faint thin closed mouth crease visible in that reference; keep these understated and completely still. The skin is muted cool gray-green with uneven pigmentation, fine mottling, tiny pores, subtle shallow veins, fine wrinkles around the eye sockets and temples, and natural folds on the long slender neck. Skin has a mostly matte, slightly translucent organic response to light; only the eyes have a wet sheen. It must feel like a physically present nonhuman organism with weight and anatomy, with subtle natural asymmetry and an unreadable, serious expression.\n\nThe nonhuman body is approximately 1.2 meters tall, with a narrow ribcage, restrained visible collarbones, bony shoulders, a long thin neck, slender elongated limbs and low muscle mass. This is a mature nonhuman entity, not a human infant or a cute toddler. Exactly three long articulated digits in total on each visible hand, no additional thumb; exactly three digits on each visible foot. Keep the anatomy coherent, non-graphic and unsexualized; no human genital anatomy, wounds, exposed organs or excessive emaciation.\n\nPhotorealistic live-action cinematic reconstruction with believable practical creature-effects realism, photographed in a real physical environment. Use one motivated soft light source, physically consistent shadows, subtle reflected fill and grounded contact shadows; preserve fine surface detail without oversharpening. Restrained cool gray-green skin, charcoal surroundings and muted warm practical light where present; no luminous green rim lighting. Fine restrained film grain, natural contrast and plausible lens depth of field. Do not copy any logo, video play button, player controls, border or caption from the reference. Avoid a cartoon, animation, game character, stylized 3D render, toy, collectible, smooth vinyl, glossy plastic, rubber mannequin, doll eyes, oversized round baby head, cute expression, glowing eyes, glowing skin, fantasy armor or a horror-monster redesign. Landscape 16:9, no text, no logos, no watermark. This is an imagined scene, not an authentic historical photograph."
+    },
+    "a20": {
+      "file": "images/documentary/roswell-airl-part-1/a20-earth-night-concept.png",
+      "kind": "illustration",
+      "source": "ai-image",
+      "status": "ready",
+      "credit": null,
+      "brief": "Trái Đất cách điệu nhìn từ xa, mặt đêm trong không gian đen rộng. Không tàu vũ trụ, tín hiệu radar hay lớp chữ. Đây là hình gợi ý tưởng, không phải ảnh chứng minh có hoạt động giám sát.",
+      "focalPoint": [
+        0.6,
+        0.5
+      ],
+      "prompt": "A distant stylized Earth at night in mostly empty black space, no spacecraft, no radar contacts, no overlays, a conceptual backdrop rather than a surveillance image. Cinematic archival-inspired reconstruction, charcoal shadows, warm ivory paper, restrained pale radar-green rim light, fine film grain, no fake archival border, 16:9, no text, no logos, no watermark."
+    },
+    "c01": {
+      "file": "images/documentary/roswell-airl-part-1/prepared/c01-still-motion.mp4",
+      "kind": "reconstruction",
+      "source": "ai-video",
+      "status": "ready",
+      "credit": null,
+      "brief": "Tạo lại clip 6 giây từ a01 mới sau khi đã chốt a17 mới. Giữ nguyên tạo hình alien có da xám xanh có vân, phòng, hai ghế, y tá và ánh sáng. Không dùng lại khung hình đầu từ phiên bản alien 3D cũ.",
+      "prompt": "A wide eye-level live-action view of a plain dim 1940s-style interview room, two simple full-size wooden chairs facing each other, An anonymous adult female flight nurse in a plain restrained 1940s-style uniform, shown from behind or in indistinct profile with her face unidentifiable, no readable insignia or logos seated on the left, and the alien seated on the right. Use the newly approved a17 portrait as the strict alien identity reference, alongside the user-supplied close-up. Preserve a large open gap between the two chairs for later diagram overlays. The nurse's normal adult size establishes the alien's short stature without infant-like proportions. A single soft practical source from high camera-left lights both subjects and the room consistently; chair feet meet the floor, hands rest naturally, subtle body weight in the seat and contact shadows beneath both chairs. A 35mm lens look, enough depth of field to keep the two figures materially believable. No medical examination equipment, no legible papers or official emblems.\n\nUse the separately attached close-up alien image supplied by the user as the appearance reference, not the screenshot of the old image gallery. Preserve the reference head silhouette and facial proportions: a tall enlarged cranium, a narrow angular lower face tapering to a small chin, pronounced orbital contours and cheekbones, large oblique almond-shaped glossy black eyes with small irregular environmental reflections, no visible eye whites, no external ears or hair. Match the very shallow nasal structure with tiny nostril-like depressions and the faint thin closed mouth crease visible in that reference; keep these understated and completely still. The skin is muted cool gray-green with uneven pigmentation, fine mottling, tiny pores, subtle shallow veins, fine wrinkles around the eye sockets and temples, and natural folds on the long slender neck. Skin has a mostly matte, slightly translucent organic response to light; only the eyes have a wet sheen. It must feel like a physically present nonhuman organism with weight and anatomy, with subtle natural asymmetry and an unreadable, serious expression.\n\nThe nonhuman body is approximately 1.2 meters tall, with a narrow ribcage, restrained visible collarbones, bony shoulders, a long thin neck, slender elongated limbs and low muscle mass. This is a mature nonhuman entity, not a human infant or a cute toddler. Exactly three long articulated digits in total on each visible hand, no additional thumb; exactly three digits on each visible foot. Keep the anatomy coherent, non-graphic and unsexualized; no human genital anatomy, wounds, exposed organs or excessive emaciation.\n\nPhotorealistic live-action cinematic reconstruction with believable practical creature-effects realism, photographed in a real physical environment. Use one motivated soft light source, physically consistent shadows, subtle reflected fill and grounded contact shadows; preserve fine surface detail without oversharpening. Restrained cool gray-green skin, charcoal surroundings and muted warm practical light where present; no luminous green rim lighting. Fine restrained film grain, natural contrast and plausible lens depth of field. Do not copy any logo, video play button, player controls, border or caption from the reference. Avoid a cartoon, animation, game character, stylized 3D render, toy, collectible, smooth vinyl, glossy plastic, rubber mannequin, doll eyes, oversized round baby head, cute expression, glowing eyes, glowing skin, fantasy armor or a horror-monster redesign. Landscape 16:9, no text, no logos, no watermark. This is an imagined scene, not an authentic historical photograph.",
+      "motionPrompt": "Use the newly approved a01 image as the exact first frame; its alien must already match the newly approved a17 portrait. Six seconds, one continuous almost imperceptible camera push toward the space between the two chairs. Preserve facial identity, head proportions, fine mottled skin texture, uniform, chairs, practical light direction and floor contact shadows across every frame. Both seated figures remain still. No blinking, talking, lip movement, head turns, invented gestures, face morphing, skin smoothing, CGI restyling, new objects, cuts, text, logo or watermark. Landscape 16:9; no generated speech or music.",
+      "focalPoint": [
+        0.5,
+        0.52
+      ],
+      "originalFile": "images/documentary/roswell-airl-part-1/c01-silent-room.mp4",
+      "assemblyNote": "Chuyển động máy quay từ ảnh đã duyệt. Clip gốc người dùng đặt là trích đoạn tham chiếu, giữ nguyên trên đĩa và không dùng trong bản dựng."
+    },
+    "c02": {
+      "file": "images/documentary/roswell-airl-part-1/prepared/c02-still-motion.mp4",
+      "kind": "reconstruction",
+      "source": "ai-video",
+      "status": "ready",
+      "credit": null,
+      "brief": "Clip 6 giây tạo từ ảnh a03: bưu kiện đã mở trên bàn. Dùng chính ảnh đã duyệt làm khung hình đầu, giữ nguyên giấy tờ và đồ vật.",
+      "prompt": "Plain already-open unmarked brown paper parcel on a dark desk beside a folded letter, ivory paper, lamplight, no address, postage, readable text or military seal, parcel low in frame. Cinematic archival-inspired reconstruction, charcoal shadows, warm ivory paper, restrained pale radar-green rim light, fine film grain, no fake archival border, 16:9, no text, no logos, no watermark.",
+      "motionPrompt": "A single slow camera push toward the already-open unmarked parcel. Papers and objects stay still; no hands enter. Six seconds, one continuous shot, 16:9, no text, no watermark.",
+      "focalPoint": [
+        0.53,
+        0.62
+      ],
+      "originalFile": "images/documentary/roswell-airl-part-1/c02-parcel-reveal.mp4",
+      "assemblyNote": "Chuyển động máy quay từ ảnh đã duyệt. Clip gốc người dùng đặt là trích đoạn tham chiếu, giữ nguyên trên đĩa và không dùng trong bản dựng."
+    },
+    "c03": {
+      "file": "images/documentary/roswell-airl-part-1/prepared/c03-still-motion.mp4",
+      "kind": "reconstruction",
+      "source": "ai-video",
+      "status": "ready",
+      "credit": null,
+      "brief": "Clip 6 giây tạo từ ảnh a12: con đường sa mạc trong đêm. Dùng chính ảnh đã duyệt làm khung hình đầu, giữ nguyên đường và đường chân trời.",
+      "prompt": "A generic New Mexico desert road at night, distant vehicle lights, no identifiable base signs or invented location evidence, cinematic muted horizon. Cinematic archival-inspired reconstruction, charcoal shadows, warm ivory paper, restrained pale radar-green rim light, fine film grain, no fake archival border, 16:9, no text, no logos, no watermark.",
+      "motionPrompt": "One slow forward camera drift along the empty road. No cuts, no new vehicles or signs appear. Six seconds, one continuous shot, 16:9, no text, no watermark.",
+      "focalPoint": [
+        0.5,
+        0.55
+      ],
+      "originalFile": "images/documentary/roswell-airl-part-1/c03-night-road.mp4",
+      "assemblyNote": "Chuyển động máy quay từ ảnh đã duyệt. Clip gốc người dùng đặt là trích đoạn tham chiếu, giữ nguyên trên đĩa và không dùng trong bản dựng."
+    },
+    "c04": {
+      "file": "images/documentary/roswell-airl-part-1/prepared/c04-still-motion.mp4",
+      "kind": "reconstruction",
+      "source": "ai-video",
+      "status": "ready",
+      "credit": null,
+      "brief": "Tạo lại clip cận mặt 6 giây từ a17 mới, giữ chính xác khuôn mặt tham chiếu, chất da xám xanh có vân và nếp gấp. Không dùng ảnh a17 cũ hoặc để clip tự thiết kế lại khuôn mặt.",
+      "prompt": "A restrained near-frontal head-and-upper-chest portrait of the same alien as the user-supplied close-up reference, turned only 10 to 15 degrees. Include the full crown of the tall head, neck, collarbones and upper shoulders; hands completely outside the frame. Place the face slightly right of center around x=0.63, with dark negative space on the left for later graphics. Near-black physical background. A single large soft source above and to camera left reveals the orbital folds, mottled forehead, cheek contours and neck texture, with a small weak reflected fill from below. An 85mm portrait-lens look, moderate depth of field with both eyes and the facial skin in focus. Serious, quiet, physically present, not a beauty portrait.\n\nUse the separately attached close-up alien image supplied by the user as the appearance reference, not the screenshot of the old image gallery. Preserve the reference head silhouette and facial proportions: a tall enlarged cranium, a narrow angular lower face tapering to a small chin, pronounced orbital contours and cheekbones, large oblique almond-shaped glossy black eyes with small irregular environmental reflections, no visible eye whites, no external ears or hair. Match the very shallow nasal structure with tiny nostril-like depressions and the faint thin closed mouth crease visible in that reference; keep these understated and completely still. The skin is muted cool gray-green with uneven pigmentation, fine mottling, tiny pores, subtle shallow veins, fine wrinkles around the eye sockets and temples, and natural folds on the long slender neck. Skin has a mostly matte, slightly translucent organic response to light; only the eyes have a wet sheen. It must feel like a physically present nonhuman organism with weight and anatomy, with subtle natural asymmetry and an unreadable, serious expression.\n\nThe nonhuman body is approximately 1.2 meters tall, with a narrow ribcage, restrained visible collarbones, bony shoulders, a long thin neck, slender elongated limbs and low muscle mass. This is a mature nonhuman entity, not a human infant or a cute toddler. Exactly three long articulated digits in total on each visible hand, no additional thumb; exactly three digits on each visible foot. Keep the anatomy coherent, non-graphic and unsexualized; no human genital anatomy, wounds, exposed organs or excessive emaciation.\n\nPhotorealistic live-action cinematic reconstruction with believable practical creature-effects realism, photographed in a real physical environment. Use one motivated soft light source, physically consistent shadows, subtle reflected fill and grounded contact shadows; preserve fine surface detail without oversharpening. Restrained cool gray-green skin, charcoal surroundings and muted warm practical light where present; no luminous green rim lighting. Fine restrained film grain, natural contrast and plausible lens depth of field. Do not copy any logo, video play button, player controls, border or caption from the reference. Avoid a cartoon, animation, game character, stylized 3D render, toy, collectible, smooth vinyl, glossy plastic, rubber mannequin, doll eyes, oversized round baby head, cute expression, glowing eyes, glowing skin, fantasy armor or a horror-monster redesign. Landscape 16:9, no text, no logos, no watermark. This is an imagined scene, not an authentic historical photograph.",
+      "motionPrompt": "Use the newly approved a17 portrait as the exact first frame and identity anchor. Six seconds, a single very slow camera push toward the stationary face. Keep the same tall cranium, angular cheeks, gray-green skin pores and mottling, eye-socket folds, neck creases, faint shallow nose and thin closed mouth crease. Preserve the original light and small natural eye reflections; the eyes remain open and the mouth stays closed. No blink, eye rotation, lip movement, breathing animation, head turn, smile, face morphing, glossy plastic smoothing, added anatomy or changing skin color. No cuts, player overlay, logo, text or watermark, landscape 16:9; no generated speech or music.",
+      "focalPoint": [
+        0.63,
+        0.45
+      ],
+      "originalFile": "images/documentary/roswell-airl-part-1/c04-airl-close.mp4",
+      "assemblyNote": "Chuyển động máy quay từ ảnh đã duyệt. Clip gốc người dùng đặt là trích đoạn tham chiếu, giữ nguyên trên đĩa và không dùng trong bản dựng."
+    }
+  },
+  "voice": [
+    {
+      "id": "v01",
+      "text": "Imagine sitting opposite a being with no mouth. The room is silent, yet you believe it is answering you.",
+      "file": "audio/documentary/roswell-airl-part-1/v01.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.444,
+      "gapAfter": 0.65,
+      "direction": "Mở đầu nhỏ nhẹ, gần gũi như mời người nghe bước vào câu chuyện; tránh giọng quảng cáo trailer."
+    },
+    {
+      "id": "v02",
+      "text": "No spoken language. No gestures explaining its thoughts. Only ideas that a nurse claimed were appearing directly inside her mind.",
+      "file": "audio/documentary/roswell-airl-part-1/v02.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.889,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v03",
+      "text": "The account places that encounter in Roswell, in nineteen forty-seven. Sixty years later, the story would resurface inside a parcel.",
+      "file": "audio/documentary/roswell-airl-part-1/v03.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.889,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v04",
+      "text": "Its recipient described notes about a survivor, and a message from someone running out of time.",
+      "file": "audio/documentary/roswell-airl-part-1/v04.mp3",
+      "status": "ready",
+      "estimatedSeconds": 7.111,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v05",
+      "text": "This is the story told in Alien Interview. The extraordinary conversation it describes has never been established by independent evidence.",
+      "file": "audio/documentary/roswell-airl-part-1/v05.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.889,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v06",
+      "text": "But follow the parcel first. Why would a nurse become the person listening, when an entire military establishment wanted answers?",
+      "file": "audio/documentary/roswell-airl-part-1/v06.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.889,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v07",
+      "text": "After a story passes through several hands, what can you check? We will trace those hands.",
+      "file": "audio/documentary/roswell-airl-part-1/v07.mp3",
+      "status": "ready",
+      "estimatedSeconds": 7.111,
+      "gapAfter": 1.3,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v08",
+      "text": "Before opening the letter, return to Roswell. A brief announcement there would leave a very long shadow over the decades ahead.",
+      "file": "audio/documentary/roswell-airl-part-1/v08.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.333,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v09",
+      "text": "In July that year, the Roswell base announced the recovery of a flying disc. The announcement quickly attracted public attention.",
+      "file": "audio/documentary/roswell-airl-part-1/v09.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.889,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v10",
+      "text": "The military then identified a balloon. That changed explanation helped keep questions about Roswell alive for decades.",
+      "file": "audio/documentary/roswell-airl-part-1/v10.mp3",
+      "status": "ready",
+      "estimatedSeconds": 7.556,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v11",
+      "text": "Decades later, Air Force researchers offered a more specific explanation. The recovered material matched balloon equipment from a classified project.",
+      "file": "audio/documentary/roswell-airl-part-1/v11.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.889,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v12",
+      "text": "The National Archives summarizes that research: no records indicated the recovery of alien bodies or extraterrestrial material.",
+      "file": "audio/documentary/roswell-airl-part-1/v12.mp3",
+      "status": "ready",
+      "estimatedSeconds": 7.556,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v13",
+      "text": "That is the historical-record layer. The nurse, the survivor, and the silent conversation enter through a different source altogether.",
+      "file": "audio/documentary/roswell-airl-part-1/v13.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.444,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v14",
+      "text": "In two thousand eight, Lawrence Spencer published Alien Interview. The book would connect the Roswell legend to a much larger narrative.",
+      "file": "audio/documentary/roswell-airl-part-1/v14.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.333,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v15",
+      "text": "Spencer presented its material as notes received from Matilda MacElroy. In his account, she was a nurse once stationed at Roswell.",
+      "file": "audio/documentary/roswell-airl-part-1/v15.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.333,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v16",
+      "text": "Its pages describe ancient civilizations, distant worlds, and interstellar wars. These claims reach far beyond one desert crash.",
+      "file": "audio/documentary/roswell-airl-part-1/v16.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v17",
+      "text": "This first part follows the alleged encounter's beginning. Before continuing, consider the book's own warning to its readers.",
+      "file": "audio/documentary/roswell-airl-part-1/v17.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v18",
+      "text": "Its disclaimer treats the contents as fiction. The editor does not guarantee the story is factual, or establish the alleged source's existence.",
+      "file": "audio/documentary/roswell-airl-part-1/v18.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.778,
+      "gapAfter": 0.65,
+      "direction": "Đọc rõ, bình tĩnh, đúng sắc thái thông tin; không thì thầm hay tạo cảm giác đây là công bố quân sự đã xác thực."
+    },
+    {
+      "id": "v19",
+      "text": "Keep that distinction in mind. This is a published account, with gaps its dramatic detail cannot close.",
+      "file": "audio/documentary/roswell-airl-part-1/v19.mp3",
+      "status": "ready",
+      "estimatedSeconds": 7.556,
+      "gapAfter": 1.3,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v20",
+      "text": "Now return to the parcel. As Spencer tells it, this story began with someone who had once refused to tell it.",
+      "file": "audio/documentary/roswell-airl-part-1/v20.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.333,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v21",
+      "text": "Spencer said he had contacted MacElroy years earlier. He wanted to ask about her military service and her connection to Roswell.",
+      "file": "audio/documentary/roswell-airl-part-1/v21.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.333,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v22",
+      "text": "He described a guarded conversation. She acknowledged being in New Mexico that year, but offered few answers.",
+      "file": "audio/documentary/roswell-airl-part-1/v22.mp3",
+      "status": "ready",
+      "estimatedSeconds": 7.556,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v23",
+      "text": "There was no alien encounter for him to publish. No long explanation. The contact appeared to lead nowhere.",
+      "file": "audio/documentary/roswell-airl-part-1/v23.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v24",
+      "text": "He reportedly sent her a copy of his own book. Years passed, until a package arrived and reopened the connection.",
+      "file": "audio/documentary/roswell-airl-part-1/v24.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.889,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v25",
+      "text": "In two thousand seven, Spencer said he received her material. The distant woman had become the sender.",
+      "file": "audio/documentary/roswell-airl-part-1/v25.mp3",
+      "status": "ready",
+      "estimatedSeconds": 7.556,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v26",
+      "text": "He described typed pages mixed with handwritten notes, presented as records of contact after the incident at Roswell.",
+      "file": "audio/documentary/roswell-airl-part-1/v26.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v27",
+      "text": "You might picture a hidden military file. Yet old paper cannot establish where a story actually began.",
+      "file": "audio/documentary/roswell-airl-part-1/v27.mp3",
+      "status": "ready",
+      "estimatedSeconds": 7.556,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v28",
+      "text": "Then there was the accompanying letter. Its writer, in the account, said time was short and wanted the material made public.",
+      "file": "audio/documentary/roswell-airl-part-1/v28.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.333,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v29",
+      "text": "Put yourself in the recipient's position. An extraordinary story has reached you, together with the suggestion that this is your last chance.",
+      "file": "audio/documentary/roswell-airl-part-1/v29.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.778,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v30",
+      "text": "Spencer reportedly tried contacting her again. He was told the elderly woman had died, leaving him with the pages.",
+      "file": "audio/documentary/roswell-airl-part-1/v30.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.444,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v31",
+      "text": "The letter had reached its reader. Its alleged writer was no longer there to answer his questions.",
+      "file": "audio/documentary/roswell-airl-part-1/v31.mp3",
+      "status": "ready",
+      "estimatedSeconds": 7.556,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v32",
+      "text": "In Spencer's telling, the letter became a final request. Responsibility for the story now rested with its recipient.",
+      "file": "audio/documentary/roswell-airl-part-1/v32.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v33",
+      "text": "He said he edited the material to honor that request. A private account would become a book that anyone could read.",
+      "file": "audio/documentary/roswell-airl-part-1/v33.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.333,
+      "gapAfter": 1.3,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v34",
+      "text": "Now return to Roswell. From here, our encounter scenes are reconstructions illustrating the events described in the account.",
+      "file": "audio/documentary/roswell-airl-part-1/v34.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v35",
+      "text": "MacElroy is described as a flight nurse attached to the Five Hundred Ninth Bomb Group. She is brought to a crash site.",
+      "file": "audio/documentary/roswell-airl-part-1/v35.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.778,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v36",
+      "text": "The story describes occupants who had died at the scene. But another being was still alive, with no obvious injuries reported.",
+      "file": "audio/documentary/roswell-airl-part-1/v36.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.333,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v37",
+      "text": "For a nurse, you would expect attention to turn toward injuries and physical needs. Instead, the account takes an unexpected turn.",
+      "file": "audio/documentary/roswell-airl-part-1/v37.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.333,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v38",
+      "text": "MacElroy reportedly realized she could understand the being. Yet there was no spoken exchange for anyone standing nearby to hear.",
+      "file": "audio/documentary/roswell-airl-part-1/v38.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.889,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v39",
+      "text": "There was no shared language to translate. In the description, understanding arrived through telepathy, as thoughts appearing directly in her awareness.",
+      "file": "audio/documentary/roswell-airl-part-1/v39.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.333,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v40",
+      "text": "That is the encounter's most extraordinary early claim. In the sources available for this episode, it remains a claim within the story.",
+      "file": "audio/documentary/roswell-airl-part-1/v40.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.778,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v41",
+      "text": "Imagine watching someone listen to a phone call you cannot hear. In this account, even the telephone itself would be missing.",
+      "file": "audio/documentary/roswell-airl-part-1/v41.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.333,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v42",
+      "text": "The survivor is reportedly taken to the base. MacElroy stays involved, asking questions and recording what she understands.",
+      "file": "audio/documentary/roswell-airl-part-1/v42.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v43",
+      "text": "Her role has changed. In the book's conversation, she becomes the only bridge through which questions can pass.",
+      "file": "audio/documentary/roswell-airl-part-1/v43.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v44",
+      "text": "That answers our first question within the narrative. The nurse is central because she is said to understand the visitor when others cannot.",
+      "file": "audio/documentary/roswell-airl-part-1/v44.mp3",
+      "status": "ready",
+      "estimatedSeconds": 10.222,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v45",
+      "text": "The letter also connects that openness with goodwill. MacElroy believed the being trusted her because it sensed no intention to cause harm.",
+      "file": "audio/documentary/roswell-airl-part-1/v45.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.778,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v46",
+      "text": "This gives the encounter a familiar center. The story places trust in something ordinary: a willingness to listen.",
+      "file": "audio/documentary/roswell-airl-part-1/v46.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v47",
+      "text": "It also creates a limit. If the exchange depends on one person's reported experience, how could someone outside that experience check it?",
+      "file": "audio/documentary/roswell-airl-part-1/v47.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.778,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v48",
+      "text": "The contact is said to continue for roughly six weeks. The notes are presented as what survived from that period together.",
+      "file": "audio/documentary/roswell-airl-part-1/v48.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.333,
+      "gapAfter": 1.3,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v49",
+      "text": "Look at the figure opposite her. Its described appearance leads toward another question, about the body itself.",
+      "file": "audio/documentary/roswell-airl-part-1/v49.mp3",
+      "status": "ready",
+      "estimatedSeconds": 7.556,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v50",
+      "text": "In the description, the being is small, roughly child-sized. Its height is given as about one point two meters, or around four feet.",
+      "file": "audio/documentary/roswell-airl-part-1/v50.mp3",
+      "status": "ready",
+      "estimatedSeconds": 10.222,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v51",
+      "text": "Its head is large compared with its body. The limbs are slender, the skin smooth, and familiar human facial features are absent.",
+      "file": "audio/documentary/roswell-airl-part-1/v51.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.778,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v52",
+      "text": "It is described as having no visible nose, mouth, or ears. The most striking features are large black eyes, without visible whites.",
+      "file": "audio/documentary/roswell-airl-part-1/v52.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.778,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v53",
+      "text": "The account describes no eyelids. How would an observer know whether those open eyes were asleep or awake?",
+      "file": "audio/documentary/roswell-airl-part-1/v53.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v54",
+      "text": "Imagine sitting before a gaze that never blinks. Without the little signals you recognize, even the meaning of silence becomes difficult to read.",
+      "file": "audio/documentary/roswell-airl-part-1/v54.mp3",
+      "status": "ready",
+      "estimatedSeconds": 10.222,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v55",
+      "text": "Each hand and foot is described as having three flexible digits. The overall body appears delicate, with little visible muscle.",
+      "file": "audio/documentary/roswell-airl-part-1/v55.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.889,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v56",
+      "text": "The being is often described sitting. That alone cannot tell us how its body would handle Earth's gravity.",
+      "file": "audio/documentary/roswell-airl-part-1/v56.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v57",
+      "text": "From those details, a portrait takes shape in your imagination. A large head, a slight frame, and an expression difficult to interpret.",
+      "file": "audio/documentary/roswell-airl-part-1/v57.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.778,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v58",
+      "text": "MacElroy reportedly could not identify a clear biological sex. Nevertheless, she described a strong feminine quality in the presence she encountered.",
+      "file": "audio/documentary/roswell-airl-part-1/v58.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.333,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v59",
+      "text": "That was an impression, rather than an examination we can review. The being's name in the account is Airl.",
+      "file": "audio/documentary/roswell-airl-part-1/v59.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.444,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v60",
+      "text": "The figure now has a name. The account begins moving beyond what an observer might describe by sight.",
+      "file": "audio/documentary/roswell-airl-part-1/v60.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v61",
+      "text": "In the book, Airl explains that body differently. The shape in front of MacElroy is described as a vessel.",
+      "file": "audio/documentary/roswell-airl-part-1/v61.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.444,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v62",
+      "text": "The one communicating, in that explanation, is a spiritual being. The small physical form is only a means of acting and appearing here.",
+      "file": "audio/documentary/roswell-airl-part-1/v62.mp3",
+      "status": "ready",
+      "estimatedSeconds": 10.222,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v63",
+      "text": "Accept that premise, and the question changes. Are you meeting an unfamiliar body, or the awareness using it?",
+      "file": "audio/documentary/roswell-airl-part-1/v63.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8,
+      "gapAfter": 1.3,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v64",
+      "text": "The story began with an object falling into the desert. It has now turned toward what might remain when a body is set aside.",
+      "file": "audio/documentary/roswell-airl-part-1/v64.mp3",
+      "status": "ready",
+      "estimatedSeconds": 10.667,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v65",
+      "text": "The letter introduces questions on that larger scale. Where did we come from? Why are we here, and are we living alone?",
+      "file": "audio/documentary/roswell-airl-part-1/v65.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.778,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v66",
+      "text": "Notice the distance between those questions and the answers being offered. The size of a mystery does not establish its proposed solution.",
+      "file": "audio/documentary/roswell-airl-part-1/v66.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.778,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v67",
+      "text": "The letter makes another claim: beings beyond Earth watch humanity and influence it. This, too, belongs to the narrative.",
+      "file": "audio/documentary/roswell-airl-part-1/v67.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.444,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v68",
+      "text": "This episode has no evidence confirming that assertion. What we can follow is the route by which it reaches the reader.",
+      "file": "audio/documentary/roswell-airl-part-1/v68.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.333,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v69",
+      "text": "First comes the experience attributed to MacElroy, then the papers Spencer said he received. Finally come the book and its later retellings.",
+      "file": "audio/documentary/roswell-airl-part-1/v69.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.778,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v70",
+      "text": "Retelling can make a story clearer and more compelling. It also moves you further from the claimed experience.",
+      "file": "audio/documentary/roswell-airl-part-1/v70.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v71",
+      "text": "That is why knowing who is speaking matters. A feeling attributed to MacElroy is different from a finding another investigator can check.",
+      "file": "audio/documentary/roswell-airl-part-1/v71.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.778,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v72",
+      "text": "You can still enter the book's world. Follow its characters, ask questions, and notice how it builds your trust.",
+      "file": "audio/documentary/roswell-airl-part-1/v72.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.444,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v73",
+      "text": "Just leave room for an answer you do not yet have. Especially when a story promises to explain humanity's place in the universe.",
+      "file": "audio/documentary/roswell-airl-part-1/v73.mp3",
+      "status": "ready",
+      "estimatedSeconds": 10.222,
+      "gapAfter": 1.3,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v74",
+      "text": "Return to that silent room. You know why the book places a nurse in the chair opposite Airl.",
+      "file": "audio/documentary/roswell-airl-part-1/v74.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v75",
+      "text": "She is said to offer understanding and trust. Whether the conversation actually happened remains a separate question, without independent corroboration here.",
+      "file": "audio/documentary/roswell-airl-part-1/v75.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.333,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v76",
+      "text": "We have traced the account's route through available sources: a reported parcel, an editor, and a published book.",
+      "file": "audio/documentary/roswell-airl-part-1/v76.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v77",
+      "text": "An extraordinary account needs something that can be checked. Feeling as though you witnessed the scene cannot provide that missing evidence.",
+      "file": "audio/documentary/roswell-airl-part-1/v77.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.333,
+      "gapAfter": 1.3,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v78",
+      "text": "This is part one of three. Part two follows more revelations attributed to Airl, keeping their source in view.",
+      "file": "audio/documentary/roswell-airl-part-1/v78.mp3",
+      "status": "ready",
+      "estimatedSeconds": 8.444,
+      "gapAfter": 0.65,
+      "direction": "Nói rõ đây là phần một trong ba phần; gợi chờ đợi phần hai với giọng ấm, tiết chế."
+    },
+    {
+      "id": "v79",
+      "text": "What would you check first: the nurse's identity, the letter's origin, or the way the conversation was recorded? Tell us which, and why.",
+      "file": "audio/documentary/roswell-airl-part-1/v79.mp3",
+      "status": "ready",
+      "estimatedSeconds": 10.222,
+      "gapAfter": 0.65,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    },
+    {
+      "id": "v80",
+      "text": "A letter opened the door to a story. To understand where that story might lead, begin by asking where it came from.",
+      "file": "audio/documentary/roswell-airl-part-1/v80.mp3",
+      "status": "ready",
+      "estimatedSeconds": 9.778,
+      "gapAfter": 1.3,
+      "direction": "Nam trầm, tiếng Anh Mỹ tự nhiên, nhịp chậm vừa; giữ một giọng dẫn, không nhập vai nhân vật."
+    }
+  ],
+  "shots": [
+    {
+      "id": "s001",
+      "cue": "v01",
+      "range": [
+        0,
+        "@room is"
+      ],
+      "kind": "clip",
+      "asset": "c01",
+      "motion": "hold",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "ALIEN INTERVIEW · PART 1 OF 3",
+          "style": "kicker",
+          "at": "@imagine sitting",
+          "pos": [
+            0.5,
+            0.16
+          ]
+        }
+      ],
+      "camera": [],
+      "clipFrom": 0,
+      "rate": 0.85
+    },
+    {
+      "id": "s002",
+      "cue": "v01",
+      "range": [
+        "@room is",
+        1
+      ],
+      "kind": "still",
+      "asset": "a01",
+      "motion": "push",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "NO AUDIBLE VOICE",
+          "style": "pill-ink",
+          "at": "@yet you",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@yet you",
+          "zoom": 1.1,
+          "focal": [
+            0.5,
+            0.52
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s003",
+      "cue": "v02",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "silent-contact",
+      "params": {
+        "at": "@no spoken",
+        "connectAt": "@its thoughts",
+        "revealAt": "@claimed were",
+        "leftLabel": "THE NURSE",
+        "rightLabel": "AIRL",
+        "centerLabel": "NO AUDIBLE SPEECH",
+        "claim": "Conceptual illustration of the reported exchange"
+      },
+      "label": "Illustration of an unverified account"
+    },
+    {
+      "id": "s004",
+      "cue": "v03",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "source-chain",
+      "params": {
+        "nodes": [
+          {
+            "label": "1947",
+            "detail": "Alleged encounter",
+            "at": "@the account"
+          },
+          {
+            "label": "2007",
+            "detail": "Reported parcel",
+            "at": "@resurface inside"
+          }
+        ],
+        "tag": "FOLLOW THE SOURCE",
+        "broken": false
+      },
+      "label": "Conceptual illustration · source attribution"
+    },
+    {
+      "id": "s005",
+      "cue": "v04",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a03",
+      "motion": "drift-right",
+      "transition": "zoom-in",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "A FINAL MESSAGE",
+          "style": "pill-ink",
+          "at": "@about a",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@about a",
+          "zoom": 1.05,
+          "focal": [
+            0.53,
+            0.62
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@from someone",
+          "zoom": 1.12,
+          "focal": [
+            0.53,
+            0.62
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s006",
+      "cue": "v05",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a07",
+      "motion": "push",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "AN UNVERIFIED ACCOUNT",
+          "style": "pill-ink",
+          "at": "@alien interview",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        },
+        {
+          "text": "Unverified narrative · not authenticated evidence",
+          "style": "note",
+          "at": "@has never"
+        }
+      ],
+      "camera": [
+        {
+          "at": "@alien interview",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.5
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@has never",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.5
+          ],
+          "dur": 1.8
+        }
+      ],
+      "focalPoint": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "s007",
+      "cue": "v06",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a09",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "camera": [
+        {
+          "at": "@would a",
+          "zoom": 1.05,
+          "focal": [
+            0.7,
+            0.48
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@when an",
+          "zoom": 1.12,
+          "focal": [
+            0.7,
+            0.48
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s008",
+      "cue": "v07",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "source-chain",
+      "params": {
+        "nodes": [
+          {
+            "label": "A WITNESS",
+            "detail": "Alleged experience",
+            "at": "@after a"
+          },
+          {
+            "label": "AN EDITOR",
+            "detail": "Published account",
+            "at": "@hands what"
+          },
+          {
+            "label": "THE READER",
+            "detail": "A later retelling",
+            "at": "@trace those"
+          }
+        ],
+        "tag": "FOLLOW THE SOURCE",
+        "broken": false
+      },
+      "label": "Conceptual illustration · source attribution"
+    },
+    {
+      "id": "s009",
+      "cue": "v08",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "asset": "a05",
+      "motion": "drift-right",
+      "transition": "dip-black",
+      "sfx": "none",
+      "sourceIds": [],
+      "texts": [
+        {
+          "text": "From the Alien Interview account",
+          "style": "note",
+          "at": "@a very"
+        }
+      ],
+      "title": "ONE NAME. TWO STORIES.",
+      "kicker": "ALIEN INTERVIEW · PART 1",
+      "subtitle": "A story traced through its sources.",
+      "label": "Context image · Location unverified",
+      "storySourceIds": [
+        "B02"
+      ]
+    },
+    {
+      "id": "s010",
+      "cue": "v09",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "push",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "H01"
+      ],
+      "texts": [],
+      "graphic": "source-chain",
+      "params": {
+        "nodes": [
+          {
+            "label": "JULY 1947",
+            "detail": "Flying disc announced",
+            "at": "@in july"
+          },
+          {
+            "label": "THEN",
+            "detail": "Balloon explanation",
+            "at": "@quickly attracted"
+          }
+        ],
+        "tag": "HISTORICAL ANNOUNCEMENTS",
+        "broken": false
+      },
+      "label": "Historical record summary"
+    },
+    {
+      "id": "s011",
+      "cue": "v10",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a06",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [],
+      "texts": [
+        {
+          "text": "A DIFFERENT EXPLANATION",
+          "style": "pill-ink",
+          "at": "@balloon that",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@balloon that",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.35
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@questions about",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.35
+          ],
+          "dur": 1.8
+        }
+      ],
+      "storySourceIds": [
+        "H01"
+      ],
+      "label": "User-supplied archival image"
+    },
+    {
+      "id": "s012",
+      "cue": "v11",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a05",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [],
+      "texts": [
+        {
+          "text": "CLASSIFIED BALLOON EQUIPMENT",
+          "style": "pill-ink",
+          "at": "@a more",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@a more",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.5
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@matched balloon",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.5
+          ],
+          "dur": 1.8
+        }
+      ],
+      "label": "Context image · Location unverified",
+      "storySourceIds": [
+        "H02"
+      ]
+    },
+    {
+      "id": "s013",
+      "cue": "v12",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a10",
+      "motion": "drift-right",
+      "transition": "zoom-in",
+      "sfx": "none",
+      "sourceIds": [
+        "H02"
+      ],
+      "texts": [],
+      "camera": [
+        {
+          "at": "@research no",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.57
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@of alien",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.57
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s014",
+      "cue": "v13",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "push",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "source-chain",
+      "params": {
+        "nodes": [
+          {
+            "label": "HISTORICAL RECORD",
+            "detail": "Roswell incident",
+            "at": "@that is"
+          },
+          {
+            "label": "BOOK ACCOUNT",
+            "detail": "MacElroy and Airl",
+            "at": "@a different"
+          }
+        ],
+        "tag": "TWO DISTINCT SOURCE LAYERS",
+        "broken": true
+      },
+      "label": "Conceptual illustration · source attribution"
+    },
+    {
+      "id": "s015",
+      "cue": "v14",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a07",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B01"
+      ],
+      "texts": [
+        {
+          "text": "ALIEN INTERVIEW",
+          "sub": "Lawrence R. Spencer · 2008",
+          "style": "lower",
+          "at": "@published alien"
+        }
+      ],
+      "camera": [
+        {
+          "at": "@published alien",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.5
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@the roswell",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.5
+          ],
+          "dur": 1.8
+        }
+      ],
+      "focalPoint": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "s016",
+      "cue": "v15",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a09",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "Matilda O'Donnell MacElroy",
+          "sub": "Nurse described in the book account",
+          "style": "lower",
+          "at": "@received from"
+        }
+      ],
+      "camera": [
+        {
+          "at": "@received from",
+          "zoom": 1.05,
+          "focal": [
+            0.7,
+            0.48
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@she was",
+          "zoom": 1.12,
+          "focal": [
+            0.7,
+            0.48
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s017",
+      "cue": "v16",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a04",
+      "motion": "drift-right",
+      "transition": "zoom-in",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "BEYOND ROSWELL",
+          "style": "pill-ink",
+          "at": "@distant worlds",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@distant worlds",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.42
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@claims reach",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.42
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s018",
+      "cue": "v17",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a07",
+      "motion": "push",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "BEFORE WE GO FURTHER",
+          "style": "pill-ink",
+          "at": "@encounter s",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@encounter s",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.5
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@book s",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.5
+          ],
+          "dur": 1.8
+        }
+      ],
+      "focalPoint": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "s019",
+      "cue": "v18",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a10",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B03"
+      ],
+      "texts": [
+        {
+          "text": "Paraphrase · edition check required before release",
+          "style": "note",
+          "at": "@factual or"
+        }
+      ],
+      "camera": [
+        {
+          "at": "@fiction the",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.57
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@factual or",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.57
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s020",
+      "cue": "v19",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a10",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "STORY AND VERIFICATION",
+          "style": "pill-ink",
+          "at": "@this is",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@this is",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.57
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@gaps its",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.57
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s021",
+      "cue": "v20",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "asset": "a08",
+      "motion": "drift-right",
+      "transition": "dip-black",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "From the Alien Interview account",
+          "style": "note",
+          "at": "@someone who"
+        }
+      ],
+      "title": "THE WOMAN WHO STAYED SILENT",
+      "kicker": "ALIEN INTERVIEW · PART 1",
+      "subtitle": "A story traced through its sources."
+    },
+    {
+      "id": "s022",
+      "cue": "v21",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a08",
+      "motion": "push",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "U01"
+      ],
+      "texts": [],
+      "camera": [
+        {
+          "at": "@years earlier",
+          "zoom": 1.05,
+          "focal": [
+            0.33,
+            0.6
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@her military",
+          "zoom": 1.12,
+          "focal": [
+            0.33,
+            0.6
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s023",
+      "cue": "v22",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a08",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "U01"
+      ],
+      "texts": [
+        {
+          "text": "LITTLE WAS SAID",
+          "style": "pill-ink",
+          "at": "@she acknowledged",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@she acknowledged",
+          "zoom": 1.05,
+          "focal": [
+            0.33,
+            0.6
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@that year",
+          "zoom": 1.12,
+          "focal": [
+            0.33,
+            0.6
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s024",
+      "cue": "v23",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a11",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "U01"
+      ],
+      "texts": [
+        {
+          "text": "THE TRAIL GOES QUIET",
+          "style": "pill-ink",
+          "at": "@for him",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@for him",
+          "zoom": 1.05,
+          "focal": [
+            0.58,
+            0.54
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@explanation the",
+          "zoom": 1.12,
+          "focal": [
+            0.58,
+            0.54
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s025",
+      "cue": "v24",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a08",
+      "motion": "drift-right",
+      "transition": "zoom-in",
+      "sfx": "none",
+      "sourceIds": [
+        "U01"
+      ],
+      "texts": [],
+      "camera": [
+        {
+          "at": "@of his",
+          "zoom": 1.05,
+          "focal": [
+            0.33,
+            0.6
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@a package",
+          "zoom": 1.12,
+          "focal": [
+            0.33,
+            0.6
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s026",
+      "cue": "v25",
+      "range": [
+        0,
+        "@her material"
+      ],
+      "kind": "clip",
+      "asset": "c02",
+      "motion": "hold",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "camera": [],
+      "clipFrom": 0,
+      "rate": 0.85
+    },
+    {
+      "id": "s027",
+      "cue": "v25",
+      "range": [
+        "@her material",
+        1
+      ],
+      "kind": "still",
+      "asset": "a03",
+      "motion": "push",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "U01"
+      ],
+      "texts": [
+        {
+          "text": "THE SENDER RETURNS",
+          "style": "pill-ink",
+          "at": "@distant woman",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@distant woman",
+          "zoom": 1.1,
+          "focal": [
+            0.53,
+            0.62
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s028",
+      "cue": "v26",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a10",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "U01"
+      ],
+      "texts": [
+        {
+          "text": "PAGES FROM AN ALLEGED ENCOUNTER",
+          "style": "pill-ink",
+          "at": "@with handwritten",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@with handwritten",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.57
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@of contact",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.57
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s029",
+      "cue": "v27",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a10",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "U01"
+      ],
+      "texts": [],
+      "camera": [
+        {
+          "at": "@military file",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.57
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@establish where",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.57
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s030",
+      "cue": "v28",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a03",
+      "motion": "drift-right",
+      "transition": "zoom-in",
+      "sfx": "none",
+      "sourceIds": [
+        "U01"
+      ],
+      "texts": [
+        {
+          "text": "TIME WAS RUNNING OUT",
+          "style": "pill-ink",
+          "at": "@its writer",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@its writer",
+          "zoom": 1.05,
+          "focal": [
+            0.53,
+            0.62
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@was short",
+          "zoom": 1.12,
+          "focal": [
+            0.53,
+            0.62
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s031",
+      "cue": "v29",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a11",
+      "motion": "push",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "U01"
+      ],
+      "texts": [
+        {
+          "text": "ONE LAST CHANCE TO ASK",
+          "style": "pill-ink",
+          "at": "@position an",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@position an",
+          "zoom": 1.05,
+          "focal": [
+            0.58,
+            0.54
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@the suggestion",
+          "zoom": 1.12,
+          "focal": [
+            0.58,
+            0.54
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s032",
+      "cue": "v30",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a11",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "U01"
+      ],
+      "texts": [],
+      "camera": [
+        {
+          "at": "@again he",
+          "zoom": 1.05,
+          "focal": [
+            0.58,
+            0.54
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@had died",
+          "zoom": 1.12,
+          "focal": [
+            0.58,
+            0.54
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s033",
+      "cue": "v31",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "U01"
+      ],
+      "texts": [],
+      "graphic": "source-chain",
+      "params": {
+        "nodes": [
+          {
+            "label": "THE LETTER",
+            "detail": "Reportedly received",
+            "at": "@the letter"
+          },
+          {
+            "label": "THE WRITER",
+            "detail": "Reportedly deceased",
+            "at": "@to answer"
+          }
+        ],
+        "tag": "FOLLOW THE SOURCE",
+        "broken": true
+      },
+      "label": "Conceptual illustration · source attribution"
+    },
+    {
+      "id": "s034",
+      "cue": "v32",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a10",
+      "motion": "drift-right",
+      "transition": "zoom-in",
+      "sfx": "none",
+      "sourceIds": [
+        "U01"
+      ],
+      "texts": [
+        {
+          "text": "A STORY LEFT IN HIS HANDS",
+          "style": "pill-ink",
+          "at": "@letter became",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@letter became",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.57
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@the story",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.57
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s035",
+      "cue": "v33",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "push",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "U01"
+      ],
+      "texts": [],
+      "graphic": "source-chain",
+      "params": {
+        "nodes": [
+          {
+            "label": "THE PARCEL",
+            "detail": "Claimed source",
+            "at": "@he said"
+          },
+          {
+            "label": "THE EDITOR",
+            "detail": "Lawrence Spencer",
+            "at": "@request a"
+          },
+          {
+            "label": "THE BOOK",
+            "detail": "Published in 2008",
+            "at": "@that anyone"
+          }
+        ],
+        "tag": "FOLLOW THE SOURCE",
+        "broken": false
+      },
+      "label": "Conceptual illustration · source attribution"
+    },
+    {
+      "id": "s036",
+      "cue": "v34",
+      "range": [
+        0,
+        "@are reconstructions"
+      ],
+      "kind": "clip",
+      "asset": "c03",
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "camera": [],
+      "clipFrom": 0,
+      "rate": 0.85
+    },
+    {
+      "id": "s037",
+      "cue": "v34",
+      "range": [
+        "@are reconstructions",
+        1
+      ],
+      "kind": "still",
+      "asset": "a12",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "U01"
+      ],
+      "texts": [
+        {
+          "text": "THE ALLEGED ENCOUNTER",
+          "style": "pill-ink",
+          "at": "@illustrating the",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@illustrating the",
+          "zoom": 1.1,
+          "focal": [
+            0.5,
+            0.55
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s038",
+      "cue": "v35",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a09",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "U01"
+      ],
+      "texts": [
+        {
+          "text": "A FLIGHT NURSE",
+          "style": "pill-ink",
+          "at": "@nurse attached",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@nurse attached",
+          "zoom": 1.05,
+          "focal": [
+            0.7,
+            0.48
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@group she",
+          "zoom": 1.12,
+          "focal": [
+            0.7,
+            0.48
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s039",
+      "cue": "v36",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a13",
+      "motion": "drift-right",
+      "transition": "zoom-in",
+      "sfx": "none",
+      "sourceIds": [
+        "U01"
+      ],
+      "texts": [],
+      "camera": [
+        {
+          "at": "@died at",
+          "zoom": 1.05,
+          "focal": [
+            0.64,
+            0.56
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@was still",
+          "zoom": 1.12,
+          "focal": [
+            0.64,
+            0.56
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s040",
+      "cue": "v37",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a14",
+      "motion": "push",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "AN UNEXPECTED TURN",
+          "style": "pill-ink",
+          "at": "@attention to",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@attention to",
+          "zoom": 1.05,
+          "focal": [
+            0.36,
+            0.68
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@needs instead",
+          "zoom": 1.12,
+          "focal": [
+            0.36,
+            0.68
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s041",
+      "cue": "v38",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "silent-contact",
+      "params": {
+        "at": "@macelroy reportedly",
+        "connectAt": "@the being",
+        "revealAt": "@exchange for",
+        "leftLabel": "THE NURSE",
+        "rightLabel": "AIRL",
+        "centerLabel": "NO AUDIBLE SPEECH",
+        "claim": "Conceptual illustration of the reported exchange"
+      },
+      "label": "Illustration of an unverified account"
+    },
+    {
+      "id": "s042",
+      "cue": "v39",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "silent-contact",
+      "params": {
+        "at": "@there was",
+        "connectAt": "@translate in",
+        "revealAt": "@telepathy as",
+        "leftLabel": "THE NURSE",
+        "rightLabel": "AIRL",
+        "centerLabel": "NO AUDIBLE SPEECH",
+        "claim": "Conceptual illustration of the reported exchange"
+      },
+      "label": "Illustration of an unverified account"
+    },
+    {
+      "id": "s043",
+      "cue": "v40",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a16",
+      "motion": "drift-right",
+      "transition": "zoom-in",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "AN EXTRAORDINARY CLAIM",
+          "style": "pill-ink",
+          "at": "@extraordinary early",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        },
+        {
+          "text": "Unverified narrative · not authenticated evidence",
+          "style": "note",
+          "at": "@episode it"
+        }
+      ],
+      "camera": [
+        {
+          "at": "@extraordinary early",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.52
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@episode it",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.52
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s044",
+      "cue": "v41",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a08",
+      "motion": "push",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "NOT A MEASURED MECHANISM",
+          "style": "pill-ink",
+          "at": "@phone call",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@phone call",
+          "zoom": 1.05,
+          "focal": [
+            0.33,
+            0.6
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@account even",
+          "zoom": 1.12,
+          "focal": [
+            0.33,
+            0.6
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s045",
+      "cue": "v42",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a15",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "camera": [
+        {
+          "at": "@to the",
+          "zoom": 1.05,
+          "focal": [
+            0.58,
+            0.5
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@asking questions",
+          "zoom": 1.12,
+          "focal": [
+            0.58,
+            0.5
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s046",
+      "cue": "v43",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a16",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "THE ONLY BRIDGE IN THE STORY",
+          "style": "pill-ink",
+          "at": "@the book",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@the book",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.52
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@only bridge",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.52
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s047",
+      "cue": "v44",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "drift-right",
+      "transition": "zoom-in",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "silent-contact",
+      "params": {
+        "at": "@that answers",
+        "connectAt": "@the narrative",
+        "revealAt": "@said to",
+        "leftLabel": "THE NURSE",
+        "rightLabel": "AIRL",
+        "centerLabel": "NO AUDIBLE SPEECH",
+        "claim": "Conceptual illustration of the reported exchange"
+      },
+      "label": "Illustration of an unverified account"
+    },
+    {
+      "id": "s048",
+      "cue": "v45",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a16",
+      "motion": "push",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "camera": [
+        {
+          "at": "@with goodwill",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.52
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@because it",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.52
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s049",
+      "cue": "v46",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a16",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "A WILLINGNESS TO LISTEN",
+          "style": "pill-ink",
+          "at": "@familiar center",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@familiar center",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.52
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@in something",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.52
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s050",
+      "cue": "v47",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "silent-contact",
+      "params": {
+        "at": "@it also",
+        "connectAt": "@the exchange",
+        "revealAt": "@how could",
+        "leftLabel": "THE NURSE",
+        "rightLabel": "THE RECORD",
+        "centerLabel": "INDEPENDENT CHECK?",
+        "claim": "Conceptual illustration of the reported exchange"
+      },
+      "label": "Illustration of an unverified account"
+    },
+    {
+      "id": "s051",
+      "cue": "v48",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "drift-right",
+      "transition": "zoom-in",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "source-chain",
+      "params": {
+        "nodes": [
+          {
+            "label": "WEEK 1",
+            "detail": "",
+            "at": "@the contact"
+          },
+          {
+            "label": "WEEK 2",
+            "detail": "",
+            "at": "@to continue"
+          },
+          {
+            "label": "WEEK 3",
+            "detail": "",
+            "at": "@roughly six"
+          },
+          {
+            "label": "WEEK 4",
+            "detail": "",
+            "at": "@the notes"
+          },
+          {
+            "label": "WEEK 5",
+            "detail": "",
+            "at": "@presented as"
+          },
+          {
+            "label": "WEEK 6",
+            "detail": "",
+            "at": "@from that"
+          }
+        ],
+        "tag": "DURATION CLAIMED IN THE ACCOUNT",
+        "broken": false
+      },
+      "label": "Conceptual illustration · source attribution"
+    },
+    {
+      "id": "s052",
+      "cue": "v49",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "asset": "a17",
+      "motion": "push",
+      "transition": "dip-black",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "From the Alien Interview account",
+          "style": "note",
+          "at": "@another question"
+        }
+      ],
+      "title": "THE FIGURE CALLED AIRL",
+      "kicker": "ALIEN INTERVIEW · PART 1",
+      "subtitle": "A story traced through its sources."
+    },
+    {
+      "id": "s053",
+      "cue": "v50",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "airl-profile",
+      "params": {
+        "at": "@in the",
+        "detailAt": "@roughly child",
+        "finalAt": "@about one",
+        "mode": "outline",
+        "headline": "THE DESCRIBED FIGURE",
+        "detail": "Approx. 1.2 m / 4 ft",
+        "caption": "Illustration from a description, not a measured specimen"
+      },
+      "label": "Conceptual reconstruction · unverified account"
+    },
+    {
+      "id": "s054",
+      "cue": "v51",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a18",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "camera": [
+        {
+          "at": "@its body",
+          "zoom": 1.05,
+          "focal": [
+            0.58,
+            0.54
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@smooth and",
+          "zoom": 1.12,
+          "focal": [
+            0.58,
+            0.54
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s055",
+      "cue": "v52",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "airl-profile",
+      "params": {
+        "mode": "face",
+        "headline": "THE WRITTEN DESCRIPTION",
+        "detail": "NO NOSE, MOUTH OR EARS",
+        "caption": "According to Alien Interview · Unverified account",
+        "at": "@described",
+        "detailAt": "@nose",
+        "finalAt": "@large black eyes"
+      }
+    },
+    {
+      "id": "s056",
+      "cue": "v53",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "airl-profile",
+      "params": {
+        "mode": "face",
+        "headline": "EYES THAT NEVER CLOSE",
+        "detail": "NO EYELIDS DESCRIBED",
+        "caption": "A diagram of the account, not a specimen",
+        "at": "@account",
+        "detailAt": "@eyelids",
+        "finalAt": "@asleep"
+      }
+    },
+    {
+      "id": "s057",
+      "cue": "v54",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a17",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "camera": [
+        {
+          "at": "@never blinks",
+          "zoom": 1.05,
+          "focal": [
+            0.63,
+            0.45
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@the meaning",
+          "zoom": 1.12,
+          "focal": [
+            0.63,
+            0.45
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s058",
+      "cue": "v55",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "airl-profile",
+      "params": {
+        "at": "@each hand",
+        "detailAt": "@as having",
+        "finalAt": "@body appears",
+        "mode": "digits",
+        "headline": "THREE DIGITS",
+        "detail": "Hands and feet, according to the account",
+        "caption": "Illustration from a description, not a measured specimen"
+      },
+      "label": "Conceptual reconstruction · unverified account"
+    },
+    {
+      "id": "s059",
+      "cue": "v56",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a18",
+      "motion": "drift-right",
+      "transition": "zoom-in",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "A BODY DESCRIBED, NOT EXAMINED",
+          "style": "pill-ink",
+          "at": "@sitting that",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@sitting that",
+          "zoom": 1.05,
+          "focal": [
+            0.58,
+            0.54
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@its body",
+          "zoom": 1.12,
+          "focal": [
+            0.58,
+            0.54
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s060",
+      "cue": "v57",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a18",
+      "motion": "push",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "camera": [
+        {
+          "at": "@shape in",
+          "zoom": 1.05,
+          "focal": [
+            0.58,
+            0.54
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@slight frame",
+          "zoom": 1.12,
+          "focal": [
+            0.58,
+            0.54
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s061",
+      "cue": "v58",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a16",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "A REPORTED IMPRESSION",
+          "style": "pill-ink",
+          "at": "@clear biological",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@clear biological",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.52
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@strong feminine",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.52
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s062",
+      "cue": "v59",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a17",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "AIRL",
+          "style": "pill-ink",
+          "at": "@an examination",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@an examination",
+          "zoom": 1.05,
+          "focal": [
+            0.63,
+            0.45
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@s name",
+          "zoom": 1.12,
+          "focal": [
+            0.63,
+            0.45
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s063",
+      "cue": "v60",
+      "range": [
+        0,
+        "@moving beyond"
+      ],
+      "kind": "clip",
+      "asset": "c04",
+      "motion": "hold",
+      "transition": "zoom-in",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "camera": [],
+      "clipFrom": 0,
+      "rate": 0.85
+    },
+    {
+      "id": "s064",
+      "cue": "v60",
+      "range": [
+        "@moving beyond",
+        1
+      ],
+      "kind": "still",
+      "asset": "a17",
+      "motion": "drift-right",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "BEYOND APPEARANCE",
+          "style": "pill-ink",
+          "at": "@what an",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@what an",
+          "zoom": 1.1,
+          "focal": [
+            0.63,
+            0.45
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s065",
+      "cue": "v61",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "push",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "airl-profile",
+      "params": {
+        "at": "@in the",
+        "detailAt": "@that body",
+        "finalAt": "@of macelroy",
+        "mode": "vessel",
+        "headline": "BODY / AWARENESS",
+        "detail": "A body described as a vessel",
+        "caption": "A concept in the book, not a biological finding"
+      },
+      "label": "Conceptual reconstruction · unverified account"
+    },
+    {
+      "id": "s066",
+      "cue": "v62",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "airl-profile",
+      "params": {
+        "at": "@the one",
+        "detailAt": "@is a",
+        "finalAt": "@only a",
+        "mode": "vessel",
+        "headline": "BODY / AWARENESS",
+        "detail": "A body described as a vessel",
+        "caption": "A concept in the book, not a biological finding"
+      },
+      "label": "Conceptual reconstruction · unverified account"
+    },
+    {
+      "id": "s067",
+      "cue": "v63",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "airl-profile",
+      "params": {
+        "at": "@accept that",
+        "detailAt": "@question changes",
+        "finalAt": "@unfamiliar body",
+        "mode": "vessel",
+        "headline": "BODY / AWARENESS",
+        "detail": "A body described as a vessel",
+        "caption": "A concept in the book, not a biological finding"
+      },
+      "label": "Conceptual reconstruction · unverified account"
+    },
+    {
+      "id": "s068",
+      "cue": "v64",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "asset": "a04",
+      "motion": "drift-right",
+      "transition": "dip-black",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "From the Alien Interview account",
+          "style": "note",
+          "at": "@what might"
+        }
+      ],
+      "title": "A MUCH LARGER QUESTION",
+      "kicker": "ALIEN INTERVIEW · PART 1",
+      "subtitle": "A story traced through its sources."
+    },
+    {
+      "id": "s069",
+      "cue": "v65",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a04",
+      "motion": "push",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "WHERE DO WE COME FROM?",
+          "style": "pill-ink",
+          "at": "@larger scale",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@larger scale",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.42
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@are we",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.42
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s070",
+      "cue": "v66",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "source-chain",
+      "params": {
+        "nodes": [
+          {
+            "label": "THE QUESTION",
+            "detail": "Where do we come from?",
+            "at": "@notice the"
+          },
+          {
+            "label": "THE ANSWER",
+            "detail": "A claim to examine",
+            "at": "@establish its"
+          }
+        ],
+        "tag": "FOLLOW THE SOURCE",
+        "broken": true
+      },
+      "label": "Conceptual illustration · source attribution"
+    },
+    {
+      "id": "s071",
+      "cue": "v67",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a20",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "THE CLAIM OF OBSERVERS",
+          "style": "pill-ink",
+          "at": "@beings beyond",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        },
+        {
+          "text": "Unverified narrative · not authenticated evidence",
+          "style": "note",
+          "at": "@it this"
+        }
+      ],
+      "camera": [
+        {
+          "at": "@beings beyond",
+          "zoom": 1.05,
+          "focal": [
+            0.6,
+            0.5
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@it this",
+          "zoom": 1.12,
+          "focal": [
+            0.6,
+            0.5
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s072",
+      "cue": "v68",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a20",
+      "motion": "drift-right",
+      "transition": "zoom-in",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "TRACE THE ROUTE",
+          "style": "pill-ink",
+          "at": "@that assertion",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@that assertion",
+          "zoom": 1.05,
+          "focal": [
+            0.6,
+            0.5
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@the route",
+          "zoom": 1.12,
+          "focal": [
+            0.6,
+            0.5
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s073",
+      "cue": "v69",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "push",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "source-chain",
+      "params": {
+        "nodes": [
+          {
+            "label": "MACELROY",
+            "detail": "Attributed experience",
+            "at": "@first comes"
+          },
+          {
+            "label": "PAPERS",
+            "detail": "Reportedly received",
+            "at": "@macelroy then"
+          },
+          {
+            "label": "SPENCER",
+            "detail": "Editor",
+            "at": "@he received"
+          },
+          {
+            "label": "THE BOOK",
+            "detail": "And later retellings",
+            "at": "@and its"
+          }
+        ],
+        "tag": "FOLLOW THE SOURCE",
+        "broken": false
+      },
+      "label": "Conceptual illustration · source attribution"
+    },
+    {
+      "id": "s074",
+      "cue": "v70",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a10",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "ONE MORE STEP AWAY",
+          "style": "pill-ink",
+          "at": "@clearer and",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@clearer and",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.57
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@moves you",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.57
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s075",
+      "cue": "v71",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a09",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "WHO IS SPEAKING?",
+          "style": "pill-ink",
+          "at": "@speaking matters",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@speaking matters",
+          "zoom": 1.05,
+          "focal": [
+            0.7,
+            0.48
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@different from",
+          "zoom": 1.12,
+          "focal": [
+            0.7,
+            0.48
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s076",
+      "cue": "v72",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a16",
+      "motion": "drift-right",
+      "transition": "zoom-in",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "camera": [
+        {
+          "at": "@s world",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.52
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@and notice",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.52
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s077",
+      "cue": "v73",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a04",
+      "motion": "push",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "LEAVE ROOM FOR THE UNKNOWN",
+          "style": "pill-ink",
+          "at": "@do not",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@do not",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.42
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@promises to",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.42
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s078",
+      "cue": "v74",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "drift-left",
+      "transition": "dissolve-fast",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "silent-contact",
+      "params": {
+        "at": "@return to",
+        "connectAt": "@you know",
+        "revealAt": "@a nurse",
+        "leftLabel": "THE NURSE",
+        "rightLabel": "AIRL",
+        "centerLabel": "NO AUDIBLE SPEECH",
+        "claim": "Conceptual illustration of the reported exchange"
+      },
+      "label": "Illustration of an unverified account"
+    },
+    {
+      "id": "s079",
+      "cue": "v75",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "silent-contact",
+      "params": {
+        "at": "@she is",
+        "connectAt": "@and trust",
+        "revealAt": "@remains a",
+        "leftLabel": "THE NURSE",
+        "rightLabel": "AIRL",
+        "centerLabel": "NO AUDIBLE SPEECH",
+        "claim": "Understanding and trust — within the story"
+      },
+      "label": "Illustration of an unverified account"
+    },
+    {
+      "id": "s080",
+      "cue": "v76",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "drift-right",
+      "transition": "zoom-in",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [],
+      "graphic": "source-chain",
+      "params": {
+        "nodes": [
+          {
+            "label": "THE PARCEL",
+            "detail": "Reported",
+            "at": "@we have"
+          },
+          {
+            "label": "THE EDITOR",
+            "detail": "Lawrence Spencer",
+            "at": "@available sources"
+          },
+          {
+            "label": "THE BOOK",
+            "detail": "Alien Interview",
+            "at": "@and a"
+          }
+        ],
+        "tag": "FOLLOW THE SOURCE",
+        "broken": false
+      },
+      "label": "Conceptual illustration · source attribution"
+    },
+    {
+      "id": "s081",
+      "cue": "v77",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a10",
+      "motion": "push",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "WHAT CAN BE CHECKED?",
+          "style": "pill-ink",
+          "at": "@can be",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@can be",
+          "zoom": 1.05,
+          "focal": [
+            0.5,
+            0.57
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@witnessed the",
+          "zoom": 1.12,
+          "focal": [
+            0.5,
+            0.57
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s082",
+      "cue": "v78",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "asset": "a04",
+      "motion": "drift-left",
+      "transition": "dip-black",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "The story continues",
+          "style": "note",
+          "at": "@to airl"
+        }
+      ],
+      "title": "CONTINUES IN PART 2",
+      "kicker": "PART 1 OF 3",
+      "subtitle": "Part 2 next · Part 3 to follow"
+    },
+    {
+      "id": "s083",
+      "cue": "v79",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "a02",
+      "motion": "pull",
+      "transition": "cut",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "WHICH WOULD YOU CHECK FIRST?",
+          "style": "pill-ink",
+          "at": "@s identity",
+          "pos": [
+            0.5,
+            0.81
+          ]
+        }
+      ],
+      "camera": [
+        {
+          "at": "@s identity",
+          "zoom": 1.05,
+          "focal": [
+            0.65,
+            0.62
+          ],
+          "dur": 1.8
+        },
+        {
+          "at": "@the conversation",
+          "zoom": 1.12,
+          "focal": [
+            0.65,
+            0.62
+          ],
+          "dur": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s084",
+      "cue": "v80",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "chapter",
+      "asset": "a03",
+      "motion": "drift-right",
+      "transition": "dip-black",
+      "sfx": "none",
+      "sourceIds": [
+        "B02"
+      ],
+      "texts": [
+        {
+          "text": "TO BE CONTINUED",
+          "style": "note",
+          "at": "@lead begin"
+        }
+      ],
+      "title": "THE IMPOSSIBLE HOUR",
+      "kicker": "PART 1 OF 3",
+      "subtitle": "The letter. The encounter. The question."
+    }
+  ],
+  "music": {
+    "status": "ready",
+    "file": "audio/documentary/roswell-airl-part-1/prepared/bed.wav",
+    "preset": "ambient-bed",
+    "volume": 1,
+    "rights": "Tệp do người dùng cung cấp cho tập này; chưa cung cấp link tải, tác giả hoặc chứng từ giấy phép. Không xác nhận tình trạng bản quyền."
+  },
+  "captions": {
+    "mode": "none",
+    "file": null
+  },
+  "sources": {
+    "U01": {
+      "title": "CD Media - Kham Pha",
+      "locator": "User-supplied synopsis",
+      "url": "https://www.youtube.com/watch?v=eER7NPBJ-Cg"
+    },
+    "B01": {
+      "title": "Alien Interview (2008)",
+      "locator": "Lulu publication listing",
+      "url": "https://www.lulu.com/shop/lawrence-r-spencer/alien-interview/paperback/product-3300356.html"
+    },
+    "B02": {
+      "title": "Alien Interview",
+      "locator": "Account presented by the book",
+      "url": "https://alieninterview.org/alien-interview-landing-page/"
+    },
+    "B03": {
+      "title": "Alien Interview",
+      "locator": "Disclaimer; reproduced text",
+      "url": "https://oness.one/english/aliens/files/Rosewell/Alien_Interview.htm"
+    },
+    "H01": {
+      "title": "GAO/NSIAD-95-187",
+      "locator": "July 28, 1995",
+      "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-NSIAD-95-187/html/GAOREPORTS-NSIAD-95-187.htm"
+    },
+    "H02": {
+      "title": "National Archives",
+      "locator": "The Roswell Incident",
+      "url": "https://www.archives.gov/research/military/air-force/ufos"
+    }
+  },
+  "youtube": {
+    "title": "She Said the Roswell Alien Spoke Without a Voice | Part 1",
+    "alternativeTitles": [
+      "The Roswell Nurse Who Claimed She Could Hear an Alien | Part 1",
+      "A Silent Alien. A Nurse. A Letter Sixty Years Later. | Roswell Part 1"
+    ],
+    "thumbnailText": "WHY HER?",
+    "seriesPart": 1,
+    "seriesTotal": 3,
+    "description": "A silent room. A nurse. A being she claimed to understand without hearing a single word. Why her?\n\nIn Part 1 of this three-part series, The Impossible Hour follows the story behind Alien Interview: the parcel Lawrence R. Spencer said he received, the letter attributed to Matilda O'Donnell MacElroy, and the first alleged encounter with the being called Airl.\n\nWe trace the account from Roswell to its publication, explore the being's reported appearance, and ask what can actually be checked when a story passes through several hands.\n\nABOUT THE ACCOUNT\nThis episode explores an unverified narrative, not an authenticated alien interview. The book's disclaimer treats its contents as fiction and does not establish the alleged source's existence. Historical Roswell records and the book's claims are identified separately. Encounter scenes and conceptual graphics are labeled reconstructions or illustrations.\n\nTHE THREE-PART SERIES\nPart 1: The letter and the alleged first encounter — this episode.\nPart 2: To follow.\nPart 3: To follow.\n\nWhich would you investigate first: the nurse's identity, the letter's origin, or the way the conversation was recorded? Share your reasoning below.\n\nCHAPTERS\n00:00 A Conversation Without Sound\n00:58 Roswell: One Name, Two Stories\n02:43 The Woman Who Stayed Silent\n04:32 The Alleged Encounter\n06:39 The Figure Called Airl\n08:47 A Much Larger Question\n10:44 What Comes in Part 2\n\nSOURCES AND REFERENCE\nAlien Interview, Lawrence R. Spencer, 2008 (ISBN 9780615204604):\nhttps://www.lulu.com/shop/lawrence-r-spencer/alien-interview/paperback/product-3300356.html\nBook disclaimer, reproduced text (check against the edition used):\nhttps://oness.one/english/aliens/files/Rosewell/Alien_Interview.htm\nNational Archives — Roswell records:\nhttps://www.archives.gov/research/military/air-force/ufos\nGAO — search for Roswell records, 1995:\nhttps://www.govinfo.gov/content/pkg/GAOREPORTS-NSIAD-95-187/html/GAOREPORTS-NSIAD-95-187.htm\nStory reference: CD Media - Khám Phá; this episode uses a newly written English narration:\nhttps://www.youtube.com/watch?v=eER7NPBJ-Cg\n\n#Roswell #AlienInterview #TheImpossibleHour",
+    "tags": [
+      "Roswell",
+      "Alien Interview",
+      "Airl",
+      "Matilda MacElroy",
+      "Matilda O'Donnell MacElroy",
+      "Lawrence R Spencer",
+      "Roswell 1947",
+      "Roswell mystery",
+      "alien interview story",
+      "Roswell nurse",
+      "telepathy",
+      "UFO stories",
+      "extraterrestrial claims",
+      "unverified accounts",
+      "alien encounter story",
+      "mystery documentary",
+      "Roswell part 1",
+      "three part series",
+      "The Impossible Hour"
+    ]
+  },
+  "assembly": {
+    "receivedVoiceFiles": 80,
+    "receivedVisualFiles": 24,
+    "excludedAssets": {
+      "a19": {
+        "file": "images/documentary/roswell-airl-part-1/a19-three-digit-hand.png",
+        "kind": "reconstruction",
+        "source": "ai-image",
+        "status": "ready",
+        "credit": null,
+        "brief": "Cận một bàn tay alien đặt yên trên bề mặt gỗ tối, đúng ba ngón dài có khớp; đếm đủ ba đầu ngón, không có ngón cái thứ tư hoặc hai ngón chồng làm khó đếm. Da xám xanh loang nhẹ và nếp gấp khớp đồng nhất với a17 mới, không da tay người trắng hồng. Móng không nổi bật, ánh sáng mềm làm rõ chất da và bóng tiếp xúc; không X-quang, không sơ đồ hoặc nhựa mô hình.",
+        "focalPoint": [
+          0.53,
+          0.53
+        ],
+        "prompt": "A photographic macro close-up of a single alien hand and the beginning of its thin wrist resting on a dark worn wooden tabletop. Use the newly approved a17 alien portrait as the skin and anatomy reference. Exactly THREE separate elongated articulated digits TOTAL, each entire digit and fingertip visible, no additional thumb or hidden fourth finger. Arrange the fingers loosely separated so the count is unmistakable. Muted cool gray-green skin with fine pores, tiny irregular mottling, subtle shallow veins, delicate wrinkles across the knuckles and believable skin compression against the table. Slim nonhuman joints, nails inconspicuous, not a pink human hand. A soft light from upper camera-left reveals the skin texture and a small contact shadow; moderate macro depth of field keeps all three fingertips readable. Physically present organic tissue rather than glossy plastic, smooth vinyl, a sculpted toy or a 3D game asset. No X-ray, diagram, injury, extra limbs, logo, writing or watermark; landscape 16:9, an imagined reconstruction rather than a specimen photograph.",
+        "reason": "Ảnh bàn tay có nhiều hơn ba ngón; cảnh v55 dùng sơ đồ ba ngón đã lập kế hoạch."
+      }
+    },
+    "preparedClips": "Bốn clip gốc giữ nguyên; dùng clip chuyển động từ ảnh để đồng bộ hình và loại cảnh tham chiếu ngoài kịch bản.",
+    "originalVoicePreserved": true,
+    "actualDurationSeconds": 673.737,
+    "activeVisualAssets": 23,
+    "graphicsShots": 24,
+    "wordAnchorsEstimated": 0,
+    "export": {
+      "file": "out/documentary/roswell-airl-part-1/roswell-airl-part-1_landscape.mp4",
+      "bytes": 265452777,
+      "sha256": "34fe60d3baca1f4f3597f6388b84c2fc80378fb14a7173d4b659e8b680df401e",
+      "validation": "out/documentary/roswell-airl-part-1/export-validation.json",
+      "passed": true
+    }
+  }
+}

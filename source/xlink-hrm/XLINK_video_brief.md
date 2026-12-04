@@ -116,10 +116,10 @@ source/xlink-hrm/XLINK- video sản phẩm.docx
 
 ### 3.2 Cấu trúc thư mục
 
-Không tách repo: mã nằm trong `xlink/` của repo hiện tại và dùng chung `tools/render.mjs` + đồng hồ ảo.
+Không tách repo: mã nằm trong `promo/xlink/` của repo hiện tại và dùng chung `tools/render.mjs` + đồng hồ ảo.
 
 ```
-xlink/
+promo/xlink/
 ├─ index.html, xlink.css, fonts.css, fonts/ (Inter, có subset vietnamese), vendor/gsap.min.js
 ├─ timeline.js         # NGUỒN THỜI GIAN: cảnh, nhịp, 41 clip lời đọc, phụ đề (dùng cả trong Node)
 ├─ vo-durations.js     # độ dài thật của file thoại (trống = dùng ước lượng)
@@ -647,7 +647,7 @@ VO ở mức chính, nhạc −12 dB dưới VO, SFX −18 dB. Độ to tổng k
 
 1. **Thời lượng 4:50** (mục 5) đã được chủ dự án chọn.
 2. **Giọng đọc và nhạc**: chưa có. VO do chủ dự án cung cấp sau; nhạc chủ dự án tự ghép. Mốc thời gian là dự kiến.
-3. **Logo:** dùng `source/xlink-hrm/logo.png` do chủ dự án cấp (900×369, PNG trong suốt, chữ trắng + vệt teal, dành cho nền tối), sao chép thành `xlink/assets/logo/logo-dark.png`. Bản trắng một màu (`logo-white.png`) suy ra từ kênh trong suốt, dùng trên nền gradient ở S6 và trong hub S4. Chưa có bản vector nên hiệu ứng "vẽ nét vệt cong" làm bằng mask quét và một nét SVG tự vẽ, không bám đúng đường cong logo.
+3. **Logo:** dùng `source/xlink-hrm/logo.png` do chủ dự án cấp (900×369, PNG trong suốt, chữ trắng + vệt teal, dành cho nền tối), sao chép thành `promo/xlink/assets/logo/logo-dark.png`. Bản trắng một màu (`logo-white.png`) suy ra từ kênh trong suốt, dùng trên nền gradient ở S6 và trong hub S4. Chưa có bản vector nên hiệu ứng "vẽ nét vệt cong" làm bằng mask quét và một nét SVG tự vẽ, không bám đúng đường cong logo.
 4. **Dữ liệu trong ảnh chụp** (tên người, tên công ty trong phần mềm demo): chủ dự án đã xác nhận được dùng. Nên báo khách một lần cho chắc trước khi phát hành.
 5. **Bảng màu** đã chấm từ bìa: GUIDE `#25A5A4`, gradient dưới `#1E8C8D → #186B71 → #143848`, vòng tròn nền `#F0F9F8`. Gần với bảng ước lượng ở 4.2, giữ nguyên bảng 4.2.
 6. **Thông tin liên hệ** ở màn kết chưa có.
@@ -662,7 +662,7 @@ VO ở mức chính, nhạc −12 dB dưới VO, SFX −18 dB. Độ to tổng k
 **Đã dựng đủ 6 cảnh, 290 s, đã kiểm tra bằng ảnh chụp ở khoảng 90 mốc** (chưa xem video chạy liên tục, chưa render bản đầy đủ).
 
 - **S1** lưới chấm → mạng đứt gãy → thẻ giấy tờ lệch kênh màu → người quản lý bị vây quanh, thác số, giảm bão hoà. **S2** T1 (tia sáng quét), logo thật, 7 node + chip theo từng từ khoá, 3 cụm giá trị, ui-01 nở ra (T2). **S3** đủ 7 nhịp: A (cây tổ chức, chồng thẻ ui-02/05/06 + quyết định/bảo hiểm/định biên dựng lại, lịch sử công tác), B (điện thoại + bản đồ GPS 150 m, lịch ca, duyệt đơn), C (4 luồng dữ liệu → bảng lương, con trỏ bấm Tính/Duyệt/Công bố, phiếu lương), D (kanban tuyển dụng, thư mời, morph thành hồ sơ, bản sao tan thành hạt), E (cây mục tiêu, ui-15 + spotlight, ui-14 + con trỏ, thẻ đánh giá), F (ui-16, thẻ khóa học + Soạn bằng AI, lộ trình học → biểu đồ KPI), G (dashboard báo cáo + khoá phạm vi, Hỏi AI gõ chữ + bảng + biểu đồ, tài liệu → soạn bằng AI). **S4** hub + 3 vai trò, camera thu nhỏ, HR (ui-04), Quản lý (duyệt đơn, KPI, ui-14), Nhân viên (quạt 4 điện thoại sáng theo VO), hợp nhất thành một dòng chảy. **S5** nền sáng, T5 circle reveal, rời rạc → có hệ thống, 4 khối (khối 4 mở biểu đồ), đang có → có thể trở thành. **S6** vòng tròn nở, dòng chảy cuộn, Công nghệ · Quy trình · Con người, logo, khẩu hiệu, "The future of HR starts here."
-- **Phụ đề burn-in** theo 2 dòng × 42 ký tự, bỏ lặp ở các câu đã hiện thành chữ lớn (`CAP_HIDE` trong `boot.js`); `.srt` đủ 62 dòng xuất bằng `xlink/tools/xlink-srt.mjs`.
+- **Phụ đề burn-in** theo 2 dòng × 42 ký tự, bỏ lặp ở các câu đã hiện thành chữ lớn (`CAP_HIDE` trong `boot.js`); `.srt` đủ 62 dòng xuất bằng `promo/xlink/tools/xlink-srt.mjs`.
 - **SFX** (whoosh, pop, click, tick đếm số, ding, glitch, sột soạt, riser, hit) lên lịch theo mốc tuyệt đối, dựng offline, kiểm tra ghép âm thanh bằng một lần render thử 40 s (`--limit=40 --fast`).
 - **Render**: khoảng 0,16–0,2 s/khung ở bản thử → ước tính 25–45 phút cho 8.700 khung. Vì cảnh S1 có grain dày nên bitrate cao (khoảng 28 Mbps ở 40 s đầu với `--fast`); dùng `--crf=18` hoặc 20 cho bản giao.
 - **Chưa làm / hạn chế đã biết:**

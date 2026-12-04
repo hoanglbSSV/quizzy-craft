@@ -1,0 +1,61 @@
+{
+  "note": "Actual runtime frames: approved V1 background refresh before vs aligned CTA, continuous ambient motion and faint technology lines. Preview is 26-30s only, silent.",
+  "scenes": [
+    {
+      "id": "01-hook",
+      "time": 2.96,
+      "label": "00–03s · Hook",
+      "before": "assets/01-hook-v1-refresh.jpg",
+      "after": "assets/01-hook-cta-tech.jpg"
+    },
+    {
+      "id": "02-reveal",
+      "time": 5.8,
+      "label": "03–07s · Cắm điện, có WiFi",
+      "before": "assets/02-reveal-v1-refresh.jpg",
+      "after": "assets/02-reveal-cta-tech.jpg"
+    },
+    {
+      "id": "03-speed",
+      "time": 8.8,
+      "label": "07–10s · Tốc độ",
+      "before": "assets/03-speed-v1-refresh.jpg",
+      "after": "assets/03-speed-cta-tech.jpg"
+    },
+    {
+      "id": "04-devices",
+      "time": 12.2,
+      "label": "10–13s · Nhiều thiết bị",
+      "before": "assets/04-devices-v1-refresh.jpg",
+      "after": "assets/04-devices-cta-tech.jpg"
+    },
+    {
+      "id": "05-price",
+      "time": 14.6,
+      "label": "13–16s · Giá",
+      "before": "assets/05-price-v1-refresh.jpg",
+      "after": "assets/05-price-cta-tech.jpg"
+    },
+    {
+      "id": "06-options",
+      "time": 18.5,
+      "label": "16–20s · Mượn / mua",
+      "before": "assets/06-options-v1-refresh.jpg",
+      "after": "assets/06-options-cta-tech.jpg"
+    },
+    {
+      "id": "07-offers",
+      "time": 24.5,
+      "label": "20–26s · Ưu đãi",
+      "before": "assets/07-offers-v1-refresh.jpg",
+      "after": "assets/07-offers-cta-tech.jpg"
+    },
+    {
+      "id": "08-end",
+      "time": 28.8,
+      "label": "26–30s · Đăng ký",
+      "before": "assets/08-end-v1-refresh.jpg",
+      "after": "assets/08-end-cta-tech.jpg"
+    }
+  ]
+}

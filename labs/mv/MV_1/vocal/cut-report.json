@@ -1,0 +1,23 @@
+{
+  "S05": {
+    "win_start": 27.15,
+    "keep_from": 27.5,
+    "keep_to": 32.15,
+    "win_end": 37.15,
+    "padded_silence_s": 0
+  },
+  "S08": {
+    "win_start": 133.75,
+    "keep_from": 134.15,
+    "keep_to": null,
+    "win_end": 143.75,
+    "padded_silence_s": 0
+  },
+  "S14": {
+    "win_start": 185.2,
+    "keep_from": 185.5,
+    "keep_to": null,
+    "win_end": 195.2,
+    "padded_silence_s": 0
+  }
+}

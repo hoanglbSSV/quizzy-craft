@@ -1,0 +1,45 @@
+{
+  "note": "Static color proposals captured from current V2 through an isolated overlay; motion, VO and audio not validated.",
+  "scenes": [
+    {
+      "id": "01-hook",
+      "time": 2.96,
+      "label": "00–03s · Hook"
+    },
+    {
+      "id": "02-reveal",
+      "time": 5.8,
+      "label": "03–07s · Cắm điện, có WiFi"
+    },
+    {
+      "id": "03-speed",
+      "time": 8.8,
+      "label": "07–10s · Tốc độ"
+    },
+    {
+      "id": "04-devices",
+      "time": 12.2,
+      "label": "10–13s · Nhiều thiết bị"
+    },
+    {
+      "id": "05-price",
+      "time": 14.6,
+      "label": "13–16s · Giá"
+    },
+    {
+      "id": "06-options",
+      "time": 18.5,
+      "label": "16–20s · Mượn / mua"
+    },
+    {
+      "id": "07-offers",
+      "time": 24.5,
+      "label": "20–26s · Ưu đãi"
+    },
+    {
+      "id": "08-end",
+      "time": 28.8,
+      "label": "26–30s · Đăng ký"
+    }
+  ]
+}

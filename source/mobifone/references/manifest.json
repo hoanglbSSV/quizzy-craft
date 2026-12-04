@@ -1,0 +1,49 @@
+{
+  "review_date": "2026-11-17",
+  "timezone": "Asia/Bangkok",
+  "review_method": "Public anonymous browser access; downloaded target video id matched against embedded page metadata; visual inspection of overview samples plus exact-time transition samples at 0.2s intervals. Audio not reviewed.",
+  "references": [
+    {
+      "id": "528912213227057",
+      "role": "color",
+      "title_label": "MobiFone cung cap dich vu 5G",
+      "source_url": "https://www.facebook.com/reel/528912213227057",
+      "local_video": "528912213227057.mp4",
+      "contact_sheet": "528912213227057-contact.jpg",
+      "motion_sheet": "528912213227057-motion.jpg",
+      "width": 1080,
+      "height": 1080,
+      "fps": "30/1",
+      "video_duration_seconds": 9.966667,
+      "container_duration_seconds": 9.966667
+    },
+    {
+      "id": "8662685717099875",
+      "role": "motion",
+      "title_label": "Uu dai tha ga - Toi da trai nghiem",
+      "source_url": "https://www.facebook.com/reel/8662685717099875",
+      "local_video": "8662685717099875.mp4",
+      "contact_sheet": "8662685717099875-contact.jpg",
+      "motion_sheet": "8662685717099875-motion.jpg",
+      "width": 1280,
+      "height": 720,
+      "fps": "24/1",
+      "video_duration_seconds": 30.083333,
+      "container_duration_seconds": 30.206708
+    },
+    {
+      "id": "3847428615532433",
+      "role": "motion",
+      "title_label": "Goi cuoc dai ky - Nang tam giai tri",
+      "source_url": "https://www.facebook.com/reel/3847428615532433",
+      "local_video": "3847428615532433.mp4",
+      "contact_sheet": "3847428615532433-contact.jpg",
+      "motion_sheet": "3847428615532433-motion.jpg",
+      "width": 1280,
+      "height": 720,
+      "fps": "24/1",
+      "video_duration_seconds": 30.041667,
+      "container_duration_seconds": 30.164042
+    }
+  ]
+}

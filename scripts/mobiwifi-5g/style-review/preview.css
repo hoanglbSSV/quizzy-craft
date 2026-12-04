@@ -1,0 +1,34 @@
+/* Style frames only. Loaded by capture-style-review.mjs, never by promo/mobiwifi/index.html. */
+:root { --red:#ED1C24!important; --cyan:#27B8EF!important; --gold:#0061AF!important; --magenta:#ED1C24!important; }
+#ui { color:#13334C; }
+.h { text-shadow:none!important; }
+#num { color:#0061AF!important;background-image:none!important;text-shadow:none!important; }
+.cy { background-image:linear-gradient(90deg,#0061AF,#0082CA)!important; }
+.mag { background-image:linear-gradient(90deg,#ED1C24,#C81425)!important; }
+.hk { color:#FFFFFF; }
+.hk.m { color:#FFFFFF!important; }
+#grid { background-image:linear-gradient(#0061af 1px,transparent 1px),linear-gradient(90deg,#0061af 1px,transparent 1px)!important; }
+#glow { background:radial-gradient(ellipse at 50% 65%,rgba(0,130,202,.12),transparent 58%)!important; }
+#vignette { opacity:0!important; }
+#prodImg { filter:drop-shadow(0 25px 22px rgba(19,51,76,.23))!important; }
+.pill { color:#0061AF;background:#FFFFFF!important;border:2px solid #ACD2EC!important;box-shadow:0 10px 28px #0061af12!important; }
+.pill i { background:#0061AF!important;box-shadow:0 0 0 6px #0061af15!important; }
+.panel,.chip { background:linear-gradient(145deg,#FFFFFF,#EBF4FB)!important;border:2px solid #A9CDE6!important;color:#0061AF!important;box-shadow:3px 3px 0 #B5D2E6,6px 6px 0 #94BBD6,0 25px 60px #163b5b1c!important; }
+.chip small { color:#13334C!important; }
+.chip span { color:#ED1C24!important; }
+.opt.L,.opt.R { background:linear-gradient(145deg,#FFFFFF,#EDF5FB)!important;border:2px solid #A9CDE6!important;color:#13334C!important;box-shadow:3px 3px 0 #B5D2E6,6px 6px 0 #94BBD6,0 25px 55px #163b5b1a!important; }
+.opt .tag { color:#0061AF!important; }
+.opt.R .tag { color:#ED1C24!important; }
+.opt .ot { color:#0061AF!important; }
+.opt .os,.opt.R .os { color:#13334C!important; }
+.offer { color:#13334C!important;background:linear-gradient(145deg,#FFFFFF,#EEF6FC)!important;border:2px solid #B2D2E8!important;box-shadow:3px 3px 0 #B5D2E6,6px 6px 0 #94BBD6,0 18px 36px #163b5b1a!important; }
+.offer .reg b { color:#0061AF!important; }
+.offer .arrow { color:#0061AF!important;text-shadow:none!important; }
+.offer .gift { color:#FFFFFF!important;background:linear-gradient(130deg,#ED1C24,#CF1421)!important;border:2px solid #FFFFFF!important;box-shadow:0 5px 0 #A40F19,0 10px 20px #ed1c2420!important; }
+.cta { color:#FFFFFF!important;background:linear-gradient(120deg,#ED1C24,#CF1421)!important;border:2px solid #FFFFFF!important;box-shadow:0 6px 0 #A40F19,0 18px 38px #00376b50!important; }
+.logoImg { filter:none!important; }
+.logoBackplate { position:absolute;left:1528px;top:47px;width:286px;height:90px;border-radius:15px;background:#00599F; }
+body[data-light='false'] #ui { color:#FFFFFF; }
+body[data-light='false'] .cy { background-image:linear-gradient(90deg,#FFFFFF,#BDE8FF)!important; }
+body[data-light='false'] .pill { background:#FFFFFF!important; }
+body[data-light='false'] .logoBackplate { display:none; }

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Documentary player</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="player.css">
+</head>
+<body>
+<div id="stage">
+  <div id="shots"></div>
+  <canvas id="dust" width="1920" height="1080"></canvas>
+  <div id="vig"></div>
+  <div id="flash"></div>
+  <div id="caps"><span></span></div>
+  <div id="badge"></div>
+  <div id="fade"></div>
+</div>
+
+<!-- Thanh xem thử NGOÀI khung video: chỉ hiện khi mở trực tiếp (không có khi render) -->
+<div id="review">
+  <button id="rvPlay">❚❚</button>
+  <input id="rvBar" type="range" min="0" max="1" step="0.01" value="0">
+  <span id="rvTime">0.00 / 0.00</span>
+</div>
+
+<!-- dữ liệu đã compile: ?data=out/documentary/<ep>/<ep>.js (tương đối từ gốc repo). Tạo bằng: node documentary/tools/doc.mjs compile <episode.json> -->
+<script>
+  (function () {
+    var d = new URLSearchParams(location.search).get('data') || '';
+    if (/^[\w.\/-]+\.js$/.test(d) && d.indexOf('..') < 0) document.write('<script src="../' + d + '"><\/script>');
+  })();
+</script>
+<!-- module đồ hoạ động (kind "graphic") mà tập này dùng: documentary/graphics/*.js hoặc scripts/<kênh>/<tập>/graphics/*.js -->
+<script>
+  window.DOC_GFX = window.DOC_GFX || {};
+  (function () {
+    var s = (window.QUIZ_DATA && window.QUIZ_DATA.doc && window.QUIZ_DATA.doc.scripts) || [];
+    for (var i = 0; i < s.length; i++) if (/^\.\.\/[\w.\/-]+\.js$/.test(s[i])) document.write('<script src="' + s[i] + '"><\/script>');
+  })();
+</script>
+<script src="player.js"></script>
+</body>
+</html>

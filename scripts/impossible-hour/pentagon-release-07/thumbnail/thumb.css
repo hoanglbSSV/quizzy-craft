@@ -1,0 +1,62 @@
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../../../../fonts/impossible-hour/barlow-condensed-latin-700-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../../../../fonts/impossible-hour/jetbrains-mono-latin-700-normal.woff2') format('woff2');
+}
+:root { color-scheme: dark; --ink: #0a0d12; --paper: #f3f0e8; --red: #e01818; --amber: #ffb35c; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1280px; height: 720px; overflow: hidden; background: var(--ink); }
+.frame { position: relative; width: 1280px; height: 720px; overflow: hidden; color: var(--paper); font-family: 'Barlow Condensed', sans-serif; }
+.background, .shade { position: absolute; inset: 0; }
+.background { background: url('../../../../images/documentary/pentagon-release-07/a10-ridge-dusk.png') center / cover; }
+.tag { position: absolute; left: 48px; top: 40px; padding: 10px 17px 8px; background: var(--red); font: 700 27px/1 'Barlow Condensed', sans-serif; letter-spacing: .09em; text-transform: uppercase; }
+.eyebrow, .source, .brand, .disclosure { position: absolute; font: 700 17px/1.35 'JetBrains Mono', monospace; letter-spacing: .035em; }
+.eyebrow { left: 48px; top: 102px; color: #c4c6ca; }
+.headline { position: absolute; font-weight: 700; line-height: .91; text-transform: uppercase; letter-spacing: -.015em; }
+.amber { color: var(--amber); }
+.brand { left: 48px; bottom: 29px; font-size: 16px; letter-spacing: .1em; color: #ccd0d6; }
+.brand::before { content: ''; display: inline-block; width: 23px; height: 5px; margin: 0 12px 4px 0; background: var(--red); }
+.document { position: absolute; background: var(--paper); box-shadow: 0 20px 50px #0008; }
+.document img { display: block; width: 100%; }
+.highlight { position: absolute; background: #ffdc35; mix-blend-mode: multiply; }
+.ring { position: absolute; border: 5px solid var(--red); border-radius: 50%; }
+
+/* A: ridge illustration plus a crop of the supplied D176 scan, without its seals. */
+.silence .shade { background: linear-gradient(90deg, #0a0d12f8 0%, #0a0d12dc 33%, #0a0d1220 74%), linear-gradient(0deg, #0a0d12 0%, transparent 48%); }
+.silence .headline { left: 45px; top: 158px; font-size: 163px; text-shadow: 0 4px 25px #0009; }
+.triangle { position: absolute; left: 842px; top: 213px; width: 350px; height: 180px; transform: rotate(-8deg); filter: drop-shadow(0 12px 18px #0005); }
+.silence .disclosure { right: 60px; top: 425px; font-size: 15px; color: #fff; }
+.silence .document { left: 48px; top: 509px; width: 1184px; transform: rotate(-1deg); }
+.silence .highlight { left: 605px; top: 36px; width: 296px; height: 31px; }
+.silence .ring { left: 594px; top: 26px; width: 324px; height: 52px; border-radius: 12px; }
+.silence .source { left: 56px; top: 646px; font-size: 14px; color: #b9c0ca; }
+
+/* B: the witness's actual wording is the subject; the question stays a question. */
+.drone { background: radial-gradient(ellipse at 80% 10%, #2d251d, #0a0d12 70%); }
+.drone::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, transparent 0 59px, #ffffff05 59px 60px); }
+.drone .document { left: 48px; top: 166px; width: 1184px; transform: rotate(-2deg); border: 12px solid var(--paper); }
+.drone .highlight { left: 377px; top: 66px; width: 255px; height: 28px; }
+.drone .ring { left: 365px; top: 52px; width: 283px; height: 55px; }
+.drone .headline { left: 49px; top: 476px; font-size: 205px; }
+.drone .source { left: 52px; top: 466px; font-size: 14px; color: #c4c6ca; }
+.drone .brand { left: auto; right: 48px; }
+
+/* C: two eras with unanswered reports; these are separate cases. */
+.letter { background: radial-gradient(ellipse at 70% 45%, #352219, #0a0d12 73%); }
+.letter .letter-page { position: absolute; left: -16px; top: 37px; width: 626px; transform: rotate(-5deg); box-shadow: 25px 0 80px #0008; }
+.letter .paper-shade { position: absolute; left: 0; top: 0; width: 635px; height: 720px; background: linear-gradient(0deg, #0a0d12 0%, transparent 25%); }
+.letter .tag { left: 660px; }
+.letter .eyebrow { left: 661px; top: 109px; }
+.letter .headline { left: 654px; top: 190px; font-size: 158px; }
+.letter .headline .years { display: block; color: var(--amber); font-size: 130px; margin-bottom: 32px; }
+.letter .document { left: 32px; top: 535px; width: 565px; transform: rotate(-4deg); border: 7px solid #e4d9b7; }
+.letter .ring { left: 31px; top: 2px; width: 501px; height: 78px; border-width: 4px; }
+.letter .source { left: 42px; top: 678px; font-size: 14px; color: #ccd0d6; }
+.letter .brand { left: 660px; bottom: 45px; font-size: 15px; }
