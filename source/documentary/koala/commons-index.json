@@ -1,0 +1,51 @@
+{
+  "leaf_toxic": {
+    "file": "images/documentary/koala/commons/leaf_toxic.jpg",
+    "credit": "LauraLisLT",
+    "license": "Pixabay",
+    "url": "https://pixabay.com/photos/eucalyptus-leaf-plant-floral-2086785/",
+    "pixabayId": 2086785
+  },
+  "stare": {
+    "file": "images/documentary/koala/commons/stare.jpg",
+    "credit": "KathyB-Photos",
+    "license": "Pixabay",
+    "url": "https://pixabay.com/photos/koala-marsupial-australia-animal-5230138/",
+    "pixabayId": 5230138
+  },
+  "leaf_detached": {
+    "file": "images/documentary/koala/commons/leaf_detached.jpg",
+    "credit": "Nika_Akin",
+    "license": "Pixabay",
+    "url": "https://pixabay.com/photos/eucalyptus-leaves-leaf-nature-5081299/",
+    "pixabayId": 5081299
+  },
+  "joey_back": {
+    "file": "images/documentary/koala/commons/joey_back.jpg",
+    "credit": "Holgi",
+    "license": "Pixabay",
+    "url": "https://pixabay.com/photos/koalas-animals-wildlife-mammals-61189/",
+    "pixabayId": 61189
+  },
+  "mother_joey": {
+    "file": "images/documentary/koala/commons/mother_joey.jpg",
+    "credit": "DavidClode",
+    "license": "Pixabay",
+    "url": "https://pixabay.com/photos/koala-australia-marsupial-cute-10006018/",
+    "pixabayId": 10006018
+  },
+  "thumb_goofy": {
+    "file": "images/documentary/koala/commons/thumb_goofy.jpg",
+    "credit": "Pettys",
+    "license": "Pixabay",
+    "url": "https://pixabay.com/photos/koala-koala-bear-animal-bear-8981076/",
+    "pixabayId": 8981076
+  },
+  "thumb_face": {
+    "file": "images/documentary/koala/commons/thumb_face.jpg",
+    "credit": "DavidClode",
+    "license": "Pixabay",
+    "url": "https://pixabay.com/photos/koala-australia-marsupial-cute-10337023/",
+    "pixabayId": 10337023
+  }
+}

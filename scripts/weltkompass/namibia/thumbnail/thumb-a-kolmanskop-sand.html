@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="de">
+<meta charset="UTF-8">
+<title>WeltKompass · Namibia (Thumbnail A – Kolmanskop)</title>
+<style>
+  @font-face {
+    font-family: "Anton";
+    src: url("../../../../fonts/kinetic-editorial/anton-latin.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: "Barlow Condensed";
+    src: url("../../../../fonts/impossible-hour/barlow-condensed-latin-700-normal.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    width: 1280px;
+    height: 720px;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #10141a;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .thumb {
+    position: relative;
+    width: 1280px;
+    height: 720px;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  /* Iconic Kolmanskop interior room: keep top wooden doorframe + rich golden-orange sand dunes in full view */
+  .bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 82%;
+    transform: scale(1.05) translate(28px, 6px);
+    transform-origin: 50% 60%;
+    filter: contrast(1.08) saturate(1.18) brightness(1.03);
+    z-index: 1;
+  }
+
+  /* Smooth dark gradient anchored at lower-left & soft bottom edge, keeping golden sand in doorway bright & vivid */
+  .scrim {
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    pointer-events: none;
+    background:
+      linear-gradient(
+        180deg,
+        rgba(8, 11, 16, 0) 0%,
+        rgba(8, 11, 16, 0) 56%,
+        rgba(8, 11, 16, 0.24) 76%,
+        rgba(8, 11, 16, 0.56) 100%
+      ),
+      radial-gradient(
+        ellipse 68% 66% at 14% 88%,
+        rgba(8, 11, 16, 0.88) 0%,
+        rgba(8, 11, 16, 0.68) 42%,
+        rgba(8, 11, 16, 0.20) 72%,
+        rgba(8, 11, 16, 0) 100%
+      );
+  }
+
+  /* Top-left clean editorial red badge (consistent with WeltKompass editorial identity) */
+  .kicker {
+    position: absolute;
+    top: 30px;
+    left: 36px;
+    z-index: 25;
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 18px 8px;
+    background: #D32F2F;
+    color: #ffffff;
+    font-family: "Barlow Condensed", Impact, sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 1;
+    letter-spacing: 0.085em;
+    text-transform: uppercase;
+    border-radius: 3px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.44), 0 1px 3px rgba(0, 0, 0, 0.55);
+  }
+
+  /* Lower-left to center-left main headline, leaving bottom-right completely clear for YouTube's 21:01 badge */
+  .headline {
+    position: absolute;
+    left: 36px;
+    bottom: 40px;
+    z-index: 25;
+    margin: 0;
+    font-family: "Anton", Impact, sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    line-height: 0.96;
+    letter-spacing: 0.02em;
+    text-align: left;
+  }
+
+  .line-1 {
+    display: block;
+    color: #ffffff;
+    font-size: 114px;
+    text-shadow:
+      0 8px 26px rgba(0, 0, 0, 0.78),
+      0 2px 8px rgba(0, 0, 0, 0.92);
+  }
+
+  .line-2 {
+    display: block;
+    margin-top: 6px;
+    color: #FFC107;
+    font-size: 142px;
+    line-height: 0.92;
+    text-shadow:
+      0 10px 28px rgba(0, 0, 0, 0.82),
+      0 2px 8px rgba(0, 0, 0, 0.94);
+  }
+</style>
+<main class="thumb">
+  <img class="bg" src="../../../../images/documentary/namibia/commons/kolmanskop-room.jpg" alt="Verlassenes deutsches Kolonialhaus in Kolmannskuppe mit goldenem Wüstensand in den Türrahmen">
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="kicker">MITTEN IN AFRIKA</div>
+  <h1 class="headline">
+    <span class="line-1">DEUTSCHE STADT</span>
+    <span class="line-2">IM SAND?</span>
+  </h1>
+</main>
+</html>

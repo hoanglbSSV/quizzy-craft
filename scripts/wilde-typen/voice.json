@@ -1,0 +1,29 @@
+{
+  "_note": "Giọng chính mặc định cho các kênh thị trường Đức (WeltKompass, Wilde Typen). Đổi giọng: sửa voiceId/name rồi chạy lại generate-voice.mjs. Khi hết gói ElevenLabs trả phí (402 paid_plan_required với library voice), dùng giọng dự phòng fallback (George premade) bằng --fallback hoặc tự động fallback.",
+  "name": "Joerg – Expressive German Narrator",
+  "voiceId": "4LGl9vcIlBA26XGSPOpo",
+  "modelId": "eleven_multilingual_v2",
+  "languageCode": "de",
+  "voiceSettings": {
+    "stability": 0.38,
+    "similarity_boost": 0.75,
+    "style": 0.22,
+    "use_speaker_boost": true,
+    "speed": 1.06
+  },
+  "loudness": -16,
+  "fallback": {
+    "name": "George – Warm, Captivating Storyteller (premade fallback)",
+    "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+    "modelId": "eleven_multilingual_v2",
+    "languageCode": "de",
+    "voiceSettings": {
+      "stability": 0.38,
+      "similarity_boost": 0.75,
+      "style": 0.22,
+      "use_speaker_boost": true,
+      "speed": 1.06
+    },
+    "loudness": -16
+  }
+}

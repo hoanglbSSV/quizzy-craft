@@ -1,0 +1,7 @@
+s1-woman-sip.mp4	Pixabay video 78736	https://pixabay.com/videos/id-78736/	3840x2160
+s1b-woman-bed-sip.mp4	Pixabay video 86867	https://pixabay.com/videos/id-86867/	2160x3840
+s3-turmeric-rice.mp4	Pixabay video 319815	https://pixabay.com/videos/id-319815/	3840x2160
+s3b-turmeric-field.mp4	Pixabay video 244550	https://pixabay.com/videos/id-244550/	3840x2160
+s4-golden-latte.jpg	Pixabay image 3492107	https://pixabay.com/photos/drink-beverage-cup-glass-cafe-3492107/	4240x2832
+s4b-golden-latte-top.jpg	Pixabay image 3108934	https://pixabay.com/photos/drink-coffee-cup-turmeric-latte-3108934/	4608x3456
+s5-skin-glow.mp4	Pixabay video 178472	https://pixabay.com/videos/id-178472/	1440x2560

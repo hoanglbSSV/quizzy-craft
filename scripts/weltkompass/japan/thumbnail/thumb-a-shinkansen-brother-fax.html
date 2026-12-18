@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<meta charset="UTF-8">
+<title>WeltKompass · Japan (Thumbnail A – Shinkansen vs. Brother FAX-470)</title>
+<link rel="stylesheet" href="thumb.css">
+<style>
+  /* Shinkansen N700 nose + Mount Fuji lifted slightly so train clears raised "2050" */
+  .photo-left {
+    object-position: 17% 50%;
+    transform: scale(1.06) translateY(-38px);
+    transform-origin: 20% 45%;
+  }
+
+  /* Brother FAX-470 lifted cleanly above raised "1980?" */
+  .photo-right {
+    object-position: 62% 52%;
+    transform: scale(1.02) translateY(-102px);
+    transform-origin: 60% 48%;
+    filter: brightness(1.14) contrast(1.07) saturate(0.88) hue-rotate(-5deg);
+  }
+
+  /* Raise "2050 vs. 1980?" cluster by ~8% (+58px) so YouTube's 22:02 pill never clips "?" */
+  .lower-scrim {
+    height: 360px;
+    background: linear-gradient(
+      180deg,
+      rgba(8, 12, 18, 0) 0%,
+      rgba(8, 12, 18, 0.36) 28%,
+      rgba(8, 12, 18, 0.80) 64%,
+      rgba(8, 12, 18, 0.94) 100%
+    );
+  }
+
+  .headline-bar {
+    bottom: 82px;
+  }
+
+  .vs-badge {
+    bottom: 124px;
+  }
+
+  /* Subtle cool fluorescent office lift over dark desk background */
+  .panel-right::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(215, 226, 232, 0.05) 0%, rgba(14, 20, 28, 0.16) 100%);
+    pointer-events: none;
+  }
+</style>
+<main class="thumb">
+  <section class="panel panel-left">
+    <img class="photo-left" src="../../../../images/documentary/japan/thumbnail/shinkansen-n700-fuji.jpg" alt="Shinkansen der Baureihe N700 vor dem Berg Fuji">
+  </section>
+  <section class="panel panel-right">
+    <img class="photo-right" src="../../../../images/documentary/japan/thumbnail/brother-fax-470.jpg" alt="Beiges Büro-Faxgerät Brother FAX-470 mit Hörer und Papier">
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+  <div class="top-scrim" aria-hidden="true"></div>
+  <div class="lower-scrim" aria-hidden="true"></div>
+
+  <div class="kicker">HIGHTECH VS. FAX</div>
+
+  <div class="headline-bar">
+    <h1 class="year year-left">2050</h1>
+    <h1 class="year year-right">1980?</h1>
+  </div>
+  <div class="vs-badge">vs.</div>
+</main>
+</html>

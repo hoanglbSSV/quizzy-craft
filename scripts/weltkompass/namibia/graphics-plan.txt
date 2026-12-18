@@ -1,0 +1,58 @@
+# Schlüssel | Überschrift | Haupttext ~ Erläuterung | optional weiterer Punkt
+groesse | Namibia im Vergleich | 825.000 km² ~ Mehr als doppelt so groß wie Deutschland | 3,02 Mio. ~ Einwohner · Zensus 2023
+schiffbruch | Nebel und Brandung | Geringe Sicht ~ Die Küste ist schwer auszumachen | Starke Brandung ~ Das Anlanden wird zum Risiko
+wrack | Die Eduard Bohlen | 1909 ~ Das Schiff läuft im Nebel auf Grund | Heute ~ Das Wrack liegt im Sand
+auftrieb | Der Benguela-Auftrieb | Wind ~ Oberflächenwasser driftet von der Küste weg | Auftrieb ~ Kühleres Tiefenwasser strömt nach
+kondensation | Wo die Luft abkühlt | Feuchte Luft ~ Kühlt über dem Atlantik ab | Nebel ~ Wassertröpfchen schweben dicht über dem Meer
+inversion | Wärme über Kälte | Oben ~ Wärmere Luft | Unten ~ Kühle, feuchte Luft | Folge ~ Weniger Aufstieg
+tropfen | Nebel ist noch kein Regen | Nebel ~ Sehr kleine Wassertröpfchen | Regen ~ Größere Tropfen fallen zu Boden
+kondensation-glas | Wie am kalten Glas | Wasserdampf ~ Unsichtbar in der Luft | Tropfen ~ Werden beim Abkühlen sichtbar
+sandweg | Der lange Weg des Sandes | Flüsse ~ Transport zum Meer | Küste ~ Umlagerung im Atlantik | Wind ~ Transport landeinwärts
+duenenbewegung | Wie eine Düne wandert | Windseite ~ Sandkörner springen bergauf | Kamm ~ Die Körner verlieren Schwung | Leeseite ~ Sand rutscht ab
+nebeltrinker | Aus Nebel wird Trinkwasser | Nebel ~ Tröpfchen sammeln sich am Körper | Schwerkraft ~ Wasser läuft Richtung Mund
+wasserbedarf | Wasser für drei Welten | Käfer ~ Tropfen aus Nebel | Seefahrt ~ Trinkwasser im Hafen | Stadt ~ Verlässlicher Nachschub
+sprachen | Sprachen in Namibia | Englisch ~ Amtssprache | Mehrsprachigkeit ~ Alltag in vielen Familien
+zeitung | Deutschsprachige Presse | Windhoek ~ Sitz der Redaktion | Allgemeine Zeitung ~ Eine deutschsprachige Zeitung aus Namibia
+namdeutsch | Mehrsprachiger Alltag | Englisch ~ Sprache im öffentlichen Leben | Afrikaans ~ Sprachkontakt im Alltag | Deutsch ~ Eigene lokale Ausdrucksweisen
+namdeutsch-woerter | Zwei Wörter aus dem Alltag | lekker ~ gut, angenehm | Bakkie ~ Pickup
+kolonie | Deutsche Kolonialherrschaft | 1884 ~ Inbesitznahme durch das Kaiserreich | 1915 ~ Militärisches Ende der deutschen Herrschaft
+landnahme | Herrschaft über Land | Siedlung ~ Koloniale Ansprüche auf Flächen | Folgen ~ Verlust von Land und Rechten
+bahn | Vom Hafen ins Binnenland | Swakopmund ~ Anlandung an der Küste | Windhoek ~ Anschluss durch die Eisenbahn
+eisenbahnnetz | Kontrolle durch Infrastruktur | Küste ~ Waren und Nachschub kommen an | Binnenland ~ Märkte und Land werden erschlossen
+lager | Swakopmund · 1904–1908 | Küstenstadt ~ Anlandestelle und Bahnanschluss | Lager ~ Gefangenschaft und Zwangsarbeit
+genozid | Völkermord an Ovaherero und Nama | 1904–1908 ~ Deutsche Kolonialtruppen führen einen Vernichtungskrieg | Zehntausende ~ Menschen sterben durch Gewalt, Vertreibung und in Lagern
+omaheke | Flucht in die Omaheke | Omaheke ~ Trockengebiet im Osten des heutigen Namibia | Wasserstellen ~ Zugang entscheidet über das Überleben
+anerkennung | Koloniale Verbrechen | 2021 ~ Die Bundesregierung erkennt die Verbrechen aus heutiger Sicht als Völkermord an | Bis heute ~ Debatte über die Beteiligung der Nachfahren
+unabhaengigkeit | Namibias Weg zur Unabhängigkeit | 1915 ~ Ende deutscher Kolonialherrschaft | 21. März 1990 ~ Namibia wird unabhängig
+fund | Ein Fund verändert die Küste | 1908 ~ Zacharias Lewala findet einen Stein an der Bahnstrecke | Diamant ~ Der Fund löst einen Bergbauboom aus
+sperrgebiet | Zutritt zum Diamantengebiet | Förderung ~ Nachfrage nach Abbaurechten wächst | Sperrgebiet ~ Der Zugang wird beschränkt
+diamantenreichtum | Zwei Rollen im Diamantenboom | Zacharias Lewala ~ Eisenbahnarbeiter und Finder | August Stauch ~ Aufseher und später Unternehmer
+versorgung | Der Preis des Komforts | Wasser ~ Versorgung von außerhalb | Eis ~ Maschinen, Energie und Wasser
+schiene | Die Bahn als Lebensader | Lüderitz ~ Hafen und Nachschub | Kolmannskuppe ~ Mine und Siedlung
+geld-im-sand | Eine Siedlung für den Abbau | Hohe Erlöse ~ Finanzierten Häuser und Anlagen | Zugangskontrolle ~ Bestimmte, wer vom Abbau profitierte
+abbau | Wer kontrolliert die Steine? | Zutritt ~ Nur mit Erlaubnis ins Gebiet | Verkauf ~ Förderunternehmen kontrollieren den Absatz
+verlagerung | Der Abbau zieht weiter | Kolmannskuppe ~ Frühere Diamantenmine | Oranjemündung ~ Ergiebigere Vorkommen im Süden
+stadt-und-mine | Zwei Orte, zwei Funktionen | Swakopmund ~ Handel, Verkehr und Stadtleben | Kolmannskuppe ~ Versorgung für eine Mine
+ende-bergbau | Die Wüste bleibt | Förderung ~ Der Abbau hält den Ort am Leben | Abwanderung ~ Die Versorgung verliert ihre Grundlage
+tsauchab | Wenn der Tsauchab Wasser führt | Starkregen ~ Wasser sammelt sich im Einzugsgebiet | Sossusvlei ~ Abfluss endet zwischen den Dünen
+zersetzung | Warum die Stämme stehen | Trockenheit ~ Wenig Feuchtigkeit im Holz | Zersetzung ~ Verläuft entsprechend langsam
+pfannen | Zwei benachbarte Pfannen | Sossusvlei ~ Kann zeitweise Wasser aufnehmen | Deadvlei ~ Heute vom Zufluss abgeschnitten
+wege | Weite Wege zum Wasser | Flussbetten ~ Wege durch trockene Täler | Wasserstellen ~ Weit auseinanderliegende Ziele
+wasserstelle | Wasser für viele | Menschen ~ Leben und Viehhaltung | Wildtiere ~ Regelmäßiger Zugang zu Wasser
+kuestennahrung | Vom Tiefenwasser zum Strand | Auftrieb ~ Bringt Nährstoffe nach oben | Nahrungsnetz ~ Versorgt Seevögel und Robben | Strand ~ Zusätzliche Beute für einzelne Löwen
+wanderung | Löwen über Grenzen hinweg | Schutzgebiete ~ Rückzugsräume für Wildtiere | Weideland ~ Begegnung mit Menschen und Vieh
+vieh | Wenn ein Löwe Vieh reißt | Familie ~ Trägt den unmittelbaren Verlust | Naturschutz ~ Muss mit den Betroffenen funktionieren
+vergleich | Einwohner pro Quadratkilometer | Namibia ~ Unter 4 Menschen · Zensus 2023 | Deutschland ~ Über 230 Menschen
+verfassung | Natur in der Verfassung | Artikel 95 ~ Erhalt von Ökosystemen und biologischer Vielfalt | Prinzip ~ Natürliche Ressourcen nachhaltig nutzen
+conservancy | Naturschutz durch Gemeinden | Mitbestimmen ~ Gemeinden organisieren das Management | Mitverdienen ~ Einnahmen aus Naturtourismus
+ranger | Löwen beobachten | Lion Rangers ~ Wissen aus den Gemeinden | Forschung ~ Bestände und Bewegungen erfassen
+tourismus | Was eine Lodge verändern kann | Gäste ~ Bezahlen Unterkunft und Ausflüge | Vor Ort ~ Arbeitsplätze und Einnahmen
+kosten | Naturschutz hat laufende Kosten | Schäden ~ Viehverluste und Ernteausfälle | Einnahmen ~ Tourismus ist nicht überall gleich verlässlich
+elektrolyse | Wie grüner Wasserstoff entsteht | Wind und Sonne ~ Liefern erneuerbaren Strom | Elektrolyse ~ Spaltet Wasser in Wasserstoff und Sauerstoff
+ammoniak | Vom Wasserstoff zum Exportprodukt | Wasserstoff ~ Wird mit Stickstoff umgesetzt | Ammoniak ~ Kann als Handelsprodukt exportiert werden
+hyphen | Hyphen bei Lüderitz | Geplant ~ Wasserstoff und Ammoniak | Infrastruktur ~ Erzeugung, Wasser und Hafen
+standort | Energieprojekt im Schutzgebiet | Nationalpark ~ Tsau //Khaeb | Flächenbedarf ~ Anlagen, Zufahrten und Leitungen
+entsalzung | Wasser für die Elektrolyse | Atlantik ~ Vorgesehene Wasserquelle | Entsalzung ~ Bereitet Meerwasser auf
+investition | Hyphen · Stand Dezember 2026 | Ende 2027 ~ Investitionsentscheidung für Phase 1 angestrebt
+nutzen | Wem kommt der Ertrag zugute? | Namibia ~ Landnutzung und Arbeitsplätze | Export ~ Verträge und Erlöse
+

@@ -1,0 +1,1135 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "ep02-eisiges-schweigen",
+  "title": "Eisiges Schweigen: Warum du am Ende immer nachgibst",
+  "channelId": "schattenprofil",
+  "styleVersion": "v1",
+  "language": "de-DE",
+  "format": "landscape",
+  "fps": 24,
+  "notes": "EP02 Stille Muster (schattenprofil v1): 10 block VO (8.643 ký tự, dư 1.357 ký tự dưới mốc 10.000 credit), 9 clip B-roll quay thật từ Pixabay (0 trùng EP01, mỗi clip dùng <= 2 lần), kết hợp đủ 4 đồ họa sp-quote/sp-chat/sp-term/sp-counter + sp-banner.",
+  "assets": {
+    "b-rain-dark": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/rain-dark.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 365580
+      },
+      "credit": "Pixabay #365580",
+      "brief": "Mưa đêm chảy trên cửa kính xanh lạnh"
+    },
+    "b-phone-blue": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/phone-blue.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 387303
+      },
+      "credit": "Pixabay #387303",
+      "brief": "Cận cảnh bàn tay cầm điện thoại ánh sáng xanh lạnh trong phòng tối"
+    },
+    "b-couch-cold": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/couch-cold.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 272641
+      },
+      "credit": "Pixabay #272641",
+      "brief": "Người đàn ông ngồi bất động một mình trên sofa trong phòng ánh xanh lạnh"
+    },
+    "b-rain-man": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/rain-man.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 211232
+      },
+      "credit": "Pixabay #211232",
+      "brief": "Người đàn ông nhìn qua cửa kính mưa đêm ánh mắt nặng trĩu"
+    },
+    "b-mirror-doubt": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/mirror-doubt.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 272662
+      },
+      "credit": "Pixabay #272662",
+      "brief": "Cô gái nhìn chính mình trong gương căn phòng xám lạnh"
+    },
+    "b-coffee-cold": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/coffee-cold.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 216597
+      },
+      "credit": "Pixabay #216597",
+      "brief": "Cận cảnh đen trắng người đàn ông cầm tách cà phê ánh mắt lạnh lùng"
+    },
+    "b-window-sad": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/window-sad.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 272653
+      },
+      "credit": "Pixabay #272653",
+      "brief": "Cô gái ôm trán trầm tư bên khung cửa sổ lạnh"
+    },
+    "b-walk-free": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/walk-free.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 282992
+      },
+      "credit": "Pixabay #282992",
+      "brief": "Người bước đi một mình thanh thản trên con đường rừng tĩnh lặng"
+    },
+    "b-door-light": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/door-light.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 268569
+      },
+      "credit": "Pixabay #268569",
+      "brief": "Cánh cửa hé mở tia sáng trắng trong căn phòng tối"
+    }
+  },
+  "music": {
+    "file": "audio/documentary/roswell-airl-part-1/music/dark ambient documentary.mp3",
+    "preset": "channel-default",
+    "status": "ready",
+    "rights": "verified-local",
+    "filter": "highpass=f=45,volume='(1-0.90*between(t,18.75,20.05))*(1-0.90*between(t,336.85,337.85))':eval=frame"
+  },
+  "voice": [
+    {
+      "id": "v01",
+      "text": "Es fängt selten mit einem lauten Streit an. Meistens ist es nur ein kleiner Satz. Du sagst, dass dir etwas wehgetan hat — oder zum ersten Mal seit Wochen ruhig Nein. Und plötzlich kippt die Luft im Raum.\n\nKein Geschrei. Keine Tür, die knallt. Stattdessen: Stille. Zwei blaue Haken auf dem Display, aber keine Antwort. Ein Blick, der durch dich hindurchgeht, als wärst du aus Glas. Am Küchentisch fällt nur noch das Nötigste — höflich, kühl, präzise.\n\nStunden später spürst du diesen schweren Druck im Magen. Obwohl du verletzt wurdest, zweifelst du an dir selbst. Und am Ende des Abends entschuldigst wieder du dich — nur damit diese eisige Kälte endlich aufhört.\n\nWarum hat Schweigen mehr Macht als jedes laute Wort? Und warum tappen ausgerechnet reflektierte Menschen immer wieder in genau diese Falle?",
+      "file": "audio/documentary/schattenprofil-ep02/v01.mp3",
+      "status": "ready",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "v02",
+      "text": "Bevor wir tiefer einsteigen, müssen wir eines sauber trennen: Nicht jedes Schweigen ist Manipulation.\n\nWenn ein Streit eskaliert und der Puls zu hoch ist, ist Rückzug oft das Vernünftigste. Gesunder Rückzug hat aber ein klares Merkmal: Er wird angekündigt. Jemand sagt: „Ich bin gerade zu aufgewühlt, ich brauche zwei Stunden für mich, danach reden wir.“ Die Verbindung bleibt spürbar, auch wenn kurz Ruhe herrscht.\n\nEisiges Schweigen funktioniert umgekehrt. Es kommt ohne Erklärung, ohne Zeitrahmen und ohne Brücke zurück. Es geht nicht darum, sich selbst zu beruhigen — sondern dich aus dem Gleichgewicht zu bringen. Während der andere äußerlich völlig ruhig wirkt, tobt in dir ein stiller Alarm. Genau das trennt Überforderung von einem stillen Machtinstrument.",
+      "file": "audio/documentary/schattenprofil-ep02/v02.mp3",
+      "status": "ready",
+      "gapAfter": 0.55
+    },
+    {
+      "id": "v03",
+      "text": "Viele schämen sich, wie stark sie auf dieses Schweigen reagieren. Sie denken: „Stell dich nicht so an, der andere sagt doch gar nichts.“\n\nGenau das ist der Trugschluss. Unser Gehirn ist nicht dafür gebaut, soziale Ausgrenzung einfach wegzustecken. Die Hirnforschung zeigt: Plötzlicher Kontaktentzug aktiviert ähnliche Schmerzzentren wie körperlicher Schmerz. Wenn ein naher Mensch — Partner, Elternteil oder Freund — dich plötzlich wie Luft behandelt, liest dein Nervensystem das als akute Gefahr: Die Bindung ist gekappt.\n\nSofort steigt der Stresspegel, die Gedanken kreisen, der Schlaf wird unruhig. Selbst bei der Arbeit prüfst du ständig, ob endlich eine Nachricht kam. Du bist nicht schwach. Dein Nervensystem will die unterbrochene Verbindung nur so schnell wie möglich wiederherstellen.",
+      "file": "audio/documentary/schattenprofil-ep02/v03.mp3",
+      "status": "ready",
+      "gapAfter": 0.55
+    },
+    {
+      "id": "v04",
+      "text": "Wenn dich jemand anschreit oder beleidigt, hast du einen sichtbaren Beweis. Du weißt sofort: Das war übergriffig.\n\nEisiges Schweigen dagegen hinterlässt keine Fingerabdrücke.\n\nErzählst du Freunden später: „Er hat zwei Tage kaum mit mir geredet“, lässt sich das mit einem Satz wegwischen: „Ich war einfach müde. Du interpretierst schon wieder zu viel hinein.“ Genau das macht diese Taktik so attraktiv. Der andere wirkt beherrscht, während du gegen eine unsichtbare Wand anrennst und am Ende wie der Unruhestifter dastehst.\n\nDas Zerstörerische passiert aber in deinem eigenen Kopf. Stille erzeugt ein Vakuum — und ein empathischer Mensch füllt es selbst. Du spielst das letzte Gespräch wie einen Film ab. War mein Tonfall zu scharf? War ich undankbar? Nach sechs Stunden bist du unsicher. Nach vierundzwanzig Stunden suchst du einen Fehler bei dir — denn wenn es deine Schuld ist, kannst du dich entschuldigen, und der Schmerz hört auf. Der andere muss nur schweigen, bis dein Kopf diese Arbeit übernimmt.",
+      "file": "audio/documentary/schattenprofil-ep02/v04.mp3",
+      "status": "ready",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "v05",
+      "text": "Viele stellen sich den schweigenden Menschen wie einen eiskalten Schachspieler vor, der im Nebenzimmer boshaft plant, wie er dich bricht. In Wahrheit ist es oft banaler — und genau deshalb so hartnäckig.\n\nHinter chronischem, strafendem Schweigen steckt selten echte Stärke. Meistens steckt dahinter ein verletzliches Ego, das Kritik oder ein klares Nein nicht aushält, ohne sofort in Scham oder Wut abzurutschen. Ein Gespräch auf Augenhöhe hieße, Verantwortung zu übernehmen — genau das wirkt unerträglich.\n\nAlso drehen sie den Spieß um. Indem sie Nähe entziehen, holen sie sich Kontrolle zurück. Jede Nachricht, jedes „Können wir bitte reden?“, wirkt auf ihr Ego wie ein Beruhigungsmittel. Es signalisiert: Ich habe noch die Macht. Solange du hinterherläufst, müssen sie sich nie mit ihrem Verhalten auseinandersetzen.",
+      "file": "audio/documentary/schattenprofil-ep02/v05.mp3",
+      "status": "ready",
+      "gapAfter": 0.55
+    },
+    {
+      "id": "v06",
+      "text": "Wenn du ehrlich bist, kennst du dieses Gefühl vielleicht viel länger als deine aktuelle Beziehung.\n\nViele Menschen, die stark auf eisiges Schweigen reagieren, wuchsen in einem Umfeld auf, in dem Harmonie eine Überlebensstrategie war. Vielleicht bestimmte zu Hause die Laune eines Elternteils das ganze Haus. Du hast früh gelernt, die Stimmung in Sekunden zu lesen, leise zu sein und Konflikte aus dem Weg zu räumen, bevor sie ausbrechen.\n\nAls Erwachsener trägst du dieses feine Radar weiter mit dir herum. Spannung wirkt nicht bloß unangenehm — sie wirkt bedrohlich.\n\nHier entsteht der Teufelskreis. Sobald du nachgibst, dich für nichts entschuldigst oder deine Grenze zurücknimmst, damit Ruhe einkehrt, lernt der andere unbewusst: Wenn ich mich entziehe, bekomme ich, was ich will. Du wolltest nur Frieden — doch du hast den Preis für jeden nächsten Konflikt festgelegt.",
+      "file": "audio/documentary/schattenprofil-ep02/v06.mp3",
+      "status": "ready",
+      "gapAfter": 0.65
+    },
+    {
+      "id": "v07",
+      "text": "Was passiert also, wenn du dieses Drehbuch eines Tages nicht mehr mitspielst?\n\nDie Stille setzt wieder ein. Kalte Blicke, einsilbige Antworten. Dein Magen zieht sich zusammen. Dein Impuls schreit: Schreib eine lange Nachricht. Erkläre dich noch einmal. Mach es wieder gut.\n\nAber diesmal tust du es nicht.\n\nDu rennst nicht hinterher. Du bohrst nicht nach. Du bettelst nicht um ein Gespräch. Du atmest tief aus, lässt das Handy liegen und gehst weiter deinem Tag nach. Freundlich, sachlich, normal — aber du füllst das Vakuum nicht mehr mit deiner Angst.\n\nDie ersten Stunden wirken fast unerträglich, als würdest du selbst kalt. In Wahrheit hörst du zum ersten Mal auf, Verantwortung für eine Mauer zu übernehmen, die jemand anderes hochgezogen hat.",
+      "file": "audio/documentary/schattenprofil-ep02/v07.mp3",
+      "status": "ready",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "v08",
+      "text": "Seien wir ehrlich: Wenn du aufhörst nachzulaufen, wird der andere selten plötzlich einsichtig. Greift ein Machtmittel nicht mehr, entsteht Unruhe — und meist folgt eine von drei Reaktionen.\n\nErstens: die laute Kälte. Die Stille wird demonstrativ verschärft. Türen fallen zu laut ins Schloss, es wird hörbar geseufzt, oder gut gelaunte Fotos werden gepostet, während du weiter ignoriert wirst. Die Botschaft: Schau, wie unberührt ich bin — reagierst du jetzt endlich?\n\nZweitens: die plötzliche Normalität. Nach zwei Tagen Eiszeit tut der andere so, als wäre nichts gewesen. Ein lockerer Spruch, ein Lächeln. Verlockend — doch spielst du mit, verschwindet dein Anliegen wieder unter dem Teppich.\n\nDrittens: die Opferumkehr. Hilft nichts mehr, kommt der Vorwurf: „Du hast dich ja auch nicht gemeldet. Daran sieht man, wie egal ich dir bin.“ Plötzlich sitzt du auf der Anklagebank — weil du seine Mauer nicht eingerissen hast.\n\nKennst du diese drei Muster, verlieren sie ihren Schrecken. Du trittst aus dem Nebel und siehst: Es ist nur ein altes Skript, das nicht mehr funktioniert.",
+      "file": "audio/documentary/schattenprofil-ep02/v08.mp3",
+      "status": "ready",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "v09",
+      "text": "Wie gehst du praktisch damit um, ohne selbst in ein kindisches Machtspiel abzurutschen? Das Ziel ist nicht, zurückzuschweigen. Das Ziel ist ruhige Klarheit.\n\nGeht die Wand wieder hoch, reicht ein ehrlicher Satz — ohne Vorwurf, ohne Rechtfertigung, ohne zwanzig Zeilen Text: „Ich merke, dass gerade Funkstille ist. Wenn du bereit bist, ruhig darüber zu sprechen, bin ich da.“\n\nMehr nicht. Du gibst den Ball ab und lebst deinen Alltag weiter. Du triffst Freunde, gehst spazieren, erledigst deine Dinge. Du lässt die Tür offen — aber du setzt dich nicht mehr frierend vor die Türschwelle und wartest auf Gnade.\n\nUnd tut der andere am nächsten Tag so, als wäre nichts gewesen, sagst du ruhig: „Schön, dass wir wieder normal reden — trotzdem ist mir wichtig, das Thema von gestern kurz zu klären.“ Ruhig, erwachsen, ohne Drama.",
+      "file": "audio/documentary/schattenprofil-ep02/v09.mp3",
+      "status": "ready",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "v10",
+      "text": "Am Ende ist diese Klarheit der ehrlichste Test für jede Beziehung — ob in der Partnerschaft oder in der eigenen Familie.\n\nWer dich respektiert, kann im Streit einmal überfordert sein und kurz verstummen. Lässt du ruhig die Tür offen, kommt er zurück, übernimmt Verantwortung und lässt echte Nähe zu. Lässt dich jemand jedoch immer wieder über Tage im luftleeren Raum hängen, bis du einknickst, ist Nähe kein Geschenk mehr — sondern eine Währung, die dir entzogen wird, sobald du nicht funktionierst.\n\nDie wichtigste Frage bleibt schlicht: Wie viel Raum bleibt für dich in einer Verbindung, in der du ständig erraten musst, ob du gerade geliebt — oder bestraft wirst?\n\nGrenzen zu setzen fühlt sich anfangs selten leicht an. Oft kommt nicht Erleichterung, sondern ein hartnäckiges Gefühl: Schuld. Woher diese künstliche Schuld kommt — und wann dein schlechtes Gewissen gar nicht deine eigene Stimme ist —, schauen wir uns im nächsten Video an.",
+      "file": "audio/documentary/schattenprofil-ep02/v10.mp3",
+      "status": "ready",
+      "gapAfter": 0.9
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "cue": "v01",
+      "range": [
+        0,
+        "@Stunden später"
+      ],
+      "kind": "graphic",
+      "bg": "b-phone-blue",
+      "bgDim": 0.44,
+      "loop": true,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "STILLE MUSTER · EP 02",
+        "kicker": "SILENT TREATMENT",
+        "quote": "Kein Geschrei. Stattdessen: Stille.",
+        "at": "@Kein Geschrei",
+        "sub": "Zwei blaue Haken auf dem Display — aber keine Antwort.",
+        "subAt": "@Zwei blaue",
+        "sub2": "Ein Blick, der durch dich hindurchgeht, als wärst du aus Glas.",
+        "sub2At": "@Ein Blick"
+      },
+      "transition": "cut",
+      "sfx": "pulse",
+      "sfxCues": [
+        {
+          "id": "sub-drop",
+          "at": "@Stattdessen",
+          "gain": 0.85
+        },
+        {
+          "id": "msg-tick",
+          "at": "@Zwei blaue",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "cue": "v01",
+      "range": [
+        "@Stunden später",
+        1
+      ],
+      "kind": "graphic",
+      "bg": "b-rain-dark",
+      "bgDim": 0.28,
+      "loop": true,
+      "motion": "slow-push",
+      "graphic": "sp-banner",
+      "params": {
+        "kicker": "PSYCHOLOGIE · MANIPULATION",
+        "title": "Eisiges Schweigen",
+        "sub": "Warum du am Ende immer wieder selbst nachgibst.",
+        "kickerAt": "@entschuldigst",
+        "titleAt": "@Warum hat",
+        "subAt": "@Falle"
+      },
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "heartbeat",
+          "at": "@Druck im Magen",
+          "gain": 0.8
+        },
+        {
+          "id": "sub-drop",
+          "at": "@Warum hat",
+          "gain": 0.75
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "cue": "v02",
+      "range": [
+        0,
+        "@Eisiges Schweigen"
+      ],
+      "kind": "graphic",
+      "graphic": "sp-term",
+      "params": {
+        "kicker": "DIE ABGRENZUNG",
+        "term": "Rückzug vs. Strafe",
+        "at": "s+0.2",
+        "definition": "Nicht jedes Schweigen ist Manipulation — entscheidend ist, ob eine Brücke zurück bleibt.",
+        "defAt": "@Nicht jedes",
+        "steps": [
+          {
+            "code": "01",
+            "label": "Gesunder Rückzug",
+            "desc": "Wird angekündigt, mit klarem Zeitrahmen",
+            "at": "@Gesunder"
+          },
+          {
+            "code": "02",
+            "label": "Spürbare Verbindung",
+            "desc": "Ziel ist Beruhigung, nicht Bestrafung",
+            "at": "@Verbindung"
+          }
+        ]
+      },
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxCues": [
+        {
+          "id": "heartbeat",
+          "at": "@Puls",
+          "gain": 0.75
+        },
+        {
+          "id": "air-swell",
+          "at": "@Verbindung",
+          "gain": 0.75
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "cue": "v02",
+      "range": [
+        "@Eisiges Schweigen",
+        1
+      ],
+      "kind": "clip",
+      "asset": "b-couch-cold",
+      "loop": true,
+      "motion": "slow-push",
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "heartbeat",
+          "at": "@stiller Alarm",
+          "gain": 0.85
+        },
+        {
+          "id": "sub-drop",
+          "at": "@Machtinstrument",
+          "gain": 0.75
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "cue": "v03",
+      "range": [
+        0,
+        "@Sofort steigt"
+      ],
+      "kind": "graphic",
+      "bg": "b-rain-man",
+      "bgDim": 0.45,
+      "loop": true,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "HIRNFORSCHUNG",
+        "kicker": "BIOLOGISCHER ALARM",
+        "quote": "Kontaktentzug schmerzt wie körperlicher Schmerz.",
+        "at": "@Kontaktentzug",
+        "sub": "Dein Nervensystem liest plötzliches Ignorieren als akute Bindungsgefahr.",
+        "subAt": "@Nervensystem"
+      },
+      "transition": "dip-black",
+      "sfx": "pulse",
+      "sfxCues": [
+        {
+          "id": "sub-drop",
+          "at": "@Bindung ist gekappt",
+          "gain": 0.9
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "cue": "v03",
+      "range": [
+        "@Sofort steigt",
+        1
+      ],
+      "kind": "clip",
+      "asset": "b-rain-man",
+      "loop": true,
+      "motion": "slow-pull",
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "heartbeat",
+          "at": "@Stresspegel",
+          "gain": 0.8
+        },
+        {
+          "id": "msg-tick",
+          "at": "@Nachricht",
+          "gain": 0.75
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "cue": "v04",
+      "range": [
+        0,
+        "@Erzählst du"
+      ],
+      "kind": "graphic",
+      "bg": "b-rain-dark",
+      "bgDim": 0.46,
+      "loop": true,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "DIE UNSICHTBARE WAFFE",
+        "kicker": "VERDECKTE MANIPULATION",
+        "quote": "Eisiges Schweigen hinterlässt keine Fingerabdrücke.",
+        "at": "@Eisiges",
+        "sub": "Kein lautes Wort — und doch stehst am Ende du als Unruhestifter da.",
+        "subAt": "@Fingerabdrücke"
+      },
+      "transition": "dip-black",
+      "sfx": "pulse",
+      "sfxCues": [
+        {
+          "id": "sub-drop",
+          "at": "@Fingerabdrücke",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "cue": "v04",
+      "range": [
+        "@Erzählst du",
+        "@Das Zerstörerische"
+      ],
+      "kind": "graphic",
+      "graphic": "sp-chat",
+      "params": {
+        "header": "Partner · Zuletzt online 22:18",
+        "tag": "KEINE FINGERABDRÜCKE",
+        "messages": [
+          {
+            "side": "right",
+            "text": "Du hast seit zwei Tagen kaum mit mir geredet. Ist alles in Ordnung?",
+            "time": "21:14",
+            "at": "@zwei Tage"
+          },
+          {
+            "side": "left",
+            "text": "Ich war einfach müde.",
+            "time": "22:17",
+            "at": "@müde"
+          },
+          {
+            "side": "left",
+            "text": "Du interpretierst schon wieder zu viel hinein.",
+            "time": "22:18",
+            "flag": "Abwehr: Dein Schmerz wird als Übertreibung abgetan",
+            "at": "@interpretierst"
+          }
+        ],
+        "noteAt": "@attraktiv"
+      },
+      "transition": "cut",
+      "sfx": "ping",
+      "sfxCues": [
+        {
+          "id": "msg-tick",
+          "at": "@zwei Tage",
+          "gain": 0.8
+        },
+        {
+          "id": "msg-tick",
+          "at": "@müde",
+          "gain": 0.8
+        },
+        {
+          "id": "msg-tick",
+          "at": "@interpretierst",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "cue": "v04",
+      "range": [
+        "@Das Zerstörerische",
+        1
+      ],
+      "kind": "graphic",
+      "bg": "b-mirror-doubt",
+      "bgDim": 0.56,
+      "loop": true,
+      "graphic": "sp-term",
+      "params": {
+        "kicker": "DAS VAKUUM IM KOPF",
+        "term": "Selbstzweifel-Spirale",
+        "at": "@Vakuum",
+        "definition": "Wenn der andere schweigt, übernimmt dein eigener Kopf die Anklage.",
+        "defAt": "@Film",
+        "steps": [
+          {
+            "code": "00h",
+            "label": "Klare Grenze",
+            "desc": "Du weißt noch, was dich verletzt hat",
+            "at": "@Tonfall"
+          },
+          {
+            "code": "06h",
+            "label": "Unsicherheit",
+            "desc": "War ich zu scharf oder undankbar?",
+            "at": "@sechs Stunden"
+          },
+          {
+            "code": "24h",
+            "label": "Schuldsuche",
+            "desc": "Du entschuldigst dich, damit es aufhört",
+            "at": "@Stunden#2"
+          }
+        ]
+      },
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxCues": [
+        {
+          "id": "clock-tick",
+          "at": "@sechs Stunden",
+          "gain": 0.85
+        },
+        {
+          "id": "clock-tick",
+          "at": "@Stunden#2",
+          "gain": 0.9
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "cue": "v05",
+      "range": [
+        0,
+        "@Also drehen"
+      ],
+      "kind": "clip",
+      "asset": "b-coffee-cold",
+      "loop": true,
+      "motion": "drift-left",
+      "transition": "dip-black",
+      "sfxCues": [
+        {
+          "id": "sub-drop",
+          "at": "@verletzliches Ego",
+          "gain": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "cue": "v05",
+      "range": [
+        "@Also drehen",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "sp-chat",
+      "params": {
+        "header": "Chat · Gelesen",
+        "tag": "KONTROLLE STATT VERANTWORTUNG",
+        "messages": [
+          {
+            "side": "right",
+            "text": "Können wir bitte kurz reden?",
+            "time": "19:05",
+            "at": "@Nachricht"
+          },
+          {
+            "side": "right",
+            "text": "Es tut mir leid, falls mein Ton vorhin falsch ankam...",
+            "time": "20:41",
+            "at": "@Beruhigungsmittel"
+          },
+          {
+            "side": "left",
+            "text": "…",
+            "time": "Gelesen",
+            "flag": "Dein Nachlaufen beruhigt das verletzliche Ego",
+            "at": "@Macht"
+          }
+        ],
+        "noteAt": "@hinterherläufst"
+      },
+      "transition": "cut",
+      "sfx": "ping",
+      "sfxCues": [
+        {
+          "id": "msg-tick",
+          "at": "@Nachricht",
+          "gain": 0.8
+        },
+        {
+          "id": "msg-tick",
+          "at": "@Beruhigungsmittel",
+          "gain": 0.8
+        },
+        {
+          "id": "sub-drop",
+          "at": "@Macht",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "cue": "v06",
+      "range": [
+        0,
+        "@Hier entsteht"
+      ],
+      "kind": "clip",
+      "asset": "b-window-sad",
+      "loop": true,
+      "motion": "slow-push",
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "heartbeat",
+          "at": "@bedrohlich",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "cue": "v06",
+      "range": [
+        "@Hier entsteht",
+        1
+      ],
+      "kind": "graphic",
+      "bg": "b-mirror-doubt",
+      "bgDim": 0.48,
+      "loop": true,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "DER TEUFELSKREIS",
+        "kicker": "HARMONIE ALS FALLE",
+        "quote": "Du wolltest nur Frieden — und hast den Preis festgelegt.",
+        "at": "@Teufelskreis",
+        "sub": "Jedes unberechtigte Nachgeben trainiert den nächsten Rückzug.",
+        "subAt": "@unbewusst"
+      },
+      "transition": "dissolve-soft",
+      "sfx": "pulse",
+      "sfxCues": [
+        {
+          "id": "sub-drop",
+          "at": "@Preis",
+          "gain": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "cue": "v07",
+      "range": [
+        0,
+        "@Du rennst"
+      ],
+      "kind": "graphic",
+      "bg": "b-phone-blue",
+      "bgDim": 0.45,
+      "loop": true,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "DER WENDEPUNKT",
+        "kicker": "DAS DREHBUCH VERLASSEN",
+        "quote": "Aber diesmal tust du es nicht.",
+        "at": "@Aber diesmal",
+        "sub": "Kein langes Erklären. Kein Betteln um ein Gespräch.",
+        "subAt": "@diesmal"
+      },
+      "transition": "dip-black",
+      "sfx": "pulse",
+      "sfxCues": [
+        {
+          "id": "heartbeat",
+          "at": "@Magen",
+          "gain": 0.85
+        },
+        {
+          "id": "sub-drop",
+          "at": "@Aber diesmal",
+          "gain": 0.95
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "cue": "v07",
+      "range": [
+        "@Du rennst",
+        1
+      ],
+      "kind": "clip",
+      "asset": "b-walk-free",
+      "loop": true,
+      "motion": "slow-push",
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "air-swell",
+          "at": "@atmest tief aus",
+          "gain": 0.9
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "cue": "v08",
+      "range": [
+        0,
+        "@Kennst du"
+      ],
+      "kind": "graphic",
+      "graphic": "sp-term",
+      "params": {
+        "kicker": "WENN SCHWEIGEN NICHT MEHR WIRKT",
+        "term": "3 typische Gegenreaktionen",
+        "at": "@drei Reaktionen",
+        "definition": "Sobald dein Nachlaufen ausbleibt, greift fast immer eines dieser drei Skripte.",
+        "defAt": "@Unruhe",
+        "steps": [
+          {
+            "code": "01",
+            "label": "Laute Kälte",
+            "desc": "Demonstratives Seufzen, Türen, gespielte Gleichgültigkeit",
+            "at": "@Erstens"
+          },
+          {
+            "code": "02",
+            "label": "Plötzliche Normalität",
+            "desc": "So tun, als wäre nie etwas gewesen",
+            "at": "@Normalität"
+          },
+          {
+            "code": "03",
+            "label": "Opferumkehr",
+            "desc": "„Du hast dich ja auch nicht gemeldet.“",
+            "at": "@Opferumkehr"
+          }
+        ]
+      },
+      "transition": "dip-black",
+      "sfx": "soft-whoosh",
+      "sfxCues": [
+        {
+          "id": "door-thud",
+          "at": "@Türen fallen",
+          "gain": 0.95
+        },
+        {
+          "id": "ping",
+          "at": "@Normalität",
+          "gain": 0.7
+        },
+        {
+          "id": "sub-drop",
+          "at": "@Opferumkehr",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "cue": "v08",
+      "range": [
+        "@Kennst du",
+        1
+      ],
+      "kind": "clip",
+      "asset": "b-coffee-cold",
+      "loop": true,
+      "motion": "slow-pull",
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "air-swell",
+          "at": "@Nebel",
+          "gain": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "cue": "v09",
+      "range": [
+        0,
+        "@Und tut der andere"
+      ],
+      "kind": "graphic",
+      "graphic": "sp-counter",
+      "params": {
+        "kicker": "PRAXIS · RUHIGE KLARHEIT",
+        "avoid": "Zwanzig Zeilen Erklärung oder zurückschweigen",
+        "avoidAt": "@zurückzuschweigen",
+        "reply": "„Ich merke, dass gerade Funkstille ist. Wenn du bereit bist, ruhig darüber zu sprechen, bin ich da.“",
+        "replyAt": "@Ich merke",
+        "note": "Mehr nicht. Tür offen lassen — aber dein eigenes Leben weiterleben.",
+        "noteAt": "@Mehr nicht"
+      },
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxCues": [
+        {
+          "id": "air-swell",
+          "at": "@Tür offen",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "cue": "v09",
+      "range": [
+        "@Und tut der andere",
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "sp-counter",
+      "params": {
+        "kicker": "BEI PLÖTZLICHER NORMALITÄT",
+        "avoid": "Mitspielen und das Thema unter den Teppich kehren",
+        "avoidAt": "s+0.15",
+        "reply": "„Schön, dass wir wieder normal reden — trotzdem ist mir wichtig, das Thema von gestern kurz zu klären.“",
+        "replyAt": "@Schön",
+        "note": "Ruhig, erwachsen, ohne Drama.",
+        "noteAt": "@Ruhig#3"
+      },
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "ping",
+          "at": "@Schön",
+          "gain": 0.7
+        },
+        {
+          "id": "air-swell",
+          "at": "@Ruhig#3",
+          "gain": 0.75
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "cue": "v10",
+      "range": [
+        0,
+        "@Grenzen zu setzen"
+      ],
+      "kind": "graphic",
+      "bg": "b-door-light",
+      "bgDim": 0.42,
+      "loop": true,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "DER EHRLICHSTE TEST",
+        "kicker": "NÄHE ODER WÄHRUNG",
+        "quote": "Wirst du gerade geliebt — oder bestraft?",
+        "at": "@wichtigste Frage",
+        "sub": "Echte Nähe ist kein Druckmittel, das dir entzogen wird, sobald du Grenzen setzt.",
+        "subAt": "@Währung"
+      },
+      "transition": "dip-black",
+      "sfx": "pulse",
+      "sfxCues": [
+        {
+          "id": "sub-drop",
+          "at": "@Währung",
+          "gain": 0.85
+        },
+        {
+          "id": "pulse",
+          "at": "@wichtigste Frage",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "cue": "v10",
+      "range": [
+        "@Grenzen zu setzen",
+        1
+      ],
+      "kind": "graphic",
+      "bg": "b-door-light",
+      "bgDim": 0.26,
+      "loop": true,
+      "motion": "slow-push",
+      "graphic": "sp-banner",
+      "params": {
+        "kicker": "NÄCHSTES VIDEO · EP 03",
+        "title": "Künstliche Schuld",
+        "sub": "Wann dein schlechtes Gewissen gar nicht deine eigene Stimme ist.",
+        "kickerAt": "@Schuld",
+        "titleAt": "@künstliche",
+        "subAt": "@schlechtes"
+      },
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "sub-drop",
+          "at": "@Schuld",
+          "gain": 0.9
+        },
+        {
+          "id": "air-swell",
+          "at": "@nächsten Video",
+          "gain": 0.75
+        }
+      ]
+    }
+  ],
+  "shortsBeats": [
+    {
+      "tag": "tick",
+      "cue": "v01",
+      "at": "@Zwei",
+      "db": -18
+    },
+    {
+      "tag": "riser",
+      "cue": "v01",
+      "at": "@Warum-0.8",
+      "db": -18
+    },
+    {
+      "tag": "thud",
+      "cue": "v03",
+      "at": "@gekappt",
+      "db": -18
+    },
+    {
+      "tag": "tick",
+      "cue": "v04",
+      "at": "@sechs",
+      "db": -18
+    },
+    {
+      "tag": "tick",
+      "cue": "v04",
+      "at": "@Stunden#2",
+      "db": -18
+    },
+    {
+      "tag": "riser",
+      "cue": "v07",
+      "at": "@Aber-0.8",
+      "db": -18
+    },
+    {
+      "tag": "thud",
+      "cue": "v08",
+      "at": "@Türen",
+      "db": -18
+    },
+    {
+      "tag": "whoosh",
+      "cue": "v09",
+      "at": "@ruhige",
+      "db": -18
+    },
+    {
+      "tag": "ding",
+      "cue": "v10",
+      "at": "@geliebt",
+      "db": -18
+    }
+  ],
+  "style": {
+    "sfx": {
+      "sub-drop": {
+        "gain": 0.9,
+        "steps": [
+          {
+            "tone": {
+              "f": 108,
+              "to": 36,
+              "d": 0.72,
+              "gain": 0.34,
+              "attack": 0.015
+            }
+          },
+          {
+            "noise": {
+              "type": "lowpass",
+              "f": 160,
+              "to": 60,
+              "d": 0.45,
+              "gain": 0.12,
+              "rise": 0.2
+            }
+          }
+        ]
+      },
+      "msg-tick": {
+        "gain": 0.72,
+        "steps": [
+          {
+            "tone": {
+              "f": 1480,
+              "d": 0.055,
+              "gain": 0.14,
+              "attack": 0.005
+            }
+          },
+          {
+            "tone": {
+              "at": 0.05,
+              "f": 1960,
+              "d": 0.085,
+              "gain": 0.11,
+              "attack": 0.005
+            }
+          }
+        ]
+      },
+      "heartbeat": {
+        "gain": 0.85,
+        "steps": [
+          {
+            "tone": {
+              "f": 68,
+              "to": 42,
+              "d": 0.18,
+              "gain": 0.36,
+              "attack": 0.012
+            }
+          },
+          {
+            "tone": {
+              "at": 0.26,
+              "f": 58,
+              "to": 38,
+              "d": 0.22,
+              "gain": 0.28,
+              "attack": 0.012
+            }
+          }
+        ]
+      },
+      "clock-tick": {
+        "gain": 0.68,
+        "steps": [
+          {
+            "noise": {
+              "type": "highpass",
+              "f": 2600,
+              "d": 0.032,
+              "gain": 0.22
+            }
+          },
+          {
+            "tone": {
+              "f": 920,
+              "to": 540,
+              "d": 0.03,
+              "gain": 0.14,
+              "attack": 0.003
+            }
+          },
+          {
+            "noise": {
+              "at": 0.48,
+              "type": "highpass",
+              "f": 2400,
+              "d": 0.032,
+              "gain": 0.18
+            }
+          },
+          {
+            "tone": {
+              "at": 0.48,
+              "f": 840,
+              "to": 500,
+              "d": 0.03,
+              "gain": 0.11,
+              "attack": 0.003
+            }
+          },
+          {
+            "noise": {
+              "at": 0.96,
+              "type": "highpass",
+              "f": 2600,
+              "d": 0.032,
+              "gain": 0.15
+            }
+          }
+        ]
+      },
+      "door-thud": {
+        "gain": 0.92,
+        "steps": [
+          {
+            "tone": {
+              "f": 96,
+              "to": 34,
+              "d": 0.32,
+              "gain": 0.45,
+              "attack": 0.006
+            }
+          },
+          {
+            "noise": {
+              "type": "lowpass",
+              "f": 420,
+              "to": 90,
+              "d": 0.28,
+              "gain": 0.32
+            }
+          }
+        ]
+      },
+      "air-swell": {
+        "gain": 0.78,
+        "steps": [
+          {
+            "noise": {
+              "type": "bandpass",
+              "f": 280,
+              "to": 1350,
+              "q": 0.9,
+              "d": 1.05,
+              "gain": 0.16,
+              "rise": 0.55
+            }
+          },
+          {
+            "tone": {
+              "at": 0.2,
+              "f": 220,
+              "to": 330,
+              "d": 0.85,
+              "gain": 0.06,
+              "attack": 0.3
+            }
+          }
+        ]
+      }
+    }
+  }
+}

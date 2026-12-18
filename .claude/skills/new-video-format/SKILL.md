@@ -1,12 +1,12 @@
 ---
 name: new-video-format
-description: Điểm vào cho MỌI ý tưởng/brief video mới trong repo (HTML → MP4). Dùng khi người dùng mô tả ý tưởng video hoặc đưa brief mà chưa nêu rõ dạng nào, hoặc muốn tạo một DẠNG video hoàn toàn mới. Chuyển sang skill của 3 mảng chính (quiz, promo/TVC, The Impossible Hour); dạng thử nghiệm ở labs/; nếu không khớp thì hướng dẫn dựng dạng mới theo hợp đồng render chung (đồng hồ ảo, __quizReady/__quizPlay/__quizAudio, trộn âm).
+description: Chọn quy trình dựng trong repo khi brief video chưa rõ dạng, hoặc thiết kế một dạng HTML → MP4 mới theo hợp đồng render chung. Chuyển sang skill của mảng phù hợp hoặc mẫu thử nghiệm trong labs/.
 argument-hint: <mô tả ý tưởng hoặc dán brief>
 ---
 
 # Video mới: chọn mảng có sẵn hoặc dựng dạng mới
 
-Người dùng nói tiếng Việt. Ngôn ngữ trong video theo brief (kênh quiz = tiếng Anh; quảng cáo = thường tiếng Việt; Impossible Hour = theo manifest).
+Người dùng nói tiếng Việt. Ngôn ngữ trong video theo brief (kênh quiz = tiếng Anh; quảng cáo = thường tiếng Việt; Impossible Hour = theo manifest; WeltKompass = tiếng Đức).
 
 ## Bước 0 – Chọn mảng (làm trước, ngắn gọn)
 | Ý tưởng | Skill | Thư mục |
@@ -14,6 +14,8 @@ Người dùng nói tiếng Việt. Ngôn ngữ trong video theo brief (kênh qu
 | Quiz trẻ em: đoán qua emoji, ảnh zoom A/B/C, hoặc nhiều thể loại xen kẽ | `make-quiz` | `quiz/`, dữ liệu `videos/` |
 | Quảng cáo / TVC / launch video motion graphic (GSAP, VO, nhạc khớp phách) | `make-promo-motion` | `promo/<ten>/` |
 | Tập dài của kênh The Impossible Hour (bí ẩn, âm mưu, what-if; từ kịch bản → danh sách thoại/tư liệu → video có đồ hoạ động) | `make-impossible-hour` | `documentary/`, `scripts/impossible-hour/` |
+| Tập dài hoặc Short WeltKompass về địa lý, thiên nhiên và xã hội bằng tiếng Đức | `make-weltkompass` | `documentary/profiles/weltkompass/`, `scripts/weltkompass/` |
+| Short động vật tiếng Đức của kênh Wilde Typen | `make-wilde-typen` | `scripts/wilde-typen/` |
 | Khớp một dạng thử nghiệm trong `labs/` (kể chuyện từ clip AI, music visualizer, MV, căn hộ, thiệp cưới, kinetic typography, bản đồ 3D, sổ tay PDF) | đọc `labs/README.md` rồi skill lưu trữ tương ứng trong `labs/_skills/` | `labs/<ten>/` |
 | Không khớp cái nào | Bước 1 bên dưới | — |
 

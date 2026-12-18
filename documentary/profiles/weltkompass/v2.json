@@ -1,0 +1,485 @@
+{
+  "channelId": "weltkompass",
+  "styleVersion": "v2",
+  "status": "WeltKompass v2 – B-roll first: clip thật 55–65%, đồ hoạ 3D/infographic 20–25%, ảnh tư liệu trong wk-photo-card 15–20%",
+  "stage": {
+    "width": 1920,
+    "height": 1080
+  },
+  "palette": {
+    "bg": "#122237",
+    "bgSoft": "#182d43",
+    "ink": "#f4edda",
+    "muted": "#a8bdcd",
+    "accent": "#FF6B00",
+    "paper": "#f1e7d3",
+    "desk": "#0d1a2b",
+    "chipBg": "rgba(10,23,38,0.90)",
+    "captionBg": "rgba(9,19,33,0.85)",
+    "placeholder": "#3a2d12"
+  },
+  "type": {
+    "family": "Inter, 'Segoe UI', Arial, sans-serif",
+    "caption": {
+      "size": 42,
+      "weight": 600,
+      "line": 1.28,
+      "maxWidth": 1320
+    },
+    "chip": {
+      "size": 20,
+      "weight": 700,
+      "tracking": 0.13
+    },
+    "source": {
+      "size": 18,
+      "weight": 400
+    },
+    "kicker": {
+      "size": 30,
+      "weight": 700,
+      "tracking": 0.28
+    },
+    "title": {
+      "size": 108,
+      "weight": 700,
+      "line": 1.04
+    },
+    "subtitle": {
+      "size": 40,
+      "weight": 400
+    },
+    "tlDate": {
+      "size": 56,
+      "weight": 700
+    },
+    "tlLabel": {
+      "size": 34,
+      "weight": 600
+    },
+    "tlText": {
+      "size": 26,
+      "weight": 400
+    },
+    "marker": {
+      "size": 28,
+      "weight": 700
+    }
+  },
+  "safe": {
+    "x": 96,
+    "y": 64
+  },
+  "timing": {
+    "leadIn": 0.34,
+    "outro": 1.8,
+    "fadeIn": 0.34,
+    "fadeOut": 1.25,
+    "defaultGapAfter": 0.5
+  },
+  "budget": {
+    "mix": {
+      "broll": [
+        0.55,
+        0.65
+      ],
+      "graphic": [
+        0.2,
+        0.25
+      ],
+      "photo": [
+        0.15,
+        0.2
+      ]
+    },
+    "categories": {
+      "clip": "broll",
+      "graphic": "graphic",
+      "document": "graphic",
+      "map": "graphic",
+      "timeline": "graphic",
+      "chapter": "graphic",
+      "still": "photo"
+    },
+    "graphicCategories": {
+      "wk-photo-card": "photo",
+      "wk-chapter": "broll"
+    },
+    "maxUses": {
+      "kinetic-atlas": 8
+    },
+    "noConsecutive": [
+      "kinetic-atlas",
+      "wk-big-stat"
+    ],
+    "maxAssetReuse": 1,
+    "clipSegments": {
+      "minGap": 1,
+      "minShotsApart": 3,
+      "maxSegments": 4
+    },
+    "reuseExempt": [
+      "logo",
+      "banner"
+    ],
+    "fullFrameStill": false,
+    "requireVideoBg": [
+      "wk-photo-card",
+      "wk-chapter"
+    ],
+    "minVideo": [
+      1920,
+      1080
+    ],
+    "minPhoto": 1600,
+    "shotSeconds": [
+      4,
+      6
+    ],
+    "maxShotSeconds": 8
+  },
+  "motions": {
+    "hold": {
+      "zoom": [
+        1,
+        1
+      ],
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0
+      ],
+      "ease": "inOutSine"
+    },
+    "slow-push": {
+      "zoom": [
+        1,
+        1.08
+      ],
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0
+      ],
+      "ease": "inOutSine"
+    },
+    "slow-pan": {
+      "zoom": [
+        1.07,
+        1.07
+      ],
+      "from": [
+        -0.04,
+        0
+      ],
+      "to": [
+        0.04,
+        0
+      ],
+      "ease": "inOutSine"
+    },
+    "drift-west": {
+      "zoom": [
+        1.13,
+        1.11
+      ],
+      "from": [
+        0.056,
+        0.009
+      ],
+      "to": [
+        -0.05,
+        -0.01
+      ],
+      "ease": "inOutSine"
+    },
+    "drift-east": {
+      "zoom": [
+        1.13,
+        1.13
+      ],
+      "from": [
+        -0.055,
+        -0.006
+      ],
+      "to": [
+        0.065,
+        0.021
+      ],
+      "ease": "inOutSine"
+    },
+    "dolly-in": {
+      "zoom": [
+        1.02,
+        1.17
+      ],
+      "from": [
+        -0.015,
+        -0.016
+      ],
+      "to": [
+        0.035,
+        0.026
+      ],
+      "ease": "inOutSine"
+    },
+    "dolly-out": {
+      "zoom": [
+        1.19,
+        1.035
+      ],
+      "from": [
+        0.032,
+        0.035
+      ],
+      "to": [
+        -0.01,
+        -0.028
+      ],
+      "ease": "inOutSine"
+    },
+    "rise": {
+      "zoom": [
+        1.16,
+        1.09
+      ],
+      "from": [
+        0.003,
+        0.1
+      ],
+      "to": [
+        -0.015,
+        -0.067
+      ],
+      "ease": "inOutSine"
+    },
+    "depth-shore": {
+      "zoom": [
+        1.13,
+        1.19
+      ],
+      "from": [
+        0.025,
+        0.011
+      ],
+      "to": [
+        -0.035,
+        -0.025
+      ],
+      "ease": "inOutSine",
+      "depth": {
+        "x": 21,
+        "y": -9,
+        "mask": "linear-gradient(0deg,#000 23%,rgba(0,0,0,.92) 36%,transparent 64%)"
+      }
+    },
+    "depth-city": {
+      "zoom": [
+        1.14,
+        1.14
+      ],
+      "from": [
+        -0.043,
+        -0.009
+      ],
+      "to": [
+        0.047,
+        0.028
+      ],
+      "ease": "inOutSine",
+      "depth": {
+        "x": -17,
+        "y": 10,
+        "mask": "linear-gradient(90deg,#000 15%,rgba(0,0,0,.92) 33%,transparent 64%)"
+      }
+    },
+    "depth-wall": {
+      "zoom": [
+        1.15,
+        1.28
+      ],
+      "from": [
+        0.043,
+        -0.031
+      ],
+      "to": [
+        -0.028,
+        0.023
+      ],
+      "ease": "inOutSine",
+      "depth": {
+        "x": 18,
+        "y": 13,
+        "mask": "linear-gradient(270deg,#000 19%,rgba(0,0,0,.89) 36%,transparent 63%)"
+      }
+    },
+    "depth-underwater": {
+      "zoom": [
+        1.08,
+        1.22
+      ],
+      "from": [
+        -0.039,
+        0.012
+      ],
+      "to": [
+        0.037,
+        0.041
+      ],
+      "ease": "inOutSine",
+      "depth": {
+        "x": 14,
+        "y": 18,
+        "mask": "radial-gradient(ellipse at 0% 71%,#000 23%,rgba(0,0,0,.86) 38%,transparent 63%)"
+      }
+    }
+  },
+  "transitions": {
+    "cut": {
+      "type": "cut"
+    },
+    "dissolve-soft": {
+      "type": "dissolve",
+      "duration": 0.9,
+      "ease": "inOutSine"
+    },
+    "dip-black": {
+      "type": "dip",
+      "duration": 1.2,
+      "ease": "inOutSine"
+    },
+    "atlas-dissolve": {
+      "type": "dissolve",
+      "duration": 0.62,
+      "ease": "inOutSine"
+    },
+    "match-water": {
+      "type": "dissolve",
+      "duration": 0.48,
+      "ease": "inOutSine"
+    }
+  },
+  "kinds": {
+    "document": {
+      "margin": [
+        150,
+        90
+      ],
+      "zoomStart": 0.12,
+      "zoomEnd": 0.55,
+      "maxZoom": 3.2,
+      "highlightDim": 0.38,
+      "scan": 0.22
+    },
+    "timeline": {
+      "maxItems": 6,
+      "revealSeconds": 0.55,
+      "lineRamp": 0.7
+    },
+    "chapter": {
+      "dimBackground": 0.67
+    },
+    "map": {
+      "routeWidth": 5,
+      "markerRadius": 12
+    }
+  },
+  "labels": {
+    "auto": {
+      "illustration": "Illustration",
+      "reconstruction": "Rekonstruktion"
+    },
+    "delay": 0.45,
+    "fadeIn": 0.5
+  },
+  "captions": {
+    "fade": 0.12,
+    "maxChars": 110
+  },
+  "look": {
+    "vignette": 0.21,
+    "editorial": true,
+    "sourceLabel": "Quelle"
+  },
+  "audio": {
+    "voiceVolume": 1,
+    "sfxVolume": 0.5,
+    "targetLufs": -16,
+    "musicPresets": {
+      "channel-default": {
+        "volume": 0.22,
+        "fadeIn": 1.5,
+        "fadeOut": 3,
+        "filter": "highpass=f=40"
+      }
+    },
+    "tracks": {},
+    "duck": {
+      "threshold": 0.04,
+      "ratio": 3.2,
+      "attack": 25,
+      "release": 700
+    },
+    "sfxMinGap": 1.5
+  },
+  "sfx": {
+    "soft-whoosh": {
+      "gain": 1,
+      "steps": [
+        {
+          "noise": {
+            "d": 0.9,
+            "gain": 0.16,
+            "f": 300,
+            "to": 2400,
+            "q": 0.7,
+            "rise": 0.5
+          }
+        }
+      ]
+    },
+    "tick": {
+      "gain": 1,
+      "steps": [
+        {
+          "tone": {
+            "f": 1700,
+            "d": 0.06,
+            "gain": 0.07
+          }
+        }
+      ]
+    },
+    "paper": {
+      "gain": 1,
+      "steps": [
+        {
+          "noise": {
+            "d": 0.3,
+            "gain": 0.13,
+            "type": "highpass",
+            "f": 2800,
+            "q": 0.5,
+            "rise": 0.15
+          }
+        },
+        {
+          "noise": {
+            "at": 0.08,
+            "d": 0.22,
+            "gain": 0.07,
+            "type": "bandpass",
+            "f": 4200,
+            "q": 1
+          }
+        }
+      ]
+    }
+  }
+}

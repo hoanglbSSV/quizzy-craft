@@ -1,0 +1,15 @@
+{
+  "firstCue": "v022",
+  "lastCue": "v024",
+  "title": "Drei Mücken in Island",
+  "opening": {
+    "kicker": "KJÓS · 2025",
+    "headline": ["Island ohne", "Mücken?"],
+    "shots": [{ "shot": "s053", "offset": 0, "seconds": 2.4 }],
+    "photo": {
+      "file": "images/documentary/iceland-45-fakten/mosquito.jpg",
+      "label": "Artbeispiel · Culiseta annulata",
+      "credit": "Aiwok · CC BY-SA 3.0"
+    }
+  }
+}

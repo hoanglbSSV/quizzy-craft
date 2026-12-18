@@ -1,6 +1,7 @@
 // Server tĩnh tối giản cho thư mục dự án (không cần thư viện) — để mở các trang cần đọc ảnh/điểm ảnh, vd labs/zoning/scene3d.html.
 // Dùng: node tools/serve.mjs [--port=5173]   rồi mở  http://localhost:5173/labs/zoning/scene3d.html
 import { createServer } from 'node:http';
+import { createReadStream } from 'node:fs';
 import { readFile, stat } from 'node:fs/promises';
 import { dirname, resolve, join, extname, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -15,8 +16,33 @@ const server = createServer(async (req, res) => {
     let file = join(ROOT, normalize(url));
     if (!file.startsWith(ROOT)) { res.writeHead(403).end('403'); return; }
     if ((await stat(file).catch(() => null))?.isDirectory()) file = join(file, 'index.html');
+    const type = MIME[extname(file).toLowerCase()] || 'application/octet-stream';
+    const headers = { 'Content-Type': type, 'Cache-Control': 'no-store' };
+    if (type === 'video/mp4') {
+      const { size } = await stat(file);
+      headers['Accept-Ranges'] = 'bytes';
+      const range = req.headers.range && /^bytes=(\d*)-(\d*)$/.exec(req.headers.range);
+      if (range) {
+        const [, first, last] = range;
+        const start = first ? Number(first) : Math.max(0, size - Number(last));
+        const end = first && last ? Math.min(Number(last), size - 1) : size - 1;
+        if (start > end) {
+          res.writeHead(416, { ...headers, 'Content-Range': `bytes */${size}` }).end();
+          return;
+        }
+        headers['Content-Range'] = `bytes ${start}-${end}/${size}`;
+        headers['Content-Length'] = end - start + 1;
+        res.writeHead(206, headers);
+        if (req.method === 'HEAD') { res.end(); return; }
+        const stream = createReadStream(file, { start, end });
+        stream.on('error', () => res.destroy());
+        res.on('close', () => stream.destroy());
+        stream.pipe(res);
+        return;
+      }
+    }
     const data = await readFile(file);
-    res.writeHead(200, { 'Content-Type': MIME[extname(file).toLowerCase()] || 'application/octet-stream', 'Cache-Control': 'no-store' }).end(data);
+    res.writeHead(200, { ...headers, 'Content-Length': data.length }).end(data);
   } catch { res.writeHead(404).end('404'); }
 });
 

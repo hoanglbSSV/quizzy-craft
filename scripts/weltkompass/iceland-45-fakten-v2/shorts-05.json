@@ -1,0 +1,11 @@
+{
+  "firstCue": "v064",
+  "lastCue": "v067",
+  "title": "Ein Burger als Ausstellungsstück",
+  "opening": {
+    "kicker": "ISLAND · 2009",
+    "headline": ["Ein Burger", "in der Vitrine?"],
+    "shots": [{ "shot": "s160", "offset": 0, "seconds": 2.4 }],
+    "label": "Symbolbild"
+  }
+}

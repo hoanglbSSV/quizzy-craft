@@ -1,0 +1,9837 @@
+{
+  "v001": {
+    "text": "Stell dir ein typisches Schweizer Chalet vor. Dunkles Holz, rote Geranien am Fenster, ringsum saftige Almwiesen. Ein Bild wie von einer Pralinenschachtel. Doch genau hinter dieser idyllischen Fassade lauert eine Überraschung: Die ganze Vorderwand lässt sich wegklappen – und dahinter steckt keine gemütliche Stube, sondern eine schwere Panzerabwehrkanone.",
+    "key": "2179290:1797393909236",
+    "words": [
+      {
+        "w": "Stell",
+        "s": 0.0,
+        "e": 0.325
+      },
+      {
+        "w": "dir",
+        "s": 0.348,
+        "e": 0.453
+      },
+      {
+        "w": "ein",
+        "s": 0.499,
+        "e": 0.592
+      },
+      {
+        "w": "typisches",
+        "s": 0.708,
+        "e": 1.265
+      },
+      {
+        "w": "Schweizer",
+        "s": 1.335,
+        "e": 1.776
+      },
+      {
+        "w": "Chalet",
+        "s": 1.823,
+        "e": 2.136
+      },
+      {
+        "w": "vor.",
+        "s": 2.194,
+        "e": 2.694
+      },
+      {
+        "w": "Dunkles",
+        "s": 3.216,
+        "e": 3.657
+      },
+      {
+        "w": "Holz,",
+        "s": 3.727,
+        "e": 4.423
+      },
+      {
+        "w": "rote",
+        "s": 4.598,
+        "e": 4.911
+      },
+      {
+        "w": "Geranien",
+        "s": 4.957,
+        "e": 5.48
+      },
+      {
+        "w": "am",
+        "s": 5.538,
+        "e": 5.619
+      },
+      {
+        "w": "Fenster,",
+        "s": 5.689,
+        "e": 6.385
+      },
+      {
+        "w": "ringsum",
+        "s": 6.78,
+        "e": 7.361
+      },
+      {
+        "w": "saftige",
+        "s": 7.512,
+        "e": 8.057
+      },
+      {
+        "w": "Almwiesen.",
+        "s": 8.139,
+        "e": 8.928
+      },
+      {
+        "w": "Ein",
+        "s": 9.381,
+        "e": 9.555
+      },
+      {
+        "w": "Bild",
+        "s": 9.648,
+        "e": 10.008
+      },
+      {
+        "w": "wie",
+        "s": 10.124,
+        "e": 10.368
+      },
+      {
+        "w": "von",
+        "s": 10.414,
+        "e": 10.588
+      },
+      {
+        "w": "einer",
+        "s": 10.646,
+        "e": 10.832
+      },
+      {
+        "w": "Pralinenschachtel.",
+        "s": 10.867,
+        "e": 12.016
+      },
+      {
+        "w": "Doch",
+        "s": 12.632,
+        "e": 12.852
+      },
+      {
+        "w": "genau",
+        "s": 12.887,
+        "e": 13.259
+      },
+      {
+        "w": "hinter",
+        "s": 13.34,
+        "e": 13.642
+      },
+      {
+        "w": "dieser",
+        "s": 13.688,
+        "e": 13.932
+      },
+      {
+        "w": "idyllischen",
+        "s": 13.99,
+        "e": 14.582
+      },
+      {
+        "w": "Fassade",
+        "s": 14.64,
+        "e": 15.163
+      },
+      {
+        "w": "lauert",
+        "s": 15.244,
+        "e": 15.534
+      },
+      {
+        "w": "eine",
+        "s": 15.592,
+        "e": 15.732
+      },
+      {
+        "w": "Überraschung:",
+        "s": 15.79,
+        "e": 16.579
+      },
+      {
+        "w": "Die",
+        "s": 16.916,
+        "e": 17.067
+      },
+      {
+        "w": "ganze",
+        "s": 17.136,
+        "e": 17.543
+      },
+      {
+        "w": "Vorderwand",
+        "s": 17.624,
+        "e": 18.193
+      },
+      {
+        "w": "lässt",
+        "s": 18.262,
+        "e": 18.448
+      },
+      {
+        "w": "sich",
+        "s": 18.471,
+        "e": 18.622
+      },
+      {
+        "w": "wegklappen",
+        "s": 18.692,
+        "e": 19.226
+      },
+      {
+        "w": "–",
+        "s": 19.47,
+        "e": 19.516
+      },
+      {
+        "w": "und",
+        "s": 19.725,
+        "e": 19.853
+      },
+      {
+        "w": "dahinter",
+        "s": 19.888,
+        "e": 20.248
+      },
+      {
+        "w": "steckt",
+        "s": 20.294,
+        "e": 20.561
+      },
+      {
+        "w": "keine",
+        "s": 20.631,
+        "e": 20.933
+      },
+      {
+        "w": "gemütliche",
+        "s": 20.968,
+        "e": 21.455
+      },
+      {
+        "w": "Stube,",
+        "s": 21.49,
+        "e": 22.036
+      },
+      {
+        "w": "sondern",
+        "s": 22.21,
+        "e": 22.547
+      },
+      {
+        "w": "eine",
+        "s": 22.605,
+        "e": 22.767
+      },
+      {
+        "w": "schwere",
+        "s": 22.802,
+        "e": 23.243
+      },
+      {
+        "w": "Panzerabwehrkanone.",
+        "s": 23.313,
+        "e": 24.613
+      }
+    ]
+  },
+  "v002": {
+    "text": "Und das ist kein einzelnes Museumsstück. Unter ganz normalen Wohnhäusern, Schulen und Dörfern dieses Landes schlummern über dreihundertsechzigtausend Atomschutzbunker. Genug Platz für mehr als hundert Prozent der eigenen Bevölkerung.",
+    "key": "1242164:1797393909240",
+    "words": [
+      {
+        "w": "Und",
+        "s": 0.045,
+        "e": 0.184
+      },
+      {
+        "w": "das",
+        "s": 0.219,
+        "e": 0.486
+      },
+      {
+        "w": "ist",
+        "s": 0.602,
+        "e": 0.776
+      },
+      {
+        "w": "kein",
+        "s": 0.823,
+        "e": 0.997
+      },
+      {
+        "w": "einzelnes",
+        "s": 1.078,
+        "e": 1.496
+      },
+      {
+        "w": "Museumsstück.",
+        "s": 1.554,
+        "e": 2.39
+      },
+      {
+        "w": "Unter",
+        "s": 2.785,
+        "e": 3.04
+      },
+      {
+        "w": "ganz",
+        "s": 3.098,
+        "e": 3.331
+      },
+      {
+        "w": "normalen",
+        "s": 3.389,
+        "e": 3.795
+      },
+      {
+        "w": "Wohnhäusern,",
+        "s": 3.853,
+        "e": 4.666
+      },
+      {
+        "w": "Schulen",
+        "s": 4.747,
+        "e": 5.246
+      },
+      {
+        "w": "und",
+        "s": 5.362,
+        "e": 5.525
+      },
+      {
+        "w": "Dörfern",
+        "s": 5.583,
+        "e": 5.954
+      },
+      {
+        "w": "dieses",
+        "s": 6.0,
+        "e": 6.256
+      },
+      {
+        "w": "Landes",
+        "s": 6.337,
+        "e": 6.732
+      },
+      {
+        "w": "schlummern",
+        "s": 6.906,
+        "e": 7.312
+      },
+      {
+        "w": "über",
+        "s": 7.394,
+        "e": 7.568
+      },
+      {
+        "w": "dreihundertsechzigtausend",
+        "s": 7.626,
+        "e": 9.031
+      },
+      {
+        "w": "Atomschutzbunker.",
+        "s": 9.089,
+        "e": 10.203
+      },
+      {
+        "w": "Genug",
+        "s": 10.598,
+        "e": 10.888
+      },
+      {
+        "w": "Platz",
+        "s": 10.935,
+        "e": 11.248
+      },
+      {
+        "w": "für",
+        "s": 11.318,
+        "e": 11.434
+      },
+      {
+        "w": "mehr",
+        "s": 11.469,
+        "e": 11.631
+      },
+      {
+        "w": "als",
+        "s": 11.678,
+        "e": 11.829
+      },
+      {
+        "w": "hundert",
+        "s": 11.887,
+        "e": 12.235
+      },
+      {
+        "w": "Prozent",
+        "s": 12.281,
+        "e": 12.711
+      },
+      {
+        "w": "der",
+        "s": 12.734,
+        "e": 12.827
+      },
+      {
+        "w": "eigenen",
+        "s": 12.897,
+        "e": 13.175
+      },
+      {
+        "w": "Bevölkerung.",
+        "s": 13.21,
+        "e": 13.988
+      }
+    ]
+  },
+  "v003": {
+    "text": "Nach jeder politischen Logik hätte dieses kleine Bergland gar nicht überleben dürfen. Kein Zugang zum Meer, kein Tropfen Öl, vier verschiedene Sprachen – und jahrhundertelang eingeklemmt zwischen Europas größten Großmächten.",
+    "key": "1262714:1797393909243",
+    "words": [
+      {
+        "w": "Nach",
+        "s": 0.045,
+        "e": 0.265
+      },
+      {
+        "w": "jeder",
+        "s": 0.358,
+        "e": 0.637
+      },
+      {
+        "w": "politischen",
+        "s": 0.695,
+        "e": 1.206
+      },
+      {
+        "w": "Logik",
+        "s": 1.264,
+        "e": 1.659
+      },
+      {
+        "w": "hätte",
+        "s": 1.74,
+        "e": 1.984
+      },
+      {
+        "w": "dieses",
+        "s": 2.03,
+        "e": 2.309
+      },
+      {
+        "w": "kleine",
+        "s": 2.367,
+        "e": 2.715
+      },
+      {
+        "w": "Bergland",
+        "s": 2.773,
+        "e": 3.203
+      },
+      {
+        "w": "gar",
+        "s": 3.296,
+        "e": 3.481
+      },
+      {
+        "w": "nicht",
+        "s": 3.516,
+        "e": 3.667
+      },
+      {
+        "w": "überleben",
+        "s": 3.725,
+        "e": 4.155
+      },
+      {
+        "w": "dürfen.",
+        "s": 4.178,
+        "e": 4.689
+      },
+      {
+        "w": "Kein",
+        "s": 5.142,
+        "e": 5.374
+      },
+      {
+        "w": "Zugang",
+        "s": 5.432,
+        "e": 5.804
+      },
+      {
+        "w": "zum",
+        "s": 5.862,
+        "e": 6.013
+      },
+      {
+        "w": "Meer,",
+        "s": 6.047,
+        "e": 6.442
+      },
+      {
+        "w": "kein",
+        "s": 6.721,
+        "e": 6.988
+      },
+      {
+        "w": "Tropfen",
+        "s": 7.046,
+        "e": 7.417
+      },
+      {
+        "w": "Öl,",
+        "s": 7.499,
+        "e": 7.998
+      },
+      {
+        "w": "vier",
+        "s": 8.242,
+        "e": 8.532
+      },
+      {
+        "w": "verschiedene",
+        "s": 8.578,
+        "e": 9.066
+      },
+      {
+        "w": "Sprachen",
+        "s": 9.101,
+        "e": 9.612
+      },
+      {
+        "w": "–",
+        "s": 9.786,
+        "e": 9.821
+      },
+      {
+        "w": "und",
+        "s": 10.03,
+        "e": 10.157
+      },
+      {
+        "w": "jahrhundertelang",
+        "s": 10.227,
+        "e": 11.098
+      },
+      {
+        "w": "eingeklemmt",
+        "s": 11.214,
+        "e": 11.841
+      },
+      {
+        "w": "zwischen",
+        "s": 11.957,
+        "e": 12.224
+      },
+      {
+        "w": "Europas",
+        "s": 12.27,
+        "e": 12.781
+      },
+      {
+        "w": "größten",
+        "s": 12.863,
+        "e": 13.339
+      },
+      {
+        "w": "Großmächten.",
+        "s": 13.385,
+        "e": 14.221
+      }
+    ]
+  },
+  "v004": {
+    "text": "Wie hat es die Schweiz geschafft, sich in die wohl uneinnehmbarste Festung der Welt zu verwandeln – und gleichzeitig zu einem der reichsten Länder der Erde zu werden? Und vor allem: Welchen Preis zahlen die Menschen, die in diesem goldenen Tresor leben?",
+    "key": "1233826:1797393909246",
+    "words": [
+      {
+        "w": "Wie",
+        "s": 0.045,
+        "e": 0.219
+      },
+      {
+        "w": "hat",
+        "s": 0.277,
+        "e": 0.416
+      },
+      {
+        "w": "es",
+        "s": 0.474,
+        "e": 0.532
+      },
+      {
+        "w": "die",
+        "s": 0.579,
+        "e": 0.66
+      },
+      {
+        "w": "Schweiz",
+        "s": 0.695,
+        "e": 1.032
+      },
+      {
+        "w": "geschafft,",
+        "s": 1.09,
+        "e": 1.635
+      },
+      {
+        "w": "sich",
+        "s": 1.728,
+        "e": 1.891
+      },
+      {
+        "w": "in",
+        "s": 1.949,
+        "e": 1.995
+      },
+      {
+        "w": "die",
+        "s": 2.03,
+        "e": 2.111
+      },
+      {
+        "w": "wohl",
+        "s": 2.158,
+        "e": 2.355
+      },
+      {
+        "w": "uneinnehmbarste",
+        "s": 2.471,
+        "e": 3.365
+      },
+      {
+        "w": "Festung",
+        "s": 3.435,
+        "e": 3.818
+      },
+      {
+        "w": "der",
+        "s": 3.864,
+        "e": 3.946
+      },
+      {
+        "w": "Welt",
+        "s": 3.992,
+        "e": 4.166
+      },
+      {
+        "w": "zu",
+        "s": 4.189,
+        "e": 4.282
+      },
+      {
+        "w": "verwandeln",
+        "s": 4.34,
+        "e": 4.839
+      },
+      {
+        "w": "–",
+        "s": 5.013,
+        "e": 5.048
+      },
+      {
+        "w": "und",
+        "s": 5.385,
+        "e": 5.536
+      },
+      {
+        "w": "gleichzeitig",
+        "s": 5.606,
+        "e": 6.302
+      },
+      {
+        "w": "zu",
+        "s": 6.36,
+        "e": 6.453
+      },
+      {
+        "w": "einem",
+        "s": 6.534,
+        "e": 6.72
+      },
+      {
+        "w": "der",
+        "s": 6.767,
+        "e": 6.871
+      },
+      {
+        "w": "reichsten",
+        "s": 6.952,
+        "e": 7.452
+      },
+      {
+        "w": "Länder",
+        "s": 7.51,
+        "e": 7.777
+      },
+      {
+        "w": "der",
+        "s": 7.823,
+        "e": 7.916
+      },
+      {
+        "w": "Erde",
+        "s": 7.986,
+        "e": 8.183
+      },
+      {
+        "w": "zu",
+        "s": 8.253,
+        "e": 8.357
+      },
+      {
+        "w": "werden?",
+        "s": 8.415,
+        "e": 8.833
+      },
+      {
+        "w": "Und",
+        "s": 9.17,
+        "e": 9.309
+      },
+      {
+        "w": "vor",
+        "s": 9.356,
+        "e": 9.472
+      },
+      {
+        "w": "allem:",
+        "s": 9.506,
+        "e": 9.901
+      },
+      {
+        "w": "Welchen",
+        "s": 10.075,
+        "e": 10.435
+      },
+      {
+        "w": "Preis",
+        "s": 10.505,
+        "e": 10.865
+      },
+      {
+        "w": "zahlen",
+        "s": 10.981,
+        "e": 11.271
+      },
+      {
+        "w": "die",
+        "s": 11.318,
+        "e": 11.411
+      },
+      {
+        "w": "Menschen,",
+        "s": 11.469,
+        "e": 11.887
+      },
+      {
+        "w": "die",
+        "s": 11.921,
+        "e": 12.014
+      },
+      {
+        "w": "in",
+        "s": 12.049,
+        "e": 12.107
+      },
+      {
+        "w": "diesem",
+        "s": 12.177,
+        "e": 12.455
+      },
+      {
+        "w": "goldenen",
+        "s": 12.513,
+        "e": 12.885
+      },
+      {
+        "w": "Tresor",
+        "s": 12.92,
+        "e": 13.291
+      },
+      {
+        "w": "leben?",
+        "s": 13.338,
+        "e": 13.988
+      }
+    ]
+  },
+  "v005": {
+    "text": "Um die Schweiz zu verstehen, musst du zuerst einen Blick auf ihre Geografie werfen – denn die Alpen sind hier nicht nur eine schöne Kulisse für Skifahrer. Sie sind eine gewaltige natürliche Mauer. Fast sechzig Prozent der Landesfläche bestehen aus Gebirge.",
+    "key": "1305846:1797393909250",
+    "words": [
+      {
+        "w": "Um",
+        "s": 0.0,
+        "e": 0.139
+      },
+      {
+        "w": "die",
+        "s": 0.186,
+        "e": 0.267
+      },
+      {
+        "w": "Schweiz",
+        "s": 0.302,
+        "e": 0.639
+      },
+      {
+        "w": "zu",
+        "s": 0.697,
+        "e": 0.778
+      },
+      {
+        "w": "verstehen,",
+        "s": 0.836,
+        "e": 1.37
+      },
+      {
+        "w": "musst",
+        "s": 1.416,
+        "e": 1.625
+      },
+      {
+        "w": "du",
+        "s": 1.649,
+        "e": 1.707
+      },
+      {
+        "w": "zuerst",
+        "s": 1.765,
+        "e": 2.159
+      },
+      {
+        "w": "einen",
+        "s": 2.218,
+        "e": 2.403
+      },
+      {
+        "w": "Blick",
+        "s": 2.461,
+        "e": 2.705
+      },
+      {
+        "w": "auf",
+        "s": 2.775,
+        "e": 2.868
+      },
+      {
+        "w": "ihre",
+        "s": 2.937,
+        "e": 3.111
+      },
+      {
+        "w": "Geografie",
+        "s": 3.158,
+        "e": 3.727
+      },
+      {
+        "w": "werfen",
+        "s": 3.773,
+        "e": 4.145
+      },
+      {
+        "w": "–",
+        "s": 4.296,
+        "e": 4.47
+      },
+      {
+        "w": "denn",
+        "s": 4.679,
+        "e": 4.83
+      },
+      {
+        "w": "die",
+        "s": 4.865,
+        "e": 4.946
+      },
+      {
+        "w": "Alpen",
+        "s": 5.004,
+        "e": 5.387
+      },
+      {
+        "w": "sind",
+        "s": 5.433,
+        "e": 5.584
+      },
+      {
+        "w": "hier",
+        "s": 5.631,
+        "e": 5.735
+      },
+      {
+        "w": "nicht",
+        "s": 5.782,
+        "e": 6.002
+      },
+      {
+        "w": "nur",
+        "s": 6.037,
+        "e": 6.153
+      },
+      {
+        "w": "eine",
+        "s": 6.2,
+        "e": 6.351
+      },
+      {
+        "w": "schöne",
+        "s": 6.385,
+        "e": 6.745
+      },
+      {
+        "w": "Kulisse",
+        "s": 6.78,
+        "e": 7.152
+      },
+      {
+        "w": "für",
+        "s": 7.198,
+        "e": 7.338
+      },
+      {
+        "w": "Skifahrer.",
+        "s": 7.372,
+        "e": 8.115
+      },
+      {
+        "w": "Sie",
+        "s": 8.359,
+        "e": 8.499
+      },
+      {
+        "w": "sind",
+        "s": 8.533,
+        "e": 8.684
+      },
+      {
+        "w": "eine",
+        "s": 8.742,
+        "e": 8.882
+      },
+      {
+        "w": "gewaltige",
+        "s": 8.94,
+        "e": 9.636
+      },
+      {
+        "w": "natürliche",
+        "s": 9.683,
+        "e": 10.228
+      },
+      {
+        "w": "Mauer.",
+        "s": 10.286,
+        "e": 10.797
+      },
+      {
+        "w": "Fast",
+        "s": 11.32,
+        "e": 11.622
+      },
+      {
+        "w": "sechzig",
+        "s": 11.703,
+        "e": 12.144
+      },
+      {
+        "w": "Prozent",
+        "s": 12.19,
+        "e": 12.597
+      },
+      {
+        "w": "der",
+        "s": 12.62,
+        "e": 12.701
+      },
+      {
+        "w": "Landesfläche",
+        "s": 12.748,
+        "e": 13.375
+      },
+      {
+        "w": "bestehen",
+        "s": 13.444,
+        "e": 13.781
+      },
+      {
+        "w": "aus",
+        "s": 13.839,
+        "e": 13.943
+      },
+      {
+        "w": "Gebirge.",
+        "s": 13.99,
+        "e": 14.71
+      }
+    ]
+  },
+  "v006": {
+    "text": "Während des Zweiten Weltkriegs war die Schweiz komplett von den Achsenmächten umzingelt. Im Norden Deutschland, im Süden Italien, im Westen das besetzte Frankreich. Eine offene Feldschlacht im Flachland gegen eine Übermacht? Völlig aussichtslos. Also erfanden die Schweizer Militärs einen radikalen Plan: das sogenannte Réduit.",
+    "key": "1814670:1797393909257",
+    "words": [
+      {
+        "w": "Während",
+        "s": 0.045,
+        "e": 0.336
+      },
+      {
+        "w": "des",
+        "s": 0.359,
+        "e": 0.475
+      },
+      {
+        "w": "Zweiten",
+        "s": 0.545,
+        "e": 0.905
+      },
+      {
+        "w": "Weltkriegs",
+        "s": 0.951,
+        "e": 1.485
+      },
+      {
+        "w": "war",
+        "s": 1.543,
+        "e": 1.636
+      },
+      {
+        "w": "die",
+        "s": 1.671,
+        "e": 1.74
+      },
+      {
+        "w": "Schweiz",
+        "s": 1.775,
+        "e": 2.1
+      },
+      {
+        "w": "komplett",
+        "s": 2.17,
+        "e": 2.646
+      },
+      {
+        "w": "von",
+        "s": 2.704,
+        "e": 2.82
+      },
+      {
+        "w": "den",
+        "s": 2.855,
+        "e": 2.96
+      },
+      {
+        "w": "Achsenmächten",
+        "s": 3.018,
+        "e": 3.61
+      },
+      {
+        "w": "umzingelt.",
+        "s": 3.668,
+        "e": 4.33
+      },
+      {
+        "w": "Im",
+        "s": 4.782,
+        "e": 4.91
+      },
+      {
+        "w": "Norden",
+        "s": 4.956,
+        "e": 5.2
+      },
+      {
+        "w": "Deutschland,",
+        "s": 5.247,
+        "e": 5.908
+      },
+      {
+        "w": "im",
+        "s": 5.967,
+        "e": 6.094
+      },
+      {
+        "w": "Süden",
+        "s": 6.141,
+        "e": 6.419
+      },
+      {
+        "w": "Italien,",
+        "s": 6.477,
+        "e": 7.186
+      },
+      {
+        "w": "im",
+        "s": 7.302,
+        "e": 7.429
+      },
+      {
+        "w": "Westen",
+        "s": 7.499,
+        "e": 7.917
+      },
+      {
+        "w": "das",
+        "s": 7.975,
+        "e": 8.103
+      },
+      {
+        "w": "besetzte",
+        "s": 8.161,
+        "e": 8.579
+      },
+      {
+        "w": "Frankreich.",
+        "s": 8.625,
+        "e": 9.368
+      },
+      {
+        "w": "Eine",
+        "s": 9.763,
+        "e": 10.03
+      },
+      {
+        "w": "offene",
+        "s": 10.111,
+        "e": 10.518
+      },
+      {
+        "w": "Feldschlacht",
+        "s": 10.587,
+        "e": 11.156
+      },
+      {
+        "w": "im",
+        "s": 11.203,
+        "e": 11.26
+      },
+      {
+        "w": "Flachland",
+        "s": 11.33,
+        "e": 11.817
+      },
+      {
+        "w": "gegen",
+        "s": 11.876,
+        "e": 12.073
+      },
+      {
+        "w": "eine",
+        "s": 12.119,
+        "e": 12.27
+      },
+      {
+        "w": "Übermacht?",
+        "s": 12.352,
+        "e": 13.129
+      },
+      {
+        "w": "Völlig",
+        "s": 13.408,
+        "e": 13.791
+      },
+      {
+        "w": "aussichtslos.",
+        "s": 13.872,
+        "e": 14.824
+      },
+      {
+        "w": "Also",
+        "s": 15.161,
+        "e": 15.486
+      },
+      {
+        "w": "erfanden",
+        "s": 15.544,
+        "e": 15.893
+      },
+      {
+        "w": "die",
+        "s": 15.927,
+        "e": 16.02
+      },
+      {
+        "w": "Schweizer",
+        "s": 16.055,
+        "e": 16.438
+      },
+      {
+        "w": "Militärs",
+        "s": 16.473,
+        "e": 16.996
+      },
+      {
+        "w": "einen",
+        "s": 17.065,
+        "e": 17.274
+      },
+      {
+        "w": "radikalen",
+        "s": 17.367,
+        "e": 17.971
+      },
+      {
+        "w": "Plan:",
+        "s": 18.029,
+        "e": 18.54
+      },
+      {
+        "w": "das",
+        "s": 18.714,
+        "e": 18.876
+      },
+      {
+        "w": "sogenannte",
+        "s": 18.911,
+        "e": 19.561
+      },
+      {
+        "w": "Réduit.",
+        "s": 19.805,
+        "e": 20.479
+      }
+    ]
+  },
+  "v007": {
+    "text": "Die Idee war so simpel wie kompromisslos: Im Falle eines Angriffs hätte die Armee das flache Land mit den großen Städten aufgegeben und sich tief in das Herz der Alpen zurückgezogen. Dort waren ganze Berge ausgehöhlt worden. Kilometerlange Tunnel, unterirdische Lazarette, Munitionslager, Kraftwerke – eine ganze Schattenwelt aus Granit und Stahlbeton.",
+    "key": "2022558:1797393909261",
+    "words": [
+      {
+        "w": "Die",
+        "s": 0.045,
+        "e": 0.185
+      },
+      {
+        "w": "Idee",
+        "s": 0.231,
+        "e": 0.475
+      },
+      {
+        "w": "war",
+        "s": 0.521,
+        "e": 0.626
+      },
+      {
+        "w": "so",
+        "s": 0.672,
+        "e": 0.8
+      },
+      {
+        "w": "simpel",
+        "s": 0.881,
+        "e": 1.183
+      },
+      {
+        "w": "wie",
+        "s": 1.229,
+        "e": 1.322
+      },
+      {
+        "w": "kompromisslos:",
+        "s": 1.369,
+        "e": 2.39
+      },
+      {
+        "w": "Im",
+        "s": 2.565,
+        "e": 2.692
+      },
+      {
+        "w": "Falle",
+        "s": 2.762,
+        "e": 3.006
+      },
+      {
+        "w": "eines",
+        "s": 3.041,
+        "e": 3.25
+      },
+      {
+        "w": "Angriffs",
+        "s": 3.366,
+        "e": 3.842
+      },
+      {
+        "w": "hätte",
+        "s": 3.888,
+        "e": 4.074
+      },
+      {
+        "w": "die",
+        "s": 4.12,
+        "e": 4.202
+      },
+      {
+        "w": "Armee",
+        "s": 4.248,
+        "e": 4.503
+      },
+      {
+        "w": "das",
+        "s": 4.538,
+        "e": 4.666
+      },
+      {
+        "w": "flache",
+        "s": 4.736,
+        "e": 5.049
+      },
+      {
+        "w": "Land",
+        "s": 5.095,
+        "e": 5.316
+      },
+      {
+        "w": "mit",
+        "s": 5.386,
+        "e": 5.502
+      },
+      {
+        "w": "den",
+        "s": 5.525,
+        "e": 5.618
+      },
+      {
+        "w": "großen",
+        "s": 5.664,
+        "e": 6.024
+      },
+      {
+        "w": "Städten",
+        "s": 6.071,
+        "e": 6.431
+      },
+      {
+        "w": "aufgegeben",
+        "s": 6.5,
+        "e": 7.104
+      },
+      {
+        "w": "und",
+        "s": 7.499,
+        "e": 7.626
+      },
+      {
+        "w": "sich",
+        "s": 7.661,
+        "e": 7.812
+      },
+      {
+        "w": "tief",
+        "s": 7.882,
+        "e": 8.16
+      },
+      {
+        "w": "in",
+        "s": 8.23,
+        "e": 8.288
+      },
+      {
+        "w": "das",
+        "s": 8.323,
+        "e": 8.462
+      },
+      {
+        "w": "Herz",
+        "s": 8.544,
+        "e": 8.822
+      },
+      {
+        "w": "der",
+        "s": 8.88,
+        "e": 8.973
+      },
+      {
+        "w": "Alpen",
+        "s": 9.054,
+        "e": 9.333
+      },
+      {
+        "w": "zurückgezogen.",
+        "s": 9.38,
+        "e": 10.32
+      },
+      {
+        "w": "Dort",
+        "s": 10.773,
+        "e": 11.04
+      },
+      {
+        "w": "waren",
+        "s": 11.098,
+        "e": 11.353
+      },
+      {
+        "w": "ganze",
+        "s": 11.423,
+        "e": 11.76
+      },
+      {
+        "w": "Berge",
+        "s": 11.818,
+        "e": 12.108
+      },
+      {
+        "w": "ausgehöhlt",
+        "s": 12.154,
+        "e": 12.677
+      },
+      {
+        "w": "worden.",
+        "s": 12.723,
+        "e": 13.199
+      },
+      {
+        "w": "Kilometerlange",
+        "s": 13.536,
+        "e": 14.372
+      },
+      {
+        "w": "Tunnel,",
+        "s": 14.418,
+        "e": 14.952
+      },
+      {
+        "w": "unterirdische",
+        "s": 15.231,
+        "e": 15.881
+      },
+      {
+        "w": "Lazarette,",
+        "s": 15.928,
+        "e": 16.752
+      },
+      {
+        "w": "Munitionslager,",
+        "s": 16.903,
+        "e": 18.122
+      },
+      {
+        "w": "Kraftwerke",
+        "s": 18.296,
+        "e": 19.085
+      },
+      {
+        "w": "–",
+        "s": 19.294,
+        "e": 19.573
+      },
+      {
+        "w": "eine",
+        "s": 19.666,
+        "e": 19.875
+      },
+      {
+        "w": "ganze",
+        "s": 19.956,
+        "e": 20.328
+      },
+      {
+        "w": "Schattenwelt",
+        "s": 20.398,
+        "e": 21.048
+      },
+      {
+        "w": "aus",
+        "s": 21.106,
+        "e": 21.21
+      },
+      {
+        "w": "Granit",
+        "s": 21.268,
+        "e": 21.744
+      },
+      {
+        "w": "und",
+        "s": 21.837,
+        "e": 21.93
+      },
+      {
+        "w": "Stahlbeton.",
+        "s": 21.988,
+        "e": 22.836
+      }
+    ]
+  },
+  "v008": {
+    "text": "Und weil eine offene Festung zu leicht aus der Luft zu erkennen wäre, wurden die Schweizer zu Meistern der Tarnung. Bunker wurden als Scheunen verkleidet, Geschützstellungen bekamen aufgemalte Fenster mit Gardinen, und sogar künstliche Felsen aus Fiberglas verbargen schwere Artillerie.",
+    "key": "1454196:1797393909265",
+    "words": [
+      {
+        "w": "Und",
+        "s": 0.045,
+        "e": 0.231
+      },
+      {
+        "w": "weil",
+        "s": 0.289,
+        "e": 0.44
+      },
+      {
+        "w": "eine",
+        "s": 0.486,
+        "e": 0.637
+      },
+      {
+        "w": "offene",
+        "s": 0.707,
+        "e": 1.032
+      },
+      {
+        "w": "Festung",
+        "s": 1.102,
+        "e": 1.531
+      },
+      {
+        "w": "zu",
+        "s": 1.601,
+        "e": 1.717
+      },
+      {
+        "w": "leicht",
+        "s": 1.798,
+        "e": 2.077
+      },
+      {
+        "w": "aus",
+        "s": 2.135,
+        "e": 2.239
+      },
+      {
+        "w": "der",
+        "s": 2.286,
+        "e": 2.367
+      },
+      {
+        "w": "Luft",
+        "s": 2.414,
+        "e": 2.622
+      },
+      {
+        "w": "zu",
+        "s": 2.646,
+        "e": 2.727
+      },
+      {
+        "w": "erkennen",
+        "s": 2.785,
+        "e": 3.122
+      },
+      {
+        "w": "wäre,",
+        "s": 3.168,
+        "e": 3.679
+      },
+      {
+        "w": "wurden",
+        "s": 3.888,
+        "e": 4.167
+      },
+      {
+        "w": "die",
+        "s": 4.19,
+        "e": 4.271
+      },
+      {
+        "w": "Schweizer",
+        "s": 4.318,
+        "e": 4.794
+      },
+      {
+        "w": "zu",
+        "s": 4.863,
+        "e": 4.968
+      },
+      {
+        "w": "Meistern",
+        "s": 5.061,
+        "e": 5.467
+      },
+      {
+        "w": "der",
+        "s": 5.513,
+        "e": 5.606
+      },
+      {
+        "w": "Tarnung.",
+        "s": 5.664,
+        "e": 6.222
+      },
+      {
+        "w": "Bunker",
+        "s": 6.674,
+        "e": 7.069
+      },
+      {
+        "w": "wurden",
+        "s": 7.127,
+        "e": 7.371
+      },
+      {
+        "w": "als",
+        "s": 7.417,
+        "e": 7.557
+      },
+      {
+        "w": "Scheunen",
+        "s": 7.603,
+        "e": 8.01
+      },
+      {
+        "w": "verkleidet,",
+        "s": 8.068,
+        "e": 8.857
+      },
+      {
+        "w": "Geschützstellungen",
+        "s": 9.066,
+        "e": 9.937
+      },
+      {
+        "w": "bekamen",
+        "s": 10.006,
+        "e": 10.378
+      },
+      {
+        "w": "aufgemalte",
+        "s": 10.448,
+        "e": 11.017
+      },
+      {
+        "w": "Fenster",
+        "s": 11.075,
+        "e": 11.435
+      },
+      {
+        "w": "mit",
+        "s": 11.469,
+        "e": 11.574
+      },
+      {
+        "w": "Gardinen,",
+        "s": 11.632,
+        "e": 12.282
+      },
+      {
+        "w": "und",
+        "s": 12.433,
+        "e": 12.549
+      },
+      {
+        "w": "sogar",
+        "s": 12.584,
+        "e": 12.828
+      },
+      {
+        "w": "künstliche",
+        "s": 12.886,
+        "e": 13.397
+      },
+      {
+        "w": "Felsen",
+        "s": 13.455,
+        "e": 13.826
+      },
+      {
+        "w": "aus",
+        "s": 13.884,
+        "e": 13.989
+      },
+      {
+        "w": "Fiberglas",
+        "s": 14.082,
+        "e": 14.685
+      },
+      {
+        "w": "verbargen",
+        "s": 14.755,
+        "e": 15.185
+      },
+      {
+        "w": "schwere",
+        "s": 15.219,
+        "e": 15.614
+      },
+      {
+        "w": "Artillerie.",
+        "s": 15.661,
+        "e": 16.392
+      }
+    ]
+  },
+  "v009": {
+    "text": "Doch es kam noch drastischer. Jahrzehntelang waren über dreitausend Brücken, Tunnel und Passstraßen im ganzen Land für den Ernstfall präpariert. Bis weit in den Kalten Krieg hinein lagerten in vielen dieser Bauwerke echte Sprengladungen. Ein Knopfdruck hätte gereicht, um jede wichtige Verkehrsachse durch die Alpen in Sekunden unpassierbar zu machen. Die Botschaft an jeden möglichen Angreifer war glasklar: Ihr könnt vielleicht einmarschieren – aber der Preis dafür wird absurd hoch.",
+    "key": "2681058:1797393909268",
+    "words": [
+      {
+        "w": "Doch",
+        "s": 0.045,
+        "e": 0.243
+      },
+      {
+        "w": "es",
+        "s": 0.278,
+        "e": 0.347
+      },
+      {
+        "w": "kam",
+        "s": 0.417,
+        "e": 0.638
+      },
+      {
+        "w": "noch",
+        "s": 0.719,
+        "e": 0.928
+      },
+      {
+        "w": "drastischer.",
+        "s": 0.974,
+        "e": 1.787
+      },
+      {
+        "w": "Jahrzehntelang",
+        "s": 2.309,
+        "e": 3.215
+      },
+      {
+        "w": "waren",
+        "s": 3.285,
+        "e": 3.552
+      },
+      {
+        "w": "über",
+        "s": 3.679,
+        "e": 3.935
+      },
+      {
+        "w": "dreitausend",
+        "s": 3.981,
+        "e": 4.62
+      },
+      {
+        "w": "Brücken,",
+        "s": 4.678,
+        "e": 5.154
+      },
+      {
+        "w": "Tunnel",
+        "s": 5.27,
+        "e": 5.688
+      },
+      {
+        "w": "und",
+        "s": 5.781,
+        "e": 5.92
+      },
+      {
+        "w": "Passstraßen",
+        "s": 5.99,
+        "e": 6.64
+      },
+      {
+        "w": "im",
+        "s": 6.675,
+        "e": 6.756
+      },
+      {
+        "w": "ganzen",
+        "s": 6.849,
+        "e": 7.22
+      },
+      {
+        "w": "Land",
+        "s": 7.278,
+        "e": 7.464
+      },
+      {
+        "w": "für",
+        "s": 7.511,
+        "e": 7.638
+      },
+      {
+        "w": "den",
+        "s": 7.662,
+        "e": 7.766
+      },
+      {
+        "w": "Ernstfall",
+        "s": 7.859,
+        "e": 8.277
+      },
+      {
+        "w": "präpariert.",
+        "s": 8.324,
+        "e": 9.067
+      },
+      {
+        "w": "Bis",
+        "s": 9.589,
+        "e": 9.775
+      },
+      {
+        "w": "weit",
+        "s": 9.868,
+        "e": 10.123
+      },
+      {
+        "w": "in",
+        "s": 10.193,
+        "e": 10.262
+      },
+      {
+        "w": "den",
+        "s": 10.286,
+        "e": 10.402
+      },
+      {
+        "w": "Kalten",
+        "s": 10.46,
+        "e": 10.796
+      },
+      {
+        "w": "Krieg",
+        "s": 10.843,
+        "e": 11.064
+      },
+      {
+        "w": "hinein",
+        "s": 11.087,
+        "e": 11.54
+      },
+      {
+        "w": "lagerten",
+        "s": 11.783,
+        "e": 12.259
+      },
+      {
+        "w": "in",
+        "s": 12.317,
+        "e": 12.387
+      },
+      {
+        "w": "vielen",
+        "s": 12.468,
+        "e": 12.805
+      },
+      {
+        "w": "dieser",
+        "s": 12.84,
+        "e": 13.06
+      },
+      {
+        "w": "Bauwerke",
+        "s": 13.107,
+        "e": 13.606
+      },
+      {
+        "w": "echte",
+        "s": 13.699,
+        "e": 14.024
+      },
+      {
+        "w": "Sprengladungen.",
+        "s": 14.07,
+        "e": 15.034
+      },
+      {
+        "w": "Ein",
+        "s": 15.429,
+        "e": 15.557
+      },
+      {
+        "w": "Knopfdruck",
+        "s": 15.626,
+        "e": 16.149
+      },
+      {
+        "w": "hätte",
+        "s": 16.195,
+        "e": 16.358
+      },
+      {
+        "w": "gereicht,",
+        "s": 16.404,
+        "e": 16.973
+      },
+      {
+        "w": "um",
+        "s": 17.066,
+        "e": 17.194
+      },
+      {
+        "w": "jede",
+        "s": 17.31,
+        "e": 17.553
+      },
+      {
+        "w": "wichtige",
+        "s": 17.6,
+        "e": 17.948
+      },
+      {
+        "w": "Verkehrsachse",
+        "s": 18.006,
+        "e": 18.703
+      },
+      {
+        "w": "durch",
+        "s": 18.749,
+        "e": 18.9
+      },
+      {
+        "w": "die",
+        "s": 18.935,
+        "e": 19.016
+      },
+      {
+        "w": "Alpen",
+        "s": 19.086,
+        "e": 19.446
+      },
+      {
+        "w": "in",
+        "s": 19.504,
+        "e": 19.585
+      },
+      {
+        "w": "Sekunden",
+        "s": 19.643,
+        "e": 20.235
+      },
+      {
+        "w": "unpassierbar",
+        "s": 20.351,
+        "e": 21.002
+      },
+      {
+        "w": "zu",
+        "s": 21.06,
+        "e": 21.153
+      },
+      {
+        "w": "machen.",
+        "s": 21.211,
+        "e": 21.687
+      },
+      {
+        "w": "Die",
+        "s": 22.14,
+        "e": 22.267
+      },
+      {
+        "w": "Botschaft",
+        "s": 22.302,
+        "e": 22.79
+      },
+      {
+        "w": "an",
+        "s": 22.836,
+        "e": 22.918
+      },
+      {
+        "w": "jeden",
+        "s": 23.01,
+        "e": 23.312
+      },
+      {
+        "w": "möglichen",
+        "s": 23.359,
+        "e": 23.765
+      },
+      {
+        "w": "Angreifer",
+        "s": 23.835,
+        "e": 24.322
+      },
+      {
+        "w": "war",
+        "s": 24.369,
+        "e": 24.497
+      },
+      {
+        "w": "glasklar:",
+        "s": 24.555,
+        "e": 25.507
+      },
+      {
+        "w": "Ihr",
+        "s": 25.843,
+        "e": 25.983
+      },
+      {
+        "w": "könnt",
+        "s": 26.029,
+        "e": 26.238
+      },
+      {
+        "w": "vielleicht",
+        "s": 26.273,
+        "e": 26.61
+      },
+      {
+        "w": "einmarschieren",
+        "s": 26.691,
+        "e": 27.353
+      },
+      {
+        "w": "–",
+        "s": 27.527,
+        "e": 27.608
+      },
+      {
+        "w": "aber",
+        "s": 27.945,
+        "e": 28.154
+      },
+      {
+        "w": "der",
+        "s": 28.177,
+        "e": 28.258
+      },
+      {
+        "w": "Preis",
+        "s": 28.305,
+        "e": 28.606
+      },
+      {
+        "w": "dafür",
+        "s": 28.665,
+        "e": 29.071
+      },
+      {
+        "w": "wird",
+        "s": 29.129,
+        "e": 29.291
+      },
+      {
+        "w": "absurd",
+        "s": 29.338,
+        "e": 29.814
+      },
+      {
+        "w": "hoch.",
+        "s": 29.872,
+        "e": 30.302
+      }
+    ]
+  },
+  "v010": {
+    "text": "Erst Ende zweitausendvierzehn entfernte die Schweizer Armee die allerletzten dauerhaft installierten Sprengladungen aus ihren Brücken. Die Bunkerpflicht aber blieb. Seit den neunzehnhundertsechziger Jahren schreibt das Gesetz vor, dass jeder Einwohner Anspruch auf einen Schutzplatz hat. Wenn ein Haus keinen eigenen Bunker im Keller baut, muss der Eigentümer eine Ersatzabgabe zahlen. Heute lagern in diesen atombombensicheren Kellern meistens Weinflaschen, alte Skier und Weihnachtsdekoration – aber im Notfall ließen sie sich binnen Tagen wieder reaktivieren.",
+    "key": "2842732:1797393909272",
+    "words": [
+      {
+        "w": "Erst",
+        "s": 0.045,
+        "e": 0.266
+      },
+      {
+        "w": "Ende",
+        "s": 0.335,
+        "e": 0.521
+      },
+      {
+        "w": "zweitausendvierzehn",
+        "s": 0.602,
+        "e": 1.659
+      },
+      {
+        "w": "entfernte",
+        "s": 1.717,
+        "e": 2.135
+      },
+      {
+        "w": "die",
+        "s": 2.181,
+        "e": 2.262
+      },
+      {
+        "w": "Schweizer",
+        "s": 2.297,
+        "e": 2.68
+      },
+      {
+        "w": "Armee",
+        "s": 2.727,
+        "e": 3.006
+      },
+      {
+        "w": "die",
+        "s": 3.04,
+        "e": 3.145
+      },
+      {
+        "w": "allerletzten",
+        "s": 3.226,
+        "e": 3.876
+      },
+      {
+        "w": "dauerhaft",
+        "s": 3.958,
+        "e": 4.492
+      },
+      {
+        "w": "installierten",
+        "s": 4.55,
+        "e": 5.072
+      },
+      {
+        "w": "Sprengladungen",
+        "s": 5.107,
+        "e": 5.862
+      },
+      {
+        "w": "aus",
+        "s": 5.92,
+        "e": 6.036
+      },
+      {
+        "w": "ihren",
+        "s": 6.094,
+        "e": 6.303
+      },
+      {
+        "w": "Brücken.",
+        "s": 6.338,
+        "e": 6.86
+      },
+      {
+        "w": "Die",
+        "s": 7.255,
+        "e": 7.383
+      },
+      {
+        "w": "Bunkerpflicht",
+        "s": 7.418,
+        "e": 7.998
+      },
+      {
+        "w": "aber",
+        "s": 8.056,
+        "e": 8.219
+      },
+      {
+        "w": "blieb.",
+        "s": 8.254,
+        "e": 8.741
+      },
+      {
+        "w": "Seit",
+        "s": 9.136,
+        "e": 9.38
+      },
+      {
+        "w": "den",
+        "s": 9.403,
+        "e": 9.531
+      },
+      {
+        "w": "neunzehnhundertsechziger",
+        "s": 9.6,
+        "e": 10.761
+      },
+      {
+        "w": "Jahren",
+        "s": 10.808,
+        "e": 11.156
+      },
+      {
+        "w": "schreibt",
+        "s": 11.214,
+        "e": 11.516
+      },
+      {
+        "w": "das",
+        "s": 11.539,
+        "e": 11.644
+      },
+      {
+        "w": "Gesetz",
+        "s": 11.69,
+        "e": 12.015
+      },
+      {
+        "w": "vor,",
+        "s": 12.073,
+        "e": 12.398
+      },
+      {
+        "w": "dass",
+        "s": 12.456,
+        "e": 12.619
+      },
+      {
+        "w": "jeder",
+        "s": 12.735,
+        "e": 13.037
+      },
+      {
+        "w": "Einwohner",
+        "s": 13.107,
+        "e": 13.571
+      },
+      {
+        "w": "Anspruch",
+        "s": 13.641,
+        "e": 14.105
+      },
+      {
+        "w": "auf",
+        "s": 14.151,
+        "e": 14.244
+      },
+      {
+        "w": "einen",
+        "s": 14.314,
+        "e": 14.5
+      },
+      {
+        "w": "Schutzplatz",
+        "s": 14.535,
+        "e": 15.057
+      },
+      {
+        "w": "hat.",
+        "s": 15.104,
+        "e": 15.487
+      },
+      {
+        "w": "Wenn",
+        "s": 15.939,
+        "e": 16.102
+      },
+      {
+        "w": "ein",
+        "s": 16.148,
+        "e": 16.23
+      },
+      {
+        "w": "Haus",
+        "s": 16.299,
+        "e": 16.555
+      },
+      {
+        "w": "keinen",
+        "s": 16.648,
+        "e": 16.949
+      },
+      {
+        "w": "eigenen",
+        "s": 17.065,
+        "e": 17.425
+      },
+      {
+        "w": "Bunker",
+        "s": 17.472,
+        "e": 17.762
+      },
+      {
+        "w": "im",
+        "s": 17.785,
+        "e": 17.855
+      },
+      {
+        "w": "Keller",
+        "s": 17.924,
+        "e": 18.18
+      },
+      {
+        "w": "baut,",
+        "s": 18.226,
+        "e": 18.633
+      },
+      {
+        "w": "muss",
+        "s": 18.842,
+        "e": 19.004
+      },
+      {
+        "w": "der",
+        "s": 19.039,
+        "e": 19.144
+      },
+      {
+        "w": "Eigentümer",
+        "s": 19.225,
+        "e": 19.817
+      },
+      {
+        "w": "eine",
+        "s": 19.875,
+        "e": 20.026
+      },
+      {
+        "w": "Ersatzabgabe",
+        "s": 20.072,
+        "e": 20.804
+      },
+      {
+        "w": "zahlen.",
+        "s": 20.862,
+        "e": 21.361
+      },
+      {
+        "w": "Heute",
+        "s": 21.814,
+        "e": 22.209
+      },
+      {
+        "w": "lagern",
+        "s": 22.29,
+        "e": 22.603
+      },
+      {
+        "w": "in",
+        "s": 22.661,
+        "e": 22.719
+      },
+      {
+        "w": "diesen",
+        "s": 22.777,
+        "e": 23.033
+      },
+      {
+        "w": "atombombensicheren",
+        "s": 23.091,
+        "e": 24.171
+      },
+      {
+        "w": "Kellern",
+        "s": 24.229,
+        "e": 24.542
+      },
+      {
+        "w": "meistens",
+        "s": 24.612,
+        "e": 24.983
+      },
+      {
+        "w": "Weinflaschen,",
+        "s": 25.053,
+        "e": 25.866
+      },
+      {
+        "w": "alte",
+        "s": 25.982,
+        "e": 26.249
+      },
+      {
+        "w": "Skier",
+        "s": 26.318,
+        "e": 26.69
+      },
+      {
+        "w": "und",
+        "s": 26.771,
+        "e": 26.911
+      },
+      {
+        "w": "Weihnachtsdekoration",
+        "s": 26.969,
+        "e": 28.072
+      },
+      {
+        "w": "–",
+        "s": 28.246,
+        "e": 28.292
+      },
+      {
+        "w": "aber",
+        "s": 28.629,
+        "e": 28.861
+      },
+      {
+        "w": "im",
+        "s": 28.896,
+        "e": 28.977
+      },
+      {
+        "w": "Notfall",
+        "s": 29.035,
+        "e": 29.511
+      },
+      {
+        "w": "ließen",
+        "s": 29.627,
+        "e": 29.918
+      },
+      {
+        "w": "sie",
+        "s": 29.952,
+        "e": 30.034
+      },
+      {
+        "w": "sich",
+        "s": 30.08,
+        "e": 30.219
+      },
+      {
+        "w": "binnen",
+        "s": 30.266,
+        "e": 30.486
+      },
+      {
+        "w": "Tagen",
+        "s": 30.556,
+        "e": 30.904
+      },
+      {
+        "w": "wieder",
+        "s": 30.95,
+        "e": 31.171
+      },
+      {
+        "w": "reaktivieren.",
+        "s": 31.229,
+        "e": 32.135
+      }
+    ]
+  },
+  "v011": {
+    "text": "Eine halbe Million Soldaten im Kalten Krieg, ausgehöhlte Berge und Bunker für ein ganzes Volk – all das kostet astronomische Summen. Und genau hier taucht das nächste Rätsel auf: Woher nimmt ein Land ohne Öl, ohne Kohle und ohne eigenen Seehafen überhaupt das Geld für so einen gewaltigen Aufwand?",
+    "key": "1721310:1797393909275",
+    "words": [
+      {
+        "w": "Eine",
+        "s": 0.045,
+        "e": 0.266
+      },
+      {
+        "w": "halbe",
+        "s": 0.336,
+        "e": 0.649
+      },
+      {
+        "w": "Million",
+        "s": 0.696,
+        "e": 1.021
+      },
+      {
+        "w": "Soldaten",
+        "s": 1.067,
+        "e": 1.531
+      },
+      {
+        "w": "im",
+        "s": 1.566,
+        "e": 1.636
+      },
+      {
+        "w": "Kalten",
+        "s": 1.694,
+        "e": 2.007
+      },
+      {
+        "w": "Krieg,",
+        "s": 2.054,
+        "e": 2.507
+      },
+      {
+        "w": "ausgehöhlte",
+        "s": 2.751,
+        "e": 3.412
+      },
+      {
+        "w": "Berge",
+        "s": 3.47,
+        "e": 3.784
+      },
+      {
+        "w": "und",
+        "s": 3.83,
+        "e": 3.912
+      },
+      {
+        "w": "Bunker",
+        "s": 3.981,
+        "e": 4.295
+      },
+      {
+        "w": "für",
+        "s": 4.341,
+        "e": 4.48
+      },
+      {
+        "w": "ein",
+        "s": 4.515,
+        "e": 4.597
+      },
+      {
+        "w": "ganzes",
+        "s": 4.678,
+        "e": 5.073
+      },
+      {
+        "w": "Volk",
+        "s": 5.142,
+        "e": 5.421
+      },
+      {
+        "w": "–",
+        "s": 5.595,
+        "e": 5.653
+      },
+      {
+        "w": "all",
+        "s": 5.99,
+        "e": 6.199
+      },
+      {
+        "w": "das",
+        "s": 6.257,
+        "e": 6.466
+      },
+      {
+        "w": "kostet",
+        "s": 6.582,
+        "e": 6.965
+      },
+      {
+        "w": "astronomische",
+        "s": 7.023,
+        "e": 7.731
+      },
+      {
+        "w": "Summen.",
+        "s": 7.778,
+        "e": 8.207
+      },
+      {
+        "w": "Und",
+        "s": 8.602,
+        "e": 8.741
+      },
+      {
+        "w": "genau",
+        "s": 8.799,
+        "e": 9.136
+      },
+      {
+        "w": "hier",
+        "s": 9.206,
+        "e": 9.484
+      },
+      {
+        "w": "taucht",
+        "s": 9.554,
+        "e": 9.786
+      },
+      {
+        "w": "das",
+        "s": 9.809,
+        "e": 9.937
+      },
+      {
+        "w": "nächste",
+        "s": 10.018,
+        "e": 10.343
+      },
+      {
+        "w": "Rätsel",
+        "s": 10.39,
+        "e": 10.715
+      },
+      {
+        "w": "auf:",
+        "s": 10.785,
+        "e": 11.156
+      },
+      {
+        "w": "Woher",
+        "s": 11.4,
+        "e": 11.783
+      },
+      {
+        "w": "nimmt",
+        "s": 11.841,
+        "e": 12.05
+      },
+      {
+        "w": "ein",
+        "s": 12.12,
+        "e": 12.224
+      },
+      {
+        "w": "Land",
+        "s": 12.317,
+        "e": 12.549
+      },
+      {
+        "w": "ohne",
+        "s": 12.665,
+        "e": 12.909
+      },
+      {
+        "w": "Öl,",
+        "s": 12.979,
+        "e": 13.42
+      },
+      {
+        "w": "ohne",
+        "s": 13.698,
+        "e": 13.954
+      },
+      {
+        "w": "Kohle",
+        "s": 14.023,
+        "e": 14.465
+      },
+      {
+        "w": "und",
+        "s": 14.743,
+        "e": 14.941
+      },
+      {
+        "w": "ohne",
+        "s": 15.057,
+        "e": 15.347
+      },
+      {
+        "w": "eigenen",
+        "s": 15.417,
+        "e": 15.765
+      },
+      {
+        "w": "Seehafen",
+        "s": 15.823,
+        "e": 16.369
+      },
+      {
+        "w": "überhaupt",
+        "s": 16.496,
+        "e": 17.042
+      },
+      {
+        "w": "das",
+        "s": 17.065,
+        "e": 17.193
+      },
+      {
+        "w": "Geld",
+        "s": 17.263,
+        "e": 17.46
+      },
+      {
+        "w": "für",
+        "s": 17.495,
+        "e": 17.599
+      },
+      {
+        "w": "so",
+        "s": 17.634,
+        "e": 17.715
+      },
+      {
+        "w": "einen",
+        "s": 17.762,
+        "e": 17.924
+      },
+      {
+        "w": "gewaltigen",
+        "s": 17.971,
+        "e": 18.609
+      },
+      {
+        "w": "Aufwand?",
+        "s": 18.691,
+        "e": 19.515
+      }
+    ]
+  },
+  "v012": {
+    "text": "Wenn heute jemand an die Schweiz denkt, fallen sofort zwei Wörter: Banken und Gold. Doch das ist nur die halbe Wahrheit – und historisch gesehen sogar ziemlich jung. Vor zweihundert Jahren gehörte die Schweiz nämlich zu den ärmsten Ländern Europas. Karge Bergböden, harte Winter, kaum Rohstoffe. Tausende Schweizer wanderten aus purem Hunger aus – oder verdingten sich als Söldner in fremden Armeen.",
+    "key": "2246850:1797393909279",
+    "words": [
+      {
+        "w": "Wenn",
+        "s": 0.0,
+        "e": 0.221
+      },
+      {
+        "w": "heute",
+        "s": 0.29,
+        "e": 0.58
+      },
+      {
+        "w": "jemand",
+        "s": 0.639,
+        "e": 0.906
+      },
+      {
+        "w": "an",
+        "s": 0.952,
+        "e": 1.01
+      },
+      {
+        "w": "die",
+        "s": 1.045,
+        "e": 1.126
+      },
+      {
+        "w": "Schweiz",
+        "s": 1.161,
+        "e": 1.521
+      },
+      {
+        "w": "denkt,",
+        "s": 1.579,
+        "e": 1.997
+      },
+      {
+        "w": "fallen",
+        "s": 2.055,
+        "e": 2.299
+      },
+      {
+        "w": "sofort",
+        "s": 2.345,
+        "e": 2.775
+      },
+      {
+        "w": "zwei",
+        "s": 2.833,
+        "e": 3.088
+      },
+      {
+        "w": "Wörter:",
+        "s": 3.146,
+        "e": 3.738
+      },
+      {
+        "w": "Banken",
+        "s": 3.913,
+        "e": 4.4
+      },
+      {
+        "w": "und",
+        "s": 4.516,
+        "e": 4.679
+      },
+      {
+        "w": "Gold.",
+        "s": 4.76,
+        "e": 5.364
+      },
+      {
+        "w": "Doch",
+        "s": 5.7,
+        "e": 5.886
+      },
+      {
+        "w": "das",
+        "s": 5.921,
+        "e": 6.06
+      },
+      {
+        "w": "ist",
+        "s": 6.13,
+        "e": 6.235
+      },
+      {
+        "w": "nur",
+        "s": 6.269,
+        "e": 6.385
+      },
+      {
+        "w": "die",
+        "s": 6.409,
+        "e": 6.478
+      },
+      {
+        "w": "halbe",
+        "s": 6.525,
+        "e": 6.803
+      },
+      {
+        "w": "Wahrheit",
+        "s": 6.85,
+        "e": 7.314
+      },
+      {
+        "w": "–",
+        "s": 7.523,
+        "e": 7.546
+      },
+      {
+        "w": "und",
+        "s": 7.79,
+        "e": 7.964
+      },
+      {
+        "w": "historisch",
+        "s": 8.011,
+        "e": 8.533
+      },
+      {
+        "w": "gesehen",
+        "s": 8.568,
+        "e": 8.975
+      },
+      {
+        "w": "sogar",
+        "s": 9.091,
+        "e": 9.392
+      },
+      {
+        "w": "ziemlich",
+        "s": 9.451,
+        "e": 9.834
+      },
+      {
+        "w": "jung.",
+        "s": 9.915,
+        "e": 10.391
+      },
+      {
+        "w": "Vor",
+        "s": 10.786,
+        "e": 11.006
+      },
+      {
+        "w": "zweihundert",
+        "s": 11.088,
+        "e": 11.714
+      },
+      {
+        "w": "Jahren",
+        "s": 11.773,
+        "e": 12.121
+      },
+      {
+        "w": "gehörte",
+        "s": 12.179,
+        "e": 12.539
+      },
+      {
+        "w": "die",
+        "s": 12.574,
+        "e": 12.655
+      },
+      {
+        "w": "Schweiz",
+        "s": 12.69,
+        "e": 13.05
+      },
+      {
+        "w": "nämlich",
+        "s": 13.131,
+        "e": 13.433
+      },
+      {
+        "w": "zu",
+        "s": 13.491,
+        "e": 13.572
+      },
+      {
+        "w": "den",
+        "s": 13.63,
+        "e": 13.746
+      },
+      {
+        "w": "ärmsten",
+        "s": 13.862,
+        "e": 14.28
+      },
+      {
+        "w": "Ländern",
+        "s": 14.338,
+        "e": 14.64
+      },
+      {
+        "w": "Europas.",
+        "s": 14.71,
+        "e": 15.522
+      },
+      {
+        "w": "Karge",
+        "s": 15.801,
+        "e": 16.172
+      },
+      {
+        "w": "Bergböden,",
+        "s": 16.231,
+        "e": 17.02
+      },
+      {
+        "w": "harte",
+        "s": 17.136,
+        "e": 17.461
+      },
+      {
+        "w": "Winter,",
+        "s": 17.519,
+        "e": 18.077
+      },
+      {
+        "w": "kaum",
+        "s": 18.193,
+        "e": 18.448
+      },
+      {
+        "w": "Rohstoffe.",
+        "s": 18.529,
+        "e": 19.261
+      },
+      {
+        "w": "Tausende",
+        "s": 19.597,
+        "e": 20.097
+      },
+      {
+        "w": "Schweizer",
+        "s": 20.143,
+        "e": 20.596
+      },
+      {
+        "w": "wanderten",
+        "s": 20.654,
+        "e": 21.049
+      },
+      {
+        "w": "aus",
+        "s": 21.107,
+        "e": 21.223
+      },
+      {
+        "w": "purem",
+        "s": 21.339,
+        "e": 21.699
+      },
+      {
+        "w": "Hunger",
+        "s": 21.745,
+        "e": 21.989
+      },
+      {
+        "w": "aus",
+        "s": 22.047,
+        "e": 22.314
+      },
+      {
+        "w": "–",
+        "s": 22.523,
+        "e": 22.546
+      },
+      {
+        "w": "oder",
+        "s": 22.755,
+        "e": 22.976
+      },
+      {
+        "w": "verdingten",
+        "s": 23.022,
+        "e": 23.44
+      },
+      {
+        "w": "sich",
+        "s": 23.487,
+        "e": 23.626
+      },
+      {
+        "w": "als",
+        "s": 23.696,
+        "e": 23.823
+      },
+      {
+        "w": "Söldner",
+        "s": 23.847,
+        "e": 24.23
+      },
+      {
+        "w": "in",
+        "s": 24.265,
+        "e": 24.334
+      },
+      {
+        "w": "fremden",
+        "s": 24.392,
+        "e": 24.729
+      },
+      {
+        "w": "Armeen.",
+        "s": 24.81,
+        "e": 25.379
+      }
+    ]
+  },
+  "v013": {
+    "text": "Genau dieser Mangel an Rohstoffen zwang das Land zu einer genialen Überlebensstrategie. Wenn du kein eigenes Eisen und keine Kohle hast, kannst du keine billigen Massenprodukte bauen. Du musst also winzige Mengen Material importieren – und daraus etwas fertigen, das so präzise und kompliziert ist, dass die ganze Welt ein Vermögen dafür zahlt.",
+    "key": "1814670:1797393909282",
+    "words": [
+      {
+        "w": "Genau",
+        "s": 0.045,
+        "e": 0.393
+      },
+      {
+        "w": "dieser",
+        "s": 0.463,
+        "e": 0.776
+      },
+      {
+        "w": "Mangel",
+        "s": 0.834,
+        "e": 1.09
+      },
+      {
+        "w": "an",
+        "s": 1.148,
+        "e": 1.218
+      },
+      {
+        "w": "Rohstoffen",
+        "s": 1.276,
+        "e": 1.833
+      },
+      {
+        "w": "zwang",
+        "s": 1.914,
+        "e": 2.146
+      },
+      {
+        "w": "das",
+        "s": 2.193,
+        "e": 2.309
+      },
+      {
+        "w": "Land",
+        "s": 2.379,
+        "e": 2.553
+      },
+      {
+        "w": "zu",
+        "s": 2.611,
+        "e": 2.704
+      },
+      {
+        "w": "einer",
+        "s": 2.762,
+        "e": 2.925
+      },
+      {
+        "w": "genialen",
+        "s": 2.971,
+        "e": 3.505
+      },
+      {
+        "w": "Überlebensstrategie.",
+        "s": 3.586,
+        "e": 4.736
+      },
+      {
+        "w": "Wenn",
+        "s": 5.351,
+        "e": 5.514
+      },
+      {
+        "w": "du",
+        "s": 5.537,
+        "e": 5.618
+      },
+      {
+        "w": "kein",
+        "s": 5.676,
+        "e": 5.85
+      },
+      {
+        "w": "eigenes",
+        "s": 5.932,
+        "e": 6.326
+      },
+      {
+        "w": "Eisen",
+        "s": 6.419,
+        "e": 6.779
+      },
+      {
+        "w": "und",
+        "s": 6.872,
+        "e": 6.965
+      },
+      {
+        "w": "keine",
+        "s": 7.023,
+        "e": 7.244
+      },
+      {
+        "w": "Kohle",
+        "s": 7.302,
+        "e": 7.58
+      },
+      {
+        "w": "hast,",
+        "s": 7.615,
+        "e": 8.01
+      },
+      {
+        "w": "kannst",
+        "s": 8.219,
+        "e": 8.474
+      },
+      {
+        "w": "du",
+        "s": 8.497,
+        "e": 8.567
+      },
+      {
+        "w": "keine",
+        "s": 8.66,
+        "e": 8.973
+      },
+      {
+        "w": "billigen",
+        "s": 9.031,
+        "e": 9.357
+      },
+      {
+        "w": "Massenprodukte",
+        "s": 9.391,
+        "e": 10.065
+      },
+      {
+        "w": "bauen.",
+        "s": 10.123,
+        "e": 10.529
+      },
+      {
+        "w": "Du",
+        "s": 10.982,
+        "e": 11.086
+      },
+      {
+        "w": "musst",
+        "s": 11.121,
+        "e": 11.295
+      },
+      {
+        "w": "also",
+        "s": 11.353,
+        "e": 11.551
+      },
+      {
+        "w": "winzige",
+        "s": 11.667,
+        "e": 12.131
+      },
+      {
+        "w": "Mengen",
+        "s": 12.189,
+        "e": 12.433
+      },
+      {
+        "w": "Material",
+        "s": 12.48,
+        "e": 13.025
+      },
+      {
+        "w": "importieren",
+        "s": 13.083,
+        "e": 13.629
+      },
+      {
+        "w": "–",
+        "s": 13.803,
+        "e": 13.977
+      },
+      {
+        "w": "und",
+        "s": 14.151,
+        "e": 14.268
+      },
+      {
+        "w": "daraus",
+        "s": 14.314,
+        "e": 14.651
+      },
+      {
+        "w": "etwas",
+        "s": 14.72,
+        "e": 14.964
+      },
+      {
+        "w": "fertigen,",
+        "s": 15.034,
+        "e": 15.556
+      },
+      {
+        "w": "das",
+        "s": 15.614,
+        "e": 15.777
+      },
+      {
+        "w": "so",
+        "s": 15.823,
+        "e": 15.997
+      },
+      {
+        "w": "präzise",
+        "s": 16.056,
+        "e": 16.659
+      },
+      {
+        "w": "und",
+        "s": 16.717,
+        "e": 16.799
+      },
+      {
+        "w": "kompliziert",
+        "s": 16.857,
+        "e": 17.472
+      },
+      {
+        "w": "ist,",
+        "s": 17.542,
+        "e": 17.89
+      },
+      {
+        "w": "dass",
+        "s": 18.064,
+        "e": 18.215
+      },
+      {
+        "w": "die",
+        "s": 18.25,
+        "e": 18.32
+      },
+      {
+        "w": "ganze",
+        "s": 18.389,
+        "e": 18.749
+      },
+      {
+        "w": "Welt",
+        "s": 18.807,
+        "e": 19.051
+      },
+      {
+        "w": "ein",
+        "s": 19.109,
+        "e": 19.19
+      },
+      {
+        "w": "Vermögen",
+        "s": 19.248,
+        "e": 19.678
+      },
+      {
+        "w": "dafür",
+        "s": 19.701,
+        "e": 19.945
+      },
+      {
+        "w": "zahlt.",
+        "s": 20.003,
+        "e": 20.479
+      }
+    ]
+  },
+  "v014": {
+    "text": "Den ersten großen Schub brachten im sechzehnten Jahrhundert ausgerechnet Flüchtlinge: protestantische Hugenotten aus Frankreich. Sie brachten das Uhrmacherhandwerk nach Genf. Und als dort das strenge Tragen von Schmuck verboten wurde, verlegten sich die Goldschmiede auf etwas, das als nützlich galt – und deshalb erlaubt war: Uhren. In den langen, eingeschneiten Wintern im Juragebirge saßen dann tausende Bauern an ihren Werkbänken und fertigten winzige Zahnräder in Heimarbeit. Aus bitterer Winterlangeweile entstand eine Weltmarke.",
+    "key": "2840702:1797393909285",
+    "words": [
+      {
+        "w": "Den",
+        "s": 0.045,
+        "e": 0.208
+      },
+      {
+        "w": "ersten",
+        "s": 0.266,
+        "e": 0.579
+      },
+      {
+        "w": "großen",
+        "s": 0.614,
+        "e": 0.974
+      },
+      {
+        "w": "Schub",
+        "s": 1.021,
+        "e": 1.357
+      },
+      {
+        "w": "brachten",
+        "s": 1.508,
+        "e": 1.903
+      },
+      {
+        "w": "im",
+        "s": 1.938,
+        "e": 2.019
+      },
+      {
+        "w": "sechzehnten",
+        "s": 2.077,
+        "e": 2.565
+      },
+      {
+        "w": "Jahrhundert",
+        "s": 2.623,
+        "e": 3.099
+      },
+      {
+        "w": "ausgerechnet",
+        "s": 3.215,
+        "e": 3.865
+      },
+      {
+        "w": "Flüchtlinge:",
+        "s": 3.923,
+        "e": 4.608
+      },
+      {
+        "w": "protestantische",
+        "s": 5.003,
+        "e": 5.781
+      },
+      {
+        "w": "Hugenotten",
+        "s": 5.839,
+        "e": 6.384
+      },
+      {
+        "w": "aus",
+        "s": 6.442,
+        "e": 6.559
+      },
+      {
+        "w": "Frankreich.",
+        "s": 6.617,
+        "e": 7.325
+      },
+      {
+        "w": "Sie",
+        "s": 7.94,
+        "e": 8.079
+      },
+      {
+        "w": "brachten",
+        "s": 8.114,
+        "e": 8.451
+      },
+      {
+        "w": "das",
+        "s": 8.486,
+        "e": 8.602
+      },
+      {
+        "w": "Uhrmacherhandwerk",
+        "s": 8.718,
+        "e": 9.542
+      },
+      {
+        "w": "nach",
+        "s": 9.6,
+        "e": 9.751
+      },
+      {
+        "w": "Genf.",
+        "s": 9.798,
+        "e": 10.308
+      },
+      {
+        "w": "Und",
+        "s": 10.703,
+        "e": 10.843
+      },
+      {
+        "w": "als",
+        "s": 10.912,
+        "e": 11.063
+      },
+      {
+        "w": "dort",
+        "s": 11.11,
+        "e": 11.307
+      },
+      {
+        "w": "das",
+        "s": 11.33,
+        "e": 11.458
+      },
+      {
+        "w": "strenge",
+        "s": 11.493,
+        "e": 11.841
+      },
+      {
+        "w": "Tragen",
+        "s": 11.899,
+        "e": 12.247
+      },
+      {
+        "w": "von",
+        "s": 12.294,
+        "e": 12.445
+      },
+      {
+        "w": "Schmuck",
+        "s": 12.503,
+        "e": 12.781
+      },
+      {
+        "w": "verboten",
+        "s": 12.839,
+        "e": 13.269
+      },
+      {
+        "w": "wurde,",
+        "s": 13.315,
+        "e": 13.687
+      },
+      {
+        "w": "verlegten",
+        "s": 13.745,
+        "e": 14.221
+      },
+      {
+        "w": "sich",
+        "s": 14.267,
+        "e": 14.407
+      },
+      {
+        "w": "die",
+        "s": 14.453,
+        "e": 14.523
+      },
+      {
+        "w": "Goldschmiede",
+        "s": 14.569,
+        "e": 15.092
+      },
+      {
+        "w": "auf",
+        "s": 15.127,
+        "e": 15.22
+      },
+      {
+        "w": "etwas,",
+        "s": 15.301,
+        "e": 15.707
+      },
+      {
+        "w": "das",
+        "s": 15.742,
+        "e": 15.881
+      },
+      {
+        "w": "als",
+        "s": 15.951,
+        "e": 16.079
+      },
+      {
+        "w": "nützlich",
+        "s": 16.16,
+        "e": 16.555
+      },
+      {
+        "w": "galt",
+        "s": 16.613,
+        "e": 16.891
+      },
+      {
+        "w": "–",
+        "s": 17.042,
+        "e": 17.089
+      },
+      {
+        "w": "und",
+        "s": 17.425,
+        "e": 17.553
+      },
+      {
+        "w": "deshalb",
+        "s": 17.6,
+        "e": 18.006
+      },
+      {
+        "w": "erlaubt",
+        "s": 18.087,
+        "e": 18.412
+      },
+      {
+        "w": "war:",
+        "s": 18.459,
+        "e": 18.819
+      },
+      {
+        "w": "Uhren.",
+        "s": 18.993,
+        "e": 19.585
+      },
+      {
+        "w": "In",
+        "s": 19.922,
+        "e": 20.061
+      },
+      {
+        "w": "den",
+        "s": 20.096,
+        "e": 20.212
+      },
+      {
+        "w": "langen,",
+        "s": 20.293,
+        "e": 20.676
+      },
+      {
+        "w": "eingeschneiten",
+        "s": 20.746,
+        "e": 21.431
+      },
+      {
+        "w": "Wintern",
+        "s": 21.477,
+        "e": 21.837
+      },
+      {
+        "w": "im",
+        "s": 21.884,
+        "e": 21.953
+      },
+      {
+        "w": "Juragebirge",
+        "s": 22.023,
+        "e": 22.835
+      },
+      {
+        "w": "saßen",
+        "s": 22.928,
+        "e": 23.346
+      },
+      {
+        "w": "dann",
+        "s": 23.381,
+        "e": 23.52
+      },
+      {
+        "w": "tausende",
+        "s": 23.602,
+        "e": 24.101
+      },
+      {
+        "w": "Bauern",
+        "s": 24.171,
+        "e": 24.507
+      },
+      {
+        "w": "an",
+        "s": 24.565,
+        "e": 24.635
+      },
+      {
+        "w": "ihren",
+        "s": 24.681,
+        "e": 24.89
+      },
+      {
+        "w": "Werkbänken",
+        "s": 24.937,
+        "e": 25.599
+      },
+      {
+        "w": "und",
+        "s": 25.691,
+        "e": 25.831
+      },
+      {
+        "w": "fertigten",
+        "s": 25.889,
+        "e": 26.388
+      },
+      {
+        "w": "winzige",
+        "s": 26.458,
+        "e": 26.899
+      },
+      {
+        "w": "Zahnräder",
+        "s": 26.969,
+        "e": 27.514
+      },
+      {
+        "w": "in",
+        "s": 27.549,
+        "e": 27.63
+      },
+      {
+        "w": "Heimarbeit.",
+        "s": 27.688,
+        "e": 28.443
+      },
+      {
+        "w": "Aus",
+        "s": 28.896,
+        "e": 29.082
+      },
+      {
+        "w": "bitterer",
+        "s": 29.198,
+        "e": 29.604
+      },
+      {
+        "w": "Winterlangeweile",
+        "s": 29.674,
+        "e": 30.626
+      },
+      {
+        "w": "entstand",
+        "s": 30.684,
+        "e": 31.078
+      },
+      {
+        "w": "eine",
+        "s": 31.136,
+        "e": 31.276
+      },
+      {
+        "w": "Weltmarke.",
+        "s": 31.334,
+        "e": 32.112
+      }
+    ]
+  },
+  "v015": {
+    "text": "Dasselbe Prinzip wandten die Schweizer später auf fast jede Branche an. Aus kleinen Textilfärbereien in Basel wurden Pharmagiganten wie Roche und Novartis. Aus schlichten Werkstätten wurden Weltmarktführer für Präzisionsmaschinen, Medizintechnik und Lebensmittelkonzerne. Heute macht der Finanzsektor zwar noch etwa zehn Prozent der Schweizer Wirtschaftsleistung aus – der eigentliche Motor ist aber knallharte Hochtechnologie.",
+    "key": "2207866:1797393909289",
+    "words": [
+      {
+        "w": "Dasselbe",
+        "s": 0.045,
+        "e": 0.533
+      },
+      {
+        "w": "Prinzip",
+        "s": 0.568,
+        "e": 1.044
+      },
+      {
+        "w": "wandten",
+        "s": 1.137,
+        "e": 1.427
+      },
+      {
+        "w": "die",
+        "s": 1.473,
+        "e": 1.554
+      },
+      {
+        "w": "Schweizer",
+        "s": 1.589,
+        "e": 2.007
+      },
+      {
+        "w": "später",
+        "s": 2.054,
+        "e": 2.506
+      },
+      {
+        "w": "auf",
+        "s": 2.576,
+        "e": 2.692
+      },
+      {
+        "w": "fast",
+        "s": 2.739,
+        "e": 2.959
+      },
+      {
+        "w": "jede",
+        "s": 3.041,
+        "e": 3.261
+      },
+      {
+        "w": "Branche",
+        "s": 3.308,
+        "e": 3.667
+      },
+      {
+        "w": "an.",
+        "s": 3.725,
+        "e": 4.062
+      },
+      {
+        "w": "Aus",
+        "s": 4.456,
+        "e": 4.619
+      },
+      {
+        "w": "kleinen",
+        "s": 4.689,
+        "e": 5.049
+      },
+      {
+        "w": "Textilfärbereien",
+        "s": 5.095,
+        "e": 6.059
+      },
+      {
+        "w": "in",
+        "s": 6.117,
+        "e": 6.186
+      },
+      {
+        "w": "Basel",
+        "s": 6.256,
+        "e": 6.662
+      },
+      {
+        "w": "wurden",
+        "s": 6.72,
+        "e": 6.976
+      },
+      {
+        "w": "Pharmagiganten",
+        "s": 7.022,
+        "e": 7.916
+      },
+      {
+        "w": "wie",
+        "s": 7.974,
+        "e": 8.09
+      },
+      {
+        "w": "Roche",
+        "s": 8.148,
+        "e": 8.497
+      },
+      {
+        "w": "und",
+        "s": 8.59,
+        "e": 8.694
+      },
+      {
+        "w": "Novartis.",
+        "s": 8.752,
+        "e": 9.553
+      },
+      {
+        "w": "Aus",
+        "s": 10.006,
+        "e": 10.169
+      },
+      {
+        "w": "schlichten",
+        "s": 10.215,
+        "e": 10.61
+      },
+      {
+        "w": "Werkstätten",
+        "s": 10.656,
+        "e": 11.202
+      },
+      {
+        "w": "wurden",
+        "s": 11.26,
+        "e": 11.504
+      },
+      {
+        "w": "Weltmarktführer",
+        "s": 11.55,
+        "e": 12.328
+      },
+      {
+        "w": "für",
+        "s": 12.374,
+        "e": 12.502
+      },
+      {
+        "w": "Präzisionsmaschinen,",
+        "s": 12.525,
+        "e": 13.768
+      },
+      {
+        "w": "Medizintechnik",
+        "s": 13.826,
+        "e": 14.766
+      },
+      {
+        "w": "und",
+        "s": 14.859,
+        "e": 14.987
+      },
+      {
+        "w": "Lebensmittelkonzerne.",
+        "s": 15.068,
+        "e": 16.264
+      },
+      {
+        "w": "Heute",
+        "s": 16.786,
+        "e": 17.135
+      },
+      {
+        "w": "macht",
+        "s": 17.204,
+        "e": 17.378
+      },
+      {
+        "w": "der",
+        "s": 17.402,
+        "e": 17.483
+      },
+      {
+        "w": "Finanzsektor",
+        "s": 17.518,
+        "e": 18.203
+      },
+      {
+        "w": "zwar",
+        "s": 18.261,
+        "e": 18.435
+      },
+      {
+        "w": "noch",
+        "s": 18.47,
+        "e": 18.598
+      },
+      {
+        "w": "etwa",
+        "s": 18.644,
+        "e": 18.876
+      },
+      {
+        "w": "zehn",
+        "s": 18.946,
+        "e": 19.19
+      },
+      {
+        "w": "Prozent",
+        "s": 19.248,
+        "e": 19.701
+      },
+      {
+        "w": "der",
+        "s": 19.724,
+        "e": 19.805
+      },
+      {
+        "w": "Schweizer",
+        "s": 19.84,
+        "e": 20.188
+      },
+      {
+        "w": "Wirtschaftsleistung",
+        "s": 20.223,
+        "e": 20.989
+      },
+      {
+        "w": "aus",
+        "s": 21.059,
+        "e": 21.315
+      },
+      {
+        "w": "–",
+        "s": 21.489,
+        "e": 21.512
+      },
+      {
+        "w": "der",
+        "s": 21.686,
+        "e": 21.802
+      },
+      {
+        "w": "eigentliche",
+        "s": 21.86,
+        "e": 22.301
+      },
+      {
+        "w": "Motor",
+        "s": 22.348,
+        "e": 22.684
+      },
+      {
+        "w": "ist",
+        "s": 22.743,
+        "e": 22.882
+      },
+      {
+        "w": "aber",
+        "s": 22.928,
+        "e": 23.091
+      },
+      {
+        "w": "knallharte",
+        "s": 23.149,
+        "e": 23.892
+      },
+      {
+        "w": "Hochtechnologie.",
+        "s": 23.95,
+        "e": 24.937
+      }
+    ]
+  },
+  "v016": {
+    "text": "Und dann kam der zweite entscheidende Trumpf: die bewaffnete Neutralität. Seit achtzehnhundertfünfzehn hat die Schweiz keinen internationalen Krieg mehr geführt. Während im zwanzigsten Jahrhundert rundherum Städte in Schutt und Asche fielen, blieben Schweizer Fabriken, Brücken und Banken unversehrt. Kapital hasst Chaos – und liebt Stabilität. Also floss Geld aus aller Welt in den sicheren Hafen hinter den Bergen.",
+    "key": "2301006:1797393909293",
+    "words": [
+      {
+        "w": "Und",
+        "s": 0.045,
+        "e": 0.196
+      },
+      {
+        "w": "dann",
+        "s": 0.265,
+        "e": 0.474
+      },
+      {
+        "w": "kam",
+        "s": 0.555,
+        "e": 0.73
+      },
+      {
+        "w": "der",
+        "s": 0.776,
+        "e": 0.869
+      },
+      {
+        "w": "zweite",
+        "s": 0.939,
+        "e": 1.322
+      },
+      {
+        "w": "entscheidende",
+        "s": 1.368,
+        "e": 1.867
+      },
+      {
+        "w": "Trumpf:",
+        "s": 1.914,
+        "e": 2.39
+      },
+      {
+        "w": "die",
+        "s": 2.727,
+        "e": 2.866
+      },
+      {
+        "w": "bewaffnete",
+        "s": 2.912,
+        "e": 3.562
+      },
+      {
+        "w": "Neutralität.",
+        "s": 3.679,
+        "e": 4.689
+      },
+      {
+        "w": "Seit",
+        "s": 5.083,
+        "e": 5.315
+      },
+      {
+        "w": "achtzehnhundertfünfzehn",
+        "s": 5.432,
+        "e": 6.651
+      },
+      {
+        "w": "hat",
+        "s": 6.709,
+        "e": 6.813
+      },
+      {
+        "w": "die",
+        "s": 6.836,
+        "e": 6.906
+      },
+      {
+        "w": "Schweiz",
+        "s": 6.941,
+        "e": 7.278
+      },
+      {
+        "w": "keinen",
+        "s": 7.359,
+        "e": 7.765
+      },
+      {
+        "w": "internationalen",
+        "s": 7.823,
+        "e": 8.508
+      },
+      {
+        "w": "Krieg",
+        "s": 8.555,
+        "e": 8.775
+      },
+      {
+        "w": "mehr",
+        "s": 8.822,
+        "e": 8.926
+      },
+      {
+        "w": "geführt.",
+        "s": 8.961,
+        "e": 9.495
+      },
+      {
+        "w": "Während",
+        "s": 9.832,
+        "e": 10.134
+      },
+      {
+        "w": "im",
+        "s": 10.18,
+        "e": 10.25
+      },
+      {
+        "w": "zwanzigsten",
+        "s": 10.308,
+        "e": 10.83
+      },
+      {
+        "w": "Jahrhundert",
+        "s": 10.888,
+        "e": 11.341
+      },
+      {
+        "w": "rundherum",
+        "s": 11.399,
+        "e": 11.852
+      },
+      {
+        "w": "Städte",
+        "s": 11.922,
+        "e": 12.293
+      },
+      {
+        "w": "in",
+        "s": 12.339,
+        "e": 12.421
+      },
+      {
+        "w": "Schutt",
+        "s": 12.479,
+        "e": 12.734
+      },
+      {
+        "w": "und",
+        "s": 12.804,
+        "e": 12.897
+      },
+      {
+        "w": "Asche",
+        "s": 12.99,
+        "e": 13.199
+      },
+      {
+        "w": "fielen,",
+        "s": 13.257,
+        "e": 13.721
+      },
+      {
+        "w": "blieben",
+        "s": 13.93,
+        "e": 14.22
+      },
+      {
+        "w": "Schweizer",
+        "s": 14.244,
+        "e": 14.627
+      },
+      {
+        "w": "Fabriken,",
+        "s": 14.661,
+        "e": 15.37
+      },
+      {
+        "w": "Brücken",
+        "s": 15.521,
+        "e": 15.985
+      },
+      {
+        "w": "und",
+        "s": 16.101,
+        "e": 16.252
+      },
+      {
+        "w": "Banken",
+        "s": 16.333,
+        "e": 16.693
+      },
+      {
+        "w": "unversehrt.",
+        "s": 16.809,
+        "e": 17.587
+      },
+      {
+        "w": "Kapital",
+        "s": 17.924,
+        "e": 18.586
+      },
+      {
+        "w": "hasst",
+        "s": 18.702,
+        "e": 18.98
+      },
+      {
+        "w": "Chaos",
+        "s": 19.05,
+        "e": 19.456
+      },
+      {
+        "w": "–",
+        "s": 19.665,
+        "e": 19.747
+      },
+      {
+        "w": "und",
+        "s": 19.897,
+        "e": 20.072
+      },
+      {
+        "w": "liebt",
+        "s": 20.165,
+        "e": 20.466
+      },
+      {
+        "w": "Stabilität.",
+        "s": 20.501,
+        "e": 21.488
+      },
+      {
+        "w": "Also",
+        "s": 22.103,
+        "e": 22.487
+      },
+      {
+        "w": "floss",
+        "s": 22.568,
+        "e": 22.812
+      },
+      {
+        "w": "Geld",
+        "s": 22.881,
+        "e": 23.102
+      },
+      {
+        "w": "aus",
+        "s": 23.137,
+        "e": 23.241
+      },
+      {
+        "w": "aller",
+        "s": 23.322,
+        "e": 23.555
+      },
+      {
+        "w": "Welt",
+        "s": 23.589,
+        "e": 23.88
+      },
+      {
+        "w": "in",
+        "s": 23.949,
+        "e": 24.019
+      },
+      {
+        "w": "den",
+        "s": 24.042,
+        "e": 24.17
+      },
+      {
+        "w": "sicheren",
+        "s": 24.228,
+        "e": 24.623
+      },
+      {
+        "w": "Hafen",
+        "s": 24.681,
+        "e": 25.017
+      },
+      {
+        "w": "hinter",
+        "s": 25.052,
+        "e": 25.273
+      },
+      {
+        "w": "den",
+        "s": 25.296,
+        "e": 25.401
+      },
+      {
+        "w": "Bergen.",
+        "s": 25.459,
+        "e": 25.993
+      }
+    ]
+  },
+  "v017": {
+    "text": "Das Ergebnis klingt auf dem Papier wie das Paradies auf Erden: ein Medianlohn von rund sechstausendachthundert Franken im Monat, kaum Arbeitslosigkeit und eine der härtesten Währungen der Welt. Doch wer voller Euphorie mit diesem Traumgehalt in den ersten Schweizer Supermarkt spaziert, erlebt schon an der Käsetheke einen kleinen Kulturschock.",
+    "key": "1848276:1797393909296",
+    "words": [
+      {
+        "w": "Das",
+        "s": 0.045,
+        "e": 0.196
+      },
+      {
+        "w": "Ergebnis",
+        "s": 0.266,
+        "e": 0.753
+      },
+      {
+        "w": "klingt",
+        "s": 0.823,
+        "e": 1.067
+      },
+      {
+        "w": "auf",
+        "s": 1.102,
+        "e": 1.183
+      },
+      {
+        "w": "dem",
+        "s": 1.229,
+        "e": 1.311
+      },
+      {
+        "w": "Papier",
+        "s": 1.357,
+        "e": 1.752
+      },
+      {
+        "w": "wie",
+        "s": 1.81,
+        "e": 1.903
+      },
+      {
+        "w": "das",
+        "s": 1.938,
+        "e": 2.054
+      },
+      {
+        "w": "Paradies",
+        "s": 2.112,
+        "e": 2.623
+      },
+      {
+        "w": "auf",
+        "s": 2.681,
+        "e": 2.797
+      },
+      {
+        "w": "Erden:",
+        "s": 2.89,
+        "e": 3.4
+      },
+      {
+        "w": "ein",
+        "s": 3.795,
+        "e": 3.946
+      },
+      {
+        "w": "Medianlohn",
+        "s": 4.004,
+        "e": 4.759
+      },
+      {
+        "w": "von",
+        "s": 4.852,
+        "e": 5.014
+      },
+      {
+        "w": "rund",
+        "s": 5.072,
+        "e": 5.281
+      },
+      {
+        "w": "sechstausendachthundert",
+        "s": 5.339,
+        "e": 6.396
+      },
+      {
+        "w": "Franken",
+        "s": 6.442,
+        "e": 6.791
+      },
+      {
+        "w": "im",
+        "s": 6.825,
+        "e": 6.895
+      },
+      {
+        "w": "Monat,",
+        "s": 6.941,
+        "e": 7.568
+      },
+      {
+        "w": "kaum",
+        "s": 7.847,
+        "e": 8.126
+      },
+      {
+        "w": "Arbeitslosigkeit",
+        "s": 8.219,
+        "e": 9.229
+      },
+      {
+        "w": "und",
+        "s": 9.507,
+        "e": 9.728
+      },
+      {
+        "w": "eine",
+        "s": 9.844,
+        "e": 10.041
+      },
+      {
+        "w": "der",
+        "s": 10.088,
+        "e": 10.192
+      },
+      {
+        "w": "härtesten",
+        "s": 10.262,
+        "e": 10.784
+      },
+      {
+        "w": "Währungen",
+        "s": 10.842,
+        "e": 11.249
+      },
+      {
+        "w": "der",
+        "s": 11.295,
+        "e": 11.388
+      },
+      {
+        "w": "Welt.",
+        "s": 11.435,
+        "e": 11.934
+      },
+      {
+        "w": "Doch",
+        "s": 12.456,
+        "e": 12.654
+      },
+      {
+        "w": "wer",
+        "s": 12.7,
+        "e": 12.839
+      },
+      {
+        "w": "voller",
+        "s": 12.909,
+        "e": 13.199
+      },
+      {
+        "w": "Euphorie",
+        "s": 13.246,
+        "e": 13.791
+      },
+      {
+        "w": "mit",
+        "s": 13.838,
+        "e": 13.954
+      },
+      {
+        "w": "diesem",
+        "s": 13.977,
+        "e": 14.186
+      },
+      {
+        "w": "Traumgehalt",
+        "s": 14.244,
+        "e": 14.894
+      },
+      {
+        "w": "in",
+        "s": 14.941,
+        "e": 14.999
+      },
+      {
+        "w": "den",
+        "s": 15.034,
+        "e": 15.15
+      },
+      {
+        "w": "ersten",
+        "s": 15.231,
+        "e": 15.533
+      },
+      {
+        "w": "Schweizer",
+        "s": 15.568,
+        "e": 15.928
+      },
+      {
+        "w": "Supermarkt",
+        "s": 15.962,
+        "e": 16.45
+      },
+      {
+        "w": "spaziert,",
+        "s": 16.473,
+        "e": 17.135
+      },
+      {
+        "w": "erlebt",
+        "s": 17.379,
+        "e": 17.716
+      },
+      {
+        "w": "schon",
+        "s": 17.739,
+        "e": 17.959
+      },
+      {
+        "w": "an",
+        "s": 18.017,
+        "e": 18.075
+      },
+      {
+        "w": "der",
+        "s": 18.11,
+        "e": 18.192
+      },
+      {
+        "w": "Käsetheke",
+        "s": 18.25,
+        "e": 18.981
+      },
+      {
+        "w": "einen",
+        "s": 19.051,
+        "e": 19.26
+      },
+      {
+        "w": "kleinen",
+        "s": 19.341,
+        "e": 19.759
+      },
+      {
+        "w": "Kulturschock.",
+        "s": 19.829,
+        "e": 20.955
+      }
+    ]
+  },
+  "v018": {
+    "text": "Stell dir vor, du bist neu in Zürich, hast Hunger und bestellst dir in einem ganz normalen Lokal eine simple Pizza Margherita und ein Glas Wasser. Wenn die Rechnung kommt, musst du kurz blinzeln: dreißig Franken – umgerechnet mehr als dreißig Euro. Für Teig, Tomatensoße und Käse.",
+    "key": "1655028:1797393909299",
+    "words": [
+      {
+        "w": "Stell",
+        "s": 0.0,
+        "e": 0.29
+      },
+      {
+        "w": "dir",
+        "s": 0.313,
+        "e": 0.406
+      },
+      {
+        "w": "vor,",
+        "s": 0.453,
+        "e": 0.789
+      },
+      {
+        "w": "du",
+        "s": 0.824,
+        "e": 0.894
+      },
+      {
+        "w": "bist",
+        "s": 0.929,
+        "e": 1.115
+      },
+      {
+        "w": "neu",
+        "s": 1.231,
+        "e": 1.451
+      },
+      {
+        "w": "in",
+        "s": 1.498,
+        "e": 1.567
+      },
+      {
+        "w": "Zürich,",
+        "s": 1.625,
+        "e": 2.276
+      },
+      {
+        "w": "hast",
+        "s": 2.45,
+        "e": 2.67
+      },
+      {
+        "w": "Hunger",
+        "s": 2.728,
+        "e": 3.065
+      },
+      {
+        "w": "und",
+        "s": 3.181,
+        "e": 3.32
+      },
+      {
+        "w": "bestellst",
+        "s": 3.367,
+        "e": 3.773
+      },
+      {
+        "w": "dir",
+        "s": 3.796,
+        "e": 3.878
+      },
+      {
+        "w": "in",
+        "s": 3.901,
+        "e": 3.959
+      },
+      {
+        "w": "einem",
+        "s": 4.017,
+        "e": 4.191
+      },
+      {
+        "w": "ganz",
+        "s": 4.272,
+        "e": 4.551
+      },
+      {
+        "w": "normalen",
+        "s": 4.609,
+        "e": 5.004
+      },
+      {
+        "w": "Lokal",
+        "s": 5.05,
+        "e": 5.492
+      },
+      {
+        "w": "eine",
+        "s": 5.561,
+        "e": 5.735
+      },
+      {
+        "w": "simple",
+        "s": 5.793,
+        "e": 6.118
+      },
+      {
+        "w": "Pizza",
+        "s": 6.165,
+        "e": 6.42
+      },
+      {
+        "w": "Margherita",
+        "s": 6.478,
+        "e": 7.094
+      },
+      {
+        "w": "und",
+        "s": 7.488,
+        "e": 7.721
+      },
+      {
+        "w": "ein",
+        "s": 7.802,
+        "e": 7.895
+      },
+      {
+        "w": "Glas",
+        "s": 7.93,
+        "e": 8.139
+      },
+      {
+        "w": "Wasser.",
+        "s": 8.208,
+        "e": 8.766
+      },
+      {
+        "w": "Wenn",
+        "s": 9.16,
+        "e": 9.346
+      },
+      {
+        "w": "die",
+        "s": 9.369,
+        "e": 9.451
+      },
+      {
+        "w": "Rechnung",
+        "s": 9.497,
+        "e": 9.822
+      },
+      {
+        "w": "kommt,",
+        "s": 9.868,
+        "e": 10.286
+      },
+      {
+        "w": "musst",
+        "s": 10.356,
+        "e": 10.565
+      },
+      {
+        "w": "du",
+        "s": 10.588,
+        "e": 10.646
+      },
+      {
+        "w": "kurz",
+        "s": 10.693,
+        "e": 10.902
+      },
+      {
+        "w": "blinzeln:",
+        "s": 10.937,
+        "e": 11.61
+      },
+      {
+        "w": "dreißig",
+        "s": 11.854,
+        "e": 12.376
+      },
+      {
+        "w": "Franken",
+        "s": 12.411,
+        "e": 12.841
+      },
+      {
+        "w": "–",
+        "s": 13.015,
+        "e": 13.05
+      },
+      {
+        "w": "umgerechnet",
+        "s": 13.224,
+        "e": 13.85
+      },
+      {
+        "w": "mehr",
+        "s": 13.967,
+        "e": 14.234
+      },
+      {
+        "w": "als",
+        "s": 14.303,
+        "e": 14.454
+      },
+      {
+        "w": "dreißig",
+        "s": 14.512,
+        "e": 14.93
+      },
+      {
+        "w": "Euro.",
+        "s": 14.977,
+        "e": 15.487
+      },
+      {
+        "w": "Für",
+        "s": 15.882,
+        "e": 16.068
+      },
+      {
+        "w": "Teig,",
+        "s": 16.114,
+        "e": 16.625
+      },
+      {
+        "w": "Tomatensoße",
+        "s": 16.741,
+        "e": 17.659
+      },
+      {
+        "w": "und",
+        "s": 17.775,
+        "e": 17.984
+      },
+      {
+        "w": "Käse.",
+        "s": 18.076,
+        "e": 18.669
+      }
+    ]
+  },
+  "v019": {
+    "text": "Willkommen auf der berühmten Schweizer Hochpreisinsel. Ein Kilogramm Rindfleisch kann locker fünfzig Franken kosten, ein schneller Haarschnitt das Doppelte wie in Deutschland. Und für junge Familien wartet der größte Schock überhaupt: Ein Vollzeitplatz in einer Kindertagesstätte kostet in vielen Städten zweitausendfünfhundert Franken pro Monat – pro Kind.",
+    "key": "1789004:1797393909302",
+    "words": [
+      {
+        "w": "Willkommen",
+        "s": 0.045,
+        "e": 0.556
+      },
+      {
+        "w": "auf",
+        "s": 0.614,
+        "e": 0.707
+      },
+      {
+        "w": "der",
+        "s": 0.765,
+        "e": 0.835
+      },
+      {
+        "w": "berühmten",
+        "s": 0.881,
+        "e": 1.346
+      },
+      {
+        "w": "Schweizer",
+        "s": 1.392,
+        "e": 1.787
+      },
+      {
+        "w": "Hochpreisinsel.",
+        "s": 1.833,
+        "e": 2.832
+      },
+      {
+        "w": "Ein",
+        "s": 3.168,
+        "e": 3.354
+      },
+      {
+        "w": "Kilogramm",
+        "s": 3.424,
+        "e": 3.877
+      },
+      {
+        "w": "Rindfleisch",
+        "s": 3.935,
+        "e": 4.422
+      },
+      {
+        "w": "kann",
+        "s": 4.492,
+        "e": 4.643
+      },
+      {
+        "w": "locker",
+        "s": 4.713,
+        "e": 4.968
+      },
+      {
+        "w": "fünfzig",
+        "s": 5.049,
+        "e": 5.537
+      },
+      {
+        "w": "Franken",
+        "s": 5.572,
+        "e": 5.885
+      },
+      {
+        "w": "kosten,",
+        "s": 5.943,
+        "e": 6.512
+      },
+      {
+        "w": "ein",
+        "s": 6.686,
+        "e": 6.802
+      },
+      {
+        "w": "schneller",
+        "s": 6.849,
+        "e": 7.185
+      },
+      {
+        "w": "Haarschnitt",
+        "s": 7.22,
+        "e": 7.673
+      },
+      {
+        "w": "das",
+        "s": 7.754,
+        "e": 7.917
+      },
+      {
+        "w": "Doppelte",
+        "s": 7.998,
+        "e": 8.393
+      },
+      {
+        "w": "wie",
+        "s": 8.451,
+        "e": 8.567
+      },
+      {
+        "w": "in",
+        "s": 8.613,
+        "e": 8.671
+      },
+      {
+        "w": "Deutschland.",
+        "s": 8.718,
+        "e": 9.379
+      },
+      {
+        "w": "Und",
+        "s": 9.716,
+        "e": 9.867
+      },
+      {
+        "w": "für",
+        "s": 9.913,
+        "e": 10.018
+      },
+      {
+        "w": "junge",
+        "s": 10.053,
+        "e": 10.273
+      },
+      {
+        "w": "Familien",
+        "s": 10.32,
+        "e": 10.842
+      },
+      {
+        "w": "wartet",
+        "s": 10.912,
+        "e": 11.225
+      },
+      {
+        "w": "der",
+        "s": 11.249,
+        "e": 11.342
+      },
+      {
+        "w": "größte",
+        "s": 11.388,
+        "e": 11.783
+      },
+      {
+        "w": "Schock",
+        "s": 11.829,
+        "e": 12.027
+      },
+      {
+        "w": "überhaupt:",
+        "s": 12.085,
+        "e": 12.77
+      },
+      {
+        "w": "Ein",
+        "s": 13.106,
+        "e": 13.257
+      },
+      {
+        "w": "Vollzeitplatz",
+        "s": 13.338,
+        "e": 14.116
+      },
+      {
+        "w": "in",
+        "s": 14.174,
+        "e": 14.256
+      },
+      {
+        "w": "einer",
+        "s": 14.314,
+        "e": 14.488
+      },
+      {
+        "w": "Kindertagesstätte",
+        "s": 14.534,
+        "e": 15.509
+      },
+      {
+        "w": "kostet",
+        "s": 15.591,
+        "e": 15.951
+      },
+      {
+        "w": "in",
+        "s": 16.009,
+        "e": 16.067
+      },
+      {
+        "w": "vielen",
+        "s": 16.125,
+        "e": 16.427
+      },
+      {
+        "w": "Städten",
+        "s": 16.462,
+        "e": 16.81
+      },
+      {
+        "w": "zweitausendfünfhundert",
+        "s": 16.891,
+        "e": 18.052
+      },
+      {
+        "w": "Franken",
+        "s": 18.099,
+        "e": 18.424
+      },
+      {
+        "w": "pro",
+        "s": 18.482,
+        "e": 18.621
+      },
+      {
+        "w": "Monat",
+        "s": 18.679,
+        "e": 19.051
+      },
+      {
+        "w": "–",
+        "s": 19.225,
+        "e": 19.341
+      },
+      {
+        "w": "pro",
+        "s": 19.515,
+        "e": 19.689
+      },
+      {
+        "w": "Kind.",
+        "s": 19.747,
+        "e": 20.188
+      }
+    ]
+  },
+  "v020": {
+    "text": "Kein Wunder also, dass an jedem Samstagmorgen ein faszinierendes Schauspiel an der Grenze stattfindet. Ganze Kolonnen von Autos mit Schweizer Kennzeichen rollen nach Konstanz, Waldshut oder Lörrach. Die deutschen Supermärkte und Drogerien machen Milliardenumsätze mit Schweizer Einkaufstouristen, die sich an der Grenze sogar noch die deutsche Mehrwertsteuer zurückholen.",
+    "key": "1834074:1797393909305",
+    "words": [
+      {
+        "w": "Kein",
+        "s": 0.045,
+        "e": 0.254
+      },
+      {
+        "w": "Wunder",
+        "s": 0.312,
+        "e": 0.591
+      },
+      {
+        "w": "also,",
+        "s": 0.637,
+        "e": 1.032
+      },
+      {
+        "w": "dass",
+        "s": 1.09,
+        "e": 1.264
+      },
+      {
+        "w": "an",
+        "s": 1.31,
+        "e": 1.38
+      },
+      {
+        "w": "jedem",
+        "s": 1.473,
+        "e": 1.763
+      },
+      {
+        "w": "Samstagmorgen",
+        "s": 1.809,
+        "e": 2.541
+      },
+      {
+        "w": "ein",
+        "s": 2.61,
+        "e": 2.715
+      },
+      {
+        "w": "faszinierendes",
+        "s": 2.785,
+        "e": 3.725
+      },
+      {
+        "w": "Schauspiel",
+        "s": 3.76,
+        "e": 4.247
+      },
+      {
+        "w": "an",
+        "s": 4.294,
+        "e": 4.352
+      },
+      {
+        "w": "der",
+        "s": 4.387,
+        "e": 4.48
+      },
+      {
+        "w": "Grenze",
+        "s": 4.526,
+        "e": 4.839
+      },
+      {
+        "w": "stattfindet.",
+        "s": 4.874,
+        "e": 5.617
+      },
+      {
+        "w": "Ganze",
+        "s": 5.954,
+        "e": 6.314
+      },
+      {
+        "w": "Kolonnen",
+        "s": 6.372,
+        "e": 6.871
+      },
+      {
+        "w": "von",
+        "s": 6.929,
+        "e": 7.092
+      },
+      {
+        "w": "Autos",
+        "s": 7.161,
+        "e": 7.545
+      },
+      {
+        "w": "mit",
+        "s": 7.614,
+        "e": 7.73
+      },
+      {
+        "w": "Schweizer",
+        "s": 7.765,
+        "e": 8.172
+      },
+      {
+        "w": "Kennzeichen",
+        "s": 8.218,
+        "e": 8.798
+      },
+      {
+        "w": "rollen",
+        "s": 8.88,
+        "e": 9.124
+      },
+      {
+        "w": "nach",
+        "s": 9.147,
+        "e": 9.309
+      },
+      {
+        "w": "Konstanz,",
+        "s": 9.344,
+        "e": 10.076
+      },
+      {
+        "w": "Waldshut",
+        "s": 10.227,
+        "e": 10.772
+      },
+      {
+        "w": "oder",
+        "s": 10.842,
+        "e": 11.028
+      },
+      {
+        "w": "Lörrach.",
+        "s": 11.074,
+        "e": 11.643
+      },
+      {
+        "w": "Die",
+        "s": 12.038,
+        "e": 12.165
+      },
+      {
+        "w": "deutschen",
+        "s": 12.212,
+        "e": 12.537
+      },
+      {
+        "w": "Supermärkte",
+        "s": 12.583,
+        "e": 13.257
+      },
+      {
+        "w": "und",
+        "s": 13.315,
+        "e": 13.408
+      },
+      {
+        "w": "Drogerien",
+        "s": 13.431,
+        "e": 13.977
+      },
+      {
+        "w": "machen",
+        "s": 14.046,
+        "e": 14.29
+      },
+      {
+        "w": "Milliardenumsätze",
+        "s": 14.325,
+        "e": 15.277
+      },
+      {
+        "w": "mit",
+        "s": 15.324,
+        "e": 15.44
+      },
+      {
+        "w": "Schweizer",
+        "s": 15.474,
+        "e": 15.881
+      },
+      {
+        "w": "Einkaufstouristen,",
+        "s": 15.939,
+        "e": 17.042
+      },
+      {
+        "w": "die",
+        "s": 17.251,
+        "e": 17.367
+      },
+      {
+        "w": "sich",
+        "s": 17.402,
+        "e": 17.541
+      },
+      {
+        "w": "an",
+        "s": 17.587,
+        "e": 17.646
+      },
+      {
+        "w": "der",
+        "s": 17.68,
+        "e": 17.762
+      },
+      {
+        "w": "Grenze",
+        "s": 17.808,
+        "e": 18.18
+      },
+      {
+        "w": "sogar",
+        "s": 18.226,
+        "e": 18.481
+      },
+      {
+        "w": "noch",
+        "s": 18.516,
+        "e": 18.644
+      },
+      {
+        "w": "die",
+        "s": 18.679,
+        "e": 18.772
+      },
+      {
+        "w": "deutsche",
+        "s": 18.83,
+        "e": 19.166
+      },
+      {
+        "w": "Mehrwertsteuer",
+        "s": 19.248,
+        "e": 19.875
+      },
+      {
+        "w": "zurückholen.",
+        "s": 19.933,
+        "e": 20.699
+      }
+    ]
+  },
+  "v021": {
+    "text": "Trotzdem ziehen jedes Jahr zehntausende Menschen aus Deutschland genau dorthin – und die wenigsten wollen wieder zurück. Warum? Weil die Rechnung am Monatsende trotzdem aufgeht. Erstens ist die Kaufkraft trotz der absurden Preise im Schnitt deutlich höher als in den Nachbarländern. Und zweitens greift der Staat viel sanfter in dein Portemonnaie.",
+    "key": "1831076:1797393909309",
+    "words": [
+      {
+        "w": "Trotzdem",
+        "s": 0.045,
+        "e": 0.602
+      },
+      {
+        "w": "ziehen",
+        "s": 0.683,
+        "e": 0.939
+      },
+      {
+        "w": "jedes",
+        "s": 1.055,
+        "e": 1.357
+      },
+      {
+        "w": "Jahr",
+        "s": 1.438,
+        "e": 1.635
+      },
+      {
+        "w": "zehntausende",
+        "s": 1.728,
+        "e": 2.448
+      },
+      {
+        "w": "Menschen",
+        "s": 2.506,
+        "e": 2.808
+      },
+      {
+        "w": "aus",
+        "s": 2.866,
+        "e": 2.97
+      },
+      {
+        "w": "Deutschland",
+        "s": 3.028,
+        "e": 3.446
+      },
+      {
+        "w": "genau",
+        "s": 3.504,
+        "e": 3.876
+      },
+      {
+        "w": "dorthin",
+        "s": 3.934,
+        "e": 4.352
+      },
+      {
+        "w": "–",
+        "s": 4.526,
+        "e": 4.561
+      },
+      {
+        "w": "und",
+        "s": 4.898,
+        "e": 5.014
+      },
+      {
+        "w": "die",
+        "s": 5.049,
+        "e": 5.13
+      },
+      {
+        "w": "wenigsten",
+        "s": 5.176,
+        "e": 5.664
+      },
+      {
+        "w": "wollen",
+        "s": 5.722,
+        "e": 5.943
+      },
+      {
+        "w": "wieder",
+        "s": 6.001,
+        "e": 6.233
+      },
+      {
+        "w": "zurück.",
+        "s": 6.291,
+        "e": 6.848
+      },
+      {
+        "w": "Warum?",
+        "s": 7.185,
+        "e": 7.812
+      },
+      {
+        "w": "Weil",
+        "s": 8.149,
+        "e": 8.323
+      },
+      {
+        "w": "die",
+        "s": 8.358,
+        "e": 8.439
+      },
+      {
+        "w": "Rechnung",
+        "s": 8.485,
+        "e": 8.834
+      },
+      {
+        "w": "am",
+        "s": 8.903,
+        "e": 8.996
+      },
+      {
+        "w": "Monatsende",
+        "s": 9.031,
+        "e": 9.6
+      },
+      {
+        "w": "trotzdem",
+        "s": 9.658,
+        "e": 10.111
+      },
+      {
+        "w": "aufgeht.",
+        "s": 10.192,
+        "e": 10.854
+      },
+      {
+        "w": "Erstens",
+        "s": 11.249,
+        "e": 11.841
+      },
+      {
+        "w": "ist",
+        "s": 11.91,
+        "e": 12.05
+      },
+      {
+        "w": "die",
+        "s": 12.073,
+        "e": 12.154
+      },
+      {
+        "w": "Kaufkraft",
+        "s": 12.201,
+        "e": 12.735
+      },
+      {
+        "w": "trotz",
+        "s": 12.77,
+        "e": 13.06
+      },
+      {
+        "w": "der",
+        "s": 13.106,
+        "e": 13.211
+      },
+      {
+        "w": "absurden",
+        "s": 13.246,
+        "e": 13.663
+      },
+      {
+        "w": "Preise",
+        "s": 13.71,
+        "e": 14.081
+      },
+      {
+        "w": "im",
+        "s": 14.128,
+        "e": 14.209
+      },
+      {
+        "w": "Schnitt",
+        "s": 14.267,
+        "e": 14.534
+      },
+      {
+        "w": "deutlich",
+        "s": 14.65,
+        "e": 15.068
+      },
+      {
+        "w": "höher",
+        "s": 15.103,
+        "e": 15.405
+      },
+      {
+        "w": "als",
+        "s": 15.475,
+        "e": 15.591
+      },
+      {
+        "w": "in",
+        "s": 15.649,
+        "e": 15.707
+      },
+      {
+        "w": "den",
+        "s": 15.73,
+        "e": 15.835
+      },
+      {
+        "w": "Nachbarländern.",
+        "s": 15.858,
+        "e": 16.694
+      },
+      {
+        "w": "Und",
+        "s": 17.03,
+        "e": 17.181
+      },
+      {
+        "w": "zweitens",
+        "s": 17.228,
+        "e": 17.808
+      },
+      {
+        "w": "greift",
+        "s": 17.982,
+        "e": 18.284
+      },
+      {
+        "w": "der",
+        "s": 18.307,
+        "e": 18.389
+      },
+      {
+        "w": "Staat",
+        "s": 18.435,
+        "e": 18.714
+      },
+      {
+        "w": "viel",
+        "s": 18.795,
+        "e": 19.074
+      },
+      {
+        "w": "sanfter",
+        "s": 19.143,
+        "e": 19.562
+      },
+      {
+        "w": "in",
+        "s": 19.608,
+        "e": 19.678
+      },
+      {
+        "w": "dein",
+        "s": 19.736,
+        "e": 19.875
+      },
+      {
+        "w": "Portemonnaie.",
+        "s": 19.933,
+        "e": 20.665
+      }
+    ]
+  },
+  "v022": {
+    "text": "Die Einkommenssteuern liegen je nach Kanton oft nur halb so hoch wie in Deutschland. Dafür gilt in der Schweiz ein völlig anderer Gesellschaftsvertrag: weniger Staat, mehr Eigenverantwortung. Deine Krankenversicherung zahlst du komplett selbst – ohne Arbeitgeberanteil. Es gibt keinen endlosen Kündigungsschutz wie in Deutschland, und wer nicht arbeitet, bekommt deutlich schneller Druck. Das System belohnt Leistung gnadenlos – erwartet aber, dass du dein Leben selbst im Griff hast.",
+    "key": "2579540:1797393909312",
+    "words": [
+      {
+        "w": "Die",
+        "s": 0.045,
+        "e": 0.196
+      },
+      {
+        "w": "Einkommenssteuern",
+        "s": 0.254,
+        "e": 1.102
+      },
+      {
+        "w": "liegen",
+        "s": 1.171,
+        "e": 1.404
+      },
+      {
+        "w": "je",
+        "s": 1.485,
+        "e": 1.601
+      },
+      {
+        "w": "nach",
+        "s": 1.647,
+        "e": 1.81
+      },
+      {
+        "w": "Kanton",
+        "s": 1.845,
+        "e": 2.379
+      },
+      {
+        "w": "oft",
+        "s": 2.495,
+        "e": 2.727
+      },
+      {
+        "w": "nur",
+        "s": 2.785,
+        "e": 2.901
+      },
+      {
+        "w": "halb",
+        "s": 2.959,
+        "e": 3.134
+      },
+      {
+        "w": "so",
+        "s": 3.18,
+        "e": 3.261
+      },
+      {
+        "w": "hoch",
+        "s": 3.331,
+        "e": 3.517
+      },
+      {
+        "w": "wie",
+        "s": 3.563,
+        "e": 3.656
+      },
+      {
+        "w": "in",
+        "s": 3.691,
+        "e": 3.749
+      },
+      {
+        "w": "Deutschland.",
+        "s": 3.807,
+        "e": 4.492
+      },
+      {
+        "w": "Dafür",
+        "s": 4.945,
+        "e": 5.386
+      },
+      {
+        "w": "gilt",
+        "s": 5.444,
+        "e": 5.606
+      },
+      {
+        "w": "in",
+        "s": 5.653,
+        "e": 5.699
+      },
+      {
+        "w": "der",
+        "s": 5.734,
+        "e": 5.815
+      },
+      {
+        "w": "Schweiz",
+        "s": 5.85,
+        "e": 6.21
+      },
+      {
+        "w": "ein",
+        "s": 6.28,
+        "e": 6.396
+      },
+      {
+        "w": "völlig",
+        "s": 6.489,
+        "e": 6.907
+      },
+      {
+        "w": "anderer",
+        "s": 6.988,
+        "e": 7.313
+      },
+      {
+        "w": "Gesellschaftsvertrag:",
+        "s": 7.36,
+        "e": 8.579
+      },
+      {
+        "w": "weniger",
+        "s": 8.857,
+        "e": 9.252
+      },
+      {
+        "w": "Staat,",
+        "s": 9.287,
+        "e": 9.821
+      },
+      {
+        "w": "mehr",
+        "s": 9.995,
+        "e": 10.25
+      },
+      {
+        "w": "Eigenverantwortung.",
+        "s": 10.332,
+        "e": 11.4
+      },
+      {
+        "w": "Deine",
+        "s": 11.736,
+        "e": 11.968
+      },
+      {
+        "w": "Krankenversicherung",
+        "s": 12.015,
+        "e": 12.886
+      },
+      {
+        "w": "zahlst",
+        "s": 12.967,
+        "e": 13.234
+      },
+      {
+        "w": "du",
+        "s": 13.257,
+        "e": 13.338
+      },
+      {
+        "w": "komplett",
+        "s": 13.455,
+        "e": 13.977
+      },
+      {
+        "w": "selbst",
+        "s": 14.047,
+        "e": 14.499
+      },
+      {
+        "w": "–",
+        "s": 14.65,
+        "e": 14.697
+      },
+      {
+        "w": "ohne",
+        "s": 14.941,
+        "e": 15.301
+      },
+      {
+        "w": "Arbeitgeberanteil.",
+        "s": 15.382,
+        "e": 16.659
+      },
+      {
+        "w": "Es",
+        "s": 17.112,
+        "e": 17.274
+      },
+      {
+        "w": "gibt",
+        "s": 17.321,
+        "e": 17.518
+      },
+      {
+        "w": "keinen",
+        "s": 17.564,
+        "e": 17.901
+      },
+      {
+        "w": "endlosen",
+        "s": 18.017,
+        "e": 18.528
+      },
+      {
+        "w": "Kündigungsschutz",
+        "s": 18.575,
+        "e": 19.283
+      },
+      {
+        "w": "wie",
+        "s": 19.341,
+        "e": 19.445
+      },
+      {
+        "w": "in",
+        "s": 19.468,
+        "e": 19.515
+      },
+      {
+        "w": "Deutschland,",
+        "s": 19.573,
+        "e": 20.246
+      },
+      {
+        "w": "und",
+        "s": 20.525,
+        "e": 20.641
+      },
+      {
+        "w": "wer",
+        "s": 20.688,
+        "e": 20.792
+      },
+      {
+        "w": "nicht",
+        "s": 20.827,
+        "e": 20.978
+      },
+      {
+        "w": "arbeitet,",
+        "s": 21.036,
+        "e": 21.616
+      },
+      {
+        "w": "bekommt",
+        "s": 21.674,
+        "e": 22.023
+      },
+      {
+        "w": "deutlich",
+        "s": 22.069,
+        "e": 22.475
+      },
+      {
+        "w": "schneller",
+        "s": 22.499,
+        "e": 22.835
+      },
+      {
+        "w": "Druck.",
+        "s": 22.882,
+        "e": 23.335
+      },
+      {
+        "w": "Das",
+        "s": 23.671,
+        "e": 23.845
+      },
+      {
+        "w": "System",
+        "s": 23.869,
+        "e": 24.24
+      },
+      {
+        "w": "belohnt",
+        "s": 24.287,
+        "e": 24.6
+      },
+      {
+        "w": "Leistung",
+        "s": 24.67,
+        "e": 25.041
+      },
+      {
+        "w": "gnadenlos",
+        "s": 25.076,
+        "e": 25.761
+      },
+      {
+        "w": "–",
+        "s": 25.97,
+        "e": 26.179
+      },
+      {
+        "w": "erwartet",
+        "s": 26.26,
+        "e": 26.713
+      },
+      {
+        "w": "aber,",
+        "s": 26.783,
+        "e": 27.108
+      },
+      {
+        "w": "dass",
+        "s": 27.178,
+        "e": 27.34
+      },
+      {
+        "w": "du",
+        "s": 27.375,
+        "e": 27.433
+      },
+      {
+        "w": "dein",
+        "s": 27.48,
+        "e": 27.607
+      },
+      {
+        "w": "Leben",
+        "s": 27.677,
+        "e": 27.909
+      },
+      {
+        "w": "selbst",
+        "s": 27.967,
+        "e": 28.292
+      },
+      {
+        "w": "im",
+        "s": 28.327,
+        "e": 28.397
+      },
+      {
+        "w": "Griff",
+        "s": 28.443,
+        "e": 28.664
+      },
+      {
+        "w": "hast.",
+        "s": 28.71,
+        "e": 29.151
+      }
+    ]
+  },
+  "v023": {
+    "text": "Wer so viel Eigenverantwortung hat und so wenig Steuern zahlt, müsste eigentlich in absoluter persönlicher Freiheit leben, oder? Nun ja – genau diesen Gedanken solltest du dir verkneifen, wenn du am Sonntag den Rasen mähen willst oder deinen Müll im falschen Beutel entsorgst.",
+    "key": "1443750:1797393909316",
+    "words": [
+      {
+        "w": "Wer",
+        "s": 0.045,
+        "e": 0.219
+      },
+      {
+        "w": "so",
+        "s": 0.289,
+        "e": 0.428
+      },
+      {
+        "w": "viel",
+        "s": 0.498,
+        "e": 0.66
+      },
+      {
+        "w": "Eigenverantwortung",
+        "s": 0.741,
+        "e": 1.612
+      },
+      {
+        "w": "hat",
+        "s": 1.658,
+        "e": 1.891
+      },
+      {
+        "w": "und",
+        "s": 2.042,
+        "e": 2.158
+      },
+      {
+        "w": "so",
+        "s": 2.193,
+        "e": 2.262
+      },
+      {
+        "w": "wenig",
+        "s": 2.32,
+        "e": 2.541
+      },
+      {
+        "w": "Steuern",
+        "s": 2.564,
+        "e": 2.924
+      },
+      {
+        "w": "zahlt,",
+        "s": 3.005,
+        "e": 3.528
+      },
+      {
+        "w": "müsste",
+        "s": 3.737,
+        "e": 4.004
+      },
+      {
+        "w": "eigentlich",
+        "s": 4.073,
+        "e": 4.503
+      },
+      {
+        "w": "in",
+        "s": 4.573,
+        "e": 4.642
+      },
+      {
+        "w": "absoluter",
+        "s": 4.758,
+        "e": 5.339
+      },
+      {
+        "w": "persönlicher",
+        "s": 5.385,
+        "e": 5.943
+      },
+      {
+        "w": "Freiheit",
+        "s": 5.989,
+        "e": 6.384
+      },
+      {
+        "w": "leben,",
+        "s": 6.442,
+        "e": 6.709
+      },
+      {
+        "w": "oder?",
+        "s": 6.744,
+        "e": 7.185
+      },
+      {
+        "w": "Nun",
+        "s": 7.638,
+        "e": 7.835
+      },
+      {
+        "w": "ja",
+        "s": 7.916,
+        "e": 8.137
+      },
+      {
+        "w": "–",
+        "s": 8.381,
+        "e": 8.462
+      },
+      {
+        "w": "genau",
+        "s": 8.671,
+        "e": 9.031
+      },
+      {
+        "w": "diesen",
+        "s": 9.124,
+        "e": 9.414
+      },
+      {
+        "w": "Gedanken",
+        "s": 9.449,
+        "e": 9.925
+      },
+      {
+        "w": "solltest",
+        "s": 9.983,
+        "e": 10.319
+      },
+      {
+        "w": "du",
+        "s": 10.342,
+        "e": 10.389
+      },
+      {
+        "w": "dir",
+        "s": 10.435,
+        "e": 10.528
+      },
+      {
+        "w": "verkneifen,",
+        "s": 10.574,
+        "e": 11.341
+      },
+      {
+        "w": "wenn",
+        "s": 11.457,
+        "e": 11.608
+      },
+      {
+        "w": "du",
+        "s": 11.631,
+        "e": 11.689
+      },
+      {
+        "w": "am",
+        "s": 11.735,
+        "e": 11.817
+      },
+      {
+        "w": "Sonntag",
+        "s": 11.875,
+        "e": 12.211
+      },
+      {
+        "w": "den",
+        "s": 12.258,
+        "e": 12.362
+      },
+      {
+        "w": "Rasen",
+        "s": 12.432,
+        "e": 12.769
+      },
+      {
+        "w": "mähen",
+        "s": 12.815,
+        "e": 13.013
+      },
+      {
+        "w": "willst",
+        "s": 13.059,
+        "e": 13.442
+      },
+      {
+        "w": "oder",
+        "s": 13.686,
+        "e": 13.976
+      },
+      {
+        "w": "deinen",
+        "s": 14.023,
+        "e": 14.255
+      },
+      {
+        "w": "Müll",
+        "s": 14.313,
+        "e": 14.533
+      },
+      {
+        "w": "im",
+        "s": 14.603,
+        "e": 14.673
+      },
+      {
+        "w": "falschen",
+        "s": 14.754,
+        "e": 15.102
+      },
+      {
+        "w": "Beutel",
+        "s": 15.16,
+        "e": 15.462
+      },
+      {
+        "w": "entsorgst.",
+        "s": 15.509,
+        "e": 16.368
+      }
+    ]
+  },
+  "v024": {
+    "text": "Die Schweiz ist vielleicht das einzige Land der Welt, in dem dein Hausmüll eine polizeiliche Ermittlung auslösen kann. In fast allen Gemeinden musst du spezielle, gebührenpflichtige Müllsäcke kaufen – den berühmten Züri-Sack etwa. Wer versucht, ein paar Franken zu sparen und seinen Abfall in einem normalen schwarzen Beutel abstellt, riskiert Besuch von der Müllpolizei. Kontrolleure schneiden die illegalen Säcke tatsächlich auf, suchen nach alten Briefumschlägen oder Rechnungen mit deiner Adresse – und schicken dir ein sattes Bußgeld von mehreren hundert Franken.",
+    "key": "2781432:1797393909320",
+    "words": [
+      {
+        "w": "Die",
+        "s": 0.0,
+        "e": 0.163
+      },
+      {
+        "w": "Schweiz",
+        "s": 0.197,
+        "e": 0.58
+      },
+      {
+        "w": "ist",
+        "s": 0.639,
+        "e": 0.766
+      },
+      {
+        "w": "vielleicht",
+        "s": 0.824,
+        "e": 1.207
+      },
+      {
+        "w": "das",
+        "s": 1.231,
+        "e": 1.382
+      },
+      {
+        "w": "einzige",
+        "s": 1.533,
+        "e": 1.997
+      },
+      {
+        "w": "Land",
+        "s": 2.043,
+        "e": 2.218
+      },
+      {
+        "w": "der",
+        "s": 2.264,
+        "e": 2.357
+      },
+      {
+        "w": "Welt,",
+        "s": 2.415,
+        "e": 2.705
+      },
+      {
+        "w": "in",
+        "s": 2.728,
+        "e": 2.786
+      },
+      {
+        "w": "dem",
+        "s": 2.833,
+        "e": 2.961
+      },
+      {
+        "w": "dein",
+        "s": 3.007,
+        "e": 3.135
+      },
+      {
+        "w": "Hausmüll",
+        "s": 3.193,
+        "e": 3.692
+      },
+      {
+        "w": "eine",
+        "s": 3.75,
+        "e": 3.889
+      },
+      {
+        "w": "polizeiliche",
+        "s": 3.936,
+        "e": 4.598
+      },
+      {
+        "w": "Ermittlung",
+        "s": 4.632,
+        "e": 5.016
+      },
+      {
+        "w": "auslösen",
+        "s": 5.062,
+        "e": 5.515
+      },
+      {
+        "w": "kann.",
+        "s": 5.561,
+        "e": 5.921
+      },
+      {
+        "w": "In",
+        "s": 6.374,
+        "e": 6.502
+      },
+      {
+        "w": "fast",
+        "s": 6.56,
+        "e": 6.792
+      },
+      {
+        "w": "allen",
+        "s": 6.908,
+        "e": 7.175
+      },
+      {
+        "w": "Gemeinden",
+        "s": 7.221,
+        "e": 7.709
+      },
+      {
+        "w": "musst",
+        "s": 7.755,
+        "e": 7.953
+      },
+      {
+        "w": "du",
+        "s": 7.976,
+        "e": 8.046
+      },
+      {
+        "w": "spezielle,",
+        "s": 8.081,
+        "e": 8.777
+      },
+      {
+        "w": "gebührenpflichtige",
+        "s": 8.824,
+        "e": 9.81
+      },
+      {
+        "w": "Müllsäcke",
+        "s": 9.857,
+        "e": 10.298
+      },
+      {
+        "w": "kaufen",
+        "s": 10.344,
+        "e": 10.728
+      },
+      {
+        "w": "–",
+        "s": 10.879,
+        "e": 10.948
+      },
+      {
+        "w": "den",
+        "s": 11.157,
+        "e": 11.343
+      },
+      {
+        "w": "berühmten",
+        "s": 11.389,
+        "e": 11.819
+      },
+      {
+        "w": "Züri-Sack",
+        "s": 11.865,
+        "e": 12.399
+      },
+      {
+        "w": "etwa.",
+        "s": 12.469,
+        "e": 12.933
+      },
+      {
+        "w": "Wer",
+        "s": 13.328,
+        "e": 13.502
+      },
+      {
+        "w": "versucht,",
+        "s": 13.56,
+        "e": 13.99
+      },
+      {
+        "w": "ein",
+        "s": 14.013,
+        "e": 14.082
+      },
+      {
+        "w": "paar",
+        "s": 14.129,
+        "e": 14.257
+      },
+      {
+        "w": "Franken",
+        "s": 14.291,
+        "e": 14.651
+      },
+      {
+        "w": "zu",
+        "s": 14.698,
+        "e": 14.802
+      },
+      {
+        "w": "sparen",
+        "s": 14.849,
+        "e": 15.301
+      },
+      {
+        "w": "und",
+        "s": 15.394,
+        "e": 15.487
+      },
+      {
+        "w": "seinen",
+        "s": 15.522,
+        "e": 15.766
+      },
+      {
+        "w": "Abfall",
+        "s": 15.847,
+        "e": 16.23
+      },
+      {
+        "w": "in",
+        "s": 16.3,
+        "e": 16.346
+      },
+      {
+        "w": "einem",
+        "s": 16.416,
+        "e": 16.567
+      },
+      {
+        "w": "normalen",
+        "s": 16.613,
+        "e": 17.078
+      },
+      {
+        "w": "schwarzen",
+        "s": 17.113,
+        "e": 17.542
+      },
+      {
+        "w": "Beutel",
+        "s": 17.6,
+        "e": 17.902
+      },
+      {
+        "w": "abstellt,",
+        "s": 17.96,
+        "e": 18.552
+      },
+      {
+        "w": "riskiert",
+        "s": 18.761,
+        "e": 19.121
+      },
+      {
+        "w": "Besuch",
+        "s": 19.168,
+        "e": 19.551
+      },
+      {
+        "w": "von",
+        "s": 19.609,
+        "e": 19.737
+      },
+      {
+        "w": "der",
+        "s": 19.771,
+        "e": 19.853
+      },
+      {
+        "w": "Müllpolizei.",
+        "s": 19.899,
+        "e": 20.735
+      },
+      {
+        "w": "Kontrolleure",
+        "s": 21.13,
+        "e": 21.745
+      },
+      {
+        "w": "schneiden",
+        "s": 21.78,
+        "e": 22.128
+      },
+      {
+        "w": "die",
+        "s": 22.163,
+        "e": 22.244
+      },
+      {
+        "w": "illegalen",
+        "s": 22.291,
+        "e": 22.732
+      },
+      {
+        "w": "Säcke",
+        "s": 22.79,
+        "e": 23.034
+      },
+      {
+        "w": "tatsächlich",
+        "s": 23.092,
+        "e": 23.672
+      },
+      {
+        "w": "auf,",
+        "s": 23.754,
+        "e": 24.183
+      },
+      {
+        "w": "suchen",
+        "s": 24.52,
+        "e": 24.868
+      },
+      {
+        "w": "nach",
+        "s": 24.891,
+        "e": 25.065
+      },
+      {
+        "w": "alten",
+        "s": 25.124,
+        "e": 25.356
+      },
+      {
+        "w": "Briefumschlägen",
+        "s": 25.402,
+        "e": 26.192
+      },
+      {
+        "w": "oder",
+        "s": 26.273,
+        "e": 26.494
+      },
+      {
+        "w": "Rechnungen",
+        "s": 26.54,
+        "e": 26.97
+      },
+      {
+        "w": "mit",
+        "s": 27.016,
+        "e": 27.121
+      },
+      {
+        "w": "deiner",
+        "s": 27.144,
+        "e": 27.365
+      },
+      {
+        "w": "Adresse",
+        "s": 27.399,
+        "e": 27.864
+      },
+      {
+        "w": "–",
+        "s": 28.038,
+        "e": 28.073
+      },
+      {
+        "w": "und",
+        "s": 28.189,
+        "e": 28.317
+      },
+      {
+        "w": "schicken",
+        "s": 28.351,
+        "e": 28.607
+      },
+      {
+        "w": "dir",
+        "s": 28.642,
+        "e": 28.735
+      },
+      {
+        "w": "ein",
+        "s": 28.781,
+        "e": 28.862
+      },
+      {
+        "w": "sattes",
+        "s": 28.943,
+        "e": 29.28
+      },
+      {
+        "w": "Bußgeld",
+        "s": 29.35,
+        "e": 29.826
+      },
+      {
+        "w": "von",
+        "s": 29.872,
+        "e": 30.012
+      },
+      {
+        "w": "mehreren",
+        "s": 30.081,
+        "e": 30.499
+      },
+      {
+        "w": "hundert",
+        "s": 30.534,
+        "e": 30.801
+      },
+      {
+        "w": "Franken.",
+        "s": 30.859,
+        "e": 31.44
+      }
+    ]
+  },
+  "v025": {
+    "text": "Dazu kommt die legendäre Schweizer Nachtruhe. Ab zweiundzwanzig Uhr herrscht in vielen Mietshäusern strikte Stille – und am Sonntag sind Rasenmähen, Bohren oder Altglas einwerfen fast schon ein soziales Kapitalverbrechen. Für Außenstehende wirkt das oft spießig. Aber genau diese kollektive Disziplin sorgt für etwas, wovon Reisende in Deutschland inzwischen nur noch träumen können.",
+    "key": "1960024:1797393909325",
+    "words": [
+      {
+        "w": "Dazu",
+        "s": 0.045,
+        "e": 0.405
+      },
+      {
+        "w": "kommt",
+        "s": 0.486,
+        "e": 0.649
+      },
+      {
+        "w": "die",
+        "s": 0.672,
+        "e": 0.742
+      },
+      {
+        "w": "legendäre",
+        "s": 0.788,
+        "e": 1.311
+      },
+      {
+        "w": "Schweizer",
+        "s": 1.357,
+        "e": 1.764
+      },
+      {
+        "w": "Nachtruhe.",
+        "s": 1.81,
+        "e": 2.46
+      },
+      {
+        "w": "Ab",
+        "s": 2.797,
+        "e": 2.948
+      },
+      {
+        "w": "zweiundzwanzig",
+        "s": 3.006,
+        "e": 3.668
+      },
+      {
+        "w": "Uhr",
+        "s": 3.726,
+        "e": 3.935
+      },
+      {
+        "w": "herrscht",
+        "s": 4.004,
+        "e": 4.271
+      },
+      {
+        "w": "in",
+        "s": 4.318,
+        "e": 4.387
+      },
+      {
+        "w": "vielen",
+        "s": 4.457,
+        "e": 4.771
+      },
+      {
+        "w": "Mietshäusern",
+        "s": 4.817,
+        "e": 5.363
+      },
+      {
+        "w": "strikte",
+        "s": 5.409,
+        "e": 5.815
+      },
+      {
+        "w": "Stille",
+        "s": 5.862,
+        "e": 6.199
+      },
+      {
+        "w": "–",
+        "s": 6.408,
+        "e": 6.431
+      },
+      {
+        "w": "und",
+        "s": 6.605,
+        "e": 6.744
+      },
+      {
+        "w": "am",
+        "s": 6.779,
+        "e": 6.86
+      },
+      {
+        "w": "Sonntag",
+        "s": 6.907,
+        "e": 7.29
+      },
+      {
+        "w": "sind",
+        "s": 7.325,
+        "e": 7.452
+      },
+      {
+        "w": "Rasenmähen,",
+        "s": 7.534,
+        "e": 8.358
+      },
+      {
+        "w": "Bohren",
+        "s": 8.474,
+        "e": 8.939
+      },
+      {
+        "w": "oder",
+        "s": 9.031,
+        "e": 9.252
+      },
+      {
+        "w": "Altglas",
+        "s": 9.298,
+        "e": 9.763
+      },
+      {
+        "w": "einwerfen",
+        "s": 9.844,
+        "e": 10.355
+      },
+      {
+        "w": "fast",
+        "s": 10.425,
+        "e": 10.692
+      },
+      {
+        "w": "schon",
+        "s": 10.715,
+        "e": 10.924
+      },
+      {
+        "w": "ein",
+        "s": 10.982,
+        "e": 11.063
+      },
+      {
+        "w": "soziales",
+        "s": 11.098,
+        "e": 11.586
+      },
+      {
+        "w": "Kapitalverbrechen.",
+        "s": 11.644,
+        "e": 12.747
+      },
+      {
+        "w": "Für",
+        "s": 13.199,
+        "e": 13.362
+      },
+      {
+        "w": "Außenstehende",
+        "s": 13.385,
+        "e": 14.035
+      },
+      {
+        "w": "wirkt",
+        "s": 14.093,
+        "e": 14.267
+      },
+      {
+        "w": "das",
+        "s": 14.291,
+        "e": 14.407
+      },
+      {
+        "w": "oft",
+        "s": 14.488,
+        "e": 14.697
+      },
+      {
+        "w": "spießig.",
+        "s": 14.72,
+        "e": 15.463
+      },
+      {
+        "w": "Aber",
+        "s": 15.742,
+        "e": 15.974
+      },
+      {
+        "w": "genau",
+        "s": 16.009,
+        "e": 16.311
+      },
+      {
+        "w": "diese",
+        "s": 16.392,
+        "e": 16.682
+      },
+      {
+        "w": "kollektive",
+        "s": 16.74,
+        "e": 17.309
+      },
+      {
+        "w": "Disziplin",
+        "s": 17.356,
+        "e": 17.948
+      },
+      {
+        "w": "sorgt",
+        "s": 18.006,
+        "e": 18.25
+      },
+      {
+        "w": "für",
+        "s": 18.273,
+        "e": 18.389
+      },
+      {
+        "w": "etwas,",
+        "s": 18.412,
+        "e": 18.946
+      },
+      {
+        "w": "wovon",
+        "s": 19.028,
+        "e": 19.329
+      },
+      {
+        "w": "Reisende",
+        "s": 19.411,
+        "e": 19.805
+      },
+      {
+        "w": "in",
+        "s": 19.852,
+        "e": 19.921
+      },
+      {
+        "w": "Deutschland",
+        "s": 19.979,
+        "e": 20.444
+      },
+      {
+        "w": "inzwischen",
+        "s": 20.502,
+        "e": 20.908
+      },
+      {
+        "w": "nur",
+        "s": 20.955,
+        "e": 21.117
+      },
+      {
+        "w": "noch",
+        "s": 21.14,
+        "e": 21.28
+      },
+      {
+        "w": "träumen",
+        "s": 21.326,
+        "e": 21.651
+      },
+      {
+        "w": "können.",
+        "s": 21.698,
+        "e": 22.127
+      }
+    ]
+  },
+  "v026": {
+    "text": "Schau dir die Schweizer Bundesbahnen an. Die SBB betreiben das dichteste Schienennetz Europas – und erreichen eine Pünktlichkeit von über dreiundneunzig Prozent. Und der eigentliche Clou: In der Schweiz gilt ein Zug bereits ab drei Minuten Verspätung als unpünktlich. Bei der Deutschen Bahn zählt er erst ab sechs Minuten als verspätet – und kommt trotzdem deutlich seltener pünktlich an. Wenn ein ICE aus Deutschland zu stark verspätet an der Schweizer Grenze ankommt, lassen ihn die Schweizer manchmal gar nicht erst weiterfahren, damit er ihren eigenen Taktfahrplan nicht zerschießt.",
+    "key": "2927666:1797393909330",
+    "words": [
+      {
+        "w": "Schau",
+        "s": 0.045,
+        "e": 0.265
+      },
+      {
+        "w": "dir",
+        "s": 0.3,
+        "e": 0.381
+      },
+      {
+        "w": "die",
+        "s": 0.405,
+        "e": 0.486
+      },
+      {
+        "w": "Schweizer",
+        "s": 0.532,
+        "e": 0.95
+      },
+      {
+        "w": "Bundesbahnen",
+        "s": 0.985,
+        "e": 1.566
+      },
+      {
+        "w": "an.",
+        "s": 1.635,
+        "e": 1.937
+      },
+      {
+        "w": "Die",
+        "s": 2.274,
+        "e": 2.413
+      },
+      {
+        "w": "SBB",
+        "s": 2.448,
+        "e": 2.982
+      },
+      {
+        "w": "betreiben",
+        "s": 3.098,
+        "e": 3.528
+      },
+      {
+        "w": "das",
+        "s": 3.551,
+        "e": 3.69
+      },
+      {
+        "w": "dichteste",
+        "s": 3.772,
+        "e": 4.248
+      },
+      {
+        "w": "Schienennetz",
+        "s": 4.306,
+        "e": 4.817
+      },
+      {
+        "w": "Europas",
+        "s": 4.886,
+        "e": 5.455
+      },
+      {
+        "w": "–",
+        "s": 5.629,
+        "e": 5.652
+      },
+      {
+        "w": "und",
+        "s": 5.896,
+        "e": 6.024
+      },
+      {
+        "w": "erreichen",
+        "s": 6.059,
+        "e": 6.43
+      },
+      {
+        "w": "eine",
+        "s": 6.477,
+        "e": 6.616
+      },
+      {
+        "w": "Pünktlichkeit",
+        "s": 6.674,
+        "e": 7.347
+      },
+      {
+        "w": "von",
+        "s": 7.394,
+        "e": 7.533
+      },
+      {
+        "w": "über",
+        "s": 7.649,
+        "e": 7.916
+      },
+      {
+        "w": "dreiundneunzig",
+        "s": 7.974,
+        "e": 8.81
+      },
+      {
+        "w": "Prozent.",
+        "s": 8.857,
+        "e": 9.507
+      },
+      {
+        "w": "Und",
+        "s": 9.902,
+        "e": 10.041
+      },
+      {
+        "w": "der",
+        "s": 10.064,
+        "e": 10.145
+      },
+      {
+        "w": "eigentliche",
+        "s": 10.215,
+        "e": 10.656
+      },
+      {
+        "w": "Clou:",
+        "s": 10.702,
+        "e": 11.12
+      },
+      {
+        "w": "In",
+        "s": 11.364,
+        "e": 11.492
+      },
+      {
+        "w": "der",
+        "s": 11.527,
+        "e": 11.62
+      },
+      {
+        "w": "Schweiz",
+        "s": 11.678,
+        "e": 12.096
+      },
+      {
+        "w": "gilt",
+        "s": 12.177,
+        "e": 12.351
+      },
+      {
+        "w": "ein",
+        "s": 12.409,
+        "e": 12.479
+      },
+      {
+        "w": "Zug",
+        "s": 12.537,
+        "e": 12.769
+      },
+      {
+        "w": "bereits",
+        "s": 12.816,
+        "e": 13.129
+      },
+      {
+        "w": "ab",
+        "s": 13.175,
+        "e": 13.268
+      },
+      {
+        "w": "drei",
+        "s": 13.326,
+        "e": 13.547
+      },
+      {
+        "w": "Minuten",
+        "s": 13.593,
+        "e": 13.93
+      },
+      {
+        "w": "Verspätung",
+        "s": 13.977,
+        "e": 14.511
+      },
+      {
+        "w": "als",
+        "s": 14.557,
+        "e": 14.685
+      },
+      {
+        "w": "unpünktlich.",
+        "s": 14.766,
+        "e": 15.521
+      },
+      {
+        "w": "Bei",
+        "s": 15.857,
+        "e": 15.973
+      },
+      {
+        "w": "der",
+        "s": 15.997,
+        "e": 16.078
+      },
+      {
+        "w": "Deutschen",
+        "s": 16.113,
+        "e": 16.403
+      },
+      {
+        "w": "Bahn",
+        "s": 16.449,
+        "e": 16.693
+      },
+      {
+        "w": "zählt",
+        "s": 16.763,
+        "e": 16.972
+      },
+      {
+        "w": "er",
+        "s": 17.007,
+        "e": 17.053
+      },
+      {
+        "w": "erst",
+        "s": 17.111,
+        "e": 17.32
+      },
+      {
+        "w": "ab",
+        "s": 17.367,
+        "e": 17.448
+      },
+      {
+        "w": "sechs",
+        "s": 17.506,
+        "e": 17.715
+      },
+      {
+        "w": "Minuten",
+        "s": 17.761,
+        "e": 18.098
+      },
+      {
+        "w": "als",
+        "s": 18.144,
+        "e": 18.249
+      },
+      {
+        "w": "verspätet",
+        "s": 18.295,
+        "e": 18.841
+      },
+      {
+        "w": "–",
+        "s": 18.992,
+        "e": 19.073
+      },
+      {
+        "w": "und",
+        "s": 19.41,
+        "e": 19.526
+      },
+      {
+        "w": "kommt",
+        "s": 19.573,
+        "e": 19.747
+      },
+      {
+        "w": "trotzdem",
+        "s": 19.77,
+        "e": 20.223
+      },
+      {
+        "w": "deutlich",
+        "s": 20.339,
+        "e": 20.768
+      },
+      {
+        "w": "seltener",
+        "s": 20.815,
+        "e": 21.256
+      },
+      {
+        "w": "pünktlich",
+        "s": 21.302,
+        "e": 21.686
+      },
+      {
+        "w": "an.",
+        "s": 21.755,
+        "e": 22.08
+      },
+      {
+        "w": "Wenn",
+        "s": 22.475,
+        "e": 22.638
+      },
+      {
+        "w": "ein",
+        "s": 22.684,
+        "e": 22.765
+      },
+      {
+        "w": "ICE",
+        "s": 22.846,
+        "e": 23.473
+      },
+      {
+        "w": "aus",
+        "s": 23.531,
+        "e": 23.682
+      },
+      {
+        "w": "Deutschland",
+        "s": 23.752,
+        "e": 24.205
+      },
+      {
+        "w": "zu",
+        "s": 24.275,
+        "e": 24.46
+      },
+      {
+        "w": "stark",
+        "s": 24.518,
+        "e": 24.762
+      },
+      {
+        "w": "verspätet",
+        "s": 24.82,
+        "e": 25.354
+      },
+      {
+        "w": "an",
+        "s": 25.401,
+        "e": 25.459
+      },
+      {
+        "w": "der",
+        "s": 25.494,
+        "e": 25.575
+      },
+      {
+        "w": "Schweizer",
+        "s": 25.61,
+        "e": 26.016
+      },
+      {
+        "w": "Grenze",
+        "s": 26.062,
+        "e": 26.422
+      },
+      {
+        "w": "ankommt,",
+        "s": 26.48,
+        "e": 27.084
+      },
+      {
+        "w": "lassen",
+        "s": 27.293,
+        "e": 27.572
+      },
+      {
+        "w": "ihn",
+        "s": 27.63,
+        "e": 27.711
+      },
+      {
+        "w": "die",
+        "s": 27.746,
+        "e": 27.816
+      },
+      {
+        "w": "Schweizer",
+        "s": 27.85,
+        "e": 28.28
+      },
+      {
+        "w": "manchmal",
+        "s": 28.338,
+        "e": 28.71
+      },
+      {
+        "w": "gar",
+        "s": 28.779,
+        "e": 28.977
+      },
+      {
+        "w": "nicht",
+        "s": 29.011,
+        "e": 29.174
+      },
+      {
+        "w": "erst",
+        "s": 29.232,
+        "e": 29.395
+      },
+      {
+        "w": "weiterfahren,",
+        "s": 29.441,
+        "e": 30.23
+      },
+      {
+        "w": "damit",
+        "s": 30.312,
+        "e": 30.579
+      },
+      {
+        "w": "er",
+        "s": 30.637,
+        "e": 30.683
+      },
+      {
+        "w": "ihren",
+        "s": 30.73,
+        "e": 30.95
+      },
+      {
+        "w": "eigenen",
+        "s": 31.066,
+        "e": 31.426
+      },
+      {
+        "w": "Taktfahrplan",
+        "s": 31.484,
+        "e": 32.123
+      },
+      {
+        "w": "nicht",
+        "s": 32.158,
+        "e": 32.332
+      },
+      {
+        "w": "zerschießt.",
+        "s": 32.367,
+        "e": 33.098
+      }
+    ]
+  },
+  "v027": {
+    "text": "Doch warum akzeptieren die Schweizer all diese strengen Regeln ohne Murren? Die Antwort liegt in einem politischen System, das weltweit fast einzigartig ist: die direkte Demokratie. Viermal im Jahr bekommen alle Bürger einen dicken Umschlag nach Hause geschickt – und stimmen direkt über Gesetze ab. Nicht nur über große Fragen wie Kampfjets oder Einwanderung, sondern auch darüber, ob das Dorf einen neuen Kreisverkehr baut oder ob Kühe Hörner behalten sollen.",
+    "key": "2530324:1797393909334",
+    "words": [
+      {
+        "w": "Doch",
+        "s": 0.045,
+        "e": 0.346
+      },
+      {
+        "w": "warum",
+        "s": 0.474,
+        "e": 0.811
+      },
+      {
+        "w": "akzeptieren",
+        "s": 0.892,
+        "e": 1.554
+      },
+      {
+        "w": "die",
+        "s": 1.589,
+        "e": 1.658
+      },
+      {
+        "w": "Schweizer",
+        "s": 1.693,
+        "e": 2.157
+      },
+      {
+        "w": "all",
+        "s": 2.25,
+        "e": 2.471
+      },
+      {
+        "w": "diese",
+        "s": 2.529,
+        "e": 2.749
+      },
+      {
+        "w": "strengen",
+        "s": 2.796,
+        "e": 3.179
+      },
+      {
+        "w": "Regeln",
+        "s": 3.26,
+        "e": 3.62
+      },
+      {
+        "w": "ohne",
+        "s": 3.736,
+        "e": 3.98
+      },
+      {
+        "w": "Murren?",
+        "s": 4.038,
+        "e": 4.537
+      },
+      {
+        "w": "Die",
+        "s": 4.874,
+        "e": 5.002
+      },
+      {
+        "w": "Antwort",
+        "s": 5.048,
+        "e": 5.431
+      },
+      {
+        "w": "liegt",
+        "s": 5.501,
+        "e": 5.687
+      },
+      {
+        "w": "in",
+        "s": 5.733,
+        "e": 5.78
+      },
+      {
+        "w": "einem",
+        "s": 5.838,
+        "e": 6.0
+      },
+      {
+        "w": "politischen",
+        "s": 6.047,
+        "e": 6.569
+      },
+      {
+        "w": "System,",
+        "s": 6.627,
+        "e": 7.266
+      },
+      {
+        "w": "das",
+        "s": 7.358,
+        "e": 7.509
+      },
+      {
+        "w": "weltweit",
+        "s": 7.591,
+        "e": 8.067
+      },
+      {
+        "w": "fast",
+        "s": 8.148,
+        "e": 8.45
+      },
+      {
+        "w": "einzigartig",
+        "s": 8.543,
+        "e": 9.228
+      },
+      {
+        "w": "ist:",
+        "s": 9.286,
+        "e": 9.727
+      },
+      {
+        "w": "die",
+        "s": 10.006,
+        "e": 10.156
+      },
+      {
+        "w": "direkte",
+        "s": 10.215,
+        "e": 10.772
+      },
+      {
+        "w": "Demokratie.",
+        "s": 10.841,
+        "e": 11.759
+      },
+      {
+        "w": "Viermal",
+        "s": 12.281,
+        "e": 12.722
+      },
+      {
+        "w": "im",
+        "s": 12.769,
+        "e": 12.838
+      },
+      {
+        "w": "Jahr",
+        "s": 12.896,
+        "e": 13.175
+      },
+      {
+        "w": "bekommen",
+        "s": 13.349,
+        "e": 13.756
+      },
+      {
+        "w": "alle",
+        "s": 13.872,
+        "e": 14.104
+      },
+      {
+        "w": "Bürger",
+        "s": 14.162,
+        "e": 14.499
+      },
+      {
+        "w": "einen",
+        "s": 14.557,
+        "e": 14.777
+      },
+      {
+        "w": "dicken",
+        "s": 14.87,
+        "e": 15.172
+      },
+      {
+        "w": "Umschlag",
+        "s": 15.253,
+        "e": 15.671
+      },
+      {
+        "w": "nach",
+        "s": 15.718,
+        "e": 15.845
+      },
+      {
+        "w": "Hause",
+        "s": 15.869,
+        "e": 16.112
+      },
+      {
+        "w": "geschickt",
+        "s": 16.159,
+        "e": 16.542
+      },
+      {
+        "w": "–",
+        "s": 16.693,
+        "e": 16.716
+      },
+      {
+        "w": "und",
+        "s": 16.89,
+        "e": 17.006
+      },
+      {
+        "w": "stimmen",
+        "s": 17.041,
+        "e": 17.355
+      },
+      {
+        "w": "direkt",
+        "s": 17.436,
+        "e": 17.877
+      },
+      {
+        "w": "über",
+        "s": 17.958,
+        "e": 18.132
+      },
+      {
+        "w": "Gesetze",
+        "s": 18.167,
+        "e": 18.562
+      },
+      {
+        "w": "ab.",
+        "s": 18.608,
+        "e": 18.957
+      },
+      {
+        "w": "Nicht",
+        "s": 19.41,
+        "e": 19.653
+      },
+      {
+        "w": "nur",
+        "s": 19.688,
+        "e": 19.804
+      },
+      {
+        "w": "über",
+        "s": 19.839,
+        "e": 20.013
+      },
+      {
+        "w": "große",
+        "s": 20.06,
+        "e": 20.373
+      },
+      {
+        "w": "Fragen",
+        "s": 20.408,
+        "e": 20.791
+      },
+      {
+        "w": "wie",
+        "s": 20.826,
+        "e": 20.93
+      },
+      {
+        "w": "Kampfjets",
+        "s": 20.988,
+        "e": 21.592
+      },
+      {
+        "w": "oder",
+        "s": 21.639,
+        "e": 21.824
+      },
+      {
+        "w": "Einwanderung,",
+        "s": 21.871,
+        "e": 22.66
+      },
+      {
+        "w": "sondern",
+        "s": 22.834,
+        "e": 23.113
+      },
+      {
+        "w": "auch",
+        "s": 23.171,
+        "e": 23.287
+      },
+      {
+        "w": "darüber,",
+        "s": 23.334,
+        "e": 23.821
+      },
+      {
+        "w": "ob",
+        "s": 23.845,
+        "e": 23.972
+      },
+      {
+        "w": "das",
+        "s": 24.03,
+        "e": 24.158
+      },
+      {
+        "w": "Dorf",
+        "s": 24.216,
+        "e": 24.448
+      },
+      {
+        "w": "einen",
+        "s": 24.53,
+        "e": 24.715
+      },
+      {
+        "w": "neuen",
+        "s": 24.75,
+        "e": 24.971
+      },
+      {
+        "w": "Kreisverkehr",
+        "s": 25.029,
+        "e": 25.656
+      },
+      {
+        "w": "baut",
+        "s": 25.702,
+        "e": 26.016
+      },
+      {
+        "w": "oder",
+        "s": 26.41,
+        "e": 26.701
+      },
+      {
+        "w": "ob",
+        "s": 26.747,
+        "e": 26.852
+      },
+      {
+        "w": "Kühe",
+        "s": 26.933,
+        "e": 27.269
+      },
+      {
+        "w": "Hörner",
+        "s": 27.351,
+        "e": 27.664
+      },
+      {
+        "w": "behalten",
+        "s": 27.699,
+        "e": 28.105
+      },
+      {
+        "w": "sollen.",
+        "s": 28.152,
+        "e": 28.593
+      }
+    ]
+  },
+  "v028": {
+    "text": "Und manchmal treffen die Schweizer dabei Entscheidungen, über die das Ausland fassungslos den Kopf schüttelt. Zweitausendzwölf durfte das Volk darüber abstimmen, ob der gesetzliche Mindesturlaub von vier auf sechs Wochen pro Jahr erhöht werden soll. In fast jedem anderen Land wäre das ein sicherer Durchmarsch gewesen. In der Schweiz? Über sechsundsechzig Prozent stimmten mit Nein. Die Angst, dass mehr Urlaub die eigenen Firmen schwächen und Arbeitsplätze gefährden könnte, war größer als die Lust auf zwei Wochen extra am Strand.",
+    "key": "2732214:1797393909340",
+    "words": [
+      {
+        "w": "Und",
+        "s": 0.045,
+        "e": 0.196
+      },
+      {
+        "w": "manchmal",
+        "s": 0.254,
+        "e": 0.638
+      },
+      {
+        "w": "treffen",
+        "s": 0.684,
+        "e": 0.963
+      },
+      {
+        "w": "die",
+        "s": 0.986,
+        "e": 1.055
+      },
+      {
+        "w": "Schweizer",
+        "s": 1.09,
+        "e": 1.485
+      },
+      {
+        "w": "dabei",
+        "s": 1.52,
+        "e": 1.74
+      },
+      {
+        "w": "Entscheidungen,",
+        "s": 1.787,
+        "e": 2.53
+      },
+      {
+        "w": "über",
+        "s": 2.611,
+        "e": 2.809
+      },
+      {
+        "w": "die",
+        "s": 2.832,
+        "e": 2.901
+      },
+      {
+        "w": "das",
+        "s": 2.936,
+        "e": 3.064
+      },
+      {
+        "w": "Ausland",
+        "s": 3.134,
+        "e": 3.563
+      },
+      {
+        "w": "fassungslos",
+        "s": 3.656,
+        "e": 4.329
+      },
+      {
+        "w": "den",
+        "s": 4.376,
+        "e": 4.48
+      },
+      {
+        "w": "Kopf",
+        "s": 4.527,
+        "e": 4.747
+      },
+      {
+        "w": "schüttelt.",
+        "s": 4.782,
+        "e": 5.328
+      },
+      {
+        "w": "Zweitausendzwölf",
+        "s": 5.85,
+        "e": 6.756
+      },
+      {
+        "w": "durfte",
+        "s": 6.814,
+        "e": 7.058
+      },
+      {
+        "w": "das",
+        "s": 7.104,
+        "e": 7.232
+      },
+      {
+        "w": "Volk",
+        "s": 7.302,
+        "e": 7.499
+      },
+      {
+        "w": "darüber",
+        "s": 7.545,
+        "e": 7.847
+      },
+      {
+        "w": "abstimmen,",
+        "s": 7.894,
+        "e": 8.474
+      },
+      {
+        "w": "ob",
+        "s": 8.59,
+        "e": 8.706
+      },
+      {
+        "w": "der",
+        "s": 8.764,
+        "e": 8.834
+      },
+      {
+        "w": "gesetzliche",
+        "s": 8.881,
+        "e": 9.426
+      },
+      {
+        "w": "Mindesturlaub",
+        "s": 9.508,
+        "e": 10.274
+      },
+      {
+        "w": "von",
+        "s": 10.355,
+        "e": 10.506
+      },
+      {
+        "w": "vier",
+        "s": 10.587,
+        "e": 10.889
+      },
+      {
+        "w": "auf",
+        "s": 10.947,
+        "e": 11.052
+      },
+      {
+        "w": "sechs",
+        "s": 11.11,
+        "e": 11.342
+      },
+      {
+        "w": "Wochen",
+        "s": 11.377,
+        "e": 11.621
+      },
+      {
+        "w": "pro",
+        "s": 11.667,
+        "e": 11.783
+      },
+      {
+        "w": "Jahr",
+        "s": 11.864,
+        "e": 12.05
+      },
+      {
+        "w": "erhöht",
+        "s": 12.108,
+        "e": 12.398
+      },
+      {
+        "w": "werden",
+        "s": 12.445,
+        "e": 12.677
+      },
+      {
+        "w": "soll.",
+        "s": 12.723,
+        "e": 13.107
+      },
+      {
+        "w": "In",
+        "s": 13.629,
+        "e": 13.768
+      },
+      {
+        "w": "fast",
+        "s": 13.814,
+        "e": 14.035
+      },
+      {
+        "w": "jedem",
+        "s": 14.116,
+        "e": 14.383
+      },
+      {
+        "w": "anderen",
+        "s": 14.441,
+        "e": 14.755
+      },
+      {
+        "w": "Land",
+        "s": 14.813,
+        "e": 15.068
+      },
+      {
+        "w": "wäre",
+        "s": 15.312,
+        "e": 15.579
+      },
+      {
+        "w": "das",
+        "s": 15.626,
+        "e": 15.742
+      },
+      {
+        "w": "ein",
+        "s": 15.811,
+        "e": 15.904
+      },
+      {
+        "w": "sicherer",
+        "s": 15.997,
+        "e": 16.427
+      },
+      {
+        "w": "Durchmarsch",
+        "s": 16.485,
+        "e": 16.949
+      },
+      {
+        "w": "gewesen.",
+        "s": 16.984,
+        "e": 17.588
+      },
+      {
+        "w": "In",
+        "s": 17.866,
+        "e": 18.006
+      },
+      {
+        "w": "der",
+        "s": 18.052,
+        "e": 18.168
+      },
+      {
+        "w": "Schweiz?",
+        "s": 18.226,
+        "e": 18.958
+      },
+      {
+        "w": "Über",
+        "s": 19.352,
+        "e": 19.596
+      },
+      {
+        "w": "sechsundsechzig",
+        "s": 19.689,
+        "e": 20.409
+      },
+      {
+        "w": "Prozent",
+        "s": 20.455,
+        "e": 20.873
+      },
+      {
+        "w": "stimmten",
+        "s": 20.908,
+        "e": 21.28
+      },
+      {
+        "w": "mit",
+        "s": 21.303,
+        "e": 21.442
+      },
+      {
+        "w": "Nein.",
+        "s": 21.558,
+        "e": 22.081
+      },
+      {
+        "w": "Die",
+        "s": 22.534,
+        "e": 22.685
+      },
+      {
+        "w": "Angst,",
+        "s": 22.743,
+        "e": 23.184
+      },
+      {
+        "w": "dass",
+        "s": 23.23,
+        "e": 23.404
+      },
+      {
+        "w": "mehr",
+        "s": 23.52,
+        "e": 23.729
+      },
+      {
+        "w": "Urlaub",
+        "s": 23.811,
+        "e": 24.113
+      },
+      {
+        "w": "die",
+        "s": 24.171,
+        "e": 24.252
+      },
+      {
+        "w": "eigenen",
+        "s": 24.322,
+        "e": 24.647
+      },
+      {
+        "w": "Firmen",
+        "s": 24.705,
+        "e": 24.995
+      },
+      {
+        "w": "schwächen",
+        "s": 25.03,
+        "e": 25.471
+      },
+      {
+        "w": "und",
+        "s": 25.552,
+        "e": 25.657
+      },
+      {
+        "w": "Arbeitsplätze",
+        "s": 25.75,
+        "e": 26.376
+      },
+      {
+        "w": "gefährden",
+        "s": 26.423,
+        "e": 26.806
+      },
+      {
+        "w": "könnte,",
+        "s": 26.852,
+        "e": 27.328
+      },
+      {
+        "w": "war",
+        "s": 27.572,
+        "e": 27.735
+      },
+      {
+        "w": "größer",
+        "s": 27.782,
+        "e": 28.188
+      },
+      {
+        "w": "als",
+        "s": 28.223,
+        "e": 28.362
+      },
+      {
+        "w": "die",
+        "s": 28.409,
+        "e": 28.49
+      },
+      {
+        "w": "Lust",
+        "s": 28.525,
+        "e": 28.769
+      },
+      {
+        "w": "auf",
+        "s": 28.815,
+        "e": 28.919
+      },
+      {
+        "w": "zwei",
+        "s": 29.001,
+        "e": 29.303
+      },
+      {
+        "w": "Wochen",
+        "s": 29.361,
+        "e": 29.651
+      },
+      {
+        "w": "extra",
+        "s": 29.732,
+        "e": 30.104
+      },
+      {
+        "w": "am",
+        "s": 30.138,
+        "e": 30.231
+      },
+      {
+        "w": "Strand.",
+        "s": 30.278,
+        "e": 30.882
+      }
+    ]
+  },
+  "v029": {
+    "text": "Genau hier schließt sich der Kreis: Wenn du weißt, dass du selbst über deine Steuern, deine Züge und sogar deine Urlaubstage mitbestimmst, fühlst du dich für dein Land verantwortlich. Doch diese stolze Eigenständigkeit stößt im einundzwanzigsten Jahrhundert an eine harte Grenze.",
+    "key": "1455172:1797393909344",
+    "words": [
+      {
+        "w": "Genau",
+        "s": 0.045,
+        "e": 0.405
+      },
+      {
+        "w": "hier",
+        "s": 0.475,
+        "e": 0.73
+      },
+      {
+        "w": "schließt",
+        "s": 0.788,
+        "e": 1.102
+      },
+      {
+        "w": "sich",
+        "s": 1.125,
+        "e": 1.253
+      },
+      {
+        "w": "der",
+        "s": 1.299,
+        "e": 1.38
+      },
+      {
+        "w": "Kreis:",
+        "s": 1.427,
+        "e": 2.019
+      },
+      {
+        "w": "Wenn",
+        "s": 2.263,
+        "e": 2.414
+      },
+      {
+        "w": "du",
+        "s": 2.437,
+        "e": 2.507
+      },
+      {
+        "w": "weißt,",
+        "s": 2.565,
+        "e": 3.017
+      },
+      {
+        "w": "dass",
+        "s": 3.064,
+        "e": 3.226
+      },
+      {
+        "w": "du",
+        "s": 3.261,
+        "e": 3.343
+      },
+      {
+        "w": "selbst",
+        "s": 3.401,
+        "e": 3.702
+      },
+      {
+        "w": "über",
+        "s": 3.761,
+        "e": 3.911
+      },
+      {
+        "w": "deine",
+        "s": 3.935,
+        "e": 4.12
+      },
+      {
+        "w": "Steuern,",
+        "s": 4.178,
+        "e": 4.759
+      },
+      {
+        "w": "deine",
+        "s": 4.933,
+        "e": 5.154
+      },
+      {
+        "w": "Züge",
+        "s": 5.223,
+        "e": 5.641
+      },
+      {
+        "w": "und",
+        "s": 6.036,
+        "e": 6.21
+      },
+      {
+        "w": "sogar",
+        "s": 6.257,
+        "e": 6.547
+      },
+      {
+        "w": "deine",
+        "s": 6.582,
+        "e": 6.767
+      },
+      {
+        "w": "Urlaubstage",
+        "s": 6.86,
+        "e": 7.545
+      },
+      {
+        "w": "mitbestimmst,",
+        "s": 7.592,
+        "e": 8.404
+      },
+      {
+        "w": "fühlst",
+        "s": 8.613,
+        "e": 8.939
+      },
+      {
+        "w": "du",
+        "s": 8.962,
+        "e": 9.02
+      },
+      {
+        "w": "dich",
+        "s": 9.066,
+        "e": 9.194
+      },
+      {
+        "w": "für",
+        "s": 9.229,
+        "e": 9.345
+      },
+      {
+        "w": "dein",
+        "s": 9.368,
+        "e": 9.473
+      },
+      {
+        "w": "Land",
+        "s": 9.542,
+        "e": 9.693
+      },
+      {
+        "w": "verantwortlich.",
+        "s": 9.751,
+        "e": 10.645
+      },
+      {
+        "w": "Doch",
+        "s": 10.924,
+        "e": 11.121
+      },
+      {
+        "w": "diese",
+        "s": 11.156,
+        "e": 11.377
+      },
+      {
+        "w": "stolze",
+        "s": 11.435,
+        "e": 11.888
+      },
+      {
+        "w": "Eigenständigkeit",
+        "s": 11.957,
+        "e": 12.816
+      },
+      {
+        "w": "stößt",
+        "s": 12.851,
+        "e": 13.165
+      },
+      {
+        "w": "im",
+        "s": 13.211,
+        "e": 13.281
+      },
+      {
+        "w": "einundzwanzigsten",
+        "s": 13.374,
+        "e": 14.175
+      },
+      {
+        "w": "Jahrhundert",
+        "s": 14.221,
+        "e": 14.697
+      },
+      {
+        "w": "an",
+        "s": 14.755,
+        "e": 14.836
+      },
+      {
+        "w": "eine",
+        "s": 14.906,
+        "e": 15.08
+      },
+      {
+        "w": "harte",
+        "s": 15.15,
+        "e": 15.521
+      },
+      {
+        "w": "Grenze.",
+        "s": 15.579,
+        "e": 16.497
+      }
+    ]
+  },
+  "v030": {
+    "text": "Schau auf die politische Karte Europas: Die Schweiz liegt geografisch genau im Zentrum der Europäischen Union – ist aber kein Mitglied. Kein Euro, kein Sitz im Brüsseler Parlament. Zweimal haben sich die Bürger deutlich gegen einen Beitritt entschieden. Sie wollen ihre direkte Demokratie und ihre eigenen Löhne nicht aus der Hand geben.",
+    "key": "1810702:1797393909348",
+    "words": [
+      {
+        "w": "Schau",
+        "s": 0.0,
+        "e": 0.29
+      },
+      {
+        "w": "auf",
+        "s": 0.348,
+        "e": 0.441
+      },
+      {
+        "w": "die",
+        "s": 0.499,
+        "e": 0.569
+      },
+      {
+        "w": "politische",
+        "s": 0.604,
+        "e": 1.103
+      },
+      {
+        "w": "Karte",
+        "s": 1.161,
+        "e": 1.44
+      },
+      {
+        "w": "Europas:",
+        "s": 1.486,
+        "e": 2.334
+      },
+      {
+        "w": "Die",
+        "s": 2.543,
+        "e": 2.67
+      },
+      {
+        "w": "Schweiz",
+        "s": 2.717,
+        "e": 3.146
+      },
+      {
+        "w": "liegt",
+        "s": 3.228,
+        "e": 3.402
+      },
+      {
+        "w": "geografisch",
+        "s": 3.448,
+        "e": 4.087
+      },
+      {
+        "w": "genau",
+        "s": 4.133,
+        "e": 4.528
+      },
+      {
+        "w": "im",
+        "s": 4.586,
+        "e": 4.667
+      },
+      {
+        "w": "Zentrum",
+        "s": 4.748,
+        "e": 5.143
+      },
+      {
+        "w": "der",
+        "s": 5.201,
+        "e": 5.294
+      },
+      {
+        "w": "Europäischen",
+        "s": 5.329,
+        "e": 5.898
+      },
+      {
+        "w": "Union",
+        "s": 5.956,
+        "e": 6.374
+      },
+      {
+        "w": "–",
+        "s": 6.548,
+        "e": 6.664
+      },
+      {
+        "w": "ist",
+        "s": 6.745,
+        "e": 6.943
+      },
+      {
+        "w": "aber",
+        "s": 6.989,
+        "e": 7.152
+      },
+      {
+        "w": "kein",
+        "s": 7.187,
+        "e": 7.326
+      },
+      {
+        "w": "Mitglied.",
+        "s": 7.372,
+        "e": 7.953
+      },
+      {
+        "w": "Kein",
+        "s": 8.348,
+        "e": 8.58
+      },
+      {
+        "w": "Euro,",
+        "s": 8.649,
+        "e": 9.195
+      },
+      {
+        "w": "kein",
+        "s": 9.404,
+        "e": 9.671
+      },
+      {
+        "w": "Sitz",
+        "s": 9.741,
+        "e": 10.008
+      },
+      {
+        "w": "im",
+        "s": 10.077,
+        "e": 10.159
+      },
+      {
+        "w": "Brüsseler",
+        "s": 10.205,
+        "e": 10.588
+      },
+      {
+        "w": "Parlament.",
+        "s": 10.623,
+        "e": 11.308
+      },
+      {
+        "w": "Zweimal",
+        "s": 11.703,
+        "e": 12.272
+      },
+      {
+        "w": "haben",
+        "s": 12.341,
+        "e": 12.539
+      },
+      {
+        "w": "sich",
+        "s": 12.562,
+        "e": 12.69
+      },
+      {
+        "w": "die",
+        "s": 12.725,
+        "e": 12.806
+      },
+      {
+        "w": "Bürger",
+        "s": 12.852,
+        "e": 13.142
+      },
+      {
+        "w": "deutlich",
+        "s": 13.235,
+        "e": 13.665
+      },
+      {
+        "w": "gegen",
+        "s": 13.723,
+        "e": 13.932
+      },
+      {
+        "w": "einen",
+        "s": 13.978,
+        "e": 14.164
+      },
+      {
+        "w": "Beitritt",
+        "s": 14.222,
+        "e": 14.617
+      },
+      {
+        "w": "entschieden.",
+        "s": 14.675,
+        "e": 15.279
+      },
+      {
+        "w": "Sie",
+        "s": 15.732,
+        "e": 15.882
+      },
+      {
+        "w": "wollen",
+        "s": 15.917,
+        "e": 16.138
+      },
+      {
+        "w": "ihre",
+        "s": 16.196,
+        "e": 16.37
+      },
+      {
+        "w": "direkte",
+        "s": 16.417,
+        "e": 16.8
+      },
+      {
+        "w": "Demokratie",
+        "s": 16.846,
+        "e": 17.543
+      },
+      {
+        "w": "und",
+        "s": 17.694,
+        "e": 17.914
+      },
+      {
+        "w": "ihre",
+        "s": 17.995,
+        "e": 18.181
+      },
+      {
+        "w": "eigenen",
+        "s": 18.251,
+        "e": 18.634
+      },
+      {
+        "w": "Löhne",
+        "s": 18.692,
+        "e": 18.994
+      },
+      {
+        "w": "nicht",
+        "s": 19.11,
+        "e": 19.365
+      },
+      {
+        "w": "aus",
+        "s": 19.424,
+        "e": 19.54
+      },
+      {
+        "w": "der",
+        "s": 19.598,
+        "e": 19.679
+      },
+      {
+        "w": "Hand",
+        "s": 19.725,
+        "e": 19.9
+      },
+      {
+        "w": "geben.",
+        "s": 19.969,
+        "e": 20.434
+      }
+    ]
+  },
+  "v031": {
+    "text": "Gleichzeitig ist diese Unabhängigkeit ein ständiger Balanceakt. Über die Hälfte aller Schweizer Exporte geht in die EU. Ohne hunderte komplizierte Einzelverträge – die sogenannten Bilateralen – stünde die Schweizer Wirtschaft über Nacht still. Und weil in der Schweiz akuter Fachkräftemangel herrscht, halten ausgerechnet Ausländer den Laden am Laufen. Über dreihunderttausend Deutsche leben heute fest in der Schweiz – plus zehntausende Grenzgänger, die jeden Morgen aus Deutschland, Frankreich und Italien zur Arbeit pendeln.",
+    "key": "2775170:1797393909352",
+    "words": [
+      {
+        "w": "Gleichzeitig",
+        "s": 0.045,
+        "e": 0.742
+      },
+      {
+        "w": "ist",
+        "s": 0.8,
+        "e": 0.928
+      },
+      {
+        "w": "diese",
+        "s": 0.951,
+        "e": 1.16
+      },
+      {
+        "w": "Unabhängigkeit",
+        "s": 1.241,
+        "e": 2.019
+      },
+      {
+        "w": "ein",
+        "s": 2.077,
+        "e": 2.17
+      },
+      {
+        "w": "ständiger",
+        "s": 2.228,
+        "e": 2.716
+      },
+      {
+        "w": "Balanceakt.",
+        "s": 2.762,
+        "e": 3.586
+      },
+      {
+        "w": "Über",
+        "s": 3.981,
+        "e": 4.19
+      },
+      {
+        "w": "die",
+        "s": 4.225,
+        "e": 4.306
+      },
+      {
+        "w": "Hälfte",
+        "s": 4.353,
+        "e": 4.759
+      },
+      {
+        "w": "aller",
+        "s": 4.829,
+        "e": 5.038
+      },
+      {
+        "w": "Schweizer",
+        "s": 5.072,
+        "e": 5.456
+      },
+      {
+        "w": "Exporte",
+        "s": 5.49,
+        "e": 5.978
+      },
+      {
+        "w": "geht",
+        "s": 6.048,
+        "e": 6.21
+      },
+      {
+        "w": "in",
+        "s": 6.268,
+        "e": 6.326
+      },
+      {
+        "w": "die",
+        "s": 6.361,
+        "e": 6.442
+      },
+      {
+        "w": "EU.",
+        "s": 6.489,
+        "e": 7.034
+      },
+      {
+        "w": "Ohne",
+        "s": 7.487,
+        "e": 7.777
+      },
+      {
+        "w": "hunderte",
+        "s": 7.847,
+        "e": 8.311
+      },
+      {
+        "w": "komplizierte",
+        "s": 8.369,
+        "e": 9.008
+      },
+      {
+        "w": "Einzelverträge",
+        "s": 9.078,
+        "e": 9.948
+      },
+      {
+        "w": "–",
+        "s": 10.065,
+        "e": 10.099
+      },
+      {
+        "w": "die",
+        "s": 10.181,
+        "e": 10.32
+      },
+      {
+        "w": "sogenannten",
+        "s": 10.355,
+        "e": 10.877
+      },
+      {
+        "w": "Bilateralen",
+        "s": 10.947,
+        "e": 11.69
+      },
+      {
+        "w": "–",
+        "s": 11.841,
+        "e": 11.864
+      },
+      {
+        "w": "stünde",
+        "s": 12.015,
+        "e": 12.352
+      },
+      {
+        "w": "die",
+        "s": 12.398,
+        "e": 12.479
+      },
+      {
+        "w": "Schweizer",
+        "s": 12.514,
+        "e": 12.897
+      },
+      {
+        "w": "Wirtschaft",
+        "s": 12.944,
+        "e": 13.362
+      },
+      {
+        "w": "über",
+        "s": 13.42,
+        "e": 13.594
+      },
+      {
+        "w": "Nacht",
+        "s": 13.64,
+        "e": 13.861
+      },
+      {
+        "w": "still.",
+        "s": 13.907,
+        "e": 14.418
+      },
+      {
+        "w": "Und",
+        "s": 14.871,
+        "e": 15.034
+      },
+      {
+        "w": "weil",
+        "s": 15.092,
+        "e": 15.266
+      },
+      {
+        "w": "in",
+        "s": 15.324,
+        "e": 15.37
+      },
+      {
+        "w": "der",
+        "s": 15.405,
+        "e": 15.498
+      },
+      {
+        "w": "Schweiz",
+        "s": 15.544,
+        "e": 15.928
+      },
+      {
+        "w": "akuter",
+        "s": 15.997,
+        "e": 16.438
+      },
+      {
+        "w": "Fachkräftemangel",
+        "s": 16.508,
+        "e": 17.321
+      },
+      {
+        "w": "herrscht,",
+        "s": 17.379,
+        "e": 17.82
+      },
+      {
+        "w": "halten",
+        "s": 18.029,
+        "e": 18.354
+      },
+      {
+        "w": "ausgerechnet",
+        "s": 18.447,
+        "e": 19.109
+      },
+      {
+        "w": "Ausländer",
+        "s": 19.19,
+        "e": 19.701
+      },
+      {
+        "w": "den",
+        "s": 19.736,
+        "e": 19.852
+      },
+      {
+        "w": "Laden",
+        "s": 19.91,
+        "e": 20.177
+      },
+      {
+        "w": "am",
+        "s": 20.212,
+        "e": 20.293
+      },
+      {
+        "w": "Laufen.",
+        "s": 20.351,
+        "e": 20.862
+      },
+      {
+        "w": "Über",
+        "s": 21.385,
+        "e": 21.64
+      },
+      {
+        "w": "dreihunderttausend",
+        "s": 21.698,
+        "e": 22.696
+      },
+      {
+        "w": "Deutsche",
+        "s": 22.743,
+        "e": 23.138
+      },
+      {
+        "w": "leben",
+        "s": 23.207,
+        "e": 23.463
+      },
+      {
+        "w": "heute",
+        "s": 23.486,
+        "e": 23.741
+      },
+      {
+        "w": "fest",
+        "s": 23.811,
+        "e": 24.125
+      },
+      {
+        "w": "in",
+        "s": 24.171,
+        "e": 24.229
+      },
+      {
+        "w": "der",
+        "s": 24.264,
+        "e": 24.345
+      },
+      {
+        "w": "Schweiz",
+        "s": 24.38,
+        "e": 24.763
+      },
+      {
+        "w": "–",
+        "s": 24.972,
+        "e": 25.018
+      },
+      {
+        "w": "plus",
+        "s": 25.297,
+        "e": 25.587
+      },
+      {
+        "w": "zehntausende",
+        "s": 25.715,
+        "e": 26.4
+      },
+      {
+        "w": "Grenzgänger,",
+        "s": 26.447,
+        "e": 27.085
+      },
+      {
+        "w": "die",
+        "s": 27.143,
+        "e": 27.259
+      },
+      {
+        "w": "jeden",
+        "s": 27.34,
+        "e": 27.631
+      },
+      {
+        "w": "Morgen",
+        "s": 27.666,
+        "e": 27.979
+      },
+      {
+        "w": "aus",
+        "s": 28.014,
+        "e": 28.13
+      },
+      {
+        "w": "Deutschland,",
+        "s": 28.188,
+        "e": 28.861
+      },
+      {
+        "w": "Frankreich",
+        "s": 28.943,
+        "e": 29.558
+      },
+      {
+        "w": "und",
+        "s": 29.639,
+        "e": 29.767
+      },
+      {
+        "w": "Italien",
+        "s": 29.837,
+        "e": 30.266
+      },
+      {
+        "w": "zur",
+        "s": 30.313,
+        "e": 30.429
+      },
+      {
+        "w": "Arbeit",
+        "s": 30.487,
+        "e": 30.765
+      },
+      {
+        "w": "pendeln.",
+        "s": 30.812,
+        "e": 31.369
+      }
+    ]
+  },
+  "v032": {
+    "text": "Und der enorme Erfolg hat spürbare Nebenwirkungen. Die Bevölkerung ist in den letzten zwanzig Jahren stark gewachsen und hat inzwischen die Marke von neun Millionen Menschen überschritten. In Städten wie Zürich und Genf ist Wohnraum extrem knapp und für Normalverdiener kaum noch bezahlbar. Gleichzeitig steht auch das heilige Prinzip der Neutralität in einer immer unruhigeren Welt stärker unter Druck als je zuvor.",
+    "key": "2178054:1797393909355",
+    "words": [
+      {
+        "w": "Und",
+        "s": 0.045,
+        "e": 0.172
+      },
+      {
+        "w": "der",
+        "s": 0.207,
+        "e": 0.3
+      },
+      {
+        "w": "enorme",
+        "s": 0.37,
+        "e": 0.834
+      },
+      {
+        "w": "Erfolg",
+        "s": 0.869,
+        "e": 1.333
+      },
+      {
+        "w": "hat",
+        "s": 1.415,
+        "e": 1.565
+      },
+      {
+        "w": "spürbare",
+        "s": 1.6,
+        "e": 2.262
+      },
+      {
+        "w": "Nebenwirkungen.",
+        "s": 2.32,
+        "e": 3.202
+      },
+      {
+        "w": "Die",
+        "s": 3.539,
+        "e": 3.655
+      },
+      {
+        "w": "Bevölkerung",
+        "s": 3.69,
+        "e": 4.329
+      },
+      {
+        "w": "ist",
+        "s": 4.398,
+        "e": 4.526
+      },
+      {
+        "w": "in",
+        "s": 4.584,
+        "e": 4.63
+      },
+      {
+        "w": "den",
+        "s": 4.654,
+        "e": 4.758
+      },
+      {
+        "w": "letzten",
+        "s": 4.805,
+        "e": 5.13
+      },
+      {
+        "w": "zwanzig",
+        "s": 5.188,
+        "e": 5.594
+      },
+      {
+        "w": "Jahren",
+        "s": 5.617,
+        "e": 5.908
+      },
+      {
+        "w": "stark",
+        "s": 5.954,
+        "e": 6.267
+      },
+      {
+        "w": "gewachsen",
+        "s": 6.291,
+        "e": 6.825
+      },
+      {
+        "w": "und",
+        "s": 7.161,
+        "e": 7.289
+      },
+      {
+        "w": "hat",
+        "s": 7.336,
+        "e": 7.428
+      },
+      {
+        "w": "inzwischen",
+        "s": 7.486,
+        "e": 7.881
+      },
+      {
+        "w": "die",
+        "s": 7.928,
+        "e": 8.009
+      },
+      {
+        "w": "Marke",
+        "s": 8.067,
+        "e": 8.369
+      },
+      {
+        "w": "von",
+        "s": 8.415,
+        "e": 8.566
+      },
+      {
+        "w": "neun",
+        "s": 8.682,
+        "e": 8.926
+      },
+      {
+        "w": "Millionen",
+        "s": 8.973,
+        "e": 9.402
+      },
+      {
+        "w": "Menschen",
+        "s": 9.449,
+        "e": 9.727
+      },
+      {
+        "w": "überschritten.",
+        "s": 9.785,
+        "e": 10.447
+      },
+      {
+        "w": "In",
+        "s": 10.842,
+        "e": 10.981
+      },
+      {
+        "w": "Städten",
+        "s": 11.028,
+        "e": 11.341
+      },
+      {
+        "w": "wie",
+        "s": 11.387,
+        "e": 11.492
+      },
+      {
+        "w": "Zürich",
+        "s": 11.562,
+        "e": 12.038
+      },
+      {
+        "w": "und",
+        "s": 12.119,
+        "e": 12.223
+      },
+      {
+        "w": "Genf",
+        "s": 12.305,
+        "e": 12.665
+      },
+      {
+        "w": "ist",
+        "s": 12.746,
+        "e": 12.885
+      },
+      {
+        "w": "Wohnraum",
+        "s": 12.955,
+        "e": 13.373
+      },
+      {
+        "w": "extrem",
+        "s": 13.431,
+        "e": 13.837
+      },
+      {
+        "w": "knapp",
+        "s": 13.907,
+        "e": 14.22
+      },
+      {
+        "w": "und",
+        "s": 14.499,
+        "e": 14.673
+      },
+      {
+        "w": "für",
+        "s": 14.719,
+        "e": 14.847
+      },
+      {
+        "w": "Normalverdiener",
+        "s": 14.87,
+        "e": 15.613
+      },
+      {
+        "w": "kaum",
+        "s": 15.695,
+        "e": 15.962
+      },
+      {
+        "w": "noch",
+        "s": 16.02,
+        "e": 16.159
+      },
+      {
+        "w": "bezahlbar.",
+        "s": 16.194,
+        "e": 17.018
+      },
+      {
+        "w": "Gleichzeitig",
+        "s": 17.355,
+        "e": 18.04
+      },
+      {
+        "w": "steht",
+        "s": 18.063,
+        "e": 18.26
+      },
+      {
+        "w": "auch",
+        "s": 18.307,
+        "e": 18.411
+      },
+      {
+        "w": "das",
+        "s": 18.446,
+        "e": 18.562
+      },
+      {
+        "w": "heilige",
+        "s": 18.643,
+        "e": 19.015
+      },
+      {
+        "w": "Prinzip",
+        "s": 19.061,
+        "e": 19.503
+      },
+      {
+        "w": "der",
+        "s": 19.561,
+        "e": 19.642
+      },
+      {
+        "w": "Neutralität",
+        "s": 19.7,
+        "e": 20.42
+      },
+      {
+        "w": "in",
+        "s": 20.478,
+        "e": 20.536
+      },
+      {
+        "w": "einer",
+        "s": 20.606,
+        "e": 20.791
+      },
+      {
+        "w": "immer",
+        "s": 20.873,
+        "e": 21.151
+      },
+      {
+        "w": "unruhigeren",
+        "s": 21.244,
+        "e": 21.871
+      },
+      {
+        "w": "Welt",
+        "s": 21.929,
+        "e": 22.266
+      },
+      {
+        "w": "stärker",
+        "s": 22.475,
+        "e": 22.939
+      },
+      {
+        "w": "unter",
+        "s": 22.986,
+        "e": 23.183
+      },
+      {
+        "w": "Druck",
+        "s": 23.218,
+        "e": 23.485
+      },
+      {
+        "w": "als",
+        "s": 23.601,
+        "e": 23.752
+      },
+      {
+        "w": "je",
+        "s": 23.833,
+        "e": 23.938
+      },
+      {
+        "w": "zuvor.",
+        "s": 23.996,
+        "e": 24.599
+      }
+    ]
+  },
+  "v033": {
+    "text": "Die Schweiz ist kein perfektes Märchenland – und schon gar kein billiges. Sie ist ein gigantisches, hochkomplexes Experiment. Ein Land, das aus dem Mangel an Rohstoffen weltweite Spitzenqualität geschmiedet hat. Das Misstrauen in Beton gegossen hat – und Vertrauen in seine Bürger in die Verfassung schrieb.",
+    "key": "1652912:1797393909359",
+    "words": [
+      {
+        "w": "Die",
+        "s": 0.045,
+        "e": 0.196
+      },
+      {
+        "w": "Schweiz",
+        "s": 0.231,
+        "e": 0.637
+      },
+      {
+        "w": "ist",
+        "s": 0.719,
+        "e": 0.858
+      },
+      {
+        "w": "kein",
+        "s": 0.939,
+        "e": 1.125
+      },
+      {
+        "w": "perfektes",
+        "s": 1.195,
+        "e": 1.659
+      },
+      {
+        "w": "Märchenland",
+        "s": 1.729,
+        "e": 2.309
+      },
+      {
+        "w": "–",
+        "s": 2.483,
+        "e": 2.576
+      },
+      {
+        "w": "und",
+        "s": 2.727,
+        "e": 2.843
+      },
+      {
+        "w": "schon",
+        "s": 2.878,
+        "e": 3.052
+      },
+      {
+        "w": "gar",
+        "s": 3.122,
+        "e": 3.284
+      },
+      {
+        "w": "kein",
+        "s": 3.331,
+        "e": 3.505
+      },
+      {
+        "w": "billiges.",
+        "s": 3.563,
+        "e": 4.236
+      },
+      {
+        "w": "Sie",
+        "s": 4.573,
+        "e": 4.735
+      },
+      {
+        "w": "ist",
+        "s": 4.759,
+        "e": 4.886
+      },
+      {
+        "w": "ein",
+        "s": 4.944,
+        "e": 5.037
+      },
+      {
+        "w": "gigantisches,",
+        "s": 5.084,
+        "e": 6.059
+      },
+      {
+        "w": "hochkomplexes",
+        "s": 6.129,
+        "e": 6.976
+      },
+      {
+        "w": "Experiment.",
+        "s": 7.034,
+        "e": 7.882
+      },
+      {
+        "w": "Ein",
+        "s": 8.277,
+        "e": 8.427
+      },
+      {
+        "w": "Land,",
+        "s": 8.497,
+        "e": 8.857
+      },
+      {
+        "w": "das",
+        "s": 8.903,
+        "e": 9.054
+      },
+      {
+        "w": "aus",
+        "s": 9.112,
+        "e": 9.217
+      },
+      {
+        "w": "dem",
+        "s": 9.263,
+        "e": 9.379
+      },
+      {
+        "w": "Mangel",
+        "s": 9.438,
+        "e": 9.693
+      },
+      {
+        "w": "an",
+        "s": 9.751,
+        "e": 9.832
+      },
+      {
+        "w": "Rohstoffen",
+        "s": 9.902,
+        "e": 10.494
+      },
+      {
+        "w": "weltweite",
+        "s": 10.61,
+        "e": 11.237
+      },
+      {
+        "w": "Spitzenqualität",
+        "s": 11.284,
+        "e": 12.189
+      },
+      {
+        "w": "geschmiedet",
+        "s": 12.247,
+        "e": 12.677
+      },
+      {
+        "w": "hat.",
+        "s": 12.723,
+        "e": 13.048
+      },
+      {
+        "w": "Das",
+        "s": 13.443,
+        "e": 13.617
+      },
+      {
+        "w": "Misstrauen",
+        "s": 13.698,
+        "e": 14.198
+      },
+      {
+        "w": "in",
+        "s": 14.256,
+        "e": 14.302
+      },
+      {
+        "w": "Beton",
+        "s": 14.36,
+        "e": 14.685
+      },
+      {
+        "w": "gegossen",
+        "s": 14.743,
+        "e": 15.161
+      },
+      {
+        "w": "hat",
+        "s": 15.208,
+        "e": 15.37
+      },
+      {
+        "w": "–",
+        "s": 15.544,
+        "e": 15.66
+      },
+      {
+        "w": "und",
+        "s": 15.835,
+        "e": 15.997
+      },
+      {
+        "w": "Vertrauen",
+        "s": 16.055,
+        "e": 16.566
+      },
+      {
+        "w": "in",
+        "s": 16.624,
+        "e": 16.682
+      },
+      {
+        "w": "seine",
+        "s": 16.74,
+        "e": 16.961
+      },
+      {
+        "w": "Bürger",
+        "s": 17.019,
+        "e": 17.379
+      },
+      {
+        "w": "in",
+        "s": 17.425,
+        "e": 17.483
+      },
+      {
+        "w": "die",
+        "s": 17.518,
+        "e": 17.588
+      },
+      {
+        "w": "Verfassung",
+        "s": 17.635,
+        "e": 18.099
+      },
+      {
+        "w": "schrieb.",
+        "s": 18.145,
+        "e": 18.645
+      }
+    ]
+  },
+  "v034": {
+    "text": "Vielleicht ist genau das der Grund, warum niemand dieses kleine Land je wirklich erobern konnte: Nicht nur wegen der Kanonen in den Chalets und den Bunkern unter den Alpen – sondern weil die Schweiz es geschafft hat, für die ganze Welt viel zu wertvoll zu sein, um sie zu zerstören.",
+    "key": "1379404:1797393909361",
+    "words": [
+      {
+        "w": "Vielleicht",
+        "s": 0.045,
+        "e": 0.509
+      },
+      {
+        "w": "ist",
+        "s": 0.567,
+        "e": 0.672
+      },
+      {
+        "w": "genau",
+        "s": 0.73,
+        "e": 1.067
+      },
+      {
+        "w": "das",
+        "s": 1.183,
+        "e": 1.427
+      },
+      {
+        "w": "der",
+        "s": 1.496,
+        "e": 1.601
+      },
+      {
+        "w": "Grund,",
+        "s": 1.659,
+        "e": 2.065
+      },
+      {
+        "w": "warum",
+        "s": 2.112,
+        "e": 2.379
+      },
+      {
+        "w": "niemand",
+        "s": 2.448,
+        "e": 2.785
+      },
+      {
+        "w": "dieses",
+        "s": 2.808,
+        "e": 3.075
+      },
+      {
+        "w": "kleine",
+        "s": 3.133,
+        "e": 3.423
+      },
+      {
+        "w": "Land",
+        "s": 3.47,
+        "e": 3.656
+      },
+      {
+        "w": "je",
+        "s": 3.783,
+        "e": 3.992
+      },
+      {
+        "w": "wirklich",
+        "s": 4.062,
+        "e": 4.434
+      },
+      {
+        "w": "erobern",
+        "s": 4.492,
+        "e": 4.886
+      },
+      {
+        "w": "konnte:",
+        "s": 4.944,
+        "e": 5.49
+      },
+      {
+        "w": "Nicht",
+        "s": 5.943,
+        "e": 6.187
+      },
+      {
+        "w": "nur",
+        "s": 6.233,
+        "e": 6.338
+      },
+      {
+        "w": "wegen",
+        "s": 6.372,
+        "e": 6.558
+      },
+      {
+        "w": "der",
+        "s": 6.581,
+        "e": 6.663
+      },
+      {
+        "w": "Kanonen",
+        "s": 6.709,
+        "e": 7.185
+      },
+      {
+        "w": "in",
+        "s": 7.255,
+        "e": 7.313
+      },
+      {
+        "w": "den",
+        "s": 7.348,
+        "e": 7.464
+      },
+      {
+        "w": "Chalets",
+        "s": 7.522,
+        "e": 7.975
+      },
+      {
+        "w": "und",
+        "s": 8.091,
+        "e": 8.195
+      },
+      {
+        "w": "den",
+        "s": 8.218,
+        "e": 8.334
+      },
+      {
+        "w": "Bunkern",
+        "s": 8.381,
+        "e": 8.718
+      },
+      {
+        "w": "unter",
+        "s": 8.776,
+        "e": 8.961
+      },
+      {
+        "w": "den",
+        "s": 8.985,
+        "e": 9.089
+      },
+      {
+        "w": "Alpen",
+        "s": 9.17,
+        "e": 9.53
+      },
+      {
+        "w": "–",
+        "s": 9.704,
+        "e": 9.855
+      },
+      {
+        "w": "sondern",
+        "s": 10.006,
+        "e": 10.401
+      },
+      {
+        "w": "weil",
+        "s": 10.459,
+        "e": 10.587
+      },
+      {
+        "w": "die",
+        "s": 10.61,
+        "e": 10.68
+      },
+      {
+        "w": "Schweiz",
+        "s": 10.714,
+        "e": 11.04
+      },
+      {
+        "w": "es",
+        "s": 11.098,
+        "e": 11.167
+      },
+      {
+        "w": "geschafft",
+        "s": 11.225,
+        "e": 11.62
+      },
+      {
+        "w": "hat,",
+        "s": 11.655,
+        "e": 11.84
+      },
+      {
+        "w": "für",
+        "s": 11.875,
+        "e": 12.003
+      },
+      {
+        "w": "die",
+        "s": 12.026,
+        "e": 12.107
+      },
+      {
+        "w": "ganze",
+        "s": 12.177,
+        "e": 12.537
+      },
+      {
+        "w": "Welt",
+        "s": 12.583,
+        "e": 12.839
+      },
+      {
+        "w": "viel",
+        "s": 12.897,
+        "e": 13.129
+      },
+      {
+        "w": "zu",
+        "s": 13.187,
+        "e": 13.28
+      },
+      {
+        "w": "wertvoll",
+        "s": 13.338,
+        "e": 13.721
+      },
+      {
+        "w": "zu",
+        "s": 13.768,
+        "e": 13.861
+      },
+      {
+        "w": "sein,",
+        "s": 13.93,
+        "e": 14.278
+      },
+      {
+        "w": "um",
+        "s": 14.36,
+        "e": 14.464
+      },
+      {
+        "w": "sie",
+        "s": 14.511,
+        "e": 14.592
+      },
+      {
+        "w": "zu",
+        "s": 14.638,
+        "e": 14.72
+      },
+      {
+        "w": "zerstören.",
+        "s": 14.801,
+        "e": 15.544
+      }
+    ]
+  },
+  "v035": {
+    "text": "Hand aufs Herz: Würdest du für ein Schweizer Gehalt auch die Schweizer Preise und die strenge Sonntagsruhe in Kauf nehmen – oder bleibst du lieber da, wo du bist? Schreib es mir in die Kommentare. Und wenn du wissen willst, wie ein anderes winziges Land am Rand Europas trotz Vulkanen und monatelanger Dunkelheit überlebt, schau dir als Nächstes unser Video über Island an.",
+    "key": "1941408:1797393909365",
+    "words": [
+      {
+        "w": "Hand",
+        "s": 0.045,
+        "e": 0.231
+      },
+      {
+        "w": "aufs",
+        "s": 0.289,
+        "e": 0.428
+      },
+      {
+        "w": "Herz:",
+        "s": 0.463,
+        "e": 0.915
+      },
+      {
+        "w": "Würdest",
+        "s": 1.368,
+        "e": 1.67
+      },
+      {
+        "w": "du",
+        "s": 1.693,
+        "e": 1.751
+      },
+      {
+        "w": "für",
+        "s": 1.833,
+        "e": 1.926
+      },
+      {
+        "w": "ein",
+        "s": 1.96,
+        "e": 2.03
+      },
+      {
+        "w": "Schweizer",
+        "s": 2.088,
+        "e": 2.541
+      },
+      {
+        "w": "Gehalt",
+        "s": 2.587,
+        "e": 2.959
+      },
+      {
+        "w": "auch",
+        "s": 3.017,
+        "e": 3.156
+      },
+      {
+        "w": "die",
+        "s": 3.191,
+        "e": 3.261
+      },
+      {
+        "w": "Schweizer",
+        "s": 3.296,
+        "e": 3.725
+      },
+      {
+        "w": "Preise",
+        "s": 3.772,
+        "e": 4.224
+      },
+      {
+        "w": "und",
+        "s": 4.561,
+        "e": 4.712
+      },
+      {
+        "w": "die",
+        "s": 4.747,
+        "e": 4.84
+      },
+      {
+        "w": "strenge",
+        "s": 4.886,
+        "e": 5.258
+      },
+      {
+        "w": "Sonntagsruhe",
+        "s": 5.304,
+        "e": 5.931
+      },
+      {
+        "w": "in",
+        "s": 5.977,
+        "e": 6.035
+      },
+      {
+        "w": "Kauf",
+        "s": 6.105,
+        "e": 6.314
+      },
+      {
+        "w": "nehmen",
+        "s": 6.395,
+        "e": 6.593
+      },
+      {
+        "w": "–",
+        "s": 6.802,
+        "e": 6.918
+      },
+      {
+        "w": "oder",
+        "s": 7.162,
+        "e": 7.394
+      },
+      {
+        "w": "bleibst",
+        "s": 7.429,
+        "e": 7.719
+      },
+      {
+        "w": "du",
+        "s": 7.742,
+        "e": 7.835
+      },
+      {
+        "w": "lieber",
+        "s": 7.916,
+        "e": 8.114
+      },
+      {
+        "w": "da,",
+        "s": 8.172,
+        "e": 8.335
+      },
+      {
+        "w": "wo",
+        "s": 8.358,
+        "e": 8.451
+      },
+      {
+        "w": "du",
+        "s": 8.486,
+        "e": 8.555
+      },
+      {
+        "w": "bist?",
+        "s": 8.613,
+        "e": 9.101
+      },
+      {
+        "w": "Schreib",
+        "s": 9.438,
+        "e": 9.716
+      },
+      {
+        "w": "es",
+        "s": 9.774,
+        "e": 9.832
+      },
+      {
+        "w": "mir",
+        "s": 9.879,
+        "e": 9.983
+      },
+      {
+        "w": "in",
+        "s": 10.006,
+        "e": 10.053
+      },
+      {
+        "w": "die",
+        "s": 10.088,
+        "e": 10.157
+      },
+      {
+        "w": "Kommentare.",
+        "s": 10.192,
+        "e": 11.017
+      },
+      {
+        "w": "Und",
+        "s": 11.539,
+        "e": 11.678
+      },
+      {
+        "w": "wenn",
+        "s": 11.725,
+        "e": 11.852
+      },
+      {
+        "w": "du",
+        "s": 11.876,
+        "e": 11.934
+      },
+      {
+        "w": "wissen",
+        "s": 11.992,
+        "e": 12.247
+      },
+      {
+        "w": "willst,",
+        "s": 12.294,
+        "e": 12.63
+      },
+      {
+        "w": "wie",
+        "s": 12.654,
+        "e": 12.77
+      },
+      {
+        "w": "ein",
+        "s": 12.828,
+        "e": 12.909
+      },
+      {
+        "w": "anderes",
+        "s": 13.025,
+        "e": 13.478
+      },
+      {
+        "w": "winziges",
+        "s": 13.571,
+        "e": 14.035
+      },
+      {
+        "w": "Land",
+        "s": 14.116,
+        "e": 14.314
+      },
+      {
+        "w": "am",
+        "s": 14.383,
+        "e": 14.476
+      },
+      {
+        "w": "Rand",
+        "s": 14.558,
+        "e": 14.755
+      },
+      {
+        "w": "Europas",
+        "s": 14.813,
+        "e": 15.347
+      },
+      {
+        "w": "trotz",
+        "s": 15.428,
+        "e": 15.719
+      },
+      {
+        "w": "Vulkanen",
+        "s": 15.777,
+        "e": 16.357
+      },
+      {
+        "w": "und",
+        "s": 16.438,
+        "e": 16.554
+      },
+      {
+        "w": "monatelanger",
+        "s": 16.647,
+        "e": 17.309
+      },
+      {
+        "w": "Dunkelheit",
+        "s": 17.356,
+        "e": 17.808
+      },
+      {
+        "w": "überlebt,",
+        "s": 17.866,
+        "e": 18.563
+      },
+      {
+        "w": "schau",
+        "s": 18.9,
+        "e": 19.12
+      },
+      {
+        "w": "dir",
+        "s": 19.155,
+        "e": 19.26
+      },
+      {
+        "w": "als",
+        "s": 19.294,
+        "e": 19.457
+      },
+      {
+        "w": "Nächstes",
+        "s": 19.538,
+        "e": 19.956
+      },
+      {
+        "w": "unser",
+        "s": 20.037,
+        "e": 20.246
+      },
+      {
+        "w": "Video",
+        "s": 20.305,
+        "e": 20.653
+      },
+      {
+        "w": "über",
+        "s": 20.722,
+        "e": 20.92
+      },
+      {
+        "w": "Island",
+        "s": 20.989,
+        "e": 21.373
+      },
+      {
+        "w": "an.",
+        "s": 21.442,
+        "e": 22.011
+      }
+    ]
+  }
+}

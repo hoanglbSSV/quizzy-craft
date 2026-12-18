@@ -35,10 +35,11 @@ Phân vai: **AI** biên tập kịch bản, lập kế hoạch hình, viết đ�
 ## Bất biến kỹ thuật (đừng phá khi sửa engine)
 - `renderAt(t)` / `update(S,t)` của module là hàm thuần của thời gian; không `fetch`, `Date`, random ngoài seed, `<video>.play()`/`<audio>` (clip được seek theo khung), không tải mạng khi render.
 - Timeline từ VO đo thật; `range`/`at` là phần của file VO hoặc `"@từ"`; đổi VO → align + compile lại, không sửa giây bằng tay. Dữ liệu `out/documentary/<id>/<id>.js` sinh tự động.
-- Sửa `documentary/player.js|player.css|doc.mjs|graphics/*` → compile + chụp lại `scripts/impossible-hour/_gfx-gallery/episode.json` (catalog), `fosa-demo` và `fosa-marianas` để chắc không hỏng.
+- Sửa `documentary/player.js|player.css|doc.mjs|graphics/*` → compile + chụp lại `scripts/impossible-hour/_gfx-gallery/episode.json` (catalog), `fosa-demo`, `fosa-marianas` và catalog WeltKompass `scripts/weltkompass/_v2-gallery/episode.json` (skill `make-weltkompass`) để chắc không hỏng.
 - Nhãn trung thực: ảnh `illustration/reconstruction` tự gắn nhãn; số ước lượng → `texts` kiểu `note`; thuyết âm mưu trình bày là "giả thuyết/người ta cho rằng", không dựng tài liệu giả trông như thật, không giả logo/bản tin thật. Tập giả tưởng (what-if) dùng `styleVersion: "v1"` (có nhãn "Fictional simulation", HUD) hoặc thêm `texts` note rõ ràng.
 
 ## Tài liệu kèm
+- [footage-selection.md](../footage-selection.md) – quy tắc tìm & xử lý nguồn tư liệu (AI chủ động săn cảnh đắt cho Lớp 1: kiểm tra `assets/human_cleared/` nếu có, đổi từ khóa hành động/cận mặt EN+DE trên Wikimedia Commons/Pexels/Pixabay, duyệt 5–10 ứng viên cho Hook, ảnh thật siêu nét + motion nhanh khi thiếu video đẹp; Lớp 2 không lặp quá 2 lần/video; chỉ xuất `[CẦN_CLIP_LỚP_1: <mô tả chính xác hành động> | Thời lượng: <2–4s> | Đã thử tìm: "<các từ khóa AI đã thử>"]` sau khi vét cạn ≥ 3 bộ từ khóa).
 - `planning.md` – biên tập kịch bản, nhịp hình, ngân sách tư liệu, motif/biến tấu theo tập, cách viết prompt, mẫu shot.
 - `reference.md` – schema đầy đủ: các loại shot, `texts`, `callouts`, `camera`, `clip`, mốc `"@từ"`, transition/SFX/motion của profile v2, giới hạn.
 - `documentary/graphics/README.md` – thư viện đồ hoạ động + API viết module.

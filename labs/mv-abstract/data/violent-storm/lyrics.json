@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "slug": "violent-storm",
+  "timingStatus": "aligned-stem",
+  "method": "Phrase-level timing khóa trực tiếp trên điểm bật/tắt vocal stem 60Hz (bỏ karaoke từng từ). Kèm bố cục 2 tầng kicker/main cho Pre-Chorus, Chorus và câu nhấn.",
+  "cues": [
+    { "id": "v1-1",  "sectionId": "v1",    "start": 0.48,   "end": 3.45,   "style": "minimal",  "text": "I hear silence around me", "status": "aligned" },
+    { "id": "v1-2",  "sectionId": "v1",    "start": 4.40,   "end": 7.15,   "style": "minimal",  "text": "Clouds are moving in", "status": "aligned" },
+    { "id": "v1-3",  "sectionId": "v1",    "start": 7.35,   "end": 10.30,  "style": "minimal",  "text": "Dark heavens above me", "status": "aligned" },
+    { "id": "v1-4",  "sectionId": "v1",    "start": 10.76,  "end": 13.60,  "style": "minimal",  "text": "So hard to take in", "status": "aligned" },
+
+    { "id": "p1-1",  "sectionId": "p1",    "start": 13.85,  "end": 16.12,  "style": "two-tier", "kicker": "I FEEL SO",           "main": "ALIVE",            "text": "I feel so alive", "status": "aligned" },
+    { "id": "p1-2",  "sectionId": "p1",    "start": 16.22,  "end": 17.80,  "style": "two-tier", "kicker": "ADRENALINE IS",       "main": "PUMPING",          "text": "Adrenaline is pumping", "status": "aligned" },
+    { "id": "p1-3",  "sectionId": "p1",    "start": 17.95,  "end": 19.65,  "style": "two-tier", "kicker": "I'M IN",              "main": "OVERDRIVE",        "text": "I'm in overdrive", "status": "aligned" },
+    { "id": "p1-4",  "sectionId": "p1",    "start": 19.82,  "end": 22.90,  "style": "two-tier", "kicker": "NEEDING TO BE",       "main": "FOUND",            "text": "Needing to be found", "status": "aligned" },
+
+    { "id": "c1-1",  "sectionId": "c1",    "start": 27.52,  "end": 29.08,  "style": "monument", "text": "Violent storm", "status": "aligned" },
+    { "id": "c1-2",  "sectionId": "c1",    "start": 29.18,  "end": 31.84,  "style": "two-tier", "kicker": "I CAN SEE IT COMING", "main": "IN THE DISTANCE",  "text": "I can see it coming in the distance", "status": "aligned" },
+    { "id": "c1-3",  "sectionId": "c1",    "start": 31.94,  "end": 35.50,  "style": "two-tier", "kicker": "ONCE MORE THERE'S NO WAY", "main": "TO RESIST IT", "text": "Once more there's no way to resist it", "status": "aligned" },
+    { "id": "c1-4",  "sectionId": "c1",    "start": 35.85,  "end": 38.62,  "style": "hero",     "kicker": "BREAK FREE FROM OUR", "main": "MUTUAL EXISTENCE", "text": "Break free from our mutual existence", "status": "aligned" },
+    { "id": "c1-5",  "sectionId": "c1",    "start": 38.70,  "end": 44.75,  "style": "hero",     "kicker": "HAVE MERCY",          "main": "OH VIOLENT STORM", "text": "Have mercy, oh violent storm", "status": "aligned" },
+
+    { "id": "c1-6",  "sectionId": "drop1", "start": 55.45,  "end": 59.40,  "style": "hero",     "kicker": "HAVE MERCY",          "main": "OH VIOLENT STORM", "text": "Have mercy, oh violent storm", "status": "aligned" },
+    { "id": "c1-7",  "sectionId": "drop1", "start": 69.50,  "end": 74.35,  "style": "hero",     "kicker": "HAVE MERCY",          "main": "OH VIOLENT STORM", "text": "Have mercy, oh violent storm", "status": "aligned" },
+
+    { "id": "v1b-1", "sectionId": "v1b",   "start": 75.85,  "end": 78.82,  "style": "minimal",  "text": "I hear silence around me", "status": "aligned" },
+    { "id": "v1b-2", "sectionId": "v1b",   "start": 78.92,  "end": 81.45,  "style": "minimal",  "text": "Clouds are moving in", "status": "aligned" },
+    { "id": "v1b-3", "sectionId": "v1b",   "start": 83.18,  "end": 85.65,  "style": "minimal",  "text": "Dark heavens above me", "status": "aligned" },
+    { "id": "v1b-4", "sectionId": "v1b",   "start": 85.76,  "end": 87.90,  "style": "minimal",  "text": "So hard to take in", "status": "aligned" },
+
+    { "id": "p1b-1", "sectionId": "p1b",   "start": 88.95,  "end": 90.65,  "style": "two-tier", "kicker": "I FEEL SO",           "main": "ALIVE",            "text": "I feel so alive", "status": "aligned" },
+    { "id": "p1b-2", "sectionId": "p1b",   "start": 90.85,  "end": 92.35,  "style": "two-tier", "kicker": "ADRENALINE IS",       "main": "PUMPING",          "text": "Adrenaline is pumping", "status": "aligned" },
+    { "id": "p1b-3", "sectionId": "p1b",   "start": 92.45,  "end": 93.90,  "style": "two-tier", "kicker": "I'M IN",              "main": "OVERDRIVE",        "text": "I'm in overdrive", "status": "aligned" },
+    { "id": "p1b-4", "sectionId": "p1b",   "start": 94.00,  "end": 98.60,  "style": "two-tier", "kicker": "NEEDING TO BE",       "main": "FOUND",            "text": "Needing to be found", "status": "aligned" },
+
+    { "id": "c1b-1", "sectionId": "c1b",   "start": 102.32, "end": 103.80, "style": "monument", "text": "Violent storm", "status": "aligned" },
+    { "id": "c1b-2", "sectionId": "c1b",   "start": 104.45, "end": 107.35, "style": "two-tier", "kicker": "I CAN SEE IT COMING", "main": "IN THE DISTANCE",  "text": "I can see it coming in the distance", "status": "aligned" },
+    { "id": "c1b-3", "sectionId": "c1b",   "start": 107.45, "end": 111.08, "style": "two-tier", "kicker": "ONCE MORE THERE'S NO WAY", "main": "TO RESIST IT", "text": "Once more there's no way to resist it", "status": "aligned" },
+    { "id": "c1b-4", "sectionId": "c1b",   "start": 111.16, "end": 113.92, "style": "hero",     "kicker": "BREAK FREE FROM OUR", "main": "MUTUAL EXISTENCE", "text": "Break free from our mutual existence", "status": "aligned" },
+    { "id": "c1b-5", "sectionId": "c1b",   "start": 114.02, "end": 118.40, "style": "hero",     "kicker": "HAVE MERCY",          "main": "OH VIOLENT STORM", "text": "Have mercy, oh violent storm", "status": "aligned" },
+    { "id": "c1b-6", "sectionId": "c1b",   "start": 122.10, "end": 125.60, "style": "hero",     "kicker": "HAVE MERCY",          "main": "OH VIOLENT STORM", "text": "Have mercy, oh violent storm", "status": "aligned" },
+    { "id": "c1b-7", "sectionId": "c1b",   "start": 129.10, "end": 132.45, "style": "hero",     "kicker": "HAVE MERCY",          "main": "OH VIOLENT STORM", "text": "Have mercy, oh violent storm", "status": "aligned" },
+
+    { "id": "v2-1",  "sectionId": "v2",    "start": 134.72, "end": 136.20, "style": "two-tier", "kicker": "RUMBLE'S GETTING",    "main": "LOUDER",           "text": "Rumble's getting louder", "status": "aligned" },
+    { "id": "v2-2",  "sectionId": "v2",    "start": 136.28, "end": 138.00, "style": "hero",     "kicker": "THE GROUND IS",       "main": "SHAKING",          "text": "The ground is shaking", "status": "aligned" },
+    { "id": "v2-3",  "sectionId": "v2",    "start": 138.08, "end": 142.35, "style": "two-tier", "kicker": "REALISE THE POWER OF","main": "MADNESS CLOSING IN","text": "Realise the power of madness closing in", "status": "aligned" },
+
+    { "id": "p2-1",  "sectionId": "p2",    "start": 147.20, "end": 148.78, "style": "two-tier", "kicker": "I FEEL SO",           "main": "ALIVE",            "text": "I feel so alive", "status": "aligned" },
+    { "id": "p2-2",  "sectionId": "p2",    "start": 148.88, "end": 150.60, "style": "two-tier", "kicker": "ADRENALINE IS",       "main": "PUMPING",          "text": "Adrenaline is pumping", "status": "aligned" },
+    { "id": "p2-3",  "sectionId": "p2",    "start": 150.68, "end": 152.25, "style": "two-tier", "kicker": "I'M IN",              "main": "OVERDRIVE",        "text": "I'm in overdrive", "status": "aligned" },
+    { "id": "p2-4",  "sectionId": "p2",    "start": 152.45, "end": 155.85, "style": "two-tier", "kicker": "NEEDING TO BE",       "main": "FOUND",            "text": "Needing to be found", "status": "aligned" },
+
+    { "id": "c2-1",  "sectionId": "drop2", "start": 160.85, "end": 162.10, "style": "monument", "text": "Violent storm", "status": "aligned" },
+    { "id": "c2-5",  "sectionId": "drop2", "start": 172.78, "end": 176.80, "style": "hero",     "kicker": "HAVE MERCY",          "main": "OH VIOLENT STORM", "text": "Have mercy, oh violent storm", "status": "aligned" },
+    { "id": "c2-5b", "sectionId": "drop2", "start": 179.92, "end": 185.90, "style": "hero",     "kicker": "HAVE MERCY",          "main": "OH VIOLENT STORM", "text": "Have mercy, oh violent storm", "status": "aligned" },
+    { "id": "c2-6",  "sectionId": "outro", "start": 186.50, "end": 191.50, "style": "hero",     "kicker": "HAVE MERCY",          "main": "OH VIOLENT STORM", "text": "Have mercy, oh violent storm", "status": "aligned" }
+  ]
+}

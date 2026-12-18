@@ -1,0 +1,14 @@
+{
+  "forward": { "file": "images/documentary/schuhschnabel/commons/forward.jpg", "credit": "Jameswasswa", "license": "CC BY-SA 4.0" },
+  "bill": { "file": "images/documentary/schuhschnabel/commons/bill.jpg", "credit": "ERIK DING", "license": "Pexels" },
+  "full": { "file": "images/documentary/schuhschnabel/commons/full.jpg", "credit": "SFX_MUSIC_AND_PHOTOS", "license": "Pixabay" },
+  "wetlands": { "file": "images/documentary/schuhschnabel/commons/wetlands.jpg", "credit": "Sjoerdug", "license": "CC BY-SA 4.0" },
+  "reeds": { "file": "images/documentary/schuhschnabel/commons/reeds.jpg", "credit": "Lolame", "license": "Pixabay" },
+  "eye": { "file": "images/documentary/schuhschnabel/commons/eye.jpg", "credit": "Rethinktwice", "license": "Pixabay" },
+  "hunting": { "file": "images/documentary/schuhschnabel/commons/hunting.jpg", "credit": "Jakub Bartler", "license": "CC BY-SA 4.0" },
+  "lungfish": { "file": "images/documentary/schuhschnabel/commons/lungfish.jpg", "credit": "harum.koh", "license": "CC BY-SA 2.0" },
+  "croc": { "file": "images/documentary/schuhschnabel/commons/croc.jpg", "credit": "Bernard DUPONT", "license": "CC BY-SA 2.0" },
+  "zoo": { "file": "images/documentary/schuhschnabel/commons/zoo.jpg", "credit": "justGoron", "license": "Pixabay" },
+  "side": { "file": "images/documentary/schuhschnabel/commons/side.jpg", "credit": "Carla_Manneh", "license": "Pixabay" },
+  "portrait": { "file": "images/documentary/schuhschnabel/commons/portrait.jpg", "credit": "PetrCZ", "license": "Pixabay" }
+}

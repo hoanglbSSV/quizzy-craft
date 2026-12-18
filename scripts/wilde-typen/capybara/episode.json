@@ -1,0 +1,28 @@
+{
+  "episodeId": "capybara",
+  "channelId": "wilde-typen",
+  "title": "5 Beweise, dass Capybaras gar nichts juckt",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/capybara/audio",
+  "cueGaps": { "c01": 0.07, "c02": 0.07, "c03": 0.07, "c04": 0.07, "c05": 0.07, "c06": 0.07 },
+  "outroSeconds": 0.9,
+  "music": { "file": "out/wilde-typen/capybara/audio/music.mp3", "bpm": 115, "volume": 0.125 },
+  "assets": {
+    "water": { "file": "images/documentary/capybara/broll/water.mp4", "credit": "Sávio Freire Bruno · CC BY-SA 4.0" },
+    "grass": { "file": "images/documentary/capybara/broll/grass.mp4", "credit": "md579 · Pixabay" },
+    "chin": { "file": "images/documentary/capybara/broll/chin.mp4", "credit": "Team Choclitos" },
+    "nap": { "file": "images/documentary/capybara/broll/nap.mp4", "credit": "Team Choclitos" },
+    "pelican": { "file": "images/documentary/capybara/broll/pelican.mp4", "credit": "Team Choclitos" },
+    "pelicanRest": { "file": "images/documentary/capybara/broll/pelican-rest.mp4", "credit": "Team Choclitos" }
+  },
+  "shortsBeats": [
+    { "tag": "whoosh", "at": 0.12, "db": -18 },
+    { "tag": "bloop", "cue": "c02", "at": "@Platz" },
+    { "tag": "pop", "cue": "c03", "at": "@Platz" },
+    { "tag": "ding", "cue": "c04", "at": "@Standby", "db": -18 },
+    { "tag": "thud", "cue": "c05", "at": "@Systemabsturz" },
+    { "tag": "COMEDY_DROP", "cue": "c05", "at": "@Puls", "reaction": "GEFÜHLT NULL." },
+    { "tag": "riser", "cue": "c06", "at": "@Platz-0.60", "db": -18 },
+    { "tag": "COMEDY_DROP", "cue": "c06", "at": "@Und#2" }
+  ]
+}

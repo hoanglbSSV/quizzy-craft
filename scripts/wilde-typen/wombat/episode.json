@@ -1,0 +1,35 @@
+{
+  "title": "Der Wombat – Der Ingenieur mit dem gepanzerten Hintern",
+  "channelId": "wilde-typen",
+  "language": "de-DE",
+  "assets": {
+    "woods": {
+      "file": "images/documentary/wombat/broll/woods.mp4",
+      "broll": {
+        "pixabay": 271008
+      }
+    },
+    "graze": {
+      "file": "images/documentary/wombat/broll/graze.mp4",
+      "broll": {
+        "pixabay": 317566
+      }
+    }
+  },
+  "episodeId": "wombat",
+  "voiceDirectory": "out/wilde-typen/wombat/audio",
+  "music": {
+    "file": "out/wilde-typen/wombat/audio/music.mp3",
+    "bpm": 108,
+    "volume": 0.22
+  },
+  "cueGaps": {
+    "c01": 0.125,
+    "c02": 0.125,
+    "c03": 0.31,
+    "c04": 0.125,
+    "c05": 0.31,
+    "c06": 0.125
+  },
+  "outroSeconds": 4.2
+}

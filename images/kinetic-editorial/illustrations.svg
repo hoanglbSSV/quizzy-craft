@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <g id="burger-bun-top" stroke="var(--primary-navy)" stroke-width="10" stroke-linejoin="round">
+      <path fill="var(--accent-yellow)" d="M17 120C18 57 79 15 179 15S340 57 341 120Q341 133 328 133H30Q17 133 17 120Z"/>
+      <path fill="none" stroke="var(--bg-cream)" stroke-width="8" stroke-linecap="round" d="m77 83 13-10m44-27 13 5m47 24 15-9m39-16 11 7m24 28 13 6"/>
+    </g>
+    <g id="burger-cheese" stroke="var(--primary-navy)" stroke-width="8" stroke-linejoin="round">
+      <path fill="var(--accent-yellow)" d="M19 9h318l-16 19h-72l-45 29-79-29H37Z"/>
+    </g>
+    <g id="burger-patty" stroke="var(--primary-navy)" stroke-width="9" stroke-linejoin="round">
+      <path fill="var(--accent-red)" d="M31 12h293c29 0 36 38 10 47-14 5-27-1-43-1-21 0-32 7-54 7-25 0-34-7-56-7s-34 7-55 7-33-7-56-7c-14 0-29 6-41 0C5 48 7 12 31 12Z"/>
+      <path fill="none" stroke="var(--primary-navy)" stroke-width="5" stroke-linecap="round" d="M55 38h32m147-3h63"/>
+    </g>
+    <g id="burger-bun-bottom" stroke="var(--primary-navy)" stroke-width="9" stroke-linejoin="round">
+      <path fill="var(--accent-yellow)" d="M25 10h312c3 34-17 54-52 54H77C42 64 22 44 25 10Z"/>
+      <path fill="none" stroke="var(--bg-cream)" stroke-width="7" stroke-linecap="round" d="M69 37h221"/>
+    </g>
+
+    <symbol id="icon-burger-full" viewBox="0 0 360 310">
+      <use href="#burger-bun-bottom" y="232"/>
+      <path fill="var(--accent-teal)" stroke="var(--primary-navy)" stroke-width="9" stroke-linejoin="round" d="M30 212h301l10 22-31 15-39-10-42 13-46-11-39 10-40-12-44 12-40-17Z"/>
+      <use href="#burger-patty" y="167"/>
+      <use href="#burger-cheese" y="151"/>
+      <path fill="var(--accent-red)" stroke="var(--primary-navy)" stroke-width="8" d="M31 132h296a12 12 0 0 1 0 24H31a12 12 0 0 1 0-24Z"/>
+      <use href="#burger-bun-top"/>
+    </symbol>
+
+    <symbol id="icon-burger-exploded" viewBox="0 0 660 660">
+      <g id="layer-bun-bottom"><use href="#burger-bun-bottom" x="150" y="392"/></g>
+      <g id="layer-patty"><use href="#burger-patty" x="150" y="340"/></g>
+      <g id="layer-cheese"><use href="#burger-cheese" x="150" y="307"/></g>
+      <g id="layer-bun-top"><use href="#burger-bun-top" x="150" y="181"/></g>
+      <g id="layer-soda-sugar" stroke="var(--primary-navy)" stroke-width="6" stroke-linejoin="round">
+        <path fill="var(--bg-cream)" d="m532 312 30-14 31 14-31 15Z"/>
+        <path fill="var(--accent-yellow)" d="M532 312v31l30 15v-31Z"/>
+        <path fill="var(--accent-red)" d="M562 327v31l31-15v-31Z"/>
+        <path fill="var(--bg-cream)" d="m576 264 21-11 22 11-22 12Z"/>
+        <path fill="var(--accent-yellow)" d="M576 264v23l21 11v-22Z"/>
+        <path fill="var(--accent-red)" d="M597 276v22l22-11v-23Z"/>
+      </g>
+    </symbol>
+
+    <symbol id="icon-combo" viewBox="0 0 640 530">
+      <g stroke="var(--primary-navy)" stroke-width="10" stroke-linejoin="round">
+        <path fill="var(--accent-red)" d="m465 104 14-76h76v19h-59l-10 58Z"/>
+        <path fill="var(--accent-teal)" d="M415 129h182l-24 345a20 20 0 0 1-20 18h-94a20 20 0 0 1-20-18Z"/>
+        <path fill="var(--bg-cream)" d="M407 109h201v30H407Z"/>
+        <path fill="var(--accent-yellow)" d="m521 204-44 71h32l-12 52 56-76h-38Z"/>
+        <path fill="var(--accent-yellow)" d="m59 254-21-147 38-6 21 147m4 0L93 65l38-2 10 178m2 5 19-153 39 4-17 150m5 4 36-145 37 8-28 153"/>
+        <path fill="var(--accent-red)" d="M46 219q113 44 202 0l-28 184H78Z"/>
+        <path fill="none" stroke="var(--bg-cream)" stroke-width="8" stroke-linecap="round" d="M91 287q48 12 88-3"/>
+      </g>
+      <use href="#icon-burger-full" x="80" y="207" width="360" height="310"/>
+    </symbol>
+
+    <symbol id="icon-stopwatch" viewBox="0 0 240 240">
+      <g stroke="var(--primary-navy)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+        <path fill="var(--accent-red)" d="M104 15h32v34h-32z"/>
+        <rect x="93" y="7" width="54" height="19" rx="5" fill="var(--accent-yellow)"/>
+        <path fill="var(--accent-red)" d="m185 60 14-16 13 12-13 16Z"/>
+        <circle cx="120" cy="135" r="90" fill="var(--bg-cream)"/>
+        <path fill="none" d="M120 57v13m-54 9 9 10m99-10-9 10m-119 46h13m122 0h13"/>
+        <path fill="none" stroke="var(--accent-red)" d="m120 135 36-35"/>
+        <circle cx="120" cy="135" r="9" fill="var(--accent-yellow)"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>

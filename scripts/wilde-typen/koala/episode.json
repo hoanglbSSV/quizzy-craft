@@ -1,0 +1,31 @@
+{
+  "episodeId": "koala",
+  "channelId": "wilde-typen",
+  "title": "Der Koala – Der größte Fehler der Evolution",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/koala/audio",
+  "cueGaps": { "c01": 0.14, "c02": 0.20, "c03": 0.32, "c04": 0.20, "c05": 0.0 },
+  "outroSeconds": 0.08,
+  "music": { "file": "out/wilde-typen/koala/audio/music.mp3", "bpm": 112, "volume": 0.135 },
+  "assets": {
+    "hook": { "file": "images/documentary/koala/broll/hook.mp4", "credit": "DavidClode · Pixabay", "broll": { "pixabay": 215062 } },
+    "eat": { "file": "images/documentary/koala/broll/eat.mp4", "credit": "DavidClode · Pixabay", "broll": { "pixabay": 304418 } },
+    "eat_vert": { "file": "images/documentary/koala/broll/eat_vert.mp4", "credit": "xBriantcx · Pixabay", "broll": { "pixabay": 217511 } },
+    "sleep_close": { "file": "images/documentary/koala/broll/sleep_close.mp4", "credit": "Lavillia · Pixabay", "broll": { "pixabay": 233265 } },
+    "sleep_tree": { "file": "images/documentary/koala/broll/sleep_tree.mp4", "credit": "j7126 · Pixabay", "broll": { "pixabay": 177369 } },
+    "branch": { "file": "images/documentary/koala/broll/branch.mp4", "credit": "pen_ash · Pixabay", "broll": { "pixabay": 341430 } },
+    "mother_vid": { "file": "images/documentary/koala/broll/mother_vid.mp4", "credit": "azharkhandeena · Pixabay", "broll": { "pixabay": 109720 } },
+    "climb_turn": { "file": "images/documentary/koala/broll/climb_turn.mp4", "credit": "DavidClode · Pixabay", "broll": { "pixabay": 219571 } },
+    "cling": { "file": "images/documentary/koala/broll/cling.mp4", "credit": "azharkhandeena · Pixabay", "broll": { "pixabay": 109716 } }
+  },
+  "shortsBeats": [
+    { "tag": "whoosh", "cue": "c01", "at": "@längst", "db": -18 },
+    { "tag": "pop", "cue": "c02", "at": "@giftig", "db": -17 },
+    { "tag": "ding", "cue": "c02", "at": "@20", "db": -18 },
+    { "tag": "bloop", "cue": "c03", "at": "@glatt", "db": -17 },
+    { "tag": "thud", "cue": "c03", "at": "@verhungert", "db": -17 },
+    { "tag": "COMEDY_DROP", "cue": "c04", "at": "@Kot", "sfx": "record_scratch", "db": -17 },
+    { "tag": "pop", "cue": "c04", "at": "@Starterpaket", "db": -17 },
+    { "tag": "riser", "cue": "c05", "at": "@Millionen-0.65", "db": -18 }
+  ]
+}

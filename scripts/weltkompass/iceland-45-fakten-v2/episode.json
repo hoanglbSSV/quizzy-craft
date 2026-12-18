@@ -1,0 +1,7393 @@
+{
+ "schemaVersion": "v1",
+ "episodeId": "iceland-45-fakten-v2",
+ "title": "Island: 45 Fakten über das Leben zwischen Feuer und Eis",
+ "channelId": "weltkompass",
+ "styleVersion": "v2",
+ "language": "de-DE",
+ "format": "landscape",
+ "fps": 30,
+ "notes": "Dựng lại tập 1 theo v2 (B-roll trước). Sinh bởi tools/build-manifest.py – sửa kế hoạch ở đó. VO và words.json dùng chung với tập 1 (scripts/documentary/iceland-45-fakten).",
+ "words": "scripts/documentary/iceland-45-fakten/words.json",
+ "voiceDirection": "Một giọng nam bản ngữ Hochdeutsch, trung–trầm, kể tò mò và rõ số. Tốc độ thử 130–140 từ/phút. Bộ lọc và đoạn A/B ở [elevenlabs.md](elevenlabs.md). Dùng đúng file v001.wav…; chỉ đọc cột Lời đọc.",
+ "assets": {
+  "c-lava": {
+   "file": "images/documentary/iceland-45-fakten/lava.mp4",
+   "status": "ready",
+   "kind": "footage",
+   "credit": "Mladen Stojanovic · CC BY 3.0 · Wikimedia Commons"
+  },
+  "c-puffin": {
+   "file": "images/documentary/iceland-45-fakten/puffin-clip.mp4",
+   "status": "ready",
+   "kind": "footage",
+   "credit": "buffy goodman · CC BY 3.0 · Wikimedia Commons"
+  },
+  "c-thingvellir": {
+   "file": "images/documentary/iceland-45-fakten/thingvellir-clip.mp4",
+   "status": "ready",
+   "kind": "footage",
+   "credit": "CaptainOates · CC BY 2.0 · Wikimedia Commons"
+  },
+  "c-waterfall": {
+   "file": "images/documentary/iceland-45-fakten/waterfall.mp4",
+   "status": "ready",
+   "kind": "footage",
+   "credit": "Alexander Grebenkov · CC BY 3.0 · Wikimedia Commons"
+  },
+  "d-v1-manuscript": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/v1-manuscript.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "National and University Library of Iceland · Public domain"
+  },
+  "logo": {
+   "file": "brand/weltkompass/logo.png",
+   "status": "ready",
+   "kind": "graphic",
+   "credit": "WeltKompass"
+  },
+  "p-airport-terminal": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/airport-terminal.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Ypsilon from Finland · CC0"
+  },
+  "p-assembly-plaque": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/assembly-plaque.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Olga Ernst · CC BY-SA 4.0"
+  },
+  "p-bank-reyk": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/bank-reyk.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Christian Bickel · CC BY-SA 2.0 de"
+  },
+  "p-basalt-wall": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/basalt-wall.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Olga Ernst · CC BY-SA 4.0"
+  },
+  "p-beer-gull": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/beer-gull.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Didier Baertschiger from Genève, Suisse · CC BY-SA 2.0"
+  },
+  "p-city-winter": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/city-winter.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Tristan Ferne from UK · CC BY 2.0"
+  },
+  "p-coast-watch": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/coast-watch.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "U.S. Coast Guard photograph by Cmdr. Krystyn Pecora · Public domain"
+  },
+  "p-east-forest": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/east-forest.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Christoph L. Hess · CC BY-SA 3.0"
+  },
+  "p-geo-krafla": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/geo-krafla.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "diego_cue · CC BY-SA 3.0"
+  },
+  "p-green-rows": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/green-rows.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Eric Kilby · CC BY-SA 2.0"
+  },
+  "p-grocery-selfoss": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/grocery-selfoss.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Helgi Halldórsson from Reykjavík, Iceland · CC BY-SA 2.0"
+  },
+  "p-ice-lagoon": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/ice-lagoon.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Emma Francis · CC0"
+  },
+  "p-ice-sar": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/ice-sar.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Steinninn · CC BY 4.0"
+  },
+  "p-language-sign": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/language-sign.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "JIP · CC BY-SA 3.0"
+  },
+  "p-library-reyk": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/library-reyk.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "TommyBee · Public domain"
+  },
+  "p-mcd-iceland": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/mcd-iceland.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Hinrik · CC BY-SA 3.0"
+  },
+  "p-public-stones": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/public-stones.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Diego Delso · CC BY-SA 4.0"
+  },
+  "p-rettir-pens": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/rettir-pens.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Ethan Kan · CC BY-SA 2.0"
+  },
+  "p-skyr-table": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/skyr-table.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Willem van de Poll · CC0"
+  },
+  "p-snow-island": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/snow-island.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Envisat satellite · CC BY-SA 3.0 igo"
+  },
+  "p-south-cliff": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/south-cliff.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "salomon10 · CC BY 2.0"
+  },
+  "p-straeto-bus": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/straeto-bus.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Jóhann Heiðar Árnason · CC BY-SA 3.0"
+  },
+  "p-summer-sunset": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/summer-sunset.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Tim Sackton · CC BY-SA 2.0"
+  },
+  "p-thingvellir-visitors": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/thingvellir-visitors.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "G. Edward Johnson · CC BY 4.0"
+  },
+  "p-v1-beach": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/v1-beach.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Martin Falbisoner · CC BY-SA 4.0"
+  },
+  "p-v1-fox": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/v1-fox.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Jonatan Pie (unsplash.com/@r3dmax) · CC0"
+  },
+  "p-v1-geothermal": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/v1-geothermal.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Gretar Ívarsson · Public domain"
+  },
+  "p-v1-glacier": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/v1-glacier.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Esteban-esp · CC BY-SA 4.0"
+  },
+  "p-v1-greenhouse": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/v1-greenhouse.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Pierre-Selim Huard · CC BY 4.0"
+  },
+  "p-v1-harbor": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/v1-harbor.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Szilas · Public domain"
+  },
+  "p-v1-horse": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/v1-horse.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Eric Kilby · CC BY-SA 2.0"
+  },
+  "p-v1-parliament": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/v1-parliament.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "sikeri from Silver Spring, MD, USA · CC BY 2.0"
+  },
+  "p-v1-pool": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/v1-pool.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Akigka · CC BY-SA 4.0"
+  },
+  "p-v1-puffin": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/v1-puffin.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Boaworm · CC BY 3.0"
+  },
+  "p-v1-rift": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/v1-rift.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Olga Ernst · CC BY-SA 4.0"
+  },
+  "p-v1-satellite": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/v1-satellite.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Jeff Schmaltz · Public domain"
+  },
+  "p-v1-shark": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/v1-shark.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "bnhsu · CC BY-SA 2.0"
+  },
+  "p-v1-silfra": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/v1-silfra.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Fancy-cats-are-happy-cats · Public domain"
+  },
+  "p-v1-silfra-dive": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/v1-silfra-dive.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Thomei08 20px|ich bin ein Kiwi / Thomei08 at German Wikipedia · Public domain"
+  },
+  "p-winter-falls": {
+   "file": "images/documentary/iceland-45-fakten-v2/commons/winter-falls.jpg",
+   "status": "ready",
+   "kind": "photo",
+   "credit": "Pierre-Selim Huard · CC BY 4.0"
+  },
+  "v-px1001": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px1001.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "night",
+     "bokeh",
+     "light"
+    ],
+    "mustShow": "",
+    "pixabay": 1001,
+    "match": ""
+   }
+  },
+  "v-px1015": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px1015.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "avocado toast",
+     "avocado",
+     "toast"
+    ],
+    "mustShow": "",
+    "pixabay": 1015,
+    "match": ""
+   }
+  },
+  "v-px1020": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px1020.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "geyser",
+     "eruption",
+     "hot spring"
+    ],
+    "mustShow": "",
+    "pixabay": 1020,
+    "match": ""
+   }
+  },
+  "v-px1027": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px1027.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "house",
+     "coastal-house",
+     "family"
+    ],
+    "mustShow": "",
+    "pixabay": 1027,
+    "match": ""
+   }
+  },
+  "v-px103": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px103.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "smartphone",
+     "touchscreen",
+     "finger"
+    ],
+    "mustShow": "Smartphone Finger tippt",
+    "pixabay": 103,
+    "match": "Smartphone Finger tippt"
+   }
+  },
+  "v-px109": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px109.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "office",
+     "filming",
+     "people"
+    ],
+    "mustShow": "",
+    "pixabay": 109,
+    "match": ""
+   }
+  },
+  "v-px117": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px117.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "laptop",
+     "typing",
+     "hand"
+    ],
+    "mustShow": "",
+    "pixabay": 117,
+    "match": ""
+   }
+  },
+  "v-px120029": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px120029.mp4",
+   "status": "planned",
+   "credit": "TravelingOnTheGoYoutubeCh · Pixabay",
+   "broll": {
+    "query": [
+     "horses",
+     "field",
+     "open space"
+    ],
+    "mustShow": "IS Luft Pferde Feld",
+    "pixabay": 120029,
+    "match": "IS Luft Pferde Feld"
+   }
+  },
+  "v-px127": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px127.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "computer mouse",
+     "hand",
+     "clicking"
+    ],
+    "mustShow": "",
+    "pixabay": 127,
+    "match": ""
+   }
+  },
+  "v-px127417": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px127417.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "car",
+     "lava",
+     "volcano"
+    ],
+    "mustShow": "IS Luft Moos-Lavafeld Straße Auto",
+    "pixabay": 127417,
+    "match": "IS Luft Moos-Lavafeld Straße Auto"
+   }
+  },
+  "v-px12802": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px12802.mp4",
+   "status": "planned",
+   "credit": "Mixmaster_Andy · Pixabay",
+   "broll": {
+    "query": [
+     "book",
+     "hand",
+     "finger"
+    ],
+    "mustShow": "Finger alte Buchrücken",
+    "pixabay": 12802,
+    "match": "Finger alte Buchrücken"
+   }
+  },
+  "v-px129822": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px129822.mp4",
+   "status": "planned",
+   "credit": "xat-ch · Pixabay",
+   "broll": {
+    "query": [
+     "beach",
+     "ocean",
+     "iceland"
+    ],
+    "mustShow": "IS Luft schwarzer Strand Wellen",
+    "pixabay": 129822,
+    "match": "IS Luft schwarzer Strand Wellen"
+   }
+  },
+  "v-px1310": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px1310.mp4",
+   "status": "planned",
+   "credit": "klimkin · Pixabay",
+   "broll": {
+    "query": [
+     "library",
+     "book",
+     "bookshelf"
+    ],
+    "mustShow": "Bücherregale",
+    "pixabay": 1310,
+    "match": "Bücherregale"
+   }
+  },
+  "v-px133835": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px133835.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "lighthouse",
+     "landmark",
+     "waves"
+    ],
+    "mustShow": "IS Luft Leuchtturm Halbinsel",
+    "pixabay": 133835,
+    "match": "IS Luft Leuchtturm Halbinsel"
+   }
+  },
+  "v-px1373": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px1373.mp4",
+   "status": "planned",
+   "credit": "Activedia · Pixabay",
+   "broll": {
+    "query": [
+     "farmer",
+     "farmer house",
+     "night"
+    ],
+    "mustShow": "",
+    "pixabay": 1373,
+    "match": ""
+   }
+  },
+  "v-px138": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px138.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "book",
+     "pages",
+     "slideshow"
+    ],
+    "mustShow": "Mann liest Buch",
+    "pixabay": 138,
+    "match": "Mann liest Buch"
+   }
+  },
+  "v-px1384": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px1384.mp4",
+   "status": "planned",
+   "credit": "Activedia · Pixabay",
+   "broll": {
+    "query": [
+     "airplane",
+     "aircraft",
+     "wing"
+    ],
+    "mustShow": "Flugzeugflügel über Land",
+    "pixabay": 1384,
+    "match": "Flugzeugflügel über Land"
+   }
+  },
+  "v-px138668": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px138668.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "road",
+     "mountains",
+     "seascape"
+    ],
+    "mustShow": "IS Luft Berg Meer Nebel",
+    "pixabay": 138668,
+    "match": "IS Luft Berg Meer Nebel"
+   }
+  },
+  "v-px141918": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px141918.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "church",
+     "religion",
+     "christianity"
+    ],
+    "mustShow": "IS Torfhäuser Kirche Schnee",
+    "pixabay": 141918,
+    "match": "IS Torfhäuser Kirche Schnee"
+   }
+  },
+  "v-px144251": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px144251.mp4",
+   "status": "planned",
+   "credit": "미지로투어 · Pixabay",
+   "broll": {
+    "query": [
+     "geyser",
+     "travel",
+     "tracking"
+    ],
+    "mustShow": "IS Geysir-Feld Winter Dampf Leute",
+    "pixabay": 144251,
+    "match": "IS Geysir-Feld Winter Dampf Leute"
+   }
+  },
+  "v-px147": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px147.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "tomatoes",
+     "red",
+     "vegetables"
+    ],
+    "mustShow": "Tomaten nah dunkel",
+    "pixabay": 147,
+    "match": "Tomaten nah dunkel"
+   }
+  },
+  "v-px149": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px149.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "typing",
+     "keyboard",
+     "computer"
+    ],
+    "mustShow": "Tippen Tastatur",
+    "pixabay": 149,
+    "match": "Tippen Tastatur"
+   }
+  },
+  "v-px151040": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px151040.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "sunset",
+     "village",
+     "clouds"
+    ],
+    "mustShow": "IS Sonnenuntergang Fjord Wolken",
+    "pixabay": 151040,
+    "match": "IS Sonnenuntergang Fjord Wolken"
+   }
+  },
+  "v-px152085": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px152085.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "volcano",
+     "iceland",
+     "icelandic"
+    ],
+    "mustShow": "IS Luft Lavastrom Ausbruch",
+    "pixabay": 152085,
+    "match": "IS Luft Lavastrom Ausbruch"
+   }
+  },
+  "v-px152174": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px152174.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "volcano",
+     "smoke",
+     "fire"
+    ],
+    "mustShow": "IS Ausbruch Krater Lavafontäne",
+    "pixabay": 152174,
+    "match": "IS Ausbruch Krater Lavafontäne"
+   }
+  },
+  "v-px154926": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px154926.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "fishing",
+     "port",
+     "harbor"
+    ],
+    "mustShow": "IS Luft Boot verlässt Hafen",
+    "pixabay": 154926,
+    "match": "IS Luft Boot verlässt Hafen"
+   }
+  },
+  "v-px154943": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px154943.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "boat",
+     "sea",
+     "harbor"
+    ],
+    "mustShow": "IS Boot Hafen Mole",
+    "pixabay": 154943,
+    "match": "IS Boot Hafen Mole"
+   }
+  },
+  "v-px15523": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px15523.mp4",
+   "status": "planned",
+   "credit": "sacharine · Pixabay",
+   "broll": {
+    "query": [
+     "Berlin",
+     "cityscape",
+     "skyline"
+    ],
+    "mustShow": "Stadt Sonnenaufgang Dunst",
+    "pixabay": 15523,
+    "match": "Stadt Sonnenaufgang Dunst"
+   }
+  },
+  "v-px155842": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px155842.mp4",
+   "status": "planned",
+   "credit": "Kristinn_Sturluson · Pixabay",
+   "broll": {
+    "query": [
+     "ocean",
+     "sunset",
+     "iceland"
+    ],
+    "mustShow": "Meer Sonnenuntergang lila",
+    "pixabay": 155842,
+    "match": "Meer Sonnenuntergang lila"
+   }
+  },
+  "v-px157293": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px157293.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "mountains",
+     "airport",
+     "aviation"
+    ],
+    "mustShow": "IS Luft Flugpiste zwischen Bergen (Ísafjörður)",
+    "pixabay": 157293,
+    "match": "IS Luft Flugpiste zwischen Bergen (Ísafjörður)"
+   }
+  },
+  "v-px158297": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px158297.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "sunset",
+     "forest",
+     "trees"
+    ],
+    "mustShow": "IS Luft Schneelandschaft Sonnenaufgang",
+    "pixabay": 158297,
+    "match": "IS Luft Schneelandschaft Sonnenaufgang"
+   }
+  },
+  "v-px160630": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px160630.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "moon",
+     "crater",
+     "volcano"
+    ],
+    "mustShow": "IS Luft Hverfjall Krater",
+    "pixabay": 160630,
+    "match": "IS Luft Hverfjall Krater"
+   }
+  },
+  "v-px16356": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px16356.mp4",
+   "status": "planned",
+   "credit": "StefWithAnF · Pixabay",
+   "broll": {
+    "query": [
+     "library",
+     "book",
+     "bookshelf"
+    ],
+    "mustShow": "Mann alte Bibliothek",
+    "pixabay": 16356,
+    "match": "Mann alte Bibliothek"
+   }
+  },
+  "v-px16399": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px16399.mp4",
+   "status": "planned",
+   "credit": "StefWithAnF · Pixabay",
+   "broll": {
+    "query": [
+     "empty-room",
+     "interior",
+     "building"
+    ],
+    "mustShow": "",
+    "pixabay": 16399,
+    "match": ""
+   }
+  },
+  "v-px165041": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px165041.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "volcano",
+     "lava",
+     "smoke"
+    ],
+    "mustShow": "IS Luft Lavafeld Berge",
+    "pixabay": 165041,
+    "match": "IS Luft Lavafeld Berge"
+   }
+  },
+  "v-px167924": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px167924.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "waterfall",
+     "flow",
+     "stream"
+    ],
+    "mustShow": "IS Luft Flussschlucht grün",
+    "pixabay": 167924,
+    "match": "IS Luft Flussschlucht grün"
+   }
+  },
+  "v-px167925": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px167925.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "sunset",
+     "mountains",
+     "ocean"
+    ],
+    "mustShow": "IS Sonnenuntergang Fjordstadt",
+    "pixabay": 167925,
+    "match": "IS Sonnenuntergang Fjordstadt"
+   }
+  },
+  "v-px168670": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px168670.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "geyser",
+     "hot spring",
+     "water"
+    ],
+    "mustShow": "IS Luft geothermale Dampfsäule rot",
+    "pixabay": 168670,
+    "match": "IS Luft geothermale Dampfsäule rot"
+   }
+  },
+  "v-px168972": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px168972.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "spa",
+     "wellness",
+     "lava"
+    ],
+    "mustShow": "IS Luft Blaue Lagune Lavafeld",
+    "pixabay": 168972,
+    "match": "IS Luft Blaue Lagune Lavafeld"
+   }
+  },
+  "v-px183590": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px183590.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "cityscape",
+     "town",
+     "village"
+    ],
+    "mustShow": "IS Luft Stadt im Nebel",
+    "pixabay": 183590,
+    "match": "IS Luft Stadt im Nebel"
+   }
+  },
+  "v-px184332": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px184332.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "steam",
+     "hot",
+     "geothermal"
+    ],
+    "mustShow": "IS Dampf Námaskarð",
+    "pixabay": 184332,
+    "match": "IS Dampf Námaskarð"
+   }
+  },
+  "v-px187688": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px187688.mp4",
+   "status": "planned",
+   "credit": "santosjesus90 · Pixabay",
+   "broll": {
+    "query": [
+     "road",
+     "car",
+     "iceland"
+    ],
+    "mustShow": "IS Luft Straße Tal Nebel",
+    "pixabay": 187688,
+    "match": "IS Luft Straße Tal Nebel"
+   }
+  },
+  "v-px1887": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px1887.mp4",
+   "status": "planned",
+   "credit": "LeeMurfittDesigns · Pixabay",
+   "broll": {
+    "query": [
+     "shopping mall",
+     "shopping centre",
+     "Liverpool"
+    ],
+    "mustShow": "",
+    "pixabay": 1887,
+    "match": ""
+   }
+  },
+  "v-px2003": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px2003.mp4",
+   "status": "planned",
+   "credit": "ha11ok · Pixabay",
+   "broll": {
+    "query": [
+     "tree",
+     "summer",
+     "light"
+    ],
+    "mustShow": "Birkenblätter Sonne",
+    "pixabay": 2003,
+    "match": "Birkenblätter Sonne"
+   }
+  },
+  "v-px2083": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px2083.mp4",
+   "status": "planned",
+   "credit": "michele_volpin · Pixabay",
+   "broll": {
+    "query": [
+     "waterfall",
+     "Dettifoss",
+     "Iceland"
+    ],
+    "mustShow": "IS Dettifoss-artiger Wasserfall, Gischt, weit",
+    "pixabay": 2083,
+    "match": "IS Dettifoss-artiger Wasserfall, Gischt, weit"
+   }
+  },
+  "v-px20910": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px20910.mp4",
+   "status": "planned",
+   "credit": "MilanWulf · Pixabay",
+   "broll": {
+    "query": [
+     "supermarket",
+     "grocery",
+     "shopping"
+    ],
+    "mustShow": "Supermarkt Boden Wagen",
+    "pixabay": 20910,
+    "match": "Supermarkt Boden Wagen"
+   }
+  },
+  "v-px21061": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px21061.mp4",
+   "status": "planned",
+   "credit": "TylerRhee · Pixabay",
+   "broll": {
+    "query": [
+     "Christmas",
+     "candle",
+     "flame"
+    ],
+    "mustShow": "Kerzen Lichterkette",
+    "pixabay": 21061,
+    "match": "Kerzen Lichterkette"
+   }
+  },
+  "v-px211700": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px211700.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "volcano",
+     "crater",
+     "spatter cone"
+    ],
+    "mustShow": "IS Luft Ausbruch Krater",
+    "pixabay": 211700,
+    "match": "IS Luft Ausbruch Krater"
+   }
+  },
+  "v-px21303": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px21303.mp4",
+   "status": "planned",
+   "credit": "TRAPHITHO · Pixabay",
+   "broll": {
+    "query": [
+     "insect",
+     "mosquito",
+     "flower"
+    ],
+    "mustShow": "Mücke an Pflanze nah",
+    "pixabay": 21303,
+    "match": "Mücke an Pflanze nah"
+   }
+  },
+  "v-px2153": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px2153.mp4",
+   "status": "planned",
+   "credit": "michele_volpin · Pixabay",
+   "broll": {
+    "query": [
+     "steaming rocks",
+     "sulfur",
+     "geothermal"
+    ],
+    "mustShow": "IS Fumarole dampfende Steine nah",
+    "pixabay": 2153,
+    "match": "IS Fumarole dampfende Steine nah"
+   }
+  },
+  "v-px2154": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px2154.mp4",
+   "status": "planned",
+   "credit": "michele_volpin · Pixabay",
+   "broll": {
+    "query": [
+     "boiling mud",
+     "icelandic",
+     "mud"
+    ],
+    "mustShow": "IS kochender Schlammtopf",
+    "pixabay": 2154,
+    "match": "IS kochender Schlammtopf"
+   }
+  },
+  "v-px21841": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px21841.mp4",
+   "status": "planned",
+   "credit": "tvcobg · Pixabay",
+   "broll": {
+    "query": [
+     "seedling",
+     "sapling",
+     "plant"
+    ],
+    "mustShow": "Setzlinge Baumschule",
+    "pixabay": 21841,
+    "match": "Setzlinge Baumschule"
+   }
+  },
+  "v-px219833": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px219833.mp4",
+   "status": "planned",
+   "credit": "TungArt7 · Pixabay",
+   "broll": {
+    "query": [
+     "lava",
+     "volcano",
+     "lava flow"
+    ],
+    "mustShow": "IS Lavafeld Spaltenausbruch",
+    "pixabay": 219833,
+    "match": "IS Lavafeld Spaltenausbruch"
+   }
+  },
+  "v-px222990": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px222990.mp4",
+   "status": "planned",
+   "credit": "Alex_Jauk · Pixabay",
+   "broll": {
+    "query": [
+     "hot tub",
+     "whirlpool",
+     "spa"
+    ],
+    "mustShow": "sprudelndes Wasser nah",
+    "pixabay": 222990,
+    "match": "sprudelndes Wasser nah"
+   }
+  },
+  "v-px2241": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px2241.mp4",
+   "status": "planned",
+   "credit": "Maria_Briones · Pixabay",
+   "broll": {
+    "query": [
+     "newspaper",
+     "reading",
+     "reader"
+    ],
+    "mustShow": "",
+    "pixabay": 2241,
+    "match": ""
+   }
+  },
+  "v-px2277": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px2277.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "fish",
+     "small fish",
+     "school"
+    ],
+    "mustShow": "Fischschwarm unter Wasser",
+    "pixabay": 2277,
+    "match": "Fischschwarm unter Wasser"
+   }
+  },
+  "v-px2283": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px2283.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "airplane",
+     "aircraft",
+     "airplane-wing"
+    ],
+    "mustShow": "Flügel über Wolken",
+    "pixabay": 2283,
+    "match": "Flügel über Wolken"
+   }
+  },
+  "v-px2362": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px2362.mp4",
+   "status": "planned",
+   "credit": "SlowMoJoe · Pixabay",
+   "broll": {
+    "query": [
+     "snowfall",
+     "snowflake",
+     "winter"
+    ],
+    "mustShow": "Schneefall Wiese Bäume",
+    "pixabay": 2362,
+    "match": "Schneefall Wiese Bäume"
+   }
+  },
+  "v-px2431": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px2431.mp4",
+   "status": "planned",
+   "credit": "SlowMoJoe · Pixabay",
+   "broll": {
+    "query": [
+     "snowfall",
+     "snowflake",
+     "snow"
+    ],
+    "mustShow": "Schneefall Hügel",
+    "pixabay": 2431,
+    "match": "Schneefall Hügel"
+   }
+  },
+  "v-px25281": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px25281.mp4",
+   "status": "planned",
+   "credit": "Emilyen07 · Pixabay",
+   "broll": {
+    "query": [
+     "a tomato",
+     "tomato",
+     "vegetables"
+    ],
+    "mustShow": "Tomaten im Gewächshaus (Person am Rand)",
+    "pixabay": 25281,
+    "match": "Tomaten im Gewächshaus (Person am Rand)"
+   }
+  },
+  "v-px260564": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px260564.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "lava",
+     "volcano",
+     "fire"
+    ],
+    "mustShow": "IS Lavafontäne Krater nah",
+    "pixabay": 260564,
+    "match": "IS Lavafontäne Krater nah"
+   }
+  },
+  "v-px2677": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px2677.mp4",
+   "status": "planned",
+   "credit": "jLasWilson · Pixabay",
+   "broll": {
+    "query": [
+     "sheep",
+     "lamb",
+     "flock"
+    ],
+    "mustShow": "Schafherde",
+    "pixabay": 2677,
+    "match": "Schafherde"
+   }
+  },
+  "v-px2678": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px2678.mp4",
+   "status": "planned",
+   "credit": "jLasWilson · Pixabay",
+   "broll": {
+    "query": [
+     "sheep",
+     "lamb",
+     "ewe"
+    ],
+    "mustShow": "Schaf mit Lamm läuft",
+    "pixabay": 2678,
+    "match": "Schaf mit Lamm läuft"
+   }
+  },
+  "v-px27275": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px27275.mp4",
+   "status": "planned",
+   "credit": "MarandaP · Pixabay",
+   "broll": {
+    "query": [
+     "book",
+     "open-book",
+     "candle"
+    ],
+    "mustShow": "altes Buch Kerze",
+    "pixabay": 27275,
+    "match": "altes Buch Kerze"
+   }
+  },
+  "v-px276050": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px276050.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "fjord",
+     "icelandic nature",
+     "water"
+    ],
+    "mustShow": "IS Luft Fjord Schnee",
+    "pixabay": 276050,
+    "match": "IS Luft Fjord Schnee"
+   }
+  },
+  "v-px2777": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px2777.mp4",
+   "status": "planned",
+   "credit": "rdgcampos · Pixabay",
+   "broll": {
+    "query": [
+     "supermarket",
+     "grocery store",
+     "shopper"
+    ],
+    "mustShow": "Supermarkt Halle",
+    "pixabay": 2777,
+    "match": "Supermarkt Halle"
+   }
+  },
+  "v-px279655": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px279655.mp4",
+   "status": "planned",
+   "credit": "NatureViewdaBeau · Pixabay",
+   "broll": {
+    "query": [
+     "sea",
+     "nature",
+     "beach"
+    ],
+    "mustShow": "IS Küste Sonnenuntergang Berg",
+    "pixabay": 279655,
+    "match": "IS Küste Sonnenuntergang Berg"
+   }
+  },
+  "v-px2805": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px2805.mp4",
+   "status": "planned",
+   "credit": "Luiz-Jorge-Artista · Pixabay",
+   "broll": {
+    "query": [
+     "faucet",
+     "tap",
+     "water"
+    ],
+    "mustShow": "alter Wasserhahn",
+    "pixabay": 2805,
+    "match": "alter Wasserhahn"
+   }
+  },
+  "v-px2807": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px2807.mp4",
+   "status": "planned",
+   "credit": "allupinc · Pixabay",
+   "broll": {
+    "query": [
+     "computer",
+     "computer-case",
+     "desktop-computer"
+    ],
+    "mustShow": "",
+    "pixabay": 2807,
+    "match": ""
+   }
+  },
+  "v-px282837": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px282837.mp4",
+   "status": "planned",
+   "credit": "Antogiu_ph · Pixabay",
+   "broll": {
+    "query": [
+     "nature",
+     "waterfall",
+     "panorama"
+    ],
+    "mustShow": "IS Luft blauer Gletscherfluss",
+    "pixabay": 282837,
+    "match": "IS Luft blauer Gletscherfluss"
+   }
+  },
+  "v-px292822": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px292822.mp4",
+   "status": "planned",
+   "credit": "RainMeditateHub · Pixabay",
+   "broll": {
+    "query": [
+     "aurora borealis",
+     "green aurora",
+     "northern lights"
+    ],
+    "mustShow": "Polarlicht blau Berge",
+    "pixabay": 292822,
+    "match": "Polarlicht blau Berge"
+   }
+  },
+  "v-px2945": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px2945.mp4",
+   "status": "planned",
+   "credit": "bellergy · Pixabay",
+   "broll": {
+    "query": [
+     "ship",
+     "sea",
+     "ocean"
+    ],
+    "mustShow": "Schiffskielwasser Meer",
+    "pixabay": 2945,
+    "match": "Schiffskielwasser Meer"
+   }
+  },
+  "v-px295126": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px295126.mp4",
+   "status": "planned",
+   "credit": "CapDeXai66 · Pixabay",
+   "broll": {
+    "query": [
+     "horses",
+     "animals",
+     "nature"
+    ],
+    "mustShow": "IS Pferde Wiese grau",
+    "pixabay": 295126,
+    "match": "IS Pferde Wiese grau"
+   }
+  },
+  "v-px295127": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px295127.mp4",
+   "status": "planned",
+   "credit": "CapDeXai66 · Pixabay",
+   "broll": {
+    "query": [
+     "beach",
+     "sand",
+     "sea"
+    ],
+    "mustShow": "IS schwarzer Kiesstrand Wellen",
+    "pixabay": 295127,
+    "match": "IS schwarzer Kiesstrand Wellen"
+   }
+  },
+  "v-px29879": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px29879.mp4",
+   "status": "planned",
+   "credit": "conolan · Pixabay",
+   "broll": {
+    "query": [
+     "laptop",
+     "digital map",
+     "navigation"
+    ],
+    "mustShow": "Laptop Kartenroute",
+    "pixabay": 29879,
+    "match": "Laptop Kartenroute"
+   }
+  },
+  "v-px307130": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px307130.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "geology",
+     "nature",
+     "landscape"
+    ],
+    "mustShow": "IS Luft Hochland grün (Þórsmörk)",
+    "pixabay": 307130,
+    "match": "IS Luft Hochland grün (Þórsmörk)"
+   }
+  },
+  "v-px307309": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px307309.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "glacier",
+     "melting",
+     "ice"
+    ],
+    "mustShow": "IS Luft Eiskappe Gletscher",
+    "pixabay": 307309,
+    "match": "IS Luft Eiskappe Gletscher"
+   }
+  },
+  "v-px3134": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px3134.mp4",
+   "status": "planned",
+   "credit": "Life-Of-Vids · Pixabay",
+   "broll": {
+    "query": [
+     "city",
+     "night",
+     "cityscape"
+    ],
+    "mustShow": "",
+    "pixabay": 3134,
+    "match": ""
+   }
+  },
+  "v-px3136": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px3136.mp4",
+   "status": "planned",
+   "credit": "Life-Of-Vids · Pixabay",
+   "broll": {
+    "query": [
+     "sunset",
+     "sun",
+     "horizon"
+    ],
+    "mustShow": "",
+    "pixabay": 3136,
+    "match": ""
+   }
+  },
+  "v-px316011": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px316011.mp4",
+   "status": "planned",
+   "credit": "u_pdknrqn8bk · Pixabay",
+   "broll": {
+    "query": [
+     "waterfall",
+     "iceland",
+     "nature"
+    ],
+    "mustShow": "IS Skógafoss Leute",
+    "pixabay": 316011,
+    "match": "IS Skógafoss Leute"
+   }
+  },
+  "v-px316014": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px316014.mp4",
+   "status": "planned",
+   "credit": "u_pdknrqn8bk · Pixabay",
+   "broll": {
+    "query": [
+     "waterfall",
+     "iceland",
+     "nature"
+    ],
+    "mustShow": "IS Seljalandsfoss Leute",
+    "pixabay": 316014,
+    "match": "IS Seljalandsfoss Leute"
+   }
+  },
+  "v-px3176": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px3176.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "smartphone",
+     "touchscreen",
+     "finger"
+    ],
+    "mustShow": "Smartphone tippen",
+    "pixabay": 3176,
+    "match": "Smartphone tippen"
+   }
+  },
+  "v-px3190": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px3190.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "hotel lobby",
+     "interior",
+     "beautiful wallpaper"
+    ],
+    "mustShow": "",
+    "pixabay": 3190,
+    "match": ""
+   }
+  },
+  "v-px321097": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px321097.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "mountains",
+     "landscape",
+     "nature"
+    ],
+    "mustShow": "IS Berge Wolken",
+    "pixabay": 321097,
+    "match": "IS Berge Wolken"
+   }
+  },
+  "v-px3247": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px3247.mp4",
+   "status": "planned",
+   "credit": "jhusemannde · Pixabay",
+   "broll": {
+    "query": [
+     "swimming pool",
+     "water",
+     "pool liner"
+    ],
+    "mustShow": "Pool Wasserzulauf",
+    "pixabay": 3247,
+    "match": "Pool Wasserzulauf"
+   }
+  },
+  "v-px33098": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px33098.mp4",
+   "status": "planned",
+   "credit": "sterna_is · Pixabay",
+   "broll": {
+    "query": [
+     "iceland",
+     "north",
+     "ocean"
+    ],
+    "mustShow": "IS Schneeberge Lagune Winter",
+    "pixabay": 33098,
+    "match": "IS Schneeberge Lagune Winter"
+   }
+  },
+  "v-px33193": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px33193.mp4",
+   "status": "planned",
+   "credit": "RobertoMyLife · Pixabay",
+   "broll": {
+    "query": [
+     "Iceland",
+     "coastline",
+     "black-sand beach"
+    ],
+    "mustShow": "IS Dyrhólaey Klippen Küste Luft 4K",
+    "pixabay": 33193,
+    "match": "IS Dyrhólaey Klippen Küste Luft 4K"
+   }
+  },
+  "v-px3344": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px3344.mp4",
+   "status": "planned",
+   "credit": "brigachtal · Pixabay",
+   "broll": {
+    "query": [
+     "seal",
+     "ice floe",
+     "sea ice"
+    ],
+    "mustShow": "",
+    "pixabay": 3344,
+    "match": ""
+   }
+  },
+  "v-px33737": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px33737.mp4",
+   "status": "planned",
+   "credit": "sterna_is · Pixabay",
+   "broll": {
+    "query": [
+     "boat",
+     "fishing boat",
+     "sailboat"
+    ],
+    "mustShow": "IS Hafen Boote an Land Winter",
+    "pixabay": 33737,
+    "match": "IS Hafen Boote an Land Winter"
+   }
+  },
+  "v-px342190": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px342190.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "mountains",
+     "summit",
+     "snow"
+    ],
+    "mustShow": "Schneegipfel",
+    "pixabay": 342190,
+    "match": "Schneegipfel"
+   }
+  },
+  "v-px348056": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px348056.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "geothermal",
+     "iceland",
+     "nature"
+    ],
+    "mustShow": "IS Schnee Dampf",
+    "pixabay": 348056,
+    "match": "IS Schnee Dampf"
+   }
+  },
+  "v-px3525": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px3525.mp4",
+   "status": "planned",
+   "credit": "Skylent · Pixabay",
+   "broll": {
+    "query": [
+     "hotel",
+     "lobby",
+     "interior"
+    ],
+    "mustShow": "",
+    "pixabay": 3525,
+    "match": ""
+   }
+  },
+  "v-px3533": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px3533.mp4",
+   "status": "planned",
+   "credit": "KlausHausmann · Pixabay",
+   "broll": {
+    "query": [
+     "gull",
+     "seabird",
+     "waterbird"
+    ],
+    "mustShow": "Möwen Wasser",
+    "pixabay": 3533,
+    "match": "Möwen Wasser"
+   }
+  },
+  "v-px353829": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px353829.mp4",
+   "status": "planned",
+   "credit": "eva-solbrun · Pixabay",
+   "broll": {
+    "query": [
+     "iceland",
+     "sulfur",
+     "mud"
+    ],
+    "mustShow": "IS geothermales Tal bunter Bach",
+    "pixabay": 353829,
+    "match": "IS geothermales Tal bunter Bach"
+   }
+  },
+  "v-px3565": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px3565.mp4",
+   "status": "planned",
+   "credit": "Skylent · Pixabay",
+   "broll": {
+    "query": [
+     "Christmas",
+     "Christmas tree",
+     "New Year"
+    ],
+    "mustShow": "Weihnachtsbaum Kamin Zimmer",
+    "pixabay": 3565,
+    "match": "Weihnachtsbaum Kamin Zimmer"
+   }
+  },
+  "v-px359": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px359.mp4",
+   "status": "planned",
+   "credit": "Vimeo-Free-Videos · Pixabay",
+   "broll": {
+    "query": [
+     "woman",
+     "swimming",
+     "underwater"
+    ],
+    "mustShow": "klares Wasser unter Wasser",
+    "pixabay": 359,
+    "match": "klares Wasser unter Wasser"
+   }
+  },
+  "v-px36006": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px36006.mp4",
+   "status": "planned",
+   "credit": "Artvan93 · Pixabay",
+   "broll": {
+    "query": [
+     "hamburger",
+     "burger",
+     "sandwich"
+    ],
+    "mustShow": "Burger Patty Küche",
+    "pixabay": 36006,
+    "match": "Burger Patty Küche"
+   }
+  },
+  "v-px3608": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px3608.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "subway",
+     "train",
+     "platform"
+    ],
+    "mustShow": "",
+    "pixabay": 3608,
+    "match": ""
+   }
+  },
+  "v-px3629": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px3629.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "swimming",
+     "swimmer",
+     "man"
+    ],
+    "mustShow": "Schwimmer im Becken",
+    "pixabay": 3629,
+    "match": "Schwimmer im Becken"
+   }
+  },
+  "v-px3698": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px3698.mp4",
+   "status": "planned",
+   "credit": "KlausHausmann · Pixabay",
+   "broll": {
+    "query": [
+     "cloud",
+     "storm cloud",
+     "sky"
+    ],
+    "mustShow": "Sturmwolken grau",
+    "pixabay": 3698,
+    "match": "Sturmwolken grau"
+   }
+  },
+  "v-px3719": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px3719.mp4",
+   "status": "planned",
+   "credit": "Alexas_Fotos · Pixabay",
+   "broll": {
+    "query": [
+     "tree",
+     "birch",
+     "branch"
+    ],
+    "mustShow": "Birke hängende Zweige",
+    "pixabay": 3719,
+    "match": "Birke hängende Zweige"
+   }
+  },
+  "v-px378988": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px378988.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "lava",
+     "volcano",
+     "fire"
+    ],
+    "mustShow": "IS Spaltenausbruch fern",
+    "pixabay": 378988,
+    "match": "IS Spaltenausbruch fern"
+   }
+  },
+  "v-px38316": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px38316.mp4",
+   "status": "planned",
+   "credit": "INESby · Pixabay",
+   "broll": {
+    "query": [
+     "jacuzzi",
+     "spa",
+     "hot tub"
+    ],
+    "mustShow": "Whirlpool Düsen",
+    "pixabay": 38316,
+    "match": "Whirlpool Düsen"
+   }
+  },
+  "v-px385074": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px385074.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "glacier",
+     "snow",
+     "nature"
+    ],
+    "mustShow": "IS Gletscheroberfläche Sturm",
+    "pixabay": 385074,
+    "match": "IS Gletscheroberfläche Sturm"
+   }
+  },
+  "v-px385077": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px385077.mp4",
+   "status": "planned",
+   "credit": "Gylfi · Pixabay",
+   "broll": {
+    "query": [
+     "glacier",
+     "landscape",
+     "ice"
+    ],
+    "mustShow": "IS Gletscher Sturm",
+    "pixabay": 385077,
+    "match": "IS Gletscher Sturm"
+   }
+  },
+  "v-px3899": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px3899.mp4",
+   "status": "planned",
+   "credit": "MilanWulf · Pixabay",
+   "broll": {
+    "query": [
+     "rain",
+     "window",
+     "raindrop"
+    ],
+    "mustShow": "Regen auf Fenster",
+    "pixabay": 3899,
+    "match": "Regen auf Fenster"
+   }
+  },
+  "v-px3917": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px3917.mp4",
+   "status": "planned",
+   "credit": "csharker · Pixabay",
+   "broll": {
+    "query": [
+     "sunset",
+     "ocean",
+     "beach"
+    ],
+    "mustShow": "",
+    "pixabay": 3917,
+    "match": ""
+   }
+  },
+  "v-px394": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px394.mp4",
+   "status": "planned",
+   "credit": "FlickrVideos · Pixabay",
+   "broll": {
+    "query": [
+     "butterfly",
+     "nectar",
+     "feeding"
+    ],
+    "mustShow": "Schwärmer Falter an Distel",
+    "pixabay": 394,
+    "match": "Schwärmer Falter an Distel"
+   }
+  },
+  "v-px395": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px395.mp4",
+   "status": "planned",
+   "credit": "FlickrVideos · Pixabay",
+   "broll": {
+    "query": [
+     "butterfly",
+     "nectar",
+     "feeding"
+    ],
+    "mustShow": "Schwärmer Falter",
+    "pixabay": 395,
+    "match": "Schwärmer Falter"
+   }
+  },
+  "v-px41146": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px41146.mp4",
+   "status": "planned",
+   "credit": "MonitorFantasma · Pixabay",
+   "broll": {
+    "query": [
+     "notebook",
+     "handwriting",
+     "writing"
+    ],
+    "mustShow": "Handschrift alter Brief",
+    "pixabay": 41146,
+    "match": "Handschrift alter Brief"
+   }
+  },
+  "v-px42968": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px42968.mp4",
+   "status": "planned",
+   "credit": "MaxMedyk · Pixabay",
+   "broll": {
+    "query": [
+     "breakfast",
+     "granola",
+     "yogurt"
+    ],
+    "mustShow": "Joghurt Löffel Becher",
+    "pixabay": 42968,
+    "match": "Joghurt Löffel Becher"
+   }
+  },
+  "v-px4315": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px4315.mp4",
+   "status": "planned",
+   "credit": "bottlein · Pixabay",
+   "broll": {
+    "query": [
+     "milk",
+     "bottle",
+     "pouring"
+    ],
+    "mustShow": "Milch einschenken Flasche",
+    "pixabay": 4315,
+    "match": "Milch einschenken Flasche"
+   }
+  },
+  "v-px47600": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px47600.mp4",
+   "status": "planned",
+   "credit": "Engin_Akyurt · Pixabay",
+   "broll": {
+    "query": [
+     "supermarket",
+     "shopping cart",
+     "store aisle"
+    ],
+    "mustShow": "Einkaufswagen nah",
+    "pixabay": 47600,
+    "match": "Einkaufswagen nah"
+   }
+  },
+  "v-px47616": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px47616.mp4",
+   "status": "planned",
+   "credit": "kastaniubrunn · Pixabay",
+   "broll": {
+    "query": [
+     "fishing boat",
+     "boat",
+     "vessel"
+    ],
+    "mustShow": "IS Fischereischiff im Fjord",
+    "pixabay": 47616,
+    "match": "IS Fischereischiff im Fjord"
+   }
+  },
+  "v-px47617": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px47617.mp4",
+   "status": "planned",
+   "credit": "kastaniubrunn · Pixabay",
+   "broll": {
+    "query": [
+     "Flateyri",
+     "Iceland",
+     "Westfjords"
+    ],
+    "mustShow": "IS Luft Fjorddorf bunte Häuser",
+    "pixabay": 47617,
+    "match": "IS Luft Fjorddorf bunte Häuser"
+   }
+  },
+  "v-px47618": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px47618.mp4",
+   "status": "planned",
+   "credit": "kastaniubrunn · Pixabay",
+   "broll": {
+    "query": [
+     "Flateyri",
+     "Iceland",
+     "Westfjords"
+    ],
+    "mustShow": "IS Luft Ort Häuser Hafen",
+    "pixabay": 47618,
+    "match": "IS Luft Ort Häuser Hafen"
+   }
+  },
+  "v-px47619": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px47619.mp4",
+   "status": "planned",
+   "credit": "kastaniubrunn · Pixabay",
+   "broll": {
+    "query": [
+     "waterfall",
+     "Dynjandi",
+     "Iceland"
+    ],
+    "mustShow": "IS Luft Wasserfall Schlucht Straße",
+    "pixabay": 47619,
+    "match": "IS Luft Wasserfall Schlucht Straße"
+   }
+  },
+  "v-px5331": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px5331.mp4",
+   "status": "planned",
+   "credit": "bellergy · Pixabay",
+   "broll": {
+    "query": [
+     "ocean",
+     "wave",
+     "coast"
+    ],
+    "mustShow": "raue See Wellen von oben",
+    "pixabay": 5331,
+    "match": "raue See Wellen von oben"
+   }
+  },
+  "v-px56": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px56.mp4",
+   "status": "planned",
+   "credit": "DistillVideos · Pixabay",
+   "broll": {
+    "query": [
+     "beer",
+     "ale",
+     "craft-beer"
+    ],
+    "mustShow": "Bier einschenken (Logo Glas)",
+    "pixabay": 56,
+    "match": "Bier einschenken (Logo Glas)"
+   }
+  },
+  "v-px568": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px568.mp4",
+   "status": "planned",
+   "credit": "Vimeo-Free-Videos · Pixabay",
+   "broll": {
+    "query": [
+     "Christmas",
+     "gift",
+     "Christmas tree"
+    ],
+    "mustShow": "Weihnachtsbaum Kugeln",
+    "pixabay": 568,
+    "match": "Weihnachtsbaum Kugeln"
+   }
+  },
+  "v-px5963": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px5963.mp4",
+   "status": "planned",
+   "credit": "makar92 · Pixabay",
+   "broll": {
+    "query": [
+     "cloud",
+     "sky",
+     "cumulus"
+    ],
+    "mustShow": "dunkle Sturmwolke",
+    "pixabay": 5963,
+    "match": "dunkle Sturmwolke"
+   }
+  },
+  "v-px59967": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px59967.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "ice",
+     "glacier",
+     "iceberg"
+    ],
+    "mustShow": "IS Eis am schwarzen Strand Wellen",
+    "pixabay": 59967,
+    "match": "IS Eis am schwarzen Strand Wellen"
+   }
+  },
+  "v-px59971": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px59971.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "river",
+     "waterfall",
+     "cascade"
+    ],
+    "mustShow": "IS kleine Kaskade Lavafels",
+    "pixabay": 59971,
+    "match": "IS kleine Kaskade Lavafels"
+   }
+  },
+  "v-px59979": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px59979.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "waterfall",
+     "river",
+     "stones"
+    ],
+    "mustShow": "IS Wasserfall Gischt Fluss",
+    "pixabay": 59979,
+    "match": "IS Wasserfall Gischt Fluss"
+   }
+  },
+  "v-px59983": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px59983.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "river",
+     "stream",
+     "water"
+    ],
+    "mustShow": "IS Þingvellir Spalte Teich",
+    "pixabay": 59983,
+    "match": "IS Þingvellir Spalte Teich"
+   }
+  },
+  "v-px59988": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px59988.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "waterfall",
+     "river",
+     "Iceland"
+    ],
+    "mustShow": "IS Öxarárfoss weit",
+    "pixabay": 59988,
+    "match": "IS Öxarárfoss weit"
+   }
+  },
+  "v-px59994": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px59994.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "river",
+     "gravel",
+     "grass"
+    ],
+    "mustShow": "IS Flusstal Moosfelsen",
+    "pixabay": 59994,
+    "match": "IS Flusstal Moosfelsen"
+   }
+  },
+  "v-px61988": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px61988.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "iceland",
+     "coast",
+     "sea"
+    ],
+    "mustShow": "IS Felsküste Wellen",
+    "pixabay": 61988,
+    "match": "IS Felsküste Wellen"
+   }
+  },
+  "v-px61989": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px61989.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "coast",
+     "rocky-coast",
+     "cliff"
+    ],
+    "mustShow": "IS Lavaküste Brandung",
+    "pixabay": 61989,
+    "match": "IS Lavaküste Brandung"
+   }
+  },
+  "v-px61990": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px61990.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "iceland",
+     "coast",
+     "sea"
+    ],
+    "mustShow": "IS Vogelklippe Meer (Látrabjarg)",
+    "pixabay": 61990,
+    "match": "IS Vogelklippe Meer (Látrabjarg)"
+   }
+  },
+  "v-px61996": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px61996.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "mountain",
+     "volcano",
+     "volcanic-landscape"
+    ],
+    "mustShow": "IS Lavafeld + Hverfjall",
+    "pixabay": 61996,
+    "match": "IS Lavafeld + Hverfjall"
+   }
+  },
+  "v-px62002": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px62002.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "iceland",
+     "level",
+     "coast"
+    ],
+    "mustShow": "IS Heide bedeckt",
+    "pixabay": 62002,
+    "match": "IS Heide bedeckt"
+   }
+  },
+  "v-px62003": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px62003.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "iceland",
+     "level",
+     "swamp"
+    ],
+    "mustShow": "IS Þingvellir Ebene Fluss See",
+    "pixabay": 62003,
+    "match": "IS Þingvellir Ebene Fluss See"
+   }
+  },
+  "v-px62004": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px62004.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "road",
+     "straight road",
+     "empty road"
+    ],
+    "mustShow": "IS leere Straße Lavafeld",
+    "pixabay": 62004,
+    "match": "IS leere Straße Lavafeld"
+   }
+  },
+  "v-px62005": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px62005.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "iceland",
+     "stone desert",
+     "level"
+    ],
+    "mustShow": "IS Heide Lavaebene grau",
+    "pixabay": 62005,
+    "match": "IS Heide Lavaebene grau"
+   }
+  },
+  "v-px62007": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px62007.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "geothermal",
+     "fumarole",
+     "steam"
+    ],
+    "mustShow": "IS Moos Flechten Boden nah",
+    "pixabay": 62007,
+    "match": "IS Moos Flechten Boden nah"
+   }
+  },
+  "v-px62012": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px62012.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "waterfall",
+     "Iceland",
+     "rock"
+    ],
+    "mustShow": "IS Wasserfall Lavafels",
+    "pixabay": 62012,
+    "match": "IS Wasserfall Lavafels"
+   }
+  },
+  "v-px62016": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px62016.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "horse",
+     "Icelandic horse",
+     "lying"
+    ],
+    "mustShow": "IS Islandpferd wälzt sich",
+    "pixabay": 62016,
+    "match": "IS Islandpferd wälzt sich"
+   }
+  },
+  "v-px62028": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px62028.mp4",
+   "status": "planned",
+   "credit": "Neugiernase · Pixabay",
+   "broll": {
+    "query": [
+     "Icelandic horse",
+     "horse",
+     "pony"
+    ],
+    "mustShow": "IS zwei Islandpferde am Meer",
+    "pixabay": 62028,
+    "match": "IS zwei Islandpferde am Meer"
+   }
+  },
+  "v-px6412": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px6412.mp4",
+   "status": "planned",
+   "credit": "Life-Of-Vids · Pixabay",
+   "broll": {
+    "query": [
+     "fishing-boat",
+     "boat",
+     "harbor"
+    ],
+    "mustShow": "Fischerboot im Hafen Hügel",
+    "pixabay": 6412,
+    "match": "Fischerboot im Hafen Hügel"
+   }
+  },
+  "v-px6664": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px6664.mp4",
+   "status": "planned",
+   "credit": "vega610 · Pixabay",
+   "broll": {
+    "query": [
+     "snow",
+     "winter",
+     "car"
+    ],
+    "mustShow": "",
+    "pixabay": 6664,
+    "match": ""
+   }
+  },
+  "v-px6998": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px6998.mp4",
+   "status": "planned",
+   "credit": "Garyuk31 · Pixabay",
+   "broll": {
+    "query": [
+     "waterfall",
+     "iceland",
+     "water"
+    ],
+    "mustShow": "IS Gullfoss nah kraftvoll",
+    "pixabay": 6998,
+    "match": "IS Gullfoss nah kraftvoll"
+   }
+  },
+  "v-px7127": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px7127.mp4",
+   "status": "planned",
+   "credit": "Hans · Pixabay",
+   "broll": {
+    "query": [
+     "sunrise",
+     "Alps",
+     "mountain landscape"
+    ],
+    "mustShow": "Sonnenaufgang über Wolken",
+    "pixabay": 7127,
+    "match": "Sonnenaufgang über Wolken"
+   }
+  },
+  "v-px72": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px72.mp4",
+   "status": "planned",
+   "credit": "DistillVideos · Pixabay",
+   "broll": {
+    "query": [
+     "beer",
+     "stout",
+     "lager"
+    ],
+    "mustShow": "Biergläser",
+    "pixabay": 72,
+    "match": "Biergläser"
+   }
+  },
+  "v-px7219": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px7219.mp4",
+   "status": "planned",
+   "credit": "oadtz · Pixabay",
+   "broll": {
+    "query": [
+     "city",
+     "sunrise",
+     "dawn"
+    ],
+    "mustShow": "",
+    "pixabay": 7219,
+    "match": ""
+   }
+  },
+  "v-px7648": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px7648.mp4",
+   "status": "planned",
+   "credit": "1837081 · Pixabay",
+   "broll": {
+    "query": [
+     "milk",
+     "pouring",
+     "pitcher"
+    ],
+    "mustShow": "Milch in Glas",
+    "pixabay": 7648,
+    "match": "Milch in Glas"
+   }
+  },
+  "v-px79170": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px79170.mp4",
+   "status": "planned",
+   "credit": "koudyt · Pixabay",
+   "broll": {
+    "query": [
+     "cheeseburger",
+     "hamburger",
+     "burger"
+    ],
+    "mustShow": "Burger Pommes Nuggets",
+    "pixabay": 79170,
+    "match": "Burger Pommes Nuggets"
+   }
+  },
+  "v-px79561": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px79561.mp4",
+   "status": "planned",
+   "credit": "koudyt · Pixabay",
+   "broll": {
+    "query": [
+     "hamburger",
+     "burger",
+     "sesame-bun"
+    ],
+    "mustShow": "Pommes fallen auf Burger schwarz",
+    "pixabay": 79561,
+    "match": "Pommes fallen auf Burger schwarz"
+   }
+  },
+  "v-px7998": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px7998.mp4",
+   "status": "planned",
+   "credit": "Felix-Mittermeier · Pixabay",
+   "broll": {
+    "query": [
+     "alarm clock",
+     "clock",
+     "analog clock"
+    ],
+    "mustShow": "Wecker",
+    "pixabay": 7998,
+    "match": "Wecker"
+   }
+  },
+  "v-px818": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px818.mp4",
+   "status": "planned",
+   "credit": "klimkin · Pixabay",
+   "broll": {
+    "query": [
+     "library",
+     "young woman",
+     "book"
+    ],
+    "mustShow": "Bücherregal",
+    "pixabay": 818,
+    "match": "Bücherregal"
+   }
+  },
+  "v-px846": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px846.mp4",
+   "status": "planned",
+   "credit": "klimkin · Pixabay",
+   "broll": {
+    "query": [
+     "library",
+     "book",
+     "bookshelf"
+    ],
+    "mustShow": "Bibliothek Gang",
+    "pixabay": 846,
+    "match": "Bibliothek Gang"
+   }
+  },
+  "v-px8851": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px8851.mp4",
+   "status": "planned",
+   "credit": "krzys16 · Pixabay",
+   "broll": {
+    "query": [
+     "handwriting",
+     "writing",
+     "hand"
+    ],
+    "mustShow": "Schreiben Notizbuch",
+    "pixabay": 8851,
+    "match": "Schreiben Notizbuch"
+   }
+  },
+  "v-px90": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px90.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "smartphone",
+     "touchscreen",
+     "finger"
+    ],
+    "mustShow": "Handy Hand",
+    "pixabay": 90,
+    "match": "Handy Hand"
+   }
+  },
+  "v-px91362": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px91362.mp4",
+   "status": "planned",
+   "credit": "AnitaLB · Pixabay",
+   "broll": {
+    "query": [
+     "iceland",
+     "reykjavik",
+     "hallgrímskirkja"
+    ],
+    "mustShow": "IS Luft Hallgrímskirkja Reykjavík",
+    "pixabay": 91362,
+    "match": "IS Luft Hallgrímskirkja Reykjavík"
+   }
+  },
+  "v-px91363": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px91363.mp4",
+   "status": "planned",
+   "credit": "AnitaLB · Pixabay",
+   "broll": {
+    "query": [
+     "volcano",
+     "smoke",
+     "eruption"
+    ],
+    "mustShow": "IS Ausbruch Fagradalsfjall Lava Dampf",
+    "pixabay": 91363,
+    "match": "IS Ausbruch Fagradalsfjall Lava Dampf"
+   }
+  },
+  "v-px9654": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px9654.mp4",
+   "status": "planned",
+   "credit": "sciencefreak · Pixabay",
+   "broll": {
+    "query": [
+     "river",
+     "Rhine",
+     "Germany"
+    ],
+    "mustShow": "Rettungsboot rot auf Fluss",
+    "pixabay": 9654,
+    "match": "Rettungsboot rot auf Fluss"
+   }
+  },
+  "v-px98725": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px98725.mp4",
+   "status": "planned",
+   "credit": "bellergy · Pixabay",
+   "broll": {
+    "query": [
+     "ocean",
+     "whale",
+     "sea"
+    ],
+    "mustShow": "klares grünes Wasser von oben",
+    "pixabay": 98725,
+    "match": "klares grünes Wasser von oben"
+   }
+  },
+  "v-px988": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px988.mp4",
+   "status": "planned",
+   "credit": "Life-Of-Vids · Pixabay",
+   "broll": {
+    "query": [
+     "grass",
+     "tall grass",
+     "meadow"
+    ],
+    "mustShow": "Wind Gras Zaun",
+    "pixabay": 988,
+    "match": "Wind Gras Zaun"
+   }
+  },
+  "v-px995": {
+   "file": "images/documentary/iceland-45-fakten-v2/broll/px995.mp4",
+   "status": "planned",
+   "credit": "Coverr-Free-Footage · Pixabay",
+   "broll": {
+    "query": [
+     "airplane",
+     "aircraft",
+     "wing"
+    ],
+    "mustShow": "Flugzeugfenster Wolken",
+    "pixabay": 995,
+    "match": "Flugzeugfenster Wolken"
+   }
+  }
+ },
+ "sources": {
+  "naturalearth": {
+   "title": "Natural Earth",
+   "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+  },
+  "f01": {
+   "title": "Þingvellir",
+   "url": "https://www.thingvellir.is/en/education/nature/tectonic-movements/"
+  },
+  "f01b": {
+   "title": "Catalogue of Icelandic Volcanoes",
+   "url": "https://icelandicvolcanos.is/"
+  },
+  "f02": {
+   "title": "Þingvellir",
+   "url": "https://www.thingvellir.is/fraedsla/ornefni/s/silfra/"
+  },
+  "f02b": {
+   "title": "Guide to Iceland",
+   "url": "https://guidetoiceland.is/travel-iceland/drive/silfra"
+  },
+  "f03": {
+   "title": "Catalogue of Icelandic Volcanoes",
+   "url": "https://icelandicvolcanos.is/"
+  },
+  "f04": {
+   "title": "UNESCO",
+   "url": "https://whc.unesco.org/en/list/1604"
+  },
+  "f05": {
+   "title": "Orkustofnun",
+   "url": "https://orkustofnun.is/en/natural_resources/district_heating"
+  },
+  "f06": {
+   "title": "Visit South Iceland",
+   "url": "https://www.south.is/en/moya/extras/64/geothermal-greenhouses-and-sustainable-food-production"
+  },
+  "f07": {
+   "title": "Icelandic Forest Service",
+   "url": "https://www.skogur.is/static/files/2017/Forestry_in_treeless_land_BKL_210x260mm.pdf#page=6"
+  },
+  "f07b": {
+   "title": "Land and Forest",
+   "url": "https://island.is/en/news/birki-breidist-ut-i-sandvatnshlid"
+  },
+  "f08": {
+   "title": "SafeTravel",
+   "url": "https://safetravel.is/travel-conditions/blackbeach-safety/"
+  },
+  "f08b": {
+   "title": "Visit Iceland",
+   "url": "https://www.visiticeland.com/article/reynisfjara-black-sand-beach-is-dangerous/"
+  },
+  "f09": {
+   "title": "Veitur",
+   "url": "https://www.veitur.is/en/hollrad-um-heitt-vatn/vandamal-heitt-vatn"
+  },
+  "f10": {
+   "title": "Náttúrufræðistofnun",
+   "url": "https://www.natt.is/is/frettir/2025/10/moskitofluga-greind-islandi-i-fyrsta-sinn"
+  },
+  "f10b": {
+   "title": "Náttúrufræðistofnun",
+   "url": "https://www.natt.is/is/frettir/2026/08/engar-moskitoflugur-fundust-vid-sidustu-synatoku-i-olfusi"
+  },
+  "f11": {
+   "title": "Náttúrufræðistofnun",
+   "url": "https://www.natt.is/en/fauna/mammals"
+  },
+  "f11b": {
+   "title": "Náttúrufræðistofnun",
+   "url": "https://www.natt.is/en/research/monitoring-and-research/voktun-refastofnsins"
+  },
+  "f12": {
+   "title": "FEIF",
+   "url": "https://www.feif.org/feif/icelandic-horse/"
+  },
+  "f12b": {
+   "title": "MAST",
+   "url": "https://www.mast.is/is/dyraeigendur/hrossahald/innflutningur"
+  },
+  "f13": {
+   "title": "Visit Iceland",
+   "url": "https://www.visiticeland.com/article/meet-the-peculiar-puffins-in-iceland/"
+  },
+  "f14": {
+   "title": "Visit Iceland",
+   "url": "https://www.visiticeland.com/article/sheep-and-horse-roundups-in-iceland/"
+  },
+  "f15": {
+   "title": "UNESCO",
+   "url": "https://whc.unesco.org/en/list/1267"
+  },
+  "f16": {
+   "title": "Visit Iceland",
+   "url": "https://www.visiticeland.com/article/traditional-icelandic-food-guide/"
+  },
+  "f17": {
+   "title": "University of Vienna",
+   "url": "https://histarch.univie.ac.at/fileadmin/user_upload/a_histarch/publikationen/mehler/Mehler_Ruralia_2011.pdf"
+  },
+  "f17b": {
+   "title": "Journal of American Folklore",
+   "url": "https://opinvisindi.is/bitstream/handle/20.500.11815/5342/Stirring%20up%20Skyr%20-%20publishers%20version%20-%20JAF%202022.pdf?sequence=1"
+  },
+  "f18": {
+   "title": "Iceland Magazine",
+   "url": "https://icelandmag.is/node/79990"
+  },
+  "f19": {
+   "title": "Reykjavík City of Literature",
+   "url": "https://reykjavik.is/sites/default/files/ymis_skjol/skjol_utgefid_efni/reykjavik_unesco_city_of_literature.pdf#page=24"
+  },
+  "f20": {
+   "title": "Reykjavík City of Literature",
+   "url": "https://reykjavik.is/sites/default/files/ymis_skjol/skjol_utgefid_efni/reykjavik_unesco_city_of_literature.pdf#page=24"
+  },
+  "f21": {
+   "title": "Ísland.is",
+   "url": "https://island.is/en/name-giving"
+  },
+  "f21b": {
+   "title": "Ísland.is",
+   "url": "https://island.is/en/search-in-icelandic-names"
+  },
+  "f22": {
+   "title": "deCODE",
+   "url": "https://www.islendingaapp.is/category/app/"
+  },
+  "f22b": {
+   "title": "Iceland Review",
+   "url": "https://www.icelandreview.com/news/book-icelanders-app-garners-international-attention/"
+  },
+  "f23": {
+   "title": "Folklore",
+   "url": "https://www.tandfonline.com/doi/full/10.1080/0015587X.2024.2359778"
+  },
+  "f24": {
+   "title": "Árnastofnun",
+   "url": "https://www.arnastofnun.is/sites/default/files/2018-12/enska.pdf"
+  },
+  "f24b": {
+   "title": "CLARIN-IS",
+   "url": "https://clarin.is/en/resources/sagacorpus/"
+  },
+  "f25": {
+   "title": "Universität Island",
+   "url": "https://www.visindavefur.is/svar.php?id=4873"
+  },
+  "f25b": {
+   "title": "Árnastofnun",
+   "url": "https://ait.arnastofnun.is/ordaborgarar.php"
+  },
+  "f26": {
+   "title": "Reykjavík City of Literature",
+   "url": "https://reykjavik.is/en/city-of-literature"
+  },
+  "f26b": {
+   "title": "Reykjavík",
+   "url": "https://reykjavik.is/sites/default/files/ymis_skjol/skjol_utgefid_efni/reykjavik_unesco_city_of_literature.pdf#page=76"
+  },
+  "f27": {
+   "title": "Visit Iceland",
+   "url": "https://www.visiticeland.com/article/meet-the-icelandic-yule-troll-family/"
+  },
+  "f28": {
+   "title": "NATO",
+   "url": "https://nato.int/en/about-us/nato-history/history-by-theme/my-country-and-nato/iceland-and-nato"
+  },
+  "f29": {
+   "title": "ICE-SAR",
+   "url": "https://www.landsbjorg.is/"
+  },
+  "f29b": {
+   "title": "Landsbjörg",
+   "url": "https://eusafety2023.landsbjorg.is/asset/6645/23.10.12-landsbjorg-eu-safety-abstract-book_allar-sidur.pdf#page=99"
+  },
+  "f30": {
+   "title": "Reykjavík",
+   "url": "https://reykjavik.is/en/news/2025/icelandic-swimming-pool-culture-inscribed-unescos-list-intangible-cultural-heritage-humanity"
+  },
+  "f30b": {
+   "title": "Visit Iceland",
+   "url": "https://www.visiticeland.com/article/swimming-pool-culture-in-iceland/"
+  },
+  "f31": {
+   "title": "The Guardian",
+   "url": "https://www.theguardian.com/world/2009/oct/27/mcdonalds-to-quit-iceland"
+  },
+  "f32": {
+   "title": "ITV",
+   "url": "https://www.itv.com/news/2015-02-02/icelands-last-mcdonalds-burger-on-display"
+  },
+  "f33": {
+   "title": "Vegagerðin",
+   "url": "https://www.vegagerdin.is/en/home/exploring-iceland/public-transportation-options"
+  },
+  "f33b": {
+   "title": "Visit Iceland",
+   "url": "https://www.visiticeland.com/article/public-transport/"
+  },
+  "f34": {
+   "title": "Alþingi",
+   "url": "https://www.althingi.is/pdf/Althingi2010_english.pdf#page=6"
+  },
+  "f35": {
+   "title": "Iceland Review",
+   "url": "https://www.icelandreview.com/news/society/oh-hoppy-day/"
+  },
+  "f36": {
+   "title": "WEF",
+   "url": "https://www.weforum.org/publications/global-gender-gap-report-2026/benchmarking-gender-gaps-2026"
+  },
+  "f36b": {
+   "title": "Directorate of Equality",
+   "url": "https://island.is/en/o/directorate-of-equality/news/new-requirements-for-reporting-on-the-gender-pay-gap"
+  },
+  "f37": {
+   "title": "Time and Date",
+   "url": "https://www.timeanddate.com/sun/iceland/reykjavik?month=12&year=2026"
+  },
+  "f38": {
+   "title": "Time and Date",
+   "url": "https://www.timeanddate.com/sun/iceland/reykjavik?month=6&year=2026"
+  },
+  "f39": {
+   "title": "Statistics Iceland",
+   "url": "https://www.statice.is/publications/news-archive/prices/european-price-comparison-2025/"
+  },
+  "f40": {
+   "title": "Icelandic Meteorological Office",
+   "url": "https://en.vedur.is/weather/forecasts/areas/"
+  },
+  "f41": {
+   "title": "UK Parliamentary and Health Service Ombudsman",
+   "url": "https://assets.publishing.service.gov.uk/media/5a79ece9ed915d6b1deb4585/12-703-ombudsman-report-icelandic-trawlermen-compensation-scheme.pdf#page=23"
+  },
+  "f42": {
+   "title": "IMF",
+   "url": "https://www.imf.org/en/countries/isl/iceland-lending-case-study"
+  },
+  "f42b": {
+   "title": "EGMR",
+   "url": "https://hudoc.echr.coe.int/app/conversion/docx/pdf?filename=CASE+OF+SIGR%C3%8D%C3%90UR+EL%C3%8DN+SIG%C3%9ARSSON+v.+ICELAND.pdf&id=001-201329&library=ECHR&logEvent=False"
+  },
+  "f43": {
+   "title": "Icelandic Tourist Board",
+   "url": "https://www.ferdamalastofa.is/static/files/ferdamalastofa/talnaefni/ferdatjonusta-i-tolum/2026/jan/januar_2026.pdf#page=3"
+  },
+  "f43b": {
+   "title": "Statistics Iceland",
+   "url": "https://statice.is/publications/news-archive/inhabitants/population-in-the-end-of-fourth-quarter-of-2025/"
+  },
+  "f44": {
+   "title": "Þingvellir",
+   "url": "https://www.thingvellir.is/en/things-to-do/hiking-trails/"
+  },
+  "f44b": {
+   "title": "Þingvellir",
+   "url": "https://www.thingvellir.is/en/service/parking-service"
+  },
+  "f45": {
+   "title": "Icelandic Meteorological Office",
+   "url": "https://en.vedur.is/volcanoes/fagradalsfjall-eruption/hazard-map"
+  },
+  "etopo": {
+   "title": "NOAA NCEI",
+   "locator": "ETOPO 2022",
+   "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+  },
+  "usgs-reykjanes": {
+   "title": "USGS ComCat",
+   "locator": "06.–17.11.2023, M ≥ 3",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/"
+  },
+  "credit-south-cliff": {
+   "title": "salomon10 · CC BY 2.0"
+  },
+  "credit-manuscript": {
+   "title": "National and University Library of Iceland · Public domain"
+  },
+  "credit-urban-pace": {
+   "title": "APK · CC BY-SA 4.0"
+  },
+  "credit-arctic-aurora": {
+   "title": "JavierOlivares · CC BY-SA 4.0"
+  }
+ },
+ "voice": [
+  {
+   "id": "v001",
+   "file": "audio/documentary/iceland-45-fakten/v001.wav",
+   "status": "ready",
+   "text": "Vor Islands Küste wächst eine neue Insel aus dem Meer. Forschende beobachten, wie das Leben sie besiedelt. Heißes Wasser aus der Tiefe wärmt Wohnungen. Geschwister können einen anderen Nachnamen tragen als ihre Eltern.",
+   "direction": "Neugierig, präzise, ohne Begrüßung.",
+   "gapAfter": 0,
+   "volume": 1.0233
+  },
+  {
+   "id": "v002",
+   "file": "audio/documentary/iceland-45-fakten/v002.wav",
+   "status": "ready",
+   "text": "Und im Herbst zweitausendfünfundzwanzig wurden in Island Mücken nachgewiesen. Was hat diese Landschaft mit dem Leben der Menschen zu tun?",
+   "direction": "Neugierig, präzise, ohne Begrüßung.",
+   "gapAfter": 0,
+   "volume": 1.0233
+  },
+  {
+   "id": "v003",
+   "file": "audio/documentary/iceland-45-fakten/v003.wav",
+   "status": "ready",
+   "text": "In fünfundvierzig Fakten reisen wir vom Meeresboden bis mitten in den isländischen Alltag.",
+   "direction": "Neugierig, präzise, ohne Begrüßung.",
+   "gapAfter": 1.35,
+   "volume": 1.0233
+  },
+  {
+   "id": "v004",
+   "file": "audio/documentary/iceland-45-fakten/v004.wav",
+   "status": "ready",
+   "text": "Wir beginnen unter Wasser. Mitten durch den Atlantik zieht sich ein Gebirgszug. Entlang dieses Rückens driften Erdplatten auseinander. In Island können wir Teile dieses Systems an Land sehen. Unter der Insel liefert zusätzlich ein besonders heißer Bereich im Erdmantel Material für den Vulkanismus.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v005",
+   "file": "audio/documentary/iceland-45-fakten/v005.wav",
+   "status": "ready",
+   "text": "So entsteht an manchen Orten frischer Boden aus Lava. Anderswo tragen Meer, Eis und Flüsse Gestein ab. Sie ist eine Landschaft, an der mehrere Kräfte zugleich arbeiten.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v006",
+   "file": "audio/documentary/iceland-45-fakten/v006.wav",
+   "status": "ready",
+   "text": "In Þingvellir öffnet sich eine ganze Zone aus Spalten und Verwerfungen. Eine davon ist Silfra. Unter der Wasseroberfläche fallen zerklüftete Felswände ab. Die Spalte liegt in einer Region, in der sich die Erdkruste über eine größere Breite dehnt.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v007",
+   "file": "audio/documentary/iceland-45-fakten/v007.wav",
+   "status": "ready",
+   "text": "Die beiden Wände direkt neben dir sind keine zwei scharf getrennten Kontinentalränder. Silfra ist eine von vielen sichtbaren Strukturen.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v008",
+   "file": "audio/documentary/iceland-45-fakten/v008.wav",
+   "status": "ready",
+   "text": "Auf einem Foto erkennst du einen Vulkankegel sofort. Für Island erzählt dieser einzelne Berg aber nur einen Teil der Geschichte. Vulkanologinnen und Vulkanologen ordnen viele Erscheinungen größeren Systemen zu. Zu einem System können Spalten, Krater und ein Zentralvulkan gehören.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v009",
+   "file": "audio/documentary/iceland-45-fakten/v009.wav",
+   "status": "ready",
+   "text": "Das erklärt auch, warum Lava aus einer Linie am Boden austreten kann, weit entfernt von der klassischen Bergspitze. Auf der Halbinsel Reykjanes hilft ein Blick auf die Ausbruchsspalten mehr als die Suche nach einem einzelnen Kegel.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v010",
+   "file": "audio/documentary/iceland-45-fakten/v010.wav",
+   "status": "ready",
+   "text": "Jetzt springen wir nach Südosten. Über Teilen des Vatnajökull liegt eine scheinbar ruhige Eisfläche. Unter diesem Eisschild befinden sich vulkanisch aktive Gebiete. Wärme aus dem Untergrund kann dort Eis schmelzen, während die Oberfläche tief verschneit bleibt.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v011",
+   "file": "audio/documentary/iceland-45-fakten/v011.wav",
+   "status": "ready",
+   "text": "Sammelt sich Wasser und findet später einen Abfluss, kann es sich als plötzlicher Gletscherlauf ins Tiefland ergießen. Eine Karte der Abflusswege zeigt die zweite Hälfte der Geschichte. Auch ein weit entfernter Fluss kann mit dem Geschehen unter dem Gletscher verbunden sein.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v012",
+   "file": "audio/documentary/iceland-45-fakten/v012.wav",
+   "status": "ready",
+   "text": "Die Wärme unter Island landet auch im Alltag. Laut der isländischen Energiebehörde stammten im Jahr zweitausendzwanzig rund neunzig Prozent der Energie für die häusliche Raumheizung aus Geothermie.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v013",
+   "file": "audio/documentary/iceland-45-fakten/v013.wav",
+   "status": "ready",
+   "text": "In einem Fernwärmenetz versorgt eine Quelle viele Gebäude. Auf der Karte folgen wir dem warmen Wasser vom Untergrund über eine Leitung bis zu einem Heizkörper. Ein Teil der Geschichte des Vulkanismus steckt also in einer ganz gewöhnlichen Rechnung für die Wohnung.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v014",
+   "file": "audio/documentary/iceland-45-fakten/v014.wav",
+   "status": "ready",
+   "text": "Die Wärme lässt sich auch für Gewächshäuser nutzen. In Südisland wachsen zum Beispiel Tomaten unter Glas. Eine Leitung liefert Wärme, während draußen Wind und Kälte bestimmen, was auf einem offenen Feld möglich wäre.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v015",
+   "file": "audio/documentary/iceland-45-fakten/v015.wav",
+   "status": "ready",
+   "text": "Das Gewächshaus braucht trotzdem Licht, Wasser und Arbeit. Wärme allein macht also keinen tropischen Garten. Der Winter bleibt draußen, doch im Inneren läuft der Anbau weiter.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v016",
+   "file": "audio/documentary/iceland-45-fakten/v016.wav",
+   "status": "ready",
+   "text": "Auf Bildern vom Hochland siehst du weite Flächen mit wenig Gehölz. Isländische Birkenbestände zeigen, dass auch Wald zur Geschichte der Insel gehört. Rodung und Beweidung haben diese Landschaft über Jahrhunderte mitgeprägt. Hinzu kommen Witterung und Erosion, die je nach Standort unterschiedlich wirken.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v017",
+   "file": "audio/documentary/iceland-45-fakten/v017.wav",
+   "status": "ready",
+   "text": "In manchen Gebieten werden Birkenbestände heute beobachtet, geschützt oder wieder aufgebaut. Die Frage lautet bei jeder Fläche: Was wächst hier von selbst nach und wo braucht es Unterstützung?",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v018",
+   "file": "audio/documentary/iceland-45-fakten/v018.wav",
+   "status": "ready",
+   "text": "Bei Reynisfjara liegen dunkler Sand, Basalt und helle Brandung direkt nebeneinander. Das Material geht auf vulkanisches Gestein zurück. Verwitterung und Wellen zerlegen und bewegen es. So kommen die Farben des Untergrunds bis an die Küste.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v019",
+   "file": "audio/documentary/iceland-45-fakten/v019.wav",
+   "status": "ready",
+   "text": "Die Wellen sind dort auch eine Gefahr. Eine Welle kann weiter auf den Strand laufen als die vorhergehenden. Die wichtigste Beobachtung steckt schon im Wechsel der weißen Gischt und der dunklen Fläche darunter.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v020",
+   "file": "audio/documentary/iceland-45-fakten/v020.wav",
+   "status": "ready",
+   "text": "Mancherorts fällt am warmen Wasser ein Geruch nach Schwefel auf. Verantwortlich kann gelöster Schwefelwasserstoff sein. Region und Versorgung spielen dabei eine Rolle. Der Geruch erzählt also etwas über die Herkunft und Zusammensetzung des Wassers.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v021",
+   "file": "audio/documentary/iceland-45-fakten/v021.wav",
+   "status": "ready",
+   "text": "Jetzt landet dieselbe Frage bei dir im Bad: Was bringt das Wasser aus dem Untergrund mit? In der Natur stellt sich gleich eine verwandte Frage. Wie gelangt Leben überhaupt auf eine so abgelegene Insel?",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 1.35,
+   "volume": 3.3884
+  },
+  {
+   "id": "v022",
+   "file": "audio/documentary/iceland-45-fakten/v022.wav",
+   "status": "ready",
+   "text": "Island galt lange als Ausnahme, wenn es um Mücken ging. Im Oktober zweitausendfünfundzwanzig bestätigte das isländische Naturwissenschaftsinstitut drei Tiere der Art Culiseta annulata aus Kjós. Sie waren an einem Köder aufgefallen, der eigentlich für Schmetterlinge gedacht war.",
+   "direction": "Zwei klare Pausen: erst Fund, dann offene Frage. Artname langsam.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v023",
+   "file": "audio/documentary/iceland-45-fakten/v023.wav",
+   "status": "ready",
+   "text": "Der Fund beantwortet zunächst eine kleine, präzise Frage: Waren die Tiere dort? Ja. Ob sich eine Population am Fundort dauerhaft vermehrt, ist eine andere Frage. Eine alte Inselgeschichte hat damit einen neuen, vorläufigen Schlusssatz bekommen.",
+   "direction": "Zwei klare Pausen: erst Fund, dann offene Frage. Artname langsam.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v024",
+   "file": "audio/documentary/iceland-45-fakten/v024.wav",
+   "status": "ready",
+   "text": "Der Polarfuchs gilt als das einzige ursprünglich heimische Landsäugetier Islands. Diese Aussage betrifft Tiere an Land. Wale und Robben gehören zu einer anderen Geschichte, und viele weitere Landsäuger gelangten mit Menschen auf die Insel.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v025",
+   "file": "audio/documentary/iceland-45-fakten/v025.wav",
+   "status": "ready",
+   "text": "Für den Fuchs bieten Küsten, Klippen und das Hinterland sehr verschiedene Lebensräume. Mit einer Karte seiner Umgebung wird das Bild verständlicher: Diese Insel besteht aus vielen kleineren Lebensräumen, verbunden durch Wege, an die sich die Tiere anpassen.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v026",
+   "file": "audio/documentary/iceland-45-fakten/v026.wav",
+   "status": "ready",
+   "text": "Bei einem Islandpferd lohnt sich ein Blick auf die Hufe. Der Tölt ist eine Gangart mit vier Takten. Im Video kann man verfolgen, wie die Füße nacheinander aufsetzen.",
+   "direction": "Tölt deutlich, natürlich zwischen den Sätzen atmen.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v027",
+   "file": "audio/documentary/iceland-45-fakten/v027.wav",
+   "status": "ready",
+   "text": "Gesundheitsregeln sind Teil dieser Geschichte. Island schränkt die Einfuhr lebender Pferde ein, auch die Rückkehr ausgeführter Tiere. Das reduziert den Kontakt mit Krankheiten von außen. Ein Turnier im Ausland und die Heimkehr auf die Insel sind für das Tier deshalb zwei sehr verschiedene Dinge.",
+   "direction": "Tölt deutlich, natürlich zwischen den Sätzen atmen.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v028",
+   "file": "audio/documentary/iceland-45-fakten/v028.wav",
+   "status": "ready",
+   "text": "Das Bild zeigt einen Ausschnitt aus seinem Jahr. Zur Brut kommen die Vögel an Land. Viel Zeit verbringen sie draußen auf dem Meer.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v029",
+   "file": "audio/documentary/iceland-45-fakten/v029.wav",
+   "status": "ready",
+   "text": "Island ist ein bedeutender Brutplatz für die Art. Wer eine Jahreskarte der Vögel zeichnen würde, müsste also Luftlinie, Wasser und Fels zusammenbringen. Die Klippe auf dem Foto ist nur der Teil, den wir Menschen am leichtesten beobachten können.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v030",
+   "file": "audio/documentary/iceland-45-fakten/v030.wav",
+   "status": "ready",
+   "text": "Im Sommer können Schafe in vielen Regionen auf gemeinschaftlich genutzten Weiden unterwegs sein. Im Herbst werden die Tiere zusammengetrieben. Beim Réttir teilen Menschen sie in Pferchen den jeweiligen Betrieben zu.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v031",
+   "file": "audio/documentary/iceland-45-fakten/v031.wav",
+   "status": "ready",
+   "text": "Die Form dieser Pferche sieht aus der Luft fast wie ein Rad aus. Aus der Mitte führen kleine Abteile nach außen. Die Geometrie hilft bei einer sehr konkreten Aufgabe: Eine große Herde lässt sich wieder in einzelne Gruppen aufteilen.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v032",
+   "file": "audio/documentary/iceland-45-fakten/v032.wav",
+   "status": "ready",
+   "text": "Surtsey entstand durch eine Serie von Ausbrüchen zwischen neunzehnhundertdreiundsechzig und neunzehnhundertsiebenundsechzig. Aus dem Meer ragte plötzlich Land, das vorher nicht da war. Fachleute konnten von Anfang an verfolgen, welche Organismen ankamen und welche sich hielten.",
+   "direction": "Surtsey und beide Jahreszahlen mit derselben Betonung wie im Test.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v033",
+   "file": "audio/documentary/iceland-45-fakten/v033.wav",
+   "status": "ready",
+   "text": "Wasser, Wind und Vögel können Samen oder andere Organismen transportieren. Der Schutz der Insel hilft, menschliche Einflüsse klein zu halten.",
+   "direction": "Surtsey und beide Jahreszahlen mit derselben Betonung wie im Test.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v034",
+   "file": "audio/documentary/iceland-45-fakten/v034.wav",
+   "status": "ready",
+   "text": "Bei Hákarl führt uns ein Lebensmittel zu einer Technik. Das Fleisch des Grönlandhais wird für dieses traditionelle Gericht verarbeitet und getrocknet.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v035",
+   "file": "audio/documentary/iceland-45-fakten/v035.wav",
+   "status": "ready",
+   "text": "Eine gute Aufnahme zeigt den Zwischenschritt, zum Beispiel Stücke, die zum Trocknen hängen. Für uns ist der entscheidende Punkt, wie die Behandlung über Zeit aus einem Rohstoff eine Speise macht.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v036",
+   "file": "audio/documentary/iceland-45-fakten/v036.wav",
+   "status": "ready",
+   "text": "Bei Skyr führt die Geschichte an einen anderen Ort: in die Verarbeitung von Milch. Beim Abtrennen der Flüssigkeit bleibt die feste Masse zurück. Die Molke, auf Isländisch Mysa, lässt sich ebenfalls nutzen. In der traditionellen Küche wurde saure Molke unter anderem zum Konservieren verwendet.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v037",
+   "file": "audio/documentary/iceland-45-fakten/v037.wav",
+   "status": "ready",
+   "text": "Aus einer Verarbeitung entstanden mehrere Produkte mit eigenen Aufgaben. Die Frage, wie man mit dem Vorhandenen durch das Jahr kommt, steckt hier in einem ganz einfachen Handgriff.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v038",
+   "file": "audio/documentary/iceland-45-fakten/v038.wav",
+   "status": "ready",
+   "text": "An einem windigen Wasserfall kann ein Teil der Gischt nach oben oder zur Seite geweht werden. Der Fall verschwindet dabei nicht plötzlich aus der Schwerkraft. Im Bild überlagern sich die Bewegung des fallenden Wassers und die Richtung, in die der Wind feine Tropfen trägt.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 1.1092
+  },
+  {
+   "id": "v039",
+   "file": "audio/documentary/iceland-45-fakten/v039.wav",
+   "status": "ready",
+   "text": "Das kann aussehen, als laufe der Wasserfall rückwärts. Bei Namen, Literatur und Legenden wartet gleich dieselbe Aufgabe auf uns: Was sehen wir, und welche Geschichte erzählen wir daraus?",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 1.35,
+   "volume": 1.1092
+  },
+  {
+   "id": "v040",
+   "file": "audio/documentary/iceland-45-fakten/v040.wav",
+   "status": "ready",
+   "text": "Ein Elternteil heißt Jón. Sein Sohn kann Jónsson und seine Tochter Jónsdóttir heißen. Das Namenselement verweist in diesem Beispiel auf den Vornamen des Elternteils. Es kann auch vom Vornamen der Mutter abgeleitet werden.",
+   "direction": "Jón / Jónsson / Jónsdóttir als drei gut unterscheidbare Formen.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v041",
+   "file": "audio/documentary/iceland-45-fakten/v041.wav",
+   "status": "ready",
+   "text": "Das erklärt, warum der zweite Teil eines Namens sich von Generation zu Generation ändern kann. Familiennamen gibt es ebenfalls, etwa in bestimmten Familien mit einem entsprechenden Namensrecht. Für viele Menschen ist der Name darum ein kleiner Verweis auf eine Beziehung.",
+   "direction": "Jón / Jónsson / Jónsdóttir als drei gut unterscheidbare Formen.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v042",
+   "file": "audio/documentary/iceland-45-fakten/v042.wav",
+   "status": "ready",
+   "text": "Die Namen verändern auch, wie man im Alltag jemanden anspricht. Vornamen spielen in Island eine große Rolle, selbst in Situationen, in denen deutschsprachige Menschen eher den Nachnamen erwarten würden.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v043",
+   "file": "audio/documentary/iceland-45-fakten/v043.wav",
+   "status": "ready",
+   "text": "Die Übersetzung solcher Gewohnheiten braucht ein bisschen Fingerspitzengefühl. Ein Vorname kann einfach die übliche Art der Ansprache sein. Er erzählt deshalb nicht automatisch, wie eng sich zwei Personen kennen. Diese kleine Sprachregel fällt besonders schnell auf, wenn man nach Island kommt.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v044",
+   "file": "audio/documentary/iceland-45-fakten/v044.wav",
+   "status": "ready",
+   "text": "Wer einen Namen für ein Kind auswählt, kann im isländischen Namensregister nachsehen. Für einen Vornamen, der noch nicht zugelassen ist, gibt es ein Verfahren zur Prüfung. Eine Namensliste wird so zu einem Fenster in die öffentliche Verwaltung.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v045",
+   "file": "audio/documentary/iceland-45-fakten/v045.wav",
+   "status": "ready",
+   "text": "Auf dem Bildschirm sieht man zunächst eine Suchmaske. Dahinter steckt eine größere Frage. Welchen Platz bekommen neue Namen in einem bestehenden System?",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v046",
+   "file": "audio/documentary/iceland-45-fakten/v046.wav",
+   "status": "ready",
+   "text": "Im Jahr zweitausenddreizehn gab es einen Wettbewerb rund um die isländische Genealogiedatenbank Íslendingabók. Ein Team entwickelte eine App, mit der sich Verwandtschaftsbeziehungen ermitteln ließen. Eine spielerische Funktion verglich beim Kontakt zweier Telefone, wie eng deren Nutzer verwandt waren.",
+   "direction": "Íslendingabók wie in der Hörprobe, zügig und sachlich.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v047",
+   "file": "audio/documentary/iceland-45-fakten/v047.wav",
+   "status": "ready",
+   "text": "Diese Funktion wurde im Ausland schnell zur Schlagzeile über Dating. Die Geschichte des Projekts ist breiter. Dahinter stand eine Datenbank zur Familiengeschichte und ein Wettbewerb, der sie auf Mobilgeräte bringen sollte.",
+   "direction": "Íslendingabók wie in der Hörprobe, zügig und sachlich.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v048",
+   "file": "audio/documentary/iceland-45-fakten/v048.wav",
+   "status": "ready",
+   "text": "Huldufólk bedeutet in etwa verborgenes Volk. Geschichten darüber sind Teil der isländischen Überlieferung. Sie können an konkrete Felsen, Hügel und Orte gebunden sein. Auf einer Karte bekommt eine erzählte Geschichte so einen Platz in der Landschaft.",
+   "direction": "Huldufólk betonen, ruhig und ohne Gruselton.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v049",
+   "file": "audio/documentary/iceland-45-fakten/v049.wav",
+   "status": "ready",
+   "text": "Wie jemand mit der Geschichte umgeht, lässt sich daraus allein nicht ablesen. Eine Person mag sie als Folklore erzählen, eine andere verbindet mit dem Ort eine stärkere Bedeutung. Eine Straße daneben erklärt sich erst aus ihren eigenen Planungsunterlagen.",
+   "direction": "Huldufólk betonen, ruhig und ohne Gruselton.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v050",
+   "file": "audio/documentary/iceland-45-fakten/v050.wav",
+   "status": "ready",
+   "text": "Wer isländische Sagas aufschlägt, begegnet Texten aus dem Mittelalter, die bis heute gelesen und erforscht werden. Zwischen älteren Texten und der modernen Sprache gibt es erkennbare Verbindungen.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v051",
+   "file": "audio/documentary/iceland-45-fakten/v051.wav",
+   "status": "ready",
+   "text": "Eine Handschrift muss man erst entziffern. Orthografie, Wörter und Kontext können zusätzliche Arbeit machen. Genau diese Strecke ist interessant: Ein Text reist über Jahrhunderte, während sich die Formen ändern, in denen Menschen ihn lesen.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v052",
+   "file": "audio/documentary/iceland-45-fakten/v052.wav",
+   "status": "ready",
+   "text": "Das isländische Wort für Computer lautet tölva. Es verbindet Bezüge zu Zahl und Seherin. Das passt erstaunlich gut zu einer Maschine, die aus Berechnungen Informationen erzeugt, die man im nächsten Moment auf dem Bildschirm sieht.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v053",
+   "file": "audio/documentary/iceland-45-fakten/v053.wav",
+   "status": "ready",
+   "text": "Zwei kurze Begriffe rücken zusammen und werden zu einem neuen. Technischer Wandel hinterlässt damit auch im Wortschatz eine Spur. Und eine Sprache, die mit alten Texten verbunden ist, bekommt neue Wörter für den Alltag.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v054",
+   "file": "audio/documentary/iceland-45-fakten/v054.wav",
+   "status": "ready",
+   "text": "Jólabókaflóð wird oft als Weihnachtsbücherflut übersetzt. Gemeint ist die Saison, in der viele Bücher für das Weihnachtsgeschäft erscheinen. Ein Geschenk unterm Baum ist dann das Ende einer Kette, die bei Autorinnen, Verlagen und Buchhandlungen begonnen hat.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v055",
+   "file": "audio/documentary/iceland-45-fakten/v055.wav",
+   "status": "ready",
+   "text": "Der Schnitt zeigt aber zwei Seiten des Brauchs: das gemeinsame Erscheinen vieler Titel und den persönlichen Moment, in dem jemand zu lesen anfängt.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v056",
+   "file": "audio/documentary/iceland-45-fakten/v056.wav",
+   "status": "ready",
+   "text": "In der isländischen Weihnachtstradition kommen die Jólasveinar, dreizehn Gestalten, nacheinander. Ihre Namen und Marotten sind ein Teil des Reizes. Einer wird mit Türen und ihrem Knallen verbunden. Ein anderer hat es in der Überlieferung auf Würste abgesehen.",
+   "direction": "Jólasveinar deutlich, danach leicht spielerisch.",
+   "gapAfter": 0,
+   "volume": 0.9661
+  },
+  {
+   "id": "v057",
+   "file": "audio/documentary/iceland-45-fakten/v057.wav",
+   "status": "ready",
+   "text": "Die Figuren gehören zur Folklore. Gerade ihre kleinen Eigenheiten machen die Geschichten einprägsam. Und nach all diesen Namen wechseln wir zu einer anderen Frage: Welche Gewohnheiten und Einrichtungen prägen den öffentlichen Alltag der Insel?",
+   "direction": "Jólasveinar deutlich, danach leicht spielerisch.",
+   "gapAfter": 1.35,
+   "volume": 0.9661
+  },
+  {
+   "id": "v058",
+   "file": "audio/documentary/iceland-45-fakten/v058.wav",
+   "status": "ready",
+   "text": "Island ist Gründungsmitglied der NATO und hat keine stehenden Streitkräfte. Sie erfüllen unterschiedliche Aufgaben.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v059",
+   "file": "audio/documentary/iceland-45-fakten/v059.wav",
+   "status": "ready",
+   "text": "Auch die Platzierung Islands ist wichtig. Die Insel liegt zwischen Nordamerika und Europa. Wer die Karte des Nordatlantiks betrachtet, sieht, warum diese Lage in einem Bündnis eine Rolle spielt. Eine kleine Bevölkerung sagt allein wenig darüber aus, welche Bedeutung eine Insel für andere Länder haben kann.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v060",
+   "file": "audio/documentary/iceland-45-fakten/v060.wav",
+   "status": "ready",
+   "text": "Eine weitere Form von Sicherheit sieht man bei der isländischen Such- und Rettungsorganisation ICE-SAR. Dort arbeiten freiwillige Rettungsteams. Ausrüstung und Geländekenntnis helfen, wenn Wege im Hochland, verschneite Straßen oder die Küste zum Einsatzort werden.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v061",
+   "file": "audio/documentary/iceland-45-fakten/v061.wav",
+   "status": "ready",
+   "text": "Auf der Karte kann ein Punkt nah aussehen. In der Praxis entscheiden Gelände, Wetter und Zugang, wie man ihn erreicht. Das erklärt, warum lokale Teams und Verbindungen zwischen ihnen wichtig sind.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v062",
+   "file": "audio/documentary/iceland-45-fakten/v062.wav",
+   "status": "ready",
+   "text": "In Reykjavík gehören öffentliche Schwimmbäder und warme Becken zum Stadtleben. An kalten Tagen ist das warme Wasser ein besonders sichtbarer Teil dieser Infrastruktur. Es schafft einen Ort zum Schwimmen, zum Entspannen und zum Gespräch.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v063",
+   "file": "audio/documentary/iceland-45-fakten/v063.wav",
+   "status": "ready",
+   "text": "Darin steckt noch einmal die Geothermie aus dem ersten Kapitel. Wo begegnen sich Menschen, wenn es draußen kühl und windig ist? Ein städtisches Becken zeigt, wie technische Versorgung und ein alltäglicher Treffpunkt zusammenkommen.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v064",
+   "file": "audio/documentary/iceland-45-fakten/v064.wav",
+   "status": "ready",
+   "text": "Im Jahr zweitausendneun endete der Betrieb der damaligen McDonald’s-Restaurants in Island. Die Entscheidung kam in einer Zeit, in der Wechselkurs und importierte Zutaten für den Betrieb ins Gewicht fielen. Dadurch erzählt eine bekannte Marke hier von einer sehr lokalen Kostenrechnung.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v065",
+   "file": "audio/documentary/iceland-45-fakten/v065.wav",
+   "status": "ready",
+   "text": "Die Frage ist, welche Preise sich unterwegs verändern. Genau darin liegt der Grund, warum diese Geschichte mehr ist als ein Kuriosum über einen Burger.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v066",
+   "file": "audio/documentary/iceland-45-fakten/v066.wav",
+   "status": "ready",
+   "text": "Ein Isländer kaufte damals vor der Schließung einen Burger und Pommes. Jahre später wurden die Lebensmittel öffentlich ausgestellt. Aus einem Wegwerfprodukt wurde so ein Objekt, über das internationale Medien berichteten.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v067",
+   "file": "audio/documentary/iceland-45-fakten/v067.wav",
+   "status": "ready",
+   "text": "Für unsere Geschichte ist der dokumentierte Weg des Gegenstands entscheidend: gekauft, aufbewahrt, später ausgestellt. Sie zeigt aber, wie ein alltäglicher Kauf zum Erinnerungsstück werden kann. Das Datum des Kaufs macht den Burger hier zum Marker für einen Moment der Wirtschaftsgeschichte.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v068",
+   "file": "audio/documentary/iceland-45-fakten/v068.wav",
+   "status": "ready",
+   "text": "Wenn du durch Island reist, suchst du für die Strecke zwischen den Städten einen Bus, ein Auto, einen Flug oder auf bestimmten Routen eine Fähre. Einen öffentlichen Personenverkehr per Eisenbahn gibt es heute nicht.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v069",
+   "file": "audio/documentary/iceland-45-fakten/v069.wav",
+   "status": "ready",
+   "text": "Mit der Karte wird klar, was die Wege stattdessen tragen. Straßen verbinden Siedlungen an der Küste. Über das Gebirge verlaufen weniger direkte Verbindungen. Für die Fahrt zählt deshalb, was auf einer Route überhaupt fährt.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v070",
+   "file": "audio/documentary/iceland-45-fakten/v070.wav",
+   "status": "ready",
+   "text": "Das Alþingi führt seine Geschichte auf das Jahr neunhundertdreißig zurück. Der historische Versammlungsort lag in Þingvellir. Mit einer Karte des Orts lässt sich erklären, wo das Treffen verankert war.",
+   "direction": "Alþingi und Þingvellir wie in der Hörprobe, Jahreszahl langsam.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v071",
+   "file": "audio/documentary/iceland-45-fakten/v071.wav",
+   "status": "ready",
+   "text": "Die Institution veränderte sich über die Jahrhunderte und war zeitweise unterbrochen. Das moderne Parlament tagt in Reykjavík. Beide Orte im selben Bild zu verbinden ist nützlicher als eine schlichte Rekordbehauptung. Der eine Ort erzählt vom Anfang, der andere von der heutigen Arbeit.",
+   "direction": "Alþingi und Þingvellir wie in der Hörprobe, Jahreszahl langsam.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v072",
+   "file": "audio/documentary/iceland-45-fakten/v072.wav",
+   "status": "ready",
+   "text": "Am ersten März neunzehnhundertneunundachtzig wurde stärkeres Bier in Island wieder legal verkauft. Die Vorgeschichte gehört zur Prohibition des zwanzigsten Jahrhunderts. Die Regeln für einzelne Getränke entwickelten sich dabei unterschiedlich.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v073",
+   "file": "audio/documentary/iceland-45-fakten/v073.wav",
+   "status": "ready",
+   "text": "Ein Teil der Verbote war längst verändert, als das Bier an der Reihe war. Das Datum blieb als Bjórdagurinn, der Tag des Biers, in Erinnerung. Die Pointe steckt in der Reihenfolge: Dass ein Getränk erlaubt war, sagte noch nichts über ein anderes.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v074",
+   "file": "audio/documentary/iceland-45-fakten/v074.wav",
+   "status": "ready",
+   "text": "Im Gleichstellungsindex des Weltwirtschaftsforums lag Island auch zweitausendsechsundzwanzig an der Spitze. Der Index vergleicht Bereiche wie wirtschaftliche Teilhabe, Bildung und politische Mitwirkung. Eine einzelne Rangzahl fasst also mehrere unterschiedliche Messungen zusammen.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 0.9772
+  },
+  {
+   "id": "v075",
+   "file": "audio/documentary/iceland-45-fakten/v075.wav",
+   "status": "ready",
+   "text": "Island hat zudem Regeln für den Umgang mit Lohngleichheit. Welche Pflichten greifen, hängt von der jeweiligen Regelung und Organisation ab. Zusammen führen sie zu der interessanteren Frage, woran sich Fortschritt im Alltag beobachten lässt.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 1.35,
+   "volume": 0.9772
+  },
+  {
+   "id": "v076",
+   "file": "audio/documentary/iceland-45-fakten/v076.wav",
+   "status": "ready",
+   "text": "In Reykjavík liegt der Dezembertag rund um die Wintersonnenwende bei gut vier Stunden zwischen Sonnenaufgang und Sonnenuntergang. Die Dämmerung davor und danach ist in dieser Zahl nicht enthalten.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v077",
+   "file": "audio/documentary/iceland-45-fakten/v077.wav",
+   "status": "ready",
+   "text": "Für jemanden mit einem normalen Arbeitstag kann das nutzbare Fenster für helles Tageslicht trotzdem kurz sein. Im Bild wandert ein kleiner heller Abschnitt über die Uhr. So merkt man, warum sich der Jahreslauf in Island auch ganz ohne Schneesturm bemerkbar macht.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v078",
+   "file": "audio/documentary/iceland-45-fakten/v078.wav",
+   "status": "ready",
+   "text": "Zur Sommersonnenwende wird dieselbe Uhr fast in die Gegenrichtung gezogen. In Reykjavík geht die Sonne sehr spät unter und sehr früh wieder auf. Weiter nördlich ändern sich die Zeiten. Ob die Sonne über dem Horizont steht oder die Dämmerung den Himmel hell hält, sind zwei verschiedene Dinge.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v079",
+   "file": "audio/documentary/iceland-45-fakten/v079.wav",
+   "status": "ready",
+   "text": "Der Unterschied steckt nicht in der Helligkeit eines einzelnen Fotos, sondern in der Zeit, die das Licht über einen Tag hinweg bekommt.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v080",
+   "file": "audio/documentary/iceland-45-fakten/v080.wav",
+   "status": "ready",
+   "text": "Statistics Iceland veröffentlichte für zweitausendfünfundzwanzig einen europäischen Vergleich des Preisniveaus. Island lag bei den gemessenen Verbrauchsausgaben deutlich über dem Durchschnitt der Europäischen Union. Dahinter steckt ein vergleichbarer Waren- und Dienstleistungskorb, keine Garantie für den Preis eines einzelnen Einkaufs.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v081",
+   "file": "audio/documentary/iceland-45-fakten/v081.wav",
+   "status": "ready",
+   "text": "Eine Mahlzeit, ein Hotelzimmer und ein Supermarkteinkauf müssen sich nicht gleich verhalten. Der Durchschnitt erklärt die Größenordnung. Für das eigene Budget braucht man trotzdem den konkreten Preis.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v082",
+   "file": "audio/documentary/iceland-45-fakten/v082.wav",
+   "status": "ready",
+   "text": "Wind, Niederschlag und Sicht können sich von einer Region zur nächsten stark unterscheiden. Die Wetterkarten des isländischen Wetterdiensts zeigen deshalb Gebiete, Zeitfenster und Warnstufen. Ein Blick auf nur einen Temperaturwert würde viele dieser Unterschiede übersehen.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v083",
+   "file": "audio/documentary/iceland-45-fakten/v083.wav",
+   "status": "ready",
+   "text": "Auf einer Seite liegt die Küste, auf der anderen höheres Gelände. Je nachdem, was sich auf der Strecke ändert, interessiert dich eine andere Information. Auf einer dünn besiedelten Insel kann das den Plan für den ganzen Tag beeinflussen.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v084",
+   "file": "audio/documentary/iceland-45-fakten/v084.wav",
+   "status": "ready",
+   "text": "In der zweiten Hälfte des zwanzigsten Jahrhunderts stritten Island und Großbritannien in mehreren Konflikten um Fischereigrenzen. Bei den sogenannten Kabeljaukriegen ging es darum, wer in welchen Gewässern fischen durfte. Boote der Küstenwache und britische Schiffe gerieten dabei auf See aneinander.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v085",
+   "file": "audio/documentary/iceland-45-fakten/v085.wav",
+   "status": "ready",
+   "text": "Für die isländische Fischerei bedeutete das, wer Zugriff auf die Bestände vor ihrer Haustür bekam. Eine Linie auf dem Meer hatte direkte Folgen an Land.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v086",
+   "file": "audio/documentary/iceland-45-fakten/v086.wav",
+   "status": "ready",
+   "text": "Im Jahr zweitausendacht brachen Islands drei große Geschäftsbanken zusammen. Neue Banken übernahmen Teile des Inlandsgeschäfts. Island erhielt Unterstützung im Rahmen eines Programms des Internationalen Währungsfonds. Die Krise betraf damit nicht nur Bankbilanzen, sondern auch Währung und Wirtschaft.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v087",
+   "file": "audio/documentary/iceland-45-fakten/v087.wav",
+   "status": "ready",
+   "text": "Später kam es in einzelnen Fällen zu Strafverfahren und Verurteilungen. Das sind konkrete Verfahren mit konkreten Vorwürfen. Sie erklären nicht allein, wie das Finanzsystem umgebaut wurde.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v088",
+   "file": "audio/documentary/iceland-45-fakten/v088.wav",
+   "status": "ready",
+   "text": "Die Tourismusbehörde zählte zweitausendfünfundzwanzig rund zwei Komma siebenundzwanzig Millionen Abreisen ausländischer Passagiere über Keflavík. Ende desselben Jahres lebten laut Statistik knapp vierhunderttausend Menschen in Island.",
+   "direction": "Zwei verschiedene Größen, kurze Pause dazwischen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v089",
+   "file": "audio/documentary/iceland-45-fakten/v089.wav",
+   "status": "ready",
+   "text": "Die Zahlen messen Verschiedenes. Zusammen geben sie dennoch ein Gefühl dafür, wie viele Reisen eine Infrastruktur an der Schnittstelle zwischen Flughafen, Hauptstadt und Naturgebieten bewältigt. Die Belastung vor Ort hängt davon ab, wann und wohin die Menschen reisen.",
+   "direction": "Zwei verschiedene Größen, kurze Pause dazwischen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v090",
+   "file": "audio/documentary/iceland-45-fakten/v090.wav",
+   "status": "ready",
+   "text": "Wie organisiert man den Zugang zu einem Ort, wenn dort gleichzeitig empfindliche Natur und viele Besucher zusammenkommen? In Þingvellir werden Aussichtspunkte, Wege und Parkbereiche ausgewiesen. Die Route zeigt, von welcher Seite du dich einer Stelle näherst und wohin du weitergehen kannst.",
+   "direction": "Neue Beobachtung, klarer Einstieg.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v091",
+   "file": "audio/documentary/iceland-45-fakten/v091.wav",
+   "status": "ready",
+   "text": "Der Trick liegt in der räumlichen Planung. Viele Menschen können einen Ort erleben, wenn klar ist, wie sie sich dort bewegen. Auf unserem Luftbild folgen wir deshalb dem Weg statt nur dem Panorama.",
+   "direction": "Folgerung ruhig und direkt erzählen.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v092",
+   "file": "audio/documentary/iceland-45-fakten/v092.wav",
+   "status": "ready",
+   "text": "Auf Reykjanes veröffentlicht der isländische Wetterdienst Gefahrenkarten für vulkanische Aktivität. Sie begleiten Beobachtungen, etwa zu Erdbeben oder zur Verformung des Bodens. Eine Karte gilt für den Stand der Auswertung, an dem sie veröffentlicht wurde.",
+   "direction": "Etwas langsamer, als Rückkehr zur Karte am Anfang.",
+   "gapAfter": 0,
+   "volume": 3.3884
+  },
+  {
+   "id": "v093",
+   "file": "audio/documentary/iceland-45-fakten/v093.wav",
+   "status": "ready",
+   "text": "Damit kehren wir zur ersten Karte des Videos zurück. Dort haben sich Erdplatten auseinanderbewegt. Hier geht es um Wege, Siedlungen und Entscheidungen über dieselbe aktive Landschaft. Die Verbindung zwischen Bewegung im Untergrund und Entscheidungen an der Oberfläche entsteht erst durch Beobachtung.",
+   "direction": "Etwas langsamer, als Rückkehr zur Karte am Anfang.",
+   "gapAfter": 1.35,
+   "volume": 3.3884
+  },
+  {
+   "id": "v094",
+   "file": "audio/documentary/iceland-45-fakten/v094.wav",
+   "status": "ready",
+   "text": "Von Surtsey bis Reykjavík führt eine Spur von der Landschaft mitten in den Alltag. Die Kräfte unter Island formen neue Felsen. Menschen beobachten diese Kräfte, nutzen ihre Wärme und richten Wege und Häuser darauf ein.",
+   "direction": "Warm, natürliche Pause vor der Frage.",
+   "gapAfter": 0,
+   "volume": 2.6002
+  },
+  {
+   "id": "v095",
+   "file": "audio/documentary/iceland-45-fakten/v095.wav",
+   "status": "ready",
+   "text": "Welcher Zusammenhang hat dich am meisten überrascht? Schreib ihn in die Kommentare. Und wenn du beim nächsten Mal mit uns wieder genauer auf eine Karte schauen willst, begleite WeltKompass weiter.",
+   "direction": "Warm, natürliche Pause vor der Frage.",
+   "gapAfter": 0.52,
+   "volume": 2.6002
+  }
+ ],
+ "shots": [
+  {
+   "id": "s001",
+   "cue": "v001",
+   "range": [
+    0.0,
+    0.5094
+   ],
+   "kind": "clip",
+   "asset": "v-px152085",
+   "motion": "hold"
+  },
+  {
+   "id": "s002",
+   "cue": "v001",
+   "range": [
+    0.5094,
+    0.729
+   ],
+   "kind": "clip",
+   "asset": "v-px168670",
+   "motion": "hold"
+  },
+  {
+   "id": "s003",
+   "cue": "v001",
+   "range": [
+    0.729,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px91362",
+   "motion": "hold"
+  },
+  {
+   "id": "s004",
+   "cue": "v002",
+   "range": [
+    0.0,
+    0.641
+   ],
+   "kind": "clip",
+   "asset": "v-px21303",
+   "motion": "hold"
+  },
+  {
+   "id": "s005",
+   "cue": "v002",
+   "range": [
+    0.641,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px127417",
+   "motion": "hold"
+  },
+  {
+   "id": "s006",
+   "cue": "v003",
+   "range": [
+    0.0,
+    1.0
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Island",
+    "wide": true,
+    "kicker": "WELTKOMPASS",
+    "title": "45 Fakten über Island"
+   }
+  },
+  {
+   "id": "s007",
+   "cue": "v004",
+   "range": [
+    0.0,
+    0.2773
+   ],
+   "kind": "graphic",
+   "bg": "v-px5331",
+   "graphic": "wk-chapter",
+   "bgDim": 0.2,
+   "chapterMark": "Feuer und Eis",
+   "transition": "dip-black",
+   "sfx": "soft-whoosh",
+   "params": {
+    "kicker": "KAPITEL 1",
+    "title": "Feuer und Eis",
+    "subtitle": "Wie die Insel entsteht",
+    "place": "WELTKOMPASS / ISLAND"
+   }
+  },
+  {
+   "id": "s008",
+   "cue": "v004",
+   "range": [
+    0.2773,
+    0.6604
+   ],
+   "kind": "graphic",
+   "graphic": "strata-3d",
+   "params": {
+    "mode": "section",
+    "heading": "Ein Rücken mitten im Atlantik"
+   },
+   "sourceIds": [
+    "f01"
+   ]
+  },
+  {
+   "id": "s009",
+   "cue": "v004",
+   "range": [
+    0.6604,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px260564",
+   "motion": "hold"
+  },
+  {
+   "id": "s010",
+   "cue": "v005",
+   "range": [
+    0.0,
+    0.335
+   ],
+   "kind": "clip",
+   "asset": "v-px219833",
+   "motion": "hold"
+  },
+  {
+   "id": "s011",
+   "cue": "v005",
+   "range": [
+    0.335,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px129822",
+   "motion": "hold"
+  },
+  {
+   "id": "s012",
+   "cue": "v006",
+   "range": [
+    0.0,
+    0.3118
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Þingvellir",
+    "to": [
+     -21.1158,
+     64.2542
+    ]
+   }
+  },
+  {
+   "id": "s013",
+   "cue": "v006",
+   "range": [
+    0.3118,
+    0.6728
+   ],
+   "kind": "graphic",
+   "bg": "v-px98725",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-v1-silfra"
+   },
+   "params": {
+    "kicker": "SILFRA · ÞINGVELLIR",
+    "title": "Felswände unter der Wasseroberfläche",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s014",
+   "cue": "v006",
+   "range": [
+    0.6728,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px59983",
+   "motion": "hold"
+  },
+  {
+   "id": "s015",
+   "cue": "v007",
+   "range": [
+    0.0,
+    0.5937
+   ],
+   "kind": "graphic",
+   "graphic": "strata-3d",
+   "params": {
+    "mode": "dive",
+    "heading": "Hinab in die Riftzone"
+   },
+   "sourceIds": [
+    "f02"
+   ]
+  },
+  {
+   "id": "s016",
+   "cue": "v007",
+   "range": [
+    0.5937,
+    1.0
+   ],
+   "kind": "graphic",
+   "bg": "v-px359",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-v1-silfra-dive"
+   },
+   "params": {
+    "kicker": "SILFRA",
+    "title": "Eine von vielen sichtbaren Strukturen",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s017",
+   "cue": "v008",
+   "range": [
+    0.0,
+    0.4471
+   ],
+   "kind": "clip",
+   "asset": "v-px160630",
+   "motion": "hold"
+  },
+  {
+   "id": "s018",
+   "cue": "v008",
+   "range": [
+    0.4471,
+    0.7308
+   ],
+   "kind": "graphic",
+   "bg": "v-px165041",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-geo-krafla"
+   },
+   "params": {
+    "kicker": "KRAFLA · NORDOSTISLAND",
+    "title": "Teil eines größeren Vulkansystems",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s019",
+   "cue": "v008",
+   "range": [
+    0.7308,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px61996",
+   "motion": "hold"
+  },
+  {
+   "id": "s020",
+   "cue": "v009",
+   "range": [
+    0.0,
+    0.5219
+   ],
+   "kind": "clip",
+   "asset": "v-px378988",
+   "motion": "hold"
+  },
+  {
+   "id": "s021",
+   "cue": "v009",
+   "range": [
+    0.5219,
+    1.0
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Reykjanes",
+    "to": [
+     -22.3,
+     63.9
+    ],
+    "seismic": true
+   }
+  },
+  {
+   "id": "s022",
+   "cue": "v010",
+   "range": [
+    0.0,
+    0.4234
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Vatnajökull",
+    "to": [
+     -16.8,
+     64.4
+    ]
+   }
+  },
+  {
+   "id": "s023",
+   "cue": "v010",
+   "range": [
+    0.4234,
+    0.6656
+   ],
+   "kind": "graphic",
+   "bg": "v-px307309",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-v1-glacier"
+   },
+   "params": {
+    "kicker": "VATNAJÖKULL · SKAFTAFELL",
+    "title": "Eis über vulkanisch aktivem Grund",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s024",
+   "cue": "v010",
+   "range": [
+    0.6656,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px385074",
+   "motion": "hold"
+  },
+  {
+   "id": "s025",
+   "cue": "v011",
+   "range": [
+    0.0,
+    0.4308
+   ],
+   "kind": "graphic",
+   "bg": "v-px282837",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-ice-lagoon"
+   },
+   "params": {
+    "kicker": "JÖKULSÁRLÓN",
+    "title": "Schmelzwasser sucht seinen Weg",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s026",
+   "cue": "v011",
+   "range": [
+    0.4308,
+    0.6778
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Skeiðarársandur",
+    "to": [
+     -17.3,
+     63.95
+    ]
+   }
+  },
+  {
+   "id": "s027",
+   "cue": "v011",
+   "range": [
+    0.6778,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px167924",
+   "motion": "hold"
+  },
+  {
+   "id": "s028",
+   "cue": "v012",
+   "range": [
+    0.0,
+    0.283
+   ],
+   "kind": "clip",
+   "asset": "v-px168670",
+   "motion": "hold",
+   "clipFrom": 4.4
+  },
+  {
+   "id": "s029",
+   "cue": "v012",
+   "range": [
+    0.283,
+    1.0
+   ],
+   "kind": "graphic",
+   "bg": "v-px184332",
+   "graphic": "wk-big-stat",
+   "bgDim": 0.3,
+   "params": {
+    "kicker": "ENERGIE · 2020",
+    "value": "90 %",
+    "label": "der Energie für die häusliche Raumheizung stammten 2020 aus Geothermie",
+    "side": "left",
+    "bar": 0.9,
+    "barLabel": "von 100 % Raumheizung",
+    "at": "@90"
+   },
+   "sourceIds": [
+    "f05"
+   ]
+  },
+  {
+   "id": "s030",
+   "cue": "v013",
+   "range": [
+    0.0,
+    0.2552
+   ],
+   "kind": "graphic",
+   "bg": "v-px47618",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-v1-geothermal"
+   },
+   "params": {
+    "kicker": "NESJAVELLIR",
+    "title": "Eine Quelle für viele Gebäude",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s031",
+   "cue": "v013",
+   "range": [
+    0.2552,
+    0.6388
+   ],
+   "kind": "graphic",
+   "graphic": "kinetic-atlas",
+   "transition": "atlas-dissolve",
+   "params": {
+    "heading": "Vom Bohrloch zum Heizkörper",
+    "index": "WELTKOMPASS",
+    "items": [
+     [
+      "Quelle",
+      "heißes Wasser aus dem Untergrund"
+     ],
+     [
+      "Leitung",
+      "das Fernwärmenetz verteilt"
+     ],
+     [
+      "Heizkörper",
+      "Wärme in der Wohnung"
+     ]
+    ],
+    "variant": 1
+   },
+   "sourceIds": [
+    "f05"
+   ]
+  },
+  {
+   "id": "s032",
+   "cue": "v013",
+   "range": [
+    0.6388,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px222990",
+   "motion": "hold"
+  },
+  {
+   "id": "s033",
+   "cue": "v014",
+   "range": [
+    0.0,
+    0.4916
+   ],
+   "kind": "graphic",
+   "bg": "v-px25281",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-v1-greenhouse"
+   },
+   "params": {
+    "kicker": "FRIÐHEIMAR · SÜDISLAND",
+    "title": "Tomaten unter Glas",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s034",
+   "cue": "v014",
+   "range": [
+    0.4916,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px988",
+   "motion": "hold"
+  },
+  {
+   "id": "s035",
+   "cue": "v015",
+   "range": [
+    0.0,
+    0.6503
+   ],
+   "kind": "clip",
+   "asset": "v-px147",
+   "motion": "hold"
+  },
+  {
+   "id": "s036",
+   "cue": "v015",
+   "range": [
+    0.6503,
+    1.0
+   ],
+   "kind": "graphic",
+   "bg": "v-px2362",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-green-rows"
+   },
+   "params": {
+    "kicker": "GEWÄCHSHAUS",
+    "title": "Drinnen läuft der Anbau weiter",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s037",
+   "cue": "v016",
+   "range": [
+    0.0,
+    0.2313
+   ],
+   "kind": "clip",
+   "asset": "v-px62002",
+   "motion": "hold"
+  },
+  {
+   "id": "s038",
+   "cue": "v016",
+   "range": [
+    0.2313,
+    0.4994
+   ],
+   "kind": "graphic",
+   "bg": "v-px3719",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-east-forest"
+   },
+   "params": {
+    "kicker": "HALLORMSSTAÐASKÓGUR · OSTISLAND",
+    "title": "Auch Wald gehört zur Geschichte der Insel",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s039",
+   "cue": "v016",
+   "range": [
+    0.4994,
+    0.743
+   ],
+   "kind": "clip",
+   "asset": "v-px120029",
+   "motion": "hold"
+  },
+  {
+   "id": "s040",
+   "cue": "v016",
+   "range": [
+    0.743,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px62005",
+   "motion": "hold"
+  },
+  {
+   "id": "s041",
+   "cue": "v017",
+   "range": [
+    0.0,
+    0.5007
+   ],
+   "kind": "clip",
+   "asset": "v-px2003",
+   "motion": "hold"
+  },
+  {
+   "id": "s042",
+   "cue": "v017",
+   "range": [
+    0.5007,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px21841",
+   "motion": "hold"
+  },
+  {
+   "id": "s043",
+   "cue": "v018",
+   "range": [
+    0.0,
+    0.3887
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Reynisfjara",
+    "to": [
+     -19.04,
+     63.4
+    ]
+   }
+  },
+  {
+   "id": "s044",
+   "cue": "v018",
+   "range": [
+    0.3887,
+    0.7953
+   ],
+   "kind": "graphic",
+   "bg": "v-px295127",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-basalt-wall"
+   },
+   "params": {
+    "kicker": "REYNISFJARA",
+    "title": "Basalt, dunkler Sand und Brandung",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s045",
+   "cue": "v018",
+   "range": [
+    0.7953,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px129822",
+   "motion": "hold",
+   "clipFrom": 8.55
+  },
+  {
+   "id": "s046",
+   "cue": "v019",
+   "range": [
+    0.0,
+    0.5305
+   ],
+   "kind": "graphic",
+   "bg": "v-px61989",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-v1-beach"
+   },
+   "params": {
+    "kicker": "REYNISFJARA",
+    "title": "Eine Welle kann weiter laufen als die vorige",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s047",
+   "cue": "v019",
+   "range": [
+    0.5305,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px59967",
+   "motion": "hold"
+  },
+  {
+   "id": "s048",
+   "cue": "v020",
+   "range": [
+    0.0,
+    0.2898
+   ],
+   "kind": "clip",
+   "asset": "v-px2153",
+   "motion": "hold"
+  },
+  {
+   "id": "s049",
+   "cue": "v020",
+   "range": [
+    0.2898,
+    0.6971
+   ],
+   "kind": "clip",
+   "asset": "v-px2154",
+   "motion": "hold"
+  },
+  {
+   "id": "s050",
+   "cue": "v020",
+   "range": [
+    0.6971,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px353829",
+   "motion": "hold"
+  },
+  {
+   "id": "s051",
+   "cue": "v021",
+   "range": [
+    0.0,
+    0.4619
+   ],
+   "kind": "clip",
+   "asset": "v-px2805",
+   "motion": "hold"
+  },
+  {
+   "id": "s052",
+   "cue": "v021",
+   "range": [
+    0.4619,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px61990",
+   "motion": "hold"
+  },
+  {
+   "id": "s053",
+   "cue": "v022",
+   "range": [
+    0.0,
+    0.2117
+   ],
+   "kind": "graphic",
+   "bg": "v-px138668",
+   "graphic": "wk-chapter",
+   "bgDim": 0.2,
+   "chapterMark": "Leben am Rand",
+   "transition": "dip-black",
+   "sfx": "soft-whoosh",
+   "params": {
+    "kicker": "KAPITEL 2",
+    "title": "Leben am Rand",
+    "subtitle": "Wie Tiere und Pflanzen ankommen",
+    "place": "WELTKOMPASS / ISLAND"
+   }
+  },
+  {
+   "id": "s054",
+   "cue": "v022",
+   "range": [
+    0.2117,
+    0.7402
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Kjós",
+    "to": [
+     -21.53,
+     64.3
+    ]
+   }
+  },
+  {
+   "id": "s055",
+   "cue": "v022",
+   "range": [
+    0.7402,
+    1.0
+   ],
+   "kind": "graphic",
+   "bg": "v-px394",
+   "graphic": "wk-big-stat",
+   "bgDim": 0.3,
+   "params": {
+    "kicker": "MÜCKEN IN ISLAND",
+    "value": "3",
+    "label": "Tiere der Art Culiseta annulata, bestätigt im Oktober 2025",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s056",
+   "cue": "v023",
+   "range": [
+    0.0,
+    0.4188
+   ],
+   "kind": "graphic",
+   "graphic": "kinetic-atlas",
+   "transition": "atlas-dissolve",
+   "params": {
+    "heading": "Was der Fund zeigt",
+    "index": "WELTKOMPASS",
+    "items": [
+     [
+      "Ja",
+      "Die Tiere waren dort."
+     ],
+     [
+      "Offen",
+      "Ob sich eine Population am Fundort hält."
+     ]
+    ],
+    "variant": 3
+   },
+   "sourceIds": [
+    "f10",
+    "naturalearth"
+   ]
+  },
+  {
+   "id": "s057",
+   "cue": "v023",
+   "range": [
+    0.4188,
+    0.6948
+   ],
+   "kind": "clip",
+   "asset": "v-px395",
+   "motion": "hold"
+  },
+  {
+   "id": "s058",
+   "cue": "v023",
+   "range": [
+    0.6948,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px279655",
+   "motion": "hold"
+  },
+  {
+   "id": "s059",
+   "cue": "v024",
+   "range": [
+    0.0,
+    0.5607
+   ],
+   "kind": "graphic",
+   "bg": "v-px62007",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-v1-fox"
+   },
+   "params": {
+    "kicker": "POLARFUCHS",
+    "title": "Das einzige ursprünglich heimische Landsäugetier",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s060",
+   "cue": "v024",
+   "range": [
+    0.5607,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px3344",
+   "motion": "hold"
+  },
+  {
+   "id": "s061",
+   "cue": "v025",
+   "range": [
+    0.0,
+    0.3636
+   ],
+   "kind": "graphic",
+   "bg": "v-px61988",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-south-cliff"
+   },
+   "params": {
+    "kicker": "LÓNDRANGAR · SNÆFELLSNES",
+    "title": "Küsten und Klippen als Lebensraum",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s062",
+   "cue": "v025",
+   "range": [
+    0.3636,
+    0.5783
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Westfjorde",
+    "to": [
+     -22.4,
+     66.0
+    ]
+   }
+  },
+  {
+   "id": "s063",
+   "cue": "v025",
+   "range": [
+    0.5783,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px307130",
+   "motion": "hold"
+  },
+  {
+   "id": "s064",
+   "cue": "v026",
+   "range": [
+    0.0,
+    0.3475
+   ],
+   "kind": "clip",
+   "asset": "v-px62028",
+   "motion": "hold"
+  },
+  {
+   "id": "s065",
+   "cue": "v026",
+   "range": [
+    0.3475,
+    1.0
+   ],
+   "kind": "graphic",
+   "bg": "v-px120029",
+   "clipFrom": 5.76,
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-v1-horse"
+   },
+   "params": {
+    "kicker": "TÖLT",
+    "title": "Eine Gangart mit vier Takten",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s066",
+   "cue": "v027",
+   "range": [
+    0.0,
+    0.1749
+   ],
+   "kind": "clip",
+   "asset": "v-px295126",
+   "motion": "hold"
+  },
+  {
+   "id": "s067",
+   "cue": "v027",
+   "range": [
+    0.1749,
+    0.6577
+   ],
+   "kind": "graphic",
+   "graphic": "kinetic-atlas",
+   "transition": "atlas-dissolve",
+   "params": {
+    "heading": "Pferde und Gesundheitsregeln",
+    "index": "WELTKOMPASS",
+    "items": [
+     [
+      "Einfuhr",
+      "lebender Pferde eingeschränkt"
+     ],
+     [
+      "Rückkehr",
+      "auch für ausgeführte Tiere"
+     ]
+    ],
+    "variant": 0
+   },
+   "sourceIds": [
+    "f12"
+   ]
+  },
+  {
+   "id": "s068",
+   "cue": "v027",
+   "range": [
+    0.6577,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px1384",
+   "motion": "hold"
+  },
+  {
+   "id": "s069",
+   "cue": "v028",
+   "range": [
+    0.0,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "c-puffin",
+   "motion": "hold",
+   "showCredit": true
+  },
+  {
+   "id": "s070",
+   "cue": "v029",
+   "range": [
+    0.0,
+    0.227
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Látrabjarg",
+    "to": [
+     -24.53,
+     65.5
+    ]
+   }
+  },
+  {
+   "id": "s071",
+   "cue": "v029",
+   "range": [
+    0.227,
+    0.6714
+   ],
+   "kind": "clip",
+   "asset": "v-px2945",
+   "motion": "hold"
+  },
+  {
+   "id": "s072",
+   "cue": "v029",
+   "range": [
+    0.6714,
+    1.0
+   ],
+   "kind": "graphic",
+   "bg": "v-px133835",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-v1-puffin"
+   },
+   "params": {
+    "kicker": "LÁTRABJARG",
+    "title": "Die Klippe ist nur ein Teil des Vogeljahres",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s073",
+   "cue": "v030",
+   "range": [
+    0.0,
+    0.3252
+   ],
+   "kind": "clip",
+   "asset": "v-px295126",
+   "motion": "hold",
+   "clipFrom": 4.39
+  },
+  {
+   "id": "s074",
+   "cue": "v030",
+   "range": [
+    0.3252,
+    0.6712
+   ],
+   "kind": "clip",
+   "asset": "v-px62016",
+   "motion": "hold"
+  },
+  {
+   "id": "s075",
+   "cue": "v030",
+   "range": [
+    0.6712,
+    1.0
+   ],
+   "kind": "graphic",
+   "bg": "v-px2677",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-rettir-pens"
+   },
+   "params": {
+    "kicker": "RÉTTIR · HERBST",
+    "title": "Die Schafe werden den Betrieben zugeteilt",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s076",
+   "cue": "v031",
+   "range": [
+    0.0,
+    0.5061
+   ],
+   "kind": "clip",
+   "asset": "v-px2678",
+   "motion": "hold"
+  },
+  {
+   "id": "s077",
+   "cue": "v031",
+   "range": [
+    0.5061,
+    1.0
+   ],
+   "kind": "graphic",
+   "graphic": "kinetic-atlas",
+   "transition": "atlas-dissolve",
+   "params": {
+    "heading": "Ein Rad aus Pferchen",
+    "index": "WELTKOMPASS",
+    "items": [
+     [
+      "Mitte",
+      "die ganze Herde"
+     ],
+     [
+      "Abteile",
+      "je ein Betrieb"
+     ]
+    ],
+    "variant": 2
+   }
+  },
+  {
+   "id": "s078",
+   "cue": "v032",
+   "range": [
+    0.0,
+    0.4457
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Surtsey",
+    "to": [
+     -20.6,
+     63.3
+    ]
+   }
+  },
+  {
+   "id": "s079",
+   "cue": "v032",
+   "range": [
+    0.4457,
+    0.6692
+   ],
+   "kind": "clip",
+   "asset": "v-px152174",
+   "motion": "hold"
+  },
+  {
+   "id": "s080",
+   "cue": "v032",
+   "range": [
+    0.6692,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px62007",
+   "motion": "hold",
+   "clipFrom": 9.52
+  },
+  {
+   "id": "s081",
+   "cue": "v033",
+   "range": [
+    0.0,
+    0.5686
+   ],
+   "kind": "clip",
+   "asset": "v-px3533",
+   "motion": "hold"
+  },
+  {
+   "id": "s082",
+   "cue": "v033",
+   "range": [
+    0.5686,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px138668",
+   "motion": "hold",
+   "clipFrom": 4.9
+  },
+  {
+   "id": "s083",
+   "cue": "v034",
+   "range": [
+    0.0,
+    0.4258
+   ],
+   "kind": "graphic",
+   "bg": "v-px47616",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-v1-shark"
+   },
+   "params": {
+    "kicker": "HÁKARL",
+    "title": "Grönlandhai, verarbeitet und getrocknet",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s084",
+   "cue": "v034",
+   "range": [
+    0.4258,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px6412",
+   "motion": "hold"
+  },
+  {
+   "id": "s085",
+   "cue": "v035",
+   "range": [
+    0.0,
+    0.45
+   ],
+   "kind": "clip",
+   "asset": "v-px33737",
+   "motion": "hold"
+  },
+  {
+   "id": "s086",
+   "cue": "v035",
+   "range": [
+    0.45,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px7998",
+   "motion": "hold"
+  },
+  {
+   "id": "s087",
+   "cue": "v036",
+   "range": [
+    0.0,
+    0.2925
+   ],
+   "kind": "clip",
+   "asset": "v-px4315",
+   "motion": "hold"
+  },
+  {
+   "id": "s088",
+   "cue": "v036",
+   "range": [
+    0.2925,
+    0.496
+   ],
+   "kind": "graphic",
+   "bg": "v-px7648",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-skyr-table"
+   },
+   "params": {
+    "kicker": "SKYR",
+    "title": "Die feste Masse aus der Milch",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s089",
+   "cue": "v036",
+   "range": [
+    0.496,
+    0.7288
+   ],
+   "kind": "graphic",
+   "graphic": "kinetic-atlas",
+   "transition": "atlas-dissolve",
+   "params": {
+    "heading": "Eine Verarbeitung, mehrere Produkte",
+    "index": "WELTKOMPASS",
+    "items": [
+     [
+      "Skyr",
+      "die feste Masse"
+     ],
+     [
+      "Mysa",
+      "die Molke"
+     ],
+     [
+      "Konserviert",
+      "mit saurer Molke"
+     ]
+    ],
+    "variant": 1
+   },
+   "sourceIds": [
+    "f17"
+   ]
+  },
+  {
+   "id": "s090",
+   "cue": "v036",
+   "range": [
+    0.7288,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px42968",
+   "motion": "hold"
+  },
+  {
+   "id": "s091",
+   "cue": "v037",
+   "range": [
+    0.0,
+    0.4561
+   ],
+   "kind": "graphic",
+   "bg": "v-px141918",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-snow-island"
+   },
+   "params": {
+    "kicker": "ISLAND IM WINTER",
+    "title": "Mit dem Vorhandenen durch das Jahr",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s092",
+   "cue": "v037",
+   "range": [
+    0.4561,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px158297",
+   "motion": "hold"
+  },
+  {
+   "id": "s093",
+   "cue": "v038",
+   "range": [
+    0.0,
+    0.3642
+   ],
+   "kind": "clip",
+   "asset": "c-waterfall",
+   "motion": "hold",
+   "showCredit": true
+  },
+  {
+   "id": "s094",
+   "cue": "v038",
+   "range": [
+    0.3642,
+    0.5741
+   ],
+   "kind": "graphic",
+   "bg": "v-px6998",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-winter-falls"
+   },
+   "params": {
+    "kicker": "GULLFOSS",
+    "title": "Der Wind trägt die Gischt",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s095",
+   "cue": "v038",
+   "range": [
+    0.5741,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px59979",
+   "motion": "hold"
+  },
+  {
+   "id": "s096",
+   "cue": "v039",
+   "range": [
+    0.0,
+    0.2957
+   ],
+   "kind": "clip",
+   "asset": "v-px2083",
+   "motion": "hold"
+  },
+  {
+   "id": "s097",
+   "cue": "v039",
+   "range": [
+    0.2957,
+    0.6472
+   ],
+   "kind": "clip",
+   "asset": "v-px27275",
+   "motion": "hold"
+  },
+  {
+   "id": "s098",
+   "cue": "v039",
+   "range": [
+    0.6472,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px41146",
+   "motion": "hold"
+  },
+  {
+   "id": "s099",
+   "cue": "v040",
+   "range": [
+    0.0,
+    0.4616
+   ],
+   "kind": "graphic",
+   "bg": "v-px47617",
+   "graphic": "wk-chapter",
+   "bgDim": 0.2,
+   "chapterMark": "Namen und Geschichten",
+   "transition": "dip-black",
+   "sfx": "soft-whoosh",
+   "params": {
+    "kicker": "KAPITEL 3",
+    "title": "Namen und Geschichten",
+    "subtitle": "Wie Kultur weitergegeben wird",
+    "place": "WELTKOMPASS / ISLAND"
+   }
+  },
+  {
+   "id": "s100",
+   "cue": "v040",
+   "range": [
+    0.4616,
+    0.7974
+   ],
+   "kind": "graphic",
+   "graphic": "kinetic-atlas",
+   "transition": "atlas-dissolve",
+   "params": {
+    "heading": "Ein Vorname, zwei Nachnamen",
+    "index": "WELTKOMPASS",
+    "items": [
+     [
+      "Jón",
+      "Elternteil"
+     ],
+     [
+      "Jónsson",
+      "Sohn"
+     ],
+     [
+      "Jónsdóttir",
+      "Tochter"
+     ]
+    ],
+    "variant": 0
+   },
+   "sourceIds": [
+    "f19"
+   ]
+  },
+  {
+   "id": "s101",
+   "cue": "v040",
+   "range": [
+    0.7974,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px47618",
+   "motion": "hold",
+   "clipFrom": 5.17
+  },
+  {
+   "id": "s102",
+   "cue": "v041",
+   "range": [
+    0.0,
+    0.3943
+   ],
+   "kind": "clip",
+   "asset": "v-px8851",
+   "motion": "hold"
+  },
+  {
+   "id": "s103",
+   "cue": "v041",
+   "range": [
+    0.3943,
+    0.739
+   ],
+   "kind": "clip",
+   "asset": "v-px41146",
+   "motion": "hold",
+   "clipFrom": 6.72
+  },
+  {
+   "id": "s104",
+   "cue": "v041",
+   "range": [
+    0.739,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px1027",
+   "motion": "hold"
+  },
+  {
+   "id": "s105",
+   "cue": "v042",
+   "range": [
+    0.0,
+    0.3614
+   ],
+   "kind": "graphic",
+   "bg": "v-px91362",
+   "clipFrom": 5.1,
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-city-winter"
+   },
+   "params": {
+    "kicker": "REYKJAVÍK",
+    "title": "Man spricht sich mit dem Vornamen an",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s106",
+   "cue": "v042",
+   "range": [
+    0.3614,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px183590",
+   "motion": "hold"
+  },
+  {
+   "id": "s107",
+   "cue": "v043",
+   "range": [
+    0.0,
+    0.2799
+   ],
+   "kind": "clip",
+   "asset": "v-px109",
+   "motion": "hold"
+  },
+  {
+   "id": "s108",
+   "cue": "v043",
+   "range": [
+    0.2799,
+    0.7414
+   ],
+   "kind": "clip",
+   "asset": "v-px103",
+   "motion": "hold"
+  },
+  {
+   "id": "s109",
+   "cue": "v043",
+   "range": [
+    0.7414,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px995",
+   "motion": "hold"
+  },
+  {
+   "id": "s110",
+   "cue": "v044",
+   "range": [
+    0.0,
+    0.3791
+   ],
+   "kind": "clip",
+   "asset": "v-px117",
+   "motion": "hold"
+  },
+  {
+   "id": "s111",
+   "cue": "v044",
+   "range": [
+    0.3791,
+    0.7113
+   ],
+   "kind": "graphic",
+   "graphic": "kinetic-atlas",
+   "transition": "atlas-dissolve",
+   "params": {
+    "heading": "Neue Vornamen",
+    "index": "WELTKOMPASS",
+    "items": [
+     [
+      "Register",
+      "zugelassene Namen nachsehen"
+     ],
+     [
+      "Prüfung",
+      "Verfahren für neue Namen"
+     ]
+    ],
+    "variant": 3
+   },
+   "sourceIds": [
+    "f21"
+   ]
+  },
+  {
+   "id": "s112",
+   "cue": "v044",
+   "range": [
+    0.7113,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px127",
+   "motion": "hold"
+  },
+  {
+   "id": "s113",
+   "cue": "v045",
+   "range": [
+    0.0,
+    0.3344
+   ],
+   "kind": "clip",
+   "asset": "v-px3176",
+   "motion": "hold"
+  },
+  {
+   "id": "s114",
+   "cue": "v045",
+   "range": [
+    0.3344,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px149",
+   "motion": "hold"
+  },
+  {
+   "id": "s115",
+   "cue": "v046",
+   "range": [
+    0.0,
+    0.403
+   ],
+   "kind": "graphic",
+   "bg": "v-px90",
+   "graphic": "wk-big-stat",
+   "bgDim": 0.3,
+   "params": {
+    "kicker": "ÍSLENDINGABÓK",
+    "value": "2013",
+    "label": "Wettbewerb rund um die Genealogiedatenbank Íslendingabók",
+    "side": "left"
+   },
+   "sourceIds": [
+    "f22"
+   ]
+  },
+  {
+   "id": "s116",
+   "cue": "v046",
+   "range": [
+    0.403,
+    0.6698
+   ],
+   "kind": "clip",
+   "asset": "v-px29879",
+   "motion": "hold"
+  },
+  {
+   "id": "s117",
+   "cue": "v046",
+   "range": [
+    0.6698,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px1001",
+   "motion": "hold"
+  },
+  {
+   "id": "s118",
+   "cue": "v047",
+   "range": [
+    0.0,
+    0.5282
+   ],
+   "kind": "clip",
+   "asset": "v-px2241",
+   "motion": "hold"
+  },
+  {
+   "id": "s119",
+   "cue": "v047",
+   "range": [
+    0.5282,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px1310",
+   "motion": "hold"
+  },
+  {
+   "id": "s120",
+   "cue": "v048",
+   "range": [
+    0.0,
+    0.4687
+   ],
+   "kind": "graphic",
+   "bg": "v-px62012",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-public-stones"
+   },
+   "params": {
+    "kicker": "HULDUFÓLK",
+    "title": "Geschichten, gebunden an Felsen und Hügel",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s121",
+   "cue": "v048",
+   "range": [
+    0.4687,
+    0.7329
+   ],
+   "kind": "clip",
+   "asset": "v-px59971",
+   "motion": "hold"
+  },
+  {
+   "id": "s122",
+   "cue": "v048",
+   "range": [
+    0.7329,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px62003",
+   "motion": "hold"
+  },
+  {
+   "id": "s123",
+   "cue": "v049",
+   "range": [
+    0.0,
+    0.3499
+   ],
+   "kind": "clip",
+   "asset": "v-px321097",
+   "motion": "hold"
+  },
+  {
+   "id": "s124",
+   "cue": "v049",
+   "range": [
+    0.3499,
+    0.7043
+   ],
+   "kind": "clip",
+   "asset": "v-px342190",
+   "motion": "hold"
+  },
+  {
+   "id": "s125",
+   "cue": "v049",
+   "range": [
+    0.7043,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px187688",
+   "motion": "hold"
+  },
+  {
+   "id": "s126",
+   "cue": "v050",
+   "range": [
+    0.0,
+    0.5976
+   ],
+   "kind": "document",
+   "asset": "d-v1-manuscript",
+   "region": [
+    0.1,
+    0.25,
+    0.8,
+    0.18
+   ],
+   "highlight": "scan",
+   "showCredit": true,
+   "label": "Isländische Handschrift · Beispiel"
+  },
+  {
+   "id": "s127",
+   "cue": "v050",
+   "range": [
+    0.5976,
+    1.0
+   ],
+   "kind": "graphic",
+   "bg": "v-px818",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-library-reyk"
+   },
+   "params": {
+    "kicker": "NATIONALBIBLIOTHEK · REYKJAVÍK",
+    "title": "Alte Texte, moderne Sprache",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s128",
+   "cue": "v051",
+   "range": [
+    0.0,
+    0.4769
+   ],
+   "kind": "clip",
+   "asset": "v-px12802",
+   "motion": "hold",
+   "rate": 0.938
+  },
+  {
+   "id": "s129",
+   "cue": "v051",
+   "range": [
+    0.4769,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px16356",
+   "motion": "hold"
+  },
+  {
+   "id": "s130",
+   "cue": "v052",
+   "range": [
+    0.0,
+    0.4909
+   ],
+   "kind": "graphic",
+   "graphic": "kinetic-atlas",
+   "transition": "atlas-dissolve",
+   "params": {
+    "heading": "tölva",
+    "index": "WELTKOMPASS",
+    "items": [
+     [
+      "tala",
+      "Zahl"
+     ],
+     [
+      "völva",
+      "Seherin"
+     ],
+     [
+      "tölva",
+      "Computer"
+     ]
+    ],
+    "variant": 2
+   },
+   "sourceIds": [
+    "f25"
+   ]
+  },
+  {
+   "id": "s131",
+   "cue": "v052",
+   "range": [
+    0.4909,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px2807",
+   "motion": "hold"
+  },
+  {
+   "id": "s132",
+   "cue": "v053",
+   "range": [
+    0.0,
+    0.3066
+   ],
+   "kind": "clip",
+   "asset": "v-px103",
+   "motion": "hold",
+   "clipFrom": 8.84
+  },
+  {
+   "id": "s133",
+   "cue": "v053",
+   "range": [
+    0.3066,
+    1.0
+   ],
+   "kind": "graphic",
+   "bg": "v-px59994",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-language-sign"
+   },
+   "params": {
+    "kicker": "HVERAGERÐI",
+    "title": "Isländische Wörter im Alltag",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s134",
+   "cue": "v054",
+   "range": [
+    0.0,
+    0.2939
+   ],
+   "kind": "clip",
+   "asset": "v-px568",
+   "motion": "hold"
+  },
+  {
+   "id": "s135",
+   "cue": "v054",
+   "range": [
+    0.2939,
+    0.5717
+   ],
+   "kind": "clip",
+   "asset": "v-px1310",
+   "motion": "hold",
+   "clipFrom": 7.37
+  },
+  {
+   "id": "s136",
+   "cue": "v054",
+   "range": [
+    0.5717,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px3565",
+   "motion": "hold"
+  },
+  {
+   "id": "s137",
+   "cue": "v055",
+   "range": [
+    0.0,
+    0.6253
+   ],
+   "kind": "clip",
+   "asset": "v-px846",
+   "motion": "hold"
+  },
+  {
+   "id": "s138",
+   "cue": "v055",
+   "range": [
+    0.6253,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px138",
+   "motion": "hold"
+  },
+  {
+   "id": "s139",
+   "cue": "v056",
+   "range": [
+    0.0,
+    0.3976
+   ],
+   "kind": "graphic",
+   "bg": "v-px21061",
+   "graphic": "wk-big-stat",
+   "bgDim": 0.3,
+   "params": {
+    "kicker": "WEIHNACHTEN IN ISLAND",
+    "value": "13",
+    "label": "Jólasveinar kommen nacheinander",
+    "side": "left"
+   },
+   "sourceIds": [
+    "f27"
+   ]
+  },
+  {
+   "id": "s140",
+   "cue": "v056",
+   "range": [
+    0.3976,
+    0.5992
+   ],
+   "kind": "clip",
+   "asset": "v-px141918",
+   "motion": "hold",
+   "clipFrom": 5.92
+  },
+  {
+   "id": "s141",
+   "cue": "v056",
+   "range": [
+    0.5992,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px2362",
+   "motion": "hold",
+   "clipFrom": 5.11
+  },
+  {
+   "id": "s142",
+   "cue": "v057",
+   "range": [
+    0.0,
+    0.426
+   ],
+   "kind": "clip",
+   "asset": "v-px1373",
+   "motion": "hold"
+  },
+  {
+   "id": "s143",
+   "cue": "v057",
+   "range": [
+    0.426,
+    0.7028
+   ],
+   "kind": "clip",
+   "asset": "v-px91362",
+   "motion": "hold",
+   "clipFrom": 10.69
+  },
+  {
+   "id": "s144",
+   "cue": "v057",
+   "range": [
+    0.7028,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px183590",
+   "motion": "hold",
+   "clipFrom": 8.81
+  },
+  {
+   "id": "s145",
+   "cue": "v058",
+   "range": [
+    0.0,
+    1.0
+   ],
+   "kind": "graphic",
+   "bg": "v-px154926",
+   "graphic": "wk-chapter",
+   "bgDim": 0.2,
+   "chapterMark": "Der Alltag auf der Insel",
+   "transition": "dip-black",
+   "sfx": "soft-whoosh",
+   "params": {
+    "kicker": "KAPITEL 4",
+    "title": "Der Alltag auf der Insel",
+    "subtitle": "Wie sich Island organisiert",
+    "place": "WELTKOMPASS / ISLAND"
+   }
+  },
+  {
+   "id": "s146",
+   "cue": "v059",
+   "range": [
+    0.0,
+    0.336
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Island",
+    "wide": true
+   }
+  },
+  {
+   "id": "s147",
+   "cue": "v059",
+   "range": [
+    0.336,
+    0.657
+   ],
+   "kind": "graphic",
+   "bg": "v-px276050",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-v1-satellite"
+   },
+   "params": {
+    "kicker": "ISLAND AUS DEM ALL",
+    "title": "Zwischen Nordamerika und Europa",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s148",
+   "cue": "v059",
+   "range": [
+    0.657,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px2945",
+   "motion": "hold",
+   "clipFrom": 7.72
+  },
+  {
+   "id": "s149",
+   "cue": "v060",
+   "range": [
+    0.0,
+    0.4154
+   ],
+   "kind": "graphic",
+   "bg": "v-px385077",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-ice-sar"
+   },
+   "params": {
+    "kicker": "ICE-SAR · FREIWILLIGE",
+    "title": "Rettungsteams im Gelände",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s150",
+   "cue": "v060",
+   "range": [
+    0.4154,
+    0.586
+   ],
+   "kind": "clip",
+   "asset": "v-px9654",
+   "motion": "hold"
+  },
+  {
+   "id": "s151",
+   "cue": "v060",
+   "range": [
+    0.586,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px6664",
+   "motion": "hold"
+  },
+  {
+   "id": "s152",
+   "cue": "v061",
+   "range": [
+    0.0,
+    0.634
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Hochland",
+    "to": [
+     -19.06,
+     63.99
+    ]
+   }
+  },
+  {
+   "id": "s153",
+   "cue": "v061",
+   "range": [
+    0.634,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px5963",
+   "motion": "hold"
+  },
+  {
+   "id": "s154",
+   "cue": "v062",
+   "range": [
+    0.0,
+    0.3506
+   ],
+   "kind": "graphic",
+   "bg": "v-px348056",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-v1-pool"
+   },
+   "params": {
+    "kicker": "SUNDHÖLL · REYKJAVÍK",
+    "title": "Warme Becken gehören zum Stadtleben",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s155",
+   "cue": "v062",
+   "range": [
+    0.3506,
+    0.7083
+   ],
+   "kind": "clip",
+   "asset": "v-px3629",
+   "motion": "hold"
+  },
+  {
+   "id": "s156",
+   "cue": "v062",
+   "range": [
+    0.7083,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px38316",
+   "motion": "hold"
+  },
+  {
+   "id": "s157",
+   "cue": "v063",
+   "range": [
+    0.0,
+    0.2991
+   ],
+   "kind": "clip",
+   "asset": "v-px168972",
+   "motion": "hold"
+  },
+  {
+   "id": "s158",
+   "cue": "v063",
+   "range": [
+    0.2991,
+    0.5782
+   ],
+   "kind": "clip",
+   "asset": "v-px222990",
+   "motion": "hold",
+   "clipFrom": 6.73
+  },
+  {
+   "id": "s159",
+   "cue": "v063",
+   "range": [
+    0.5782,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px3247",
+   "motion": "hold"
+  },
+  {
+   "id": "s160",
+   "cue": "v064",
+   "range": [
+    0.0,
+    0.3435
+   ],
+   "kind": "graphic",
+   "bg": "v-px79561",
+   "graphic": "wk-big-stat",
+   "bgDim": 0.3,
+   "params": {
+    "kicker": "WIRTSCHAFT",
+    "value": "2009",
+    "label": "endete der Betrieb der damaligen McDonald’s-Restaurants in Island",
+    "side": "right"
+   },
+   "sourceIds": [
+    "f31"
+   ]
+  },
+  {
+   "id": "s161",
+   "cue": "v064",
+   "range": [
+    0.3435,
+    0.7292
+   ],
+   "kind": "graphic",
+   "bg": "v-px7219",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-mcd-iceland"
+   },
+   "params": {
+    "kicker": "SUÐURLANDSBRAUT · REYKJAVÍK",
+    "title": "Ein ehemaliger McDonald’s-Standort",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s162",
+   "cue": "v064",
+   "range": [
+    0.7292,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px20910",
+   "motion": "hold"
+  },
+  {
+   "id": "s163",
+   "cue": "v065",
+   "range": [
+    0.0,
+    0.4382
+   ],
+   "kind": "clip",
+   "asset": "v-px47600",
+   "motion": "hold"
+  },
+  {
+   "id": "s164",
+   "cue": "v065",
+   "range": [
+    0.4382,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px79170",
+   "motion": "hold"
+  },
+  {
+   "id": "s165",
+   "cue": "v066",
+   "range": [
+    0.0,
+    0.6112
+   ],
+   "kind": "clip",
+   "asset": "v-px36006",
+   "motion": "hold"
+  },
+  {
+   "id": "s166",
+   "cue": "v066",
+   "range": [
+    0.6112,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px2241",
+   "motion": "hold",
+   "clipFrom": 8.09
+  },
+  {
+   "id": "s167",
+   "cue": "v067",
+   "range": [
+    0.0,
+    0.4546
+   ],
+   "kind": "timeline",
+   "items": [
+    {
+     "date": "2009",
+     "label": "gekauft"
+    },
+    {
+     "label": "aufbewahrt"
+    },
+    {
+     "label": "später ausgestellt"
+    }
+   ],
+   "sourceIds": [
+    "naturalearth"
+   ]
+  },
+  {
+   "id": "s168",
+   "cue": "v067",
+   "range": [
+    0.4546,
+    0.6859
+   ],
+   "kind": "clip",
+   "asset": "v-px7998",
+   "motion": "hold",
+   "clipFrom": 7.39
+  },
+  {
+   "id": "s169",
+   "cue": "v067",
+   "range": [
+    0.6859,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px15523",
+   "motion": "hold"
+  },
+  {
+   "id": "s170",
+   "cue": "v068",
+   "range": [
+    0.0,
+    0.7029
+   ],
+   "kind": "graphic",
+   "bg": "v-px127417",
+   "clipFrom": 4.46,
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-straeto-bus"
+   },
+   "params": {
+    "kicker": "STRÆTÓ",
+    "title": "Bus, Auto, Flug oder Fähre",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s171",
+   "cue": "v068",
+   "range": [
+    0.7029,
+    1.0
+   ],
+   "kind": "graphic",
+   "bg": "v-px62004",
+   "graphic": "wk-big-stat",
+   "bgDim": 0.3,
+   "params": {
+    "kicker": "UNTERWEGS IN ISLAND",
+    "value": "0",
+    "label": "Eisenbahnlinien im öffentlichen Personenverkehr – heute",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s172",
+   "cue": "v069",
+   "range": [
+    0.0,
+    0.4898
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Ringstraße",
+    "to": [
+     -18.09,
+     65.68
+    ]
+   }
+  },
+  {
+   "id": "s173",
+   "cue": "v069",
+   "range": [
+    0.4898,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px6664",
+   "motion": "hold",
+   "clipFrom": 8.58
+  },
+  {
+   "id": "s174",
+   "cue": "v070",
+   "range": [
+    0.0,
+    0.3863
+   ],
+   "kind": "graphic",
+   "bg": "c-thingvellir",
+   "graphic": "wk-big-stat",
+   "bgDim": 0.3,
+   "params": {
+    "kicker": "ALÞINGI",
+    "value": "930",
+    "label": "Auf dieses Jahr führt das Alþingi seine Geschichte zurück",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s175",
+   "cue": "v070",
+   "range": [
+    0.3863,
+    1.0
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Þingvellir",
+    "to": [
+     -21.1158,
+     64.2542
+    ]
+   }
+  },
+  {
+   "id": "s176",
+   "cue": "v071",
+   "range": [
+    0.0,
+    0.2869
+   ],
+   "kind": "graphic",
+   "bg": "v-px62003",
+   "clipFrom": 5.48,
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-thingvellir-visitors"
+   },
+   "params": {
+    "kicker": "ÞINGVELLIR",
+    "title": "Der historische Versammlungsort",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s177",
+   "cue": "v071",
+   "range": [
+    0.2869,
+    0.4531
+   ],
+   "kind": "graphic",
+   "bg": "v-px91362",
+   "clipFrom": 15.91,
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-v1-parliament"
+   },
+   "params": {
+    "kicker": "ALÞINGISHÚSIÐ · REYKJAVÍK",
+    "title": "Hier tagt das Parlament heute",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s178",
+   "cue": "v071",
+   "range": [
+    0.4531,
+    0.7478
+   ],
+   "kind": "clip",
+   "asset": "v-px47618",
+   "motion": "hold",
+   "clipFrom": 9.37
+  },
+  {
+   "id": "s179",
+   "cue": "v071",
+   "range": [
+    0.7478,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px59988",
+   "motion": "hold"
+  },
+  {
+   "id": "s180",
+   "cue": "v072",
+   "range": [
+    0.0,
+    0.4584
+   ],
+   "kind": "graphic",
+   "bg": "v-px72",
+   "graphic": "wk-big-stat",
+   "bgDim": 0.3,
+   "params": {
+    "kicker": "BJÓRDAGURINN",
+    "value": "1989",
+    "label": "Am 1. März wurde stärkeres Bier in Island wieder legal verkauft",
+    "side": "left"
+   },
+   "sourceIds": [
+    "f35"
+   ]
+  },
+  {
+   "id": "s181",
+   "cue": "v072",
+   "range": [
+    0.4584,
+    1.0
+   ],
+   "kind": "graphic",
+   "bg": "v-px3917",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-beer-gull"
+   },
+   "params": {
+    "kicker": "GULL · ISLÄNDISCHES BIER",
+    "title": "Regeln entwickelten sich je Getränk unterschiedlich",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s182",
+   "cue": "v073",
+   "range": [
+    0.0,
+    0.2955
+   ],
+   "kind": "clip",
+   "asset": "v-px56",
+   "motion": "hold"
+  },
+  {
+   "id": "s183",
+   "cue": "v073",
+   "range": [
+    0.2955,
+    0.6051
+   ],
+   "kind": "clip",
+   "asset": "v-px3190",
+   "motion": "hold"
+  },
+  {
+   "id": "s184",
+   "cue": "v073",
+   "range": [
+    0.6051,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px1001",
+   "motion": "hold",
+   "clipFrom": 7.09
+  },
+  {
+   "id": "s185",
+   "cue": "v074",
+   "range": [
+    0.0,
+    0.3759
+   ],
+   "kind": "graphic",
+   "bg": "v-px1887",
+   "graphic": "wk-big-stat",
+   "bgDim": 0.3,
+   "params": {
+    "kicker": "GLEICHSTELLUNG",
+    "value": "1",
+    "label": "Platz für Island im Gleichstellungsindex des Weltwirtschaftsforums 2026",
+    "side": "left"
+   },
+   "sourceIds": [
+    "f36"
+   ]
+  },
+  {
+   "id": "s186",
+   "cue": "v074",
+   "range": [
+    0.3759,
+    0.7396
+   ],
+   "kind": "clip",
+   "asset": "v-px117",
+   "motion": "hold",
+   "clipFrom": 6.65
+  },
+  {
+   "id": "s187",
+   "cue": "v074",
+   "range": [
+    0.7396,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px3608",
+   "motion": "hold"
+  },
+  {
+   "id": "s188",
+   "cue": "v075",
+   "range": [
+    0.0,
+    0.2822
+   ],
+   "kind": "clip",
+   "asset": "v-px149",
+   "motion": "hold",
+   "clipFrom": 7.69
+  },
+  {
+   "id": "s189",
+   "cue": "v075",
+   "range": [
+    0.2822,
+    0.6064
+   ],
+   "kind": "clip",
+   "asset": "v-px109",
+   "motion": "hold",
+   "clipFrom": 5.91
+  },
+  {
+   "id": "s190",
+   "cue": "v075",
+   "range": [
+    0.6064,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px1027",
+   "motion": "hold",
+   "clipFrom": 5.61
+  },
+  {
+   "id": "s191",
+   "cue": "v076",
+   "range": [
+    0.0,
+    0.6764
+   ],
+   "kind": "graphic",
+   "bg": "v-px151040",
+   "graphic": "wk-chapter",
+   "bgDim": 0.2,
+   "chapterMark": "Licht, Wetter und Wandel",
+   "transition": "dip-black",
+   "sfx": "soft-whoosh",
+   "params": {
+    "kicker": "KAPITEL 5",
+    "title": "Licht, Wetter und Wandel",
+    "subtitle": "Wie Island mit seinen Bedingungen lebt",
+    "place": "WELTKOMPASS / ISLAND"
+   }
+  },
+  {
+   "id": "s192",
+   "cue": "v076",
+   "range": [
+    0.6764,
+    1.0
+   ],
+   "kind": "graphic",
+   "bg": "v-px33098",
+   "graphic": "wk-big-stat",
+   "bgDim": 0.3,
+   "params": {
+    "kicker": "DEZEMBER",
+    "value": "4",
+    "label": "Stunden Tag – gut vier – um die Wintersonnenwende in Reykjavík",
+    "side": "left"
+   },
+   "sourceIds": [
+    "f37",
+    "f38"
+   ]
+  },
+  {
+   "id": "s193",
+   "cue": "v077",
+   "range": [
+    0.0,
+    0.4412
+   ],
+   "kind": "clip",
+   "asset": "v-px158297",
+   "motion": "hold",
+   "clipFrom": 6.79
+  },
+  {
+   "id": "s194",
+   "cue": "v077",
+   "range": [
+    0.4412,
+    0.6561
+   ],
+   "kind": "graphic",
+   "graphic": "solar-orbits",
+   "params": {
+    "first": 0
+   },
+   "sourceIds": [
+    "naturalearth"
+   ]
+  },
+  {
+   "id": "s195",
+   "cue": "v077",
+   "range": [
+    0.6561,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px33098",
+   "motion": "hold",
+   "clipFrom": 5.14
+  },
+  {
+   "id": "s196",
+   "cue": "v078",
+   "range": [
+    0.0,
+    0.2646
+   ],
+   "kind": "graphic",
+   "bg": "v-px155842",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-summer-sunset"
+   },
+   "params": {
+    "kicker": "ISLAND · SOMMER",
+    "title": "Die Sonne geht sehr spät unter",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s197",
+   "cue": "v078",
+   "range": [
+    0.2646,
+    0.6677
+   ],
+   "kind": "graphic",
+   "graphic": "solar-orbits",
+   "params": {
+    "first": 1
+   },
+   "sourceIds": [
+    "f37",
+    "f38"
+   ]
+  },
+  {
+   "id": "s198",
+   "cue": "v078",
+   "range": [
+    0.6677,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px167925",
+   "motion": "hold"
+  },
+  {
+   "id": "s199",
+   "cue": "v079",
+   "range": [
+    0.0,
+    0.5091
+   ],
+   "kind": "clip",
+   "asset": "v-px7127",
+   "motion": "hold"
+  },
+  {
+   "id": "s200",
+   "cue": "v079",
+   "range": [
+    0.5091,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px3136",
+   "motion": "hold"
+  },
+  {
+   "id": "s201",
+   "cue": "v080",
+   "range": [
+    0.0,
+    0.3483
+   ],
+   "kind": "graphic",
+   "bg": "v-px2777",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-grocery-selfoss"
+   },
+   "params": {
+    "kicker": "KRÓNAN · SELFOSS",
+    "title": "Ein Korb aus Waren und Dienstleistungen",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s202",
+   "cue": "v080",
+   "range": [
+    0.3483,
+    0.6484
+   ],
+   "kind": "clip",
+   "asset": "v-px20910",
+   "motion": "hold",
+   "clipFrom": 5.85
+  },
+  {
+   "id": "s203",
+   "cue": "v080",
+   "range": [
+    0.6484,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px47600",
+   "motion": "hold",
+   "clipFrom": 5.51
+  },
+  {
+   "id": "s204",
+   "cue": "v081",
+   "range": [
+    0.0,
+    0.4651
+   ],
+   "kind": "clip",
+   "asset": "v-px1015",
+   "motion": "hold"
+  },
+  {
+   "id": "s205",
+   "cue": "v081",
+   "range": [
+    0.4651,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px3525",
+   "motion": "hold"
+  },
+  {
+   "id": "s206",
+   "cue": "v082",
+   "range": [
+    0.0,
+    0.3543
+   ],
+   "kind": "clip",
+   "asset": "v-px3698",
+   "motion": "hold"
+  },
+  {
+   "id": "s207",
+   "cue": "v082",
+   "range": [
+    0.3543,
+    0.7319
+   ],
+   "kind": "clip",
+   "asset": "v-px3899",
+   "motion": "hold"
+  },
+  {
+   "id": "s208",
+   "cue": "v082",
+   "range": [
+    0.7319,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px2431",
+   "motion": "hold"
+  },
+  {
+   "id": "s209",
+   "cue": "v083",
+   "range": [
+    0.0,
+    0.301
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Nordisland",
+    "to": [
+     -18.09,
+     65.68
+    ]
+   }
+  },
+  {
+   "id": "s210",
+   "cue": "v083",
+   "range": [
+    0.301,
+    0.6497
+   ],
+   "kind": "clip",
+   "asset": "v-px62004",
+   "motion": "hold",
+   "clipFrom": 5.0
+  },
+  {
+   "id": "s211",
+   "cue": "v083",
+   "range": [
+    0.6497,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px187688",
+   "motion": "hold",
+   "clipFrom": 5.67
+  },
+  {
+   "id": "s212",
+   "cue": "v084",
+   "range": [
+    0.0,
+    0.4253
+   ],
+   "kind": "clip",
+   "asset": "v-px47616",
+   "motion": "hold",
+   "clipFrom": 5.11
+  },
+  {
+   "id": "s213",
+   "cue": "v084",
+   "range": [
+    0.4253,
+    0.7477
+   ],
+   "kind": "clip",
+   "asset": "v-px2277",
+   "motion": "hold"
+  },
+  {
+   "id": "s214",
+   "cue": "v084",
+   "range": [
+    0.7477,
+    1.0
+   ],
+   "kind": "graphic",
+   "bg": "v-px2945",
+   "clipFrom": 15.59,
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-coast-watch"
+   },
+   "params": {
+    "kicker": "KÜSTENWACHE · ÞÓR (2024)",
+    "title": "Die Küstenwache heute",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s215",
+   "cue": "v085",
+   "range": [
+    0.0,
+    0.6243
+   ],
+   "kind": "clip",
+   "asset": "v-px154943",
+   "motion": "hold"
+  },
+  {
+   "id": "s216",
+   "cue": "v085",
+   "range": [
+    0.6243,
+    1.0
+   ],
+   "kind": "graphic",
+   "bg": "v-px33737",
+   "clipFrom": 6.3,
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-v1-harbor"
+   },
+   "params": {
+    "kicker": "HAFEN REYKJAVÍK",
+    "title": "Eine Linie auf dem Meer, Folgen an Land",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s217",
+   "cue": "v086",
+   "range": [
+    0.0,
+    0.2741
+   ],
+   "kind": "graphic",
+   "bg": "v-px15523",
+   "clipFrom": 6.9,
+   "graphic": "wk-big-stat",
+   "bgDim": 0.3,
+   "params": {
+    "kicker": "FINANZKRISE 2008",
+    "value": "3",
+    "label": "große Geschäftsbanken brachen 2008 zusammen",
+    "side": "right"
+   },
+   "sourceIds": [
+    "f42"
+   ]
+  },
+  {
+   "id": "s218",
+   "cue": "v086",
+   "range": [
+    0.2741,
+    0.7303
+   ],
+   "kind": "graphic",
+   "bg": "v-px3134",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-bank-reyk"
+   },
+   "params": {
+    "kicker": "LANDSBANKINN · REYKJAVÍK",
+    "title": "Neue Banken übernahmen das Inlandsgeschäft",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s219",
+   "cue": "v086",
+   "range": [
+    0.7303,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px5963",
+   "motion": "hold",
+   "clipFrom": 5.75
+  },
+  {
+   "id": "s220",
+   "cue": "v087",
+   "range": [
+    0.0,
+    0.6911
+   ],
+   "kind": "clip",
+   "asset": "v-px16399",
+   "motion": "hold"
+  },
+  {
+   "id": "s221",
+   "cue": "v087",
+   "range": [
+    0.6911,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px7219",
+   "motion": "hold",
+   "clipFrom": 7.74
+  },
+  {
+   "id": "s222",
+   "cue": "v088",
+   "range": [
+    0.0,
+    0.6355
+   ],
+   "kind": "graphic",
+   "bg": "v-px2283",
+   "rate": 0.977,
+   "graphic": "wk-big-stat",
+   "bgDim": 0.3,
+   "params": {
+    "kicker": "TOURISMUS",
+    "value": "2,27 Mio.",
+    "label": "Abreisen ausländischer Passagiere über Keflavík (2025)",
+    "side": "right"
+   },
+   "sourceIds": [
+    "f43"
+   ]
+  },
+  {
+   "id": "s223",
+   "cue": "v088",
+   "range": [
+    0.6355,
+    1.0
+   ],
+   "kind": "graphic",
+   "bg": "v-px157293",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-airport-terminal"
+   },
+   "params": {
+    "kicker": "KEFLAVÍK",
+    "title": "Knapp 400.000 Einwohner – Ende 2025",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s224",
+   "cue": "v089",
+   "range": [
+    0.0,
+    0.2953
+   ],
+   "kind": "clip",
+   "asset": "v-px1384",
+   "motion": "hold",
+   "clipFrom": 7.25
+  },
+  {
+   "id": "s225",
+   "cue": "v089",
+   "range": [
+    0.2953,
+    0.7199
+   ],
+   "kind": "clip",
+   "asset": "v-px144251",
+   "motion": "hold"
+  },
+  {
+   "id": "s226",
+   "cue": "v089",
+   "range": [
+    0.7199,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px1020",
+   "motion": "hold"
+  },
+  {
+   "id": "s227",
+   "cue": "v090",
+   "range": [
+    0.0,
+    0.4183
+   ],
+   "kind": "graphic",
+   "bg": "v-px316014",
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-assembly-plaque"
+   },
+   "params": {
+    "kicker": "ÞINGVELLIR · UNESCO",
+    "title": "Ein Ort für viele Besucher",
+    "side": "right"
+   }
+  },
+  {
+   "id": "s228",
+   "cue": "v090",
+   "range": [
+    0.4183,
+    0.7009
+   ],
+   "kind": "clip",
+   "asset": "v-px59988",
+   "motion": "hold",
+   "clipFrom": 5.83
+  },
+  {
+   "id": "s229",
+   "cue": "v090",
+   "range": [
+    0.7009,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px62003",
+   "motion": "hold",
+   "clipFrom": 11.93
+  },
+  {
+   "id": "s230",
+   "cue": "v091",
+   "range": [
+    0.0,
+    0.6181
+   ],
+   "kind": "clip",
+   "asset": "v-px316011",
+   "motion": "hold"
+  },
+  {
+   "id": "s231",
+   "cue": "v091",
+   "range": [
+    0.6181,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px47619",
+   "motion": "hold"
+  },
+  {
+   "id": "s232",
+   "cue": "v092",
+   "range": [
+    0.0,
+    0.4034
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Reykjanes",
+    "to": [
+     -22.3,
+     63.9
+    ],
+    "seismic": true
+   }
+  },
+  {
+   "id": "s233",
+   "cue": "v092",
+   "range": [
+    0.4034,
+    0.731
+   ],
+   "kind": "clip",
+   "asset": "c-lava",
+   "motion": "hold",
+   "showCredit": true
+  },
+  {
+   "id": "s234",
+   "cue": "v092",
+   "range": [
+    0.731,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px91363",
+   "motion": "hold"
+  },
+  {
+   "id": "s235",
+   "cue": "v093",
+   "range": [
+    0.0,
+    0.333
+   ],
+   "kind": "graphic",
+   "graphic": "wk-terrain-iceland",
+   "transition": "atlas-dissolve",
+   "params": {
+    "name": "Island",
+    "wide": true
+   }
+  },
+  {
+   "id": "s236",
+   "cue": "v093",
+   "range": [
+    0.333,
+    0.6348
+   ],
+   "kind": "graphic",
+   "bg": "v-px47617",
+   "clipFrom": 7.78,
+   "graphic": "wk-photo-card",
+   "bgDim": 0.38,
+   "media": {
+    "photo": "p-v1-rift"
+   },
+   "params": {
+    "kicker": "ALMANNAGJÁ · ÞINGVELLIR",
+    "title": "Dieselbe aktive Landschaft",
+    "side": "left"
+   }
+  },
+  {
+   "id": "s237",
+   "cue": "v093",
+   "range": [
+    0.6348,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px211700",
+   "motion": "hold"
+  },
+  {
+   "id": "s238",
+   "cue": "v094",
+   "range": [
+    0.0,
+    0.3835
+   ],
+   "kind": "clip",
+   "asset": "v-px33193",
+   "motion": "hold"
+  },
+  {
+   "id": "s239",
+   "cue": "v094",
+   "range": [
+    0.3835,
+    0.5956
+   ],
+   "kind": "clip",
+   "asset": "v-px168972",
+   "motion": "hold",
+   "clipFrom": 5.6
+  },
+  {
+   "id": "s240",
+   "cue": "v094",
+   "range": [
+    0.5956,
+    1.0
+   ],
+   "kind": "clip",
+   "asset": "v-px47618",
+   "motion": "hold",
+   "clipFrom": 15.94
+  },
+  {
+   "id": "s241",
+   "cue": "v095",
+   "range": [
+    0.0,
+    0.4684
+   ],
+   "kind": "clip",
+   "asset": "v-px292822",
+   "motion": "hold"
+  },
+  {
+   "id": "s242",
+   "cue": "v095",
+   "range": [
+    0.4684,
+    1.0
+   ],
+   "kind": "document",
+   "asset": "logo",
+   "transition": "dissolve-soft"
+  }
+ ],
+ "music": {
+  "status": "ready",
+  "file": "audio/documentary/iceland-45-fakten/chapters/bearstockmusic-clear-thinking-587756.mp3",
+  "preset": "channel-default",
+  "volume": 0.06,
+  "rights": "Clear Thinking — bearstockmusic, Pixabay Content License",
+  "brief": "Bản nhạc không lời do người dùng cung cấp. Phát nhỏ dưới lời bình, tự hạ khi có lời.",
+  "where": [
+   "[Clear Thinking trên Pixabay](https://pixabay.com/music/lofi-clear-thinking-587756/)",
+   "[Pixabay Content License](https://pixabay.com/service/license-summary/)"
+  ]
+ },
+ "captions": {
+  "mode": "none"
+ }
+}

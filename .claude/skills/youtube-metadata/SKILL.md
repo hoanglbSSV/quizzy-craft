@@ -31,6 +31,7 @@ Chọn 3 trong các công thức (đã kiểm chứng phù hợp):
 Không dùng: chủ đề tình dục/drama gây hiểu lầm; từ "proof/confirmed/exposed" khi tài liệu không nói vậy; tiêu đề giống hệt tiêu đề kênh khác.
 
 ## 2. Thumbnail – 2–3 bản HTML → PNG
+- Với **Wilde Typen**, dùng [công thức thumbnail Shorts của kênh](../../../scripts/wilde-typen/thumbnail-formula.md) và render PNG dọc 1080×1920 trong quá trình dựng mỗi tập.
 - Mỗi bản: **1 ý chính, ≤ 4 chữ lớn**, 1 chủ thể rõ, tương phản mạnh, **bổ sung chứ không lặp tiêu đề**. Đọc được ở 168×94 (thanh đề xuất).
 - Chất liệu ưu tiên: khung hình/đồ hoạ của chính video, **tài liệu thật** (crop + bút dạ quang `mix-blend-mode:multiply` + vòng đỏ), ảnh tư liệu có giấy phép. Ảnh AI chỉ làm nền không khí.
 - Cấm: con dấu "TOP SECRET/DECLASSIFIED" giả trông như thật, logo cơ quan/thương hiệu, mũi tên chỉ vào thứ không có trong video, mặt người thật bị chỉnh sửa.

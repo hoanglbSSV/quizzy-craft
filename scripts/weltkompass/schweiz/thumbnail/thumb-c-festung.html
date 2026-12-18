@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="de">
+<meta charset="UTF-8">
+<title>WeltKompass · Schweiz (Thumbnail C)</title>
+<style>
+  @font-face {
+    font-family: Anton;
+    src: url("../../../../fonts/kinetic-editorial/anton-latin.woff2") format("woff2");
+  }
+  * { box-sizing: border-box; }
+  body {
+    width: 1280px;
+    height: 720px;
+    margin: 0;
+    overflow: hidden;
+    background: #122237;
+    font-family: Anton, Impact, sans-serif;
+  }
+  main {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding-left: 72px;
+    isolation: isolate;
+  }
+  .bg {
+    position: absolute;
+    inset: 0 0 0 auto;
+    z-index: -2;
+    width: 1060px;
+    height: 100%;
+    object-fit: cover;
+    object-position: 62% 48%;
+    filter: contrast(1.08) saturate(1.06);
+  }
+  main::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      linear-gradient(90deg, #122237 18%, rgba(18, 34, 55, 0.94) 34%, rgba(18, 34, 55, 0.62) 48%, rgba(18, 34, 55, 0.10) 68%, transparent 82%),
+      linear-gradient(0deg, rgba(12, 24, 39, 0.45), transparent 36%);
+  }
+  .tag {
+    padding: 8px 24px 9px;
+    background: #FFD600;
+    color: #0e141c;
+    font-size: 46px;
+    line-height: 1;
+    letter-spacing: 0.05em;
+    border-radius: 5px;
+    margin-bottom: 18px;
+  }
+  h1 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 138px;
+    line-height: 0.96;
+    letter-spacing: 0.015em;
+    text-shadow: 0 8px 26px rgba(0, 0, 0, 0.6);
+  }
+  h1 span {
+    display: block;
+    color: #FF6B00;
+  }
+</style>
+<main>
+  <img class="bg" src="../../../../images/documentary/schweiz/commons/artilleriewerk.jpg" alt="Getarntes Schweizer Artilleriewerk im Alpenfels">
+  <div class="tag">SCHWEIZ</div>
+  <h1>360.000<span>BUNKER</span></h1>
+</main>
+</html>

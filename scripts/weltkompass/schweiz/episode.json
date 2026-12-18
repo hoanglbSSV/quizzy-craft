@@ -1,0 +1,4155 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "schweiz",
+  "title": "Schweiz: Warum niemand dieses Land erobern kann",
+  "channelId": "weltkompass",
+  "styleVersion": "v2",
+  "language": "de-DE",
+  "format": "landscape",
+  "fps": 30,
+  "introMark": "Ein Chalet mit Panzerabwehrkanone",
+  "assets": {
+    "p-villa-rose-side": {
+      "file": "images/documentary/schweiz/commons/villa-rose-side.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Schutz · CC BY-SA 3.0"
+    },
+    "p-artilleriewerk": {
+      "file": "images/documentary/schweiz/commons/artilleriewerk.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Hp.Baumeler · CC BY-SA 4.0"
+    },
+    "p-bunker-wollishofen": {
+      "file": "images/documentary/schweiz/commons/bunker-wollishofen.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Paebi · CC BY-SA 3.0"
+    },
+    "p-landwasser": {
+      "file": "images/documentary/schweiz/commons/landwasser.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Kabelleger / David Gubler · CC BY-SA 4.0"
+    },
+    "p-gotthard-pass": {
+      "file": "images/documentary/schweiz/commons/gotthard-pass.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "dconvertini · CC BY-SA 2.0"
+    },
+    "p-gotthard-tunnel": {
+      "file": "images/documentary/schweiz/commons/gotthard-tunnel.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Kecko from Eastern Switzerland · CC BY 2.0"
+    },
+    "p-simplon-fortress": {
+      "file": "images/documentary/schweiz/commons/simplon-fortress.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Kecko · CC BY 2.0"
+    },
+    "p-villa-rose": {
+      "file": "images/documentary/schweiz/commons/villa-rose.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Schutz · CC BY-SA 3.0"
+    },
+    "p-bunker-galmwald": {
+      "file": "images/documentary/schweiz/commons/bunker-galmwald.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Hadi · CC0"
+    },
+    "p-schoellenen": {
+      "file": "images/documentary/schweiz/commons/schoellenen.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Kecko · CC BY 2.0"
+    },
+    "p-watchmaker-jura": {
+      "file": "images/documentary/schweiz/commons/watchmaker-jura.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "DarDarCH · CC BY-SA 4.0"
+    },
+    "p-geneva-jet": {
+      "file": "images/documentary/schweiz/commons/geneva-jet.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Cloudapple · CC BY-SA 4.0"
+    },
+    "p-roche-basel": {
+      "file": "images/documentary/schweiz/commons/roche-basel.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Michielverbeek · CC BY-SA 4.0"
+    },
+    "p-bahnhofstrasse": {
+      "file": "images/documentary/schweiz/commons/bahnhofstrasse.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Ank Kumar · CC BY-SA 4.0"
+    },
+    "p-grenze-konstanz": {
+      "file": "images/documentary/schweiz/commons/grenze-konstanz.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Raimond Spekking · CC BY-SA 4.0"
+    },
+    "p-zollamt-grenze": {
+      "file": "images/documentary/schweiz/commons/zollamt-grenze.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "JoachimKohler-HB · CC BY-SA 4.0"
+    },
+    "p-sbb-clock": {
+      "file": "images/documentary/schweiz/commons/sbb-clock.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Christoph (Bimmelbahn-Forum) · CC BY-SA 4.0"
+    },
+    "p-sbb-train": {
+      "file": "images/documentary/schweiz/commons/sbb-train.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "JoachimKohler-HB · CC BY-SA 4.0"
+    },
+    "p-landsgemeinde": {
+      "file": "images/documentary/schweiz/commons/landsgemeinde.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Marc Schlumpf, www.icarus-design.ch · CC BY-SA 3.0"
+    },
+    "p-stimmzettel": {
+      "file": "images/documentary/schweiz/commons/stimmzettel.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Schweizerische Bundesverwaltung · Public domain"
+    },
+    "p-bundeshaus": {
+      "file": "images/documentary/schweiz/commons/bundeshaus.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "August Geyler · CC BY-SA 4.0"
+    },
+    "p-basel-sbb": {
+      "file": "images/documentary/schweiz/commons/basel-sbb.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Sneeuwvlakte · CC BY-SA 4.0"
+    },
+    "p-zurich-limmat": {
+      "file": "images/documentary/schweiz/commons/zurich-limmat.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Jakub Hałun · CC BY 4.0"
+    },
+    "p-zermatt-chalets": {
+      "file": "images/documentary/schweiz/commons/zermatt-chalets.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Mikhail Hanief · CC BY-SA 4.0"
+    },
+    "p-grindelwald-chalet": {
+      "file": "images/documentary/schweiz/commons/grindelwald-chalet.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Adrian Farwell · CC BY 3.0"
+    },
+    "v-px319885": {
+      "file": "images/documentary/schweiz/broll/px319885.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "tunnel car driving"
+        ],
+        "mustShow": "Fahrt durch einen Betontunnel",
+        "pixabay": 319885,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px28436": {
+      "file": "images/documentary/schweiz/broll/px28436.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "alpine meadow barn"
+        ],
+        "mustShow": "Holzscheune am grünen Hang",
+        "pixabay": 28436,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px147727": {
+      "file": "images/documentary/schweiz/broll/px147727.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "bern aare bridge"
+        ],
+        "mustShow": "Steinerne Bogenbrücke über die Aare in Bern",
+        "pixabay": 147727,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px309705": {
+      "file": "images/documentary/schweiz/broll/px309705.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lucerne chapel bridge"
+        ],
+        "mustShow": "Kapellbrücke über die Reuss in Luzern",
+        "pixabay": 309705,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px13473": {
+      "file": "images/documentary/schweiz/broll/px13473.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "basel rhine night"
+        ],
+        "mustShow": "Mittlere Brücke über den Rhein in Basel bei Nacht",
+        "pixabay": 13473,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px130471": {
+      "file": "images/documentary/schweiz/broll/px130471.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "swiss cows alps mist"
+        ],
+        "mustShow": "Schweizer Kühe im Alpennebel",
+        "pixabay": 130471,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px44022": {
+      "file": "images/documentary/schweiz/broll/px44022.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "alpine cows stream"
+        ],
+        "mustShow": "Kühe an einem Gebirgsbach",
+        "pixabay": 44022,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px209132": {
+      "file": "images/documentary/schweiz/broll/px209132.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "mechanical watch movement macro"
+        ],
+        "mustShow": "Mechanisches Uhrwerk in Großaufnahme",
+        "pixabay": 209132,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px262191": {
+      "file": "images/documentary/schweiz/broll/px262191.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "watch gears precision"
+        ],
+        "mustShow": "Präzisionszahnräder eines Uhrwerks",
+        "pixabay": 262191,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px144362": {
+      "file": "images/documentary/schweiz/broll/px144362.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "clockwork gears gold"
+        ],
+        "mustShow": "Goldenes Uhrwerk in Bewegung",
+        "pixabay": 144362,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px151868": {
+      "file": "images/documentary/schweiz/broll/px151868.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "vintage mechanical watches"
+        ],
+        "mustShow": "Historische mechanische Taschenuhren",
+        "pixabay": 151868,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px262189": {
+      "file": "images/documentary/schweiz/broll/px262189.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "pharmaceutical laboratory microscope"
+        ],
+        "mustShow": "Modernes Pharma- und Forschungslabor",
+        "pixabay": 262189,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px45676": {
+      "file": "images/documentary/schweiz/broll/px45676.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "pharmaceutical production line"
+        ],
+        "mustShow": "Automatisierte Pharmaproduktion",
+        "pixabay": 45676,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px45678": {
+      "file": "images/documentary/schweiz/broll/px45678.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "pharmaceutical manufacturing"
+        ],
+        "mustShow": "Hochpräzise Abfüllanlage",
+        "pixabay": 45678,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px7033": {
+      "file": "images/documentary/schweiz/broll/px7033.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "basel rhine night"
+        ],
+        "mustShow": "Mittlere Brücke über den Rhein in Basel bei Nacht",
+        "pixabay": 7033,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px47600": {
+      "file": "images/documentary/schweiz/broll/px47600.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "supermarket shopping cart"
+        ],
+        "mustShow": "Einkaufswagen im Supermarktgang",
+        "pixabay": 47600,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px47601": {
+      "file": "images/documentary/schweiz/broll/px47601.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "supermarket aisle cart"
+        ],
+        "mustShow": "Fahrt durch die Supermarktregale",
+        "pixabay": 47601,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px17177": {
+      "file": "images/documentary/schweiz/broll/px17177.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "wood fired pizza oven"
+        ],
+        "mustShow": "Pizza im Holzofen",
+        "pixabay": 17177,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px79907": {
+      "file": "images/documentary/schweiz/broll/px79907.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "pizza margherita preparation"
+        ],
+        "mustShow": "Zubereitung einer Pizza Margherita",
+        "pixabay": 79907,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px15421": {
+      "file": "images/documentary/schweiz/broll/px15421.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "butcher beef meat"
+        ],
+        "mustShow": "Frisches Rindfleisch an der Fleischtheke",
+        "pixabay": 15421,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px12379": {
+      "file": "images/documentary/schweiz/broll/px12379.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "highway traffic dusk valley"
+        ],
+        "mustShow": "Verkehrsstrom im Tal bei Dämmerung",
+        "pixabay": 12379,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px37427": {
+      "file": "images/documentary/schweiz/broll/px37427.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "switzerland lake view"
+        ],
+        "mustShow": "Blick über einen Schweizer See",
+        "pixabay": 37427,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px143379": {
+      "file": "images/documentary/schweiz/broll/px143379.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "medical laboratory technician"
+        ],
+        "mustShow": "Laborforschung in der Medizintechnik",
+        "pixabay": 143379,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px44510": {
+      "file": "images/documentary/schweiz/broll/px44510.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "geneva tram timelapse"
+        ],
+        "mustShow": "Stadtverkehr und Tram in Genf",
+        "pixabay": 44510,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px384577": {
+      "file": "images/documentary/schweiz/broll/px384577.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lucerne street switzerland"
+        ],
+        "mustShow": "Kreuzung und Verkehr in Luzern",
+        "pixabay": 384577,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px384769": {
+      "file": "images/documentary/schweiz/broll/px384769.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "zurich park switzerland"
+        ],
+        "mustShow": "Sonniger Stadtpark in Zürich",
+        "pixabay": 384769,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px113104": {
+      "file": "images/documentary/schweiz/broll/px113104.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "bern aerial residential"
+        ],
+        "mustShow": "Wohnviertel in Bern aus der Luft",
+        "pixabay": 113104,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px384244": {
+      "file": "images/documentary/schweiz/broll/px384244.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lucerne street switzerland"
+        ],
+        "mustShow": "Kreuzung und Verkehr in Luzern",
+        "pixabay": 384244,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px37825": {
+      "file": "images/documentary/schweiz/broll/px37825.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "zurich tram interior"
+        ],
+        "mustShow": "Aufgeräumtes Schweizer Tram von innen",
+        "pixabay": 37825,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px7472": {
+      "file": "images/documentary/schweiz/broll/px7472.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "basel tram switzerland"
+        ],
+        "mustShow": "Straßenbahn in Basel",
+        "pixabay": 7472,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px1952": {
+      "file": "images/documentary/schweiz/broll/px1952.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "motorway traffic winter"
+        ],
+        "mustShow": "Europäische Autobahn im Winter",
+        "pixabay": 1952,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px120697": {
+      "file": "images/documentary/schweiz/broll/px120697.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "construction crane building"
+        ],
+        "mustShow": "Baukran im dichten Stadtgebiet",
+        "pixabay": 120697,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px317506": {
+      "file": "images/documentary/schweiz/broll/px317506.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "switzerland chalet alps"
+        ],
+        "mustShow": "Schweizer Chalets auf grüner Almwiese",
+        "pixabay": 317506,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px29780": {
+      "file": "images/documentary/schweiz/broll/px29780.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "switzerland chalet village"
+        ],
+        "mustShow": "Traditionelle Schweizer Holzchalets",
+        "pixabay": 29780,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px318885": {
+      "file": "images/documentary/schweiz/broll/px318885.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "switzerland alps cliff"
+        ],
+        "mustShow": "Steile Felswände im Lauterbrunnental",
+        "pixabay": 318885,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px384243": {
+      "file": "images/documentary/schweiz/broll/px384243.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "zurich street switzerland"
+        ],
+        "mustShow": "Ordentliche Straße in Zürich",
+        "pixabay": 384243,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px386668": {
+      "file": "images/documentary/schweiz/broll/px386668.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "swiss train bernina alps"
+        ],
+        "mustShow": "Roter Schweizer Alpenzug",
+        "pixabay": 386668,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px267171": {
+      "file": "images/documentary/schweiz/broll/px267171.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lake zurich sunrise"
+        ],
+        "mustShow": "Sonnenaufgang über dem Zürichsee",
+        "pixabay": 267171,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px83932": {
+      "file": "images/documentary/schweiz/broll/px83932.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "swiss mountain pass aerial"
+        ],
+        "mustShow": "Passstraße durch die Alpen",
+        "pixabay": 83932,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px319856": {
+      "file": "images/documentary/schweiz/broll/px319856.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "swiss alps gorge winter"
+        ],
+        "mustShow": "Schneebedeckte Alpenschlucht",
+        "pixabay": 319856,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px318887": {
+      "file": "images/documentary/schweiz/broll/px318887.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "switzerland alps cliff"
+        ],
+        "mustShow": "Steile Felswände im Lauterbrunnental",
+        "pixabay": 318887,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px32147": {
+      "file": "images/documentary/schweiz/broll/px32147.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "swiss red train snow"
+        ],
+        "mustShow": "Roter Zug im verschneiten Alpenwald",
+        "pixabay": 32147,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px83926": {
+      "file": "images/documentary/schweiz/broll/px83926.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "switzerland glacier pass"
+        ],
+        "mustShow": "Rhonegletscher und Alpenpass",
+        "pixabay": 83926,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px318415": {
+      "file": "images/documentary/schweiz/broll/px318415.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "switzerland winter village"
+        ],
+        "mustShow": "Verschneites Schweizer Chaletdorf",
+        "pixabay": 318415,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px267172": {
+      "file": "images/documentary/schweiz/broll/px267172.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lake zurich sunrise"
+        ],
+        "mustShow": "Sonnenaufgang über dem Zürichsee",
+        "pixabay": 267172,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px383161": {
+      "file": "images/documentary/schweiz/broll/px383161.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lake zurich sunrise"
+        ],
+        "mustShow": "Sonnenaufgang über dem Zürichsee",
+        "pixabay": 383161,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px27284": {
+      "file": "images/documentary/schweiz/broll/px27284.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "alpine pasture cows"
+        ],
+        "mustShow": "Rinder auf der Hochalp",
+        "pixabay": 27284,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px44509": {
+      "file": "images/documentary/schweiz/broll/px44509.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "geneva rhone river"
+        ],
+        "mustShow": "Genf an der Rhône",
+        "pixabay": 44509,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px44512": {
+      "file": "images/documentary/schweiz/broll/px44512.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lake geneva switzerland"
+        ],
+        "mustShow": "Genfersee und Alpenpanorama",
+        "pixabay": 44512,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px384580": {
+      "file": "images/documentary/schweiz/broll/px384580.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "zurich street switzerland"
+        ],
+        "mustShow": "Ordentliche Straße in Zürich",
+        "pixabay": 384580,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px229465": {
+      "file": "images/documentary/schweiz/broll/px229465.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lake lucerne aerial"
+        ],
+        "mustShow": "Vierwaldstättersee und Alpen aus der Luft",
+        "pixabay": 229465,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px44511": {
+      "file": "images/documentary/schweiz/broll/px44511.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lake geneva harbor"
+        ],
+        "mustShow": "Ufer am Genfersee",
+        "pixabay": 44511,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px383840": {
+      "file": "images/documentary/schweiz/broll/px383840.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "zurich residential"
+        ],
+        "mustShow": "Sauberes Wohnquartier in Zürich",
+        "pixabay": 383840,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px317505": {
+      "file": "images/documentary/schweiz/broll/px317505.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "switzerland chalet alps"
+        ],
+        "mustShow": "Schweizer Chalets auf grüner Almwiese",
+        "pixabay": 317505,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px263650": {
+      "file": "images/documentary/schweiz/broll/px263650.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "swiss train station red"
+        ],
+        "mustShow": "Roter Zug am Schweizer Bahnhof",
+        "pixabay": 263650,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px98669": {
+      "file": "images/documentary/schweiz/broll/px98669.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "switzerland lavaux train"
+        ],
+        "mustShow": "Zug durch die Weinberge am Genfersee",
+        "pixabay": 98669,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px89480": {
+      "file": "images/documentary/schweiz/broll/px89480.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lauterbrunnen swiss train"
+        ],
+        "mustShow": "Zug im Lauterbrunnental",
+        "pixabay": 89480,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px106537": {
+      "file": "images/documentary/schweiz/broll/px106537.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "swiss train snow station"
+        ],
+        "mustShow": "Zug am verschneiten Schweizer Bahnhof",
+        "pixabay": 106537,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px263767": {
+      "file": "images/documentary/schweiz/broll/px263767.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lake geneva switzerland"
+        ],
+        "mustShow": "Genfersee und Alpenpanorama",
+        "pixabay": 263767,
+        "match": "Schweiz"
+      },
+      "status": "ready"
+    },
+    "v-px121409": {
+      "file": "images/documentary/schweiz/broll/px121409.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "housing construction aerial"
+        ],
+        "mustShow": "Neubaugebiet aus der Luft",
+        "pixabay": 121409,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px86799": {
+      "file": "images/documentary/schweiz/broll/px86799.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "pizza margherita cheese"
+        ],
+        "mustShow": "Frische Pizza Margherita mit Käse",
+        "pixabay": 86799,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px32756": {
+      "file": "images/documentary/schweiz/broll/px32756.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "highway traffic dusk valley"
+        ],
+        "mustShow": "Verkehrsstrom im Tal bei Dämmerung",
+        "pixabay": 32756,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px134902": {
+      "file": "images/documentary/schweiz/broll/px134902.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "european highway morning fog"
+        ],
+        "mustShow": "Morgendlicher Güter- und Pendlerverkehr",
+        "pixabay": 134902,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px41828": {
+      "file": "images/documentary/schweiz/broll/px41828.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "construction crane building"
+        ],
+        "mustShow": "Baukran im dichten Stadtgebiet",
+        "pixabay": 41828,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    }
+  },
+  "sources": {
+    "BABS · Schutzräume in der Schweiz": {
+      "title": "BABS",
+      "url": "https://www.babs.admin.ch/de/schutzraeume"
+    },
+    "BFS · Geografie und Fläche der Schweiz": {
+      "title": "BFS",
+      "url": "https://www.bfs.admin.ch/bfs/de/home/statistiken/raum-umwelt/bodennutzung-bedeckung.html"
+    },
+    "HLS · Historisches Lexikon der Schweiz – Réduit": {
+      "title": "HLS",
+      "url": "https://hls-dhs-dss.ch/de/articles/008694/"
+    },
+    "VBS / Schweizer Armee · Rückbau der permanenten Sprengobjekte (2014)": {
+      "title": "VBS / Schweizer Armee",
+      "url": "https://www.vbs.admin.ch/"
+    },
+    "HLS · Uhrenindustrie in Genf und im Jura": {
+      "title": "HLS",
+      "url": "https://hls-dhs-dss.ch/de/articles/013992/"
+    },
+    "BFS · Bruttoinlandsprodukt nach Wirtschaftszweigen": {
+      "title": "BFS",
+      "url": "https://www.bfs.admin.ch/bfs/de/home/statistiken/volkswirtschaft/volkswirtschaftliche-gesamtrechnung/bruttoinlandsprodukt.html"
+    },
+    "EDA · Neutralität der Schweiz (Wiener Kongress 1815)": {
+      "title": "EDA",
+      "url": "https://www.eda.admin.ch/eda/de/home/aussenpolitik/voelkerrecht/neutralitaet.html"
+    },
+    "BFS · Schweizerische Lohnstrukturerhebung (LSE)": {
+      "title": "BFS",
+      "url": "https://www.bfs.admin.ch/bfs/de/home/statistiken/arbeit-erwerb/loehne-erwerbseinkommen-arbeitskosten/lohnniveau-schweiz.html"
+    },
+    "Stadt Zürich · Züri-Sack & Entsorgung": {
+      "title": "Stadt Zürich",
+      "url": "https://www.stadt-zuerich.ch/ted/de/index/entsorgung_recycling/sauberes_zuerich/zuerisack.html"
+    },
+    "SBB · Pünktlichkeit und Geschäftsbericht": {
+      "title": "SBB",
+      "url": "https://reporting.sbb.ch/puenktlichkeit"
+    },
+    "Bundeskanzlei · Abstimmung vom 11. März 2012 – Vorlage Nr. 557": {
+      "title": "Bundeskanzlei",
+      "url": "https://www.bk.admin.ch/ch/d/pore/va/20120311/det557.html"
+    },
+    "EDA · Europapolitik & Bilaterale Abkommen": {
+      "title": "EDA",
+      "url": "https://www.eda.admin.ch/europa/de/home.html"
+    },
+    "BFS · Bevölkerungsstand (über 9 Mio. ständige Wohnbevölkerung)": {
+      "title": "BFS",
+      "url": "https://www.bfs.admin.ch/bfs/de/home/statistiken/bevoelkerung/stand-entwicklung.html"
+    },
+    "BAZG · Außenhandelsstatistik": {
+      "title": "BAZG",
+      "url": "https://www.bazg.admin.ch/"
+    },
+    "NOAA NCEI · ETOPO 2022 Global Relief Model": {
+      "title": "NOAA NCEI",
+      "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+    },
+    "Pixabay Music #612733": {
+      "title": "Pixabay Music #612733",
+      "url": "https://pixabay.com/music/search/612733/"
+    },
+    "Pixabay Content License": {
+      "title": "Pixabay Content License",
+      "url": "https://pixabay.com/service/license-summary/"
+    }
+  },
+  "voice": [
+    {
+      "id": "v001",
+      "text": "Stell dir ein typisches Schweizer Chalet vor. Dunkles Holz, rote Geranien am Fenster, ringsum saftige Almwiesen. Ein Bild wie von einer Pralinenschachtel. Doch genau hinter dieser idyllischen Fassade lauert eine Überraschung: Die ganze Vorderwand lässt sich wegklappen – und dahinter steckt keine gemütliche Stube, sondern eine schwere Panzerabwehrkanone.",
+      "file": "audio/documentary/schweiz/v001.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 20.282,
+      "status": "ready"
+    },
+    {
+      "id": "v002",
+      "text": "Und das ist kein einzelnes Museumsstück. Unter ganz normalen Wohnhäusern, Schulen und Dörfern dieses Landes schlummern über dreihundertsechzigtausend Atomschutzbunker. Genug Platz für mehr als hundert Prozent der eigenen Bevölkerung.",
+      "file": "audio/documentary/schweiz/v002.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 12.254,
+      "status": "ready"
+    },
+    {
+      "id": "v003",
+      "text": "Nach jeder politischen Logik hätte dieses kleine Bergland gar nicht überleben dürfen. Kein Zugang zum Meer, kein Tropfen Öl, vier verschiedene Sprachen – und jahrhundertelang eingeklemmt zwischen Europas größten Großmächten.",
+      "file": "audio/documentary/schweiz/v003.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 12.676,
+      "status": "ready"
+    },
+    {
+      "id": "v004",
+      "text": "Wie hat es die Schweiz geschafft, sich in die wohl uneinnehmbarste Festung der Welt zu verwandeln – und gleichzeitig zu einem der reichsten Länder der Erde zu werden? Und vor allem: Welchen Preis zahlen die Menschen, die in diesem goldenen Tresor leben?",
+      "file": "audio/documentary/schweiz/v004.wav",
+      "gapAfter": 0.65,
+      "estimatedSeconds": 17.746,
+      "status": "ready"
+    },
+    {
+      "id": "v005",
+      "text": "Um die Schweiz zu verstehen, musst du zuerst einen Blick auf ihre Geografie werfen – denn die Alpen sind hier nicht nur eine schöne Kulisse für Skifahrer. Sie sind eine gewaltige natürliche Mauer. Fast sechzig Prozent der Landesfläche bestehen aus Gebirge.",
+      "file": "audio/documentary/schweiz/v005.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 17.324,
+      "status": "ready"
+    },
+    {
+      "id": "v006",
+      "text": "Während des Zweiten Weltkriegs war die Schweiz komplett von den Achsenmächten umzingelt. Im Norden Deutschland, im Süden Italien, im Westen das besetzte Frankreich. Eine offene Feldschlacht im Flachland gegen eine Übermacht? Völlig aussichtslos. Also erfanden die Schweizer Militärs einen radikalen Plan: das sogenannte Réduit.",
+      "file": "audio/documentary/schweiz/v006.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 18.592,
+      "status": "ready"
+    },
+    {
+      "id": "v007",
+      "text": "Die Idee war so simpel wie kompromisslos: Im Falle eines Angriffs hätte die Armee das flache Land mit den großen Städten aufgegeben und sich tief in das Herz der Alpen zurückgezogen. Dort waren ganze Berge ausgehöhlt worden. Kilometerlange Tunnel, unterirdische Lazarette, Munitionslager, Kraftwerke – eine ganze Schattenwelt aus Granit und Stahlbeton.",
+      "file": "audio/documentary/schweiz/v007.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 21.549,
+      "status": "ready"
+    },
+    {
+      "id": "v008",
+      "text": "Und weil eine offene Festung zu leicht aus der Luft zu erkennen wäre, wurden die Schweizer zu Meistern der Tarnung. Bunker wurden als Scheunen verkleidet, Geschützstellungen bekamen aufgemalte Fenster mit Gardinen, und sogar künstliche Felsen aus Fiberglas verbargen schwere Artillerie.",
+      "file": "audio/documentary/schweiz/v008.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 16.901,
+      "status": "ready"
+    },
+    {
+      "id": "v009",
+      "text": "Doch es kam noch drastischer. Jahrzehntelang waren über dreitausend Brücken, Tunnel und Passstraßen im ganzen Land für den Ernstfall präpariert. Bis weit in den Kalten Krieg hinein lagerten in vielen dieser Bauwerke echte Sprengladungen. Ein Knopfdruck hätte gereicht, um jede wichtige Verkehrsachse durch die Alpen in Sekunden unpassierbar zu machen. Die Botschaft an jeden möglichen Angreifer war glasklar: Ihr könnt vielleicht einmarschieren – aber der Preis dafür wird absurd hoch.",
+      "file": "audio/documentary/schweiz/v009.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 29.577,
+      "status": "ready"
+    },
+    {
+      "id": "v010",
+      "text": "Erst Ende zweitausendvierzehn entfernte die Schweizer Armee die allerletzten dauerhaft installierten Sprengladungen aus ihren Brücken. Die Bunkerpflicht aber blieb. Seit den neunzehnhundertsechziger Jahren schreibt das Gesetz vor, dass jeder Einwohner Anspruch auf einen Schutzplatz hat. Wenn ein Haus keinen eigenen Bunker im Keller baut, muss der Eigentümer eine Ersatzabgabe zahlen. Heute lagern in diesen atombombensicheren Kellern meistens Weinflaschen, alte Skier und Weihnachtsdekoration – aber im Notfall ließen sie sich binnen Tagen wieder reaktivieren.",
+      "file": "audio/documentary/schweiz/v010.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 30.845,
+      "status": "ready"
+    },
+    {
+      "id": "v011",
+      "text": "Eine halbe Million Soldaten im Kalten Krieg, ausgehöhlte Berge und Bunker für ein ganzes Volk – all das kostet astronomische Summen. Und genau hier taucht das nächste Rätsel auf: Woher nimmt ein Land ohne Öl, ohne Kohle und ohne eigenen Seehafen überhaupt das Geld für so einen gewaltigen Aufwand?",
+      "file": "audio/documentary/schweiz/v011.wav",
+      "gapAfter": 0.65,
+      "estimatedSeconds": 20.704,
+      "status": "ready"
+    },
+    {
+      "id": "v012",
+      "text": "Wenn heute jemand an die Schweiz denkt, fallen sofort zwei Wörter: Banken und Gold. Doch das ist nur die halbe Wahrheit – und historisch gesehen sogar ziemlich jung. Vor zweihundert Jahren gehörte die Schweiz nämlich zu den ärmsten Ländern Europas. Karge Bergböden, harte Winter, kaum Rohstoffe. Tausende Schweizer wanderten aus purem Hunger aus – oder verdingten sich als Söldner in fremden Armeen.",
+      "file": "audio/documentary/schweiz/v012.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 26.197,
+      "status": "ready"
+    },
+    {
+      "id": "v013",
+      "text": "Genau dieser Mangel an Rohstoffen zwang das Land zu einer genialen Überlebensstrategie. Wenn du kein eigenes Eisen und keine Kohle hast, kannst du keine billigen Massenprodukte bauen. Du musst also winzige Mengen Material importieren – und daraus etwas fertigen, das so präzise und kompliziert ist, dass die ganze Welt ein Vermögen dafür zahlt.",
+      "file": "audio/documentary/schweiz/v013.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 22.394,
+      "status": "ready"
+    },
+    {
+      "id": "v014",
+      "text": "Den ersten großen Schub brachten im sechzehnten Jahrhundert ausgerechnet Flüchtlinge: protestantische Hugenotten aus Frankreich. Sie brachten das Uhrmacherhandwerk nach Genf. Und als dort das strenge Tragen von Schmuck verboten wurde, verlegten sich die Goldschmiede auf etwas, das als nützlich galt – und deshalb erlaubt war: Uhren. In den langen, eingeschneiten Wintern im Juragebirge saßen dann tausende Bauern an ihren Werkbänken und fertigten winzige Zahnräder in Heimarbeit. Aus bitterer Winterlangeweile entstand eine Weltmarke.",
+      "file": "audio/documentary/schweiz/v014.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 30.423,
+      "status": "ready"
+    },
+    {
+      "id": "v015",
+      "text": "Dasselbe Prinzip wandten die Schweizer später auf fast jede Branche an. Aus kleinen Textilfärbereien in Basel wurden Pharmagiganten wie Roche und Novartis. Aus schlichten Werkstätten wurden Weltmarktführer für Präzisionsmaschinen, Medizintechnik und Lebensmittelkonzerne. Heute macht der Finanzsektor zwar noch etwa zehn Prozent der Schweizer Wirtschaftsleistung aus – der eigentliche Motor ist aber knallharte Hochtechnologie.",
+      "file": "audio/documentary/schweiz/v015.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 22.394,
+      "status": "ready"
+    },
+    {
+      "id": "v016",
+      "text": "Und dann kam der zweite entscheidende Trumpf: die bewaffnete Neutralität. Seit achtzehnhundertfünfzehn hat die Schweiz keinen internationalen Krieg mehr geführt. Während im zwanzigsten Jahrhundert rundherum Städte in Schutt und Asche fielen, blieben Schweizer Fabriken, Brücken und Banken unversehrt. Kapital hasst Chaos – und liebt Stabilität. Also floss Geld aus aller Welt in den sicheren Hafen hinter den Bergen.",
+      "file": "audio/documentary/schweiz/v016.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 24.507,
+      "status": "ready"
+    },
+    {
+      "id": "v017",
+      "text": "Das Ergebnis klingt auf dem Papier wie das Paradies auf Erden: ein Medianlohn von rund sechstausendachthundert Franken im Monat, kaum Arbeitslosigkeit und eine der härtesten Währungen der Welt. Doch wer voller Euphorie mit diesem Traumgehalt in den ersten Schweizer Supermarkt spaziert, erlebt schon an der Käsetheke einen kleinen Kulturschock.",
+      "file": "audio/documentary/schweiz/v017.wav",
+      "gapAfter": 0.65,
+      "estimatedSeconds": 20.704,
+      "status": "ready"
+    },
+    {
+      "id": "v018",
+      "text": "Stell dir vor, du bist neu in Zürich, hast Hunger und bestellst dir in einem ganz normalen Lokal eine simple Pizza Margherita und ein Glas Wasser. Wenn die Rechnung kommt, musst du kurz blinzeln: dreißig Franken – umgerechnet mehr als dreißig Euro. Für Teig, Tomatensoße und Käse.",
+      "file": "audio/documentary/schweiz/v018.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 19.859,
+      "status": "ready"
+    },
+    {
+      "id": "v019",
+      "text": "Willkommen auf der berühmten Schweizer Hochpreisinsel. Ein Kilogramm Rindfleisch kann locker fünfzig Franken kosten, ein schneller Haarschnitt das Doppelte wie in Deutschland. Und für junge Familien wartet der größte Schock überhaupt: Ein Vollzeitplatz in einer Kindertagesstätte kostet in vielen Städten zweitausendfünfhundert Franken pro Monat – pro Kind.",
+      "file": "audio/documentary/schweiz/v019.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 19.859,
+      "status": "ready"
+    },
+    {
+      "id": "v020",
+      "text": "Kein Wunder also, dass an jedem Samstagmorgen ein faszinierendes Schauspiel an der Grenze stattfindet. Ganze Kolonnen von Autos mit Schweizer Kennzeichen rollen nach Konstanz, Waldshut oder Lörrach. Die deutschen Supermärkte und Drogerien machen Milliardenumsätze mit Schweizer Einkaufstouristen, die sich an der Grenze sogar noch die deutsche Mehrwertsteuer zurückholen.",
+      "file": "audio/documentary/schweiz/v020.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 20.282,
+      "status": "ready"
+    },
+    {
+      "id": "v021",
+      "text": "Trotzdem ziehen jedes Jahr zehntausende Menschen aus Deutschland genau dorthin – und die wenigsten wollen wieder zurück. Warum? Weil die Rechnung am Monatsende trotzdem aufgeht. Erstens ist die Kaufkraft trotz der absurden Preise im Schnitt deutlich höher als in den Nachbarländern. Und zweitens greift der Staat viel sanfter in dein Portemonnaie.",
+      "file": "audio/documentary/schweiz/v021.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 21.549,
+      "status": "ready"
+    },
+    {
+      "id": "v022",
+      "text": "Die Einkommenssteuern liegen je nach Kanton oft nur halb so hoch wie in Deutschland. Dafür gilt in der Schweiz ein völlig anderer Gesellschaftsvertrag: weniger Staat, mehr Eigenverantwortung. Deine Krankenversicherung zahlst du komplett selbst – ohne Arbeitgeberanteil. Es gibt keinen endlosen Kündigungsschutz wie in Deutschland, und wer nicht arbeitet, bekommt deutlich schneller Druck. Das System belohnt Leistung gnadenlos – erwartet aber, dass du dein Leben selbst im Griff hast.",
+      "file": "audio/documentary/schweiz/v022.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 28.732,
+      "status": "ready"
+    },
+    {
+      "id": "v023",
+      "text": "Wer so viel Eigenverantwortung hat und so wenig Steuern zahlt, müsste eigentlich in absoluter persönlicher Freiheit leben, oder? Nun ja – genau diesen Gedanken solltest du dir verkneifen, wenn du am Sonntag den Rasen mähen willst oder deinen Müll im falschen Beutel entsorgst.",
+      "file": "audio/documentary/schweiz/v023.wav",
+      "gapAfter": 0.65,
+      "estimatedSeconds": 18.169,
+      "status": "ready"
+    },
+    {
+      "id": "v024",
+      "text": "Die Schweiz ist vielleicht das einzige Land der Welt, in dem dein Hausmüll eine polizeiliche Ermittlung auslösen kann. In fast allen Gemeinden musst du spezielle, gebührenpflichtige Müllsäcke kaufen – den berühmten Züri-Sack etwa. Wer versucht, ein paar Franken zu sparen und seinen Abfall in einem normalen schwarzen Beutel abstellt, riskiert Besuch von der Müllpolizei. Kontrolleure schneiden die illegalen Säcke tatsächlich auf, suchen nach alten Briefumschlägen oder Rechnungen mit deiner Adresse – und schicken dir ein sattes Bußgeld von mehreren hundert Franken.",
+      "file": "audio/documentary/schweiz/v024.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 34.225,
+      "status": "ready"
+    },
+    {
+      "id": "v025",
+      "text": "Dazu kommt die legendäre Schweizer Nachtruhe. Ab zweiundzwanzig Uhr herrscht in vielen Mietshäusern strikte Stille – und am Sonntag sind Rasenmähen, Bohren oder Altglas einwerfen fast schon ein soziales Kapitalverbrechen. Für Außenstehende wirkt das oft spießig. Aber genau diese kollektive Disziplin sorgt für etwas, wovon Reisende in Deutschland inzwischen nur noch träumen können.",
+      "file": "audio/documentary/schweiz/v025.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 22.394,
+      "status": "ready"
+    },
+    {
+      "id": "v026",
+      "text": "Schau dir die Schweizer Bundesbahnen an. Die SBB betreiben das dichteste Schienennetz Europas – und erreichen eine Pünktlichkeit von über dreiundneunzig Prozent. Und der eigentliche Clou: In der Schweiz gilt ein Zug bereits ab drei Minuten Verspätung als unpünktlich. Bei der Deutschen Bahn zählt er erst ab sechs Minuten als verspätet – und kommt trotzdem deutlich seltener pünktlich an. Wenn ein ICE aus Deutschland zu stark verspätet an der Schweizer Grenze ankommt, lassen ihn die Schweizer manchmal gar nicht erst weiterfahren, damit er ihren eigenen Taktfahrplan nicht zerschießt.",
+      "file": "audio/documentary/schweiz/v026.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 37.183,
+      "status": "ready"
+    },
+    {
+      "id": "v027",
+      "text": "Doch warum akzeptieren die Schweizer all diese strengen Regeln ohne Murren? Die Antwort liegt in einem politischen System, das weltweit fast einzigartig ist: die direkte Demokratie. Viermal im Jahr bekommen alle Bürger einen dicken Umschlag nach Hause geschickt – und stimmen direkt über Gesetze ab. Nicht nur über große Fragen wie Kampfjets oder Einwanderung, sondern auch darüber, ob das Dorf einen neuen Kreisverkehr baut oder ob Kühe Hörner behalten sollen.",
+      "file": "audio/documentary/schweiz/v027.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 29.577,
+      "status": "ready"
+    },
+    {
+      "id": "v028",
+      "text": "Und manchmal treffen die Schweizer dabei Entscheidungen, über die das Ausland fassungslos den Kopf schüttelt. Zweitausendzwölf durfte das Volk darüber abstimmen, ob der gesetzliche Mindesturlaub von vier auf sechs Wochen pro Jahr erhöht werden soll. In fast jedem anderen Land wäre das ein sicherer Durchmarsch gewesen. In der Schweiz? Über sechsundsechzig Prozent stimmten mit Nein. Die Angst, dass mehr Urlaub die eigenen Firmen schwächen und Arbeitsplätze gefährden könnte, war größer als die Lust auf zwei Wochen extra am Strand.",
+      "file": "audio/documentary/schweiz/v028.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 33.38,
+      "status": "ready"
+    },
+    {
+      "id": "v029",
+      "text": "Genau hier schließt sich der Kreis: Wenn du weißt, dass du selbst über deine Steuern, deine Züge und sogar deine Urlaubstage mitbestimmst, fühlst du dich für dein Land verantwortlich. Doch diese stolze Eigenständigkeit stößt im einundzwanzigsten Jahrhundert an eine harte Grenze.",
+      "file": "audio/documentary/schweiz/v029.wav",
+      "gapAfter": 0.65,
+      "estimatedSeconds": 17.324,
+      "status": "ready"
+    },
+    {
+      "id": "v030",
+      "text": "Schau auf die politische Karte Europas: Die Schweiz liegt geografisch genau im Zentrum der Europäischen Union – ist aber kein Mitglied. Kein Euro, kein Sitz im Brüsseler Parlament. Zweimal haben sich die Bürger deutlich gegen einen Beitritt entschieden. Sie wollen ihre direkte Demokratie und ihre eigenen Löhne nicht aus der Hand geben.",
+      "file": "audio/documentary/schweiz/v030.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 21.972,
+      "status": "ready"
+    },
+    {
+      "id": "v031",
+      "text": "Gleichzeitig ist diese Unabhängigkeit ein ständiger Balanceakt. Über die Hälfte aller Schweizer Exporte geht in die EU. Ohne hunderte komplizierte Einzelverträge – die sogenannten Bilateralen – stünde die Schweizer Wirtschaft über Nacht still. Und weil in der Schweiz akuter Fachkräftemangel herrscht, halten ausgerechnet Ausländer den Laden am Laufen. Über dreihunderttausend Deutsche leben heute fest in der Schweiz – plus zehntausende Grenzgänger, die jeden Morgen aus Deutschland, Frankreich und Italien zur Arbeit pendeln.",
+      "file": "audio/documentary/schweiz/v031.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 30.423,
+      "status": "ready"
+    },
+    {
+      "id": "v032",
+      "text": "Und der enorme Erfolg hat spürbare Nebenwirkungen. Die Bevölkerung ist in den letzten zwanzig Jahren stark gewachsen und hat inzwischen die Marke von neun Millionen Menschen überschritten. In Städten wie Zürich und Genf ist Wohnraum extrem knapp und für Normalverdiener kaum noch bezahlbar. Gleichzeitig steht auch das heilige Prinzip der Neutralität in einer immer unruhigeren Welt stärker unter Druck als je zuvor.",
+      "file": "audio/documentary/schweiz/v032.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 26.197,
+      "status": "ready"
+    },
+    {
+      "id": "v033",
+      "text": "Die Schweiz ist kein perfektes Märchenland – und schon gar kein billiges. Sie ist ein gigantisches, hochkomplexes Experiment. Ein Land, das aus dem Mangel an Rohstoffen weltweite Spitzenqualität geschmiedet hat. Das Misstrauen in Beton gegossen hat – und Vertrauen in seine Bürger in die Verfassung schrieb.",
+      "file": "audio/documentary/schweiz/v033.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 19.437,
+      "status": "ready"
+    },
+    {
+      "id": "v034",
+      "text": "Vielleicht ist genau das der Grund, warum niemand dieses kleine Land je wirklich erobern konnte: Nicht nur wegen der Kanonen in den Chalets und den Bunkern unter den Alpen – sondern weil die Schweiz es geschafft hat, für die ganze Welt viel zu wertvoll zu sein, um sie zu zerstören.",
+      "file": "audio/documentary/schweiz/v034.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 21.127,
+      "status": "ready"
+    },
+    {
+      "id": "v035",
+      "text": "Hand aufs Herz: Würdest du für ein Schweizer Gehalt auch die Schweizer Preise und die strenge Sonntagsruhe in Kauf nehmen – oder bleibst du lieber da, wo du bist? Schreib es mir in die Kommentare. Und wenn du wissen willst, wie ein anderes winziges Land am Rand Europas trotz Vulkanen und monatelanger Dunkelheit überlebt, schau dir als Nächstes unser Video über Island an.",
+      "file": "audio/documentary/schweiz/v035.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 26.62,
+      "status": "ready"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s001",
+      "cue": "v001",
+      "range": [
+        0,
+        "@geranien"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px317506"
+    },
+    {
+      "id": "s002",
+      "cue": "v001",
+      "range": [
+        "@geranien",
+        "@von"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px29780"
+    },
+    {
+      "id": "s003",
+      "cue": "v001",
+      "range": [
+        "@von",
+        "@eine"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-villa-rose-side"
+      },
+      "params": {
+        "title": "Aufgemalte Fenster · Tarnbunker",
+        "side": "right"
+      },
+      "clipFrom": 13.43,
+      "rate": 0.92,
+      "bg": "v-px28436"
+    },
+    {
+      "id": "s004",
+      "cue": "v001",
+      "range": [
+        "@eine",
+        "@und"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-artilleriewerk"
+      },
+      "params": {
+        "title": "Artilleriewerk Naters · Alpenfestung",
+        "side": "left",
+        "focal": [
+          0.64,
+          0.5
+        ]
+      },
+      "sfx": "paper",
+      "sfxOffset": 0.22,
+      "sfxGain": 0.55,
+      "clipFrom": 19.78,
+      "rate": 0.92,
+      "bg": "v-px319856"
+    },
+    {
+      "id": "s005",
+      "cue": "v001",
+      "range": [
+        "@und",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px318885"
+    },
+    {
+      "id": "s006",
+      "cue": "v002",
+      "range": [
+        0,
+        "@schulen"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-bunker-wollishofen"
+      },
+      "params": {
+        "title": "Schutzanlage · Zürich-Wollishofen",
+        "side": "left"
+      },
+      "clipFrom": 15.6,
+      "rate": 0.92,
+      "bg": "v-px384769"
+    },
+    {
+      "id": "s007",
+      "cue": "v002",
+      "range": [
+        "@schulen",
+        "@genug"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "BABS · Schutzräume in der Schweiz"
+      ],
+      "params": {
+        "kicker": "SCHWEIZ",
+        "value": "> 360.000",
+        "label": "Atomschutzbunker · Platz für über 100 % der Bevölkerung",
+        "at": "s+0.35",
+        "bar": 1.0,
+        "barLabel": "Schutzplatz-Deckungsgrad > 100 %"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.6,
+      "clipFrom": 17.58,
+      "rate": 0.92,
+      "bg": "v-px317505"
+    },
+    {
+      "id": "s008",
+      "cue": "v002",
+      "range": [
+        "@genug",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px384243"
+    },
+    {
+      "id": "s009",
+      "cue": "v003",
+      "range": [
+        0,
+        "@uberleben"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-schweiz-gfx",
+      "params": {
+        "mode": "europe-landlocked",
+        "kicker": "GEOGRAFIE · MITTELEUROPA",
+        "title": "Eingeklemmt zwischen\nGroßmächten",
+        "badges": [
+          [
+            "KEIN MEER",
+            "Reines Binnenland ohne eigenen Seehafen"
+          ],
+          [
+            "KEIN ÖL",
+            "Kaum eigene Bodenschätze oder Kohle"
+          ],
+          [
+            "4 SPRACHEN",
+            "Deutsch · Französisch · Italienisch · Rätoromanisch"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "BFS · Geografie und Fläche der Schweiz"
+      ]
+    },
+    {
+      "id": "s010",
+      "cue": "v003",
+      "range": [
+        "@uberleben",
+        "@verschiedene"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-terrain-schweiz",
+      "params": {
+        "to": [
+          8.22,
+          46.8
+        ],
+        "name": "Die Schweiz",
+        "wide": true,
+        "from": [
+          7.1,
+          47.45
+        ],
+        "title": "Schweiz",
+        "subtitle": "Mitten in den Alpen"
+      },
+      "sourceIds": [
+        "NOAA NCEI · ETOPO 2022 Global Relief Model"
+      ],
+      "transition": "atlas-dissolve",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.52
+    },
+    {
+      "id": "s011",
+      "cue": "v003",
+      "range": [
+        "@verschiedene",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 7.41,
+      "rate": 0.92,
+      "asset": "v-px318887"
+    },
+    {
+      "id": "s012",
+      "cue": "v004",
+      "range": [
+        0,
+        "@zu"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-landwasser"
+      },
+      "params": {
+        "title": "Glacier Express · Landwasserviadukt",
+        "side": "left"
+      },
+      "clipFrom": 5.93,
+      "rate": 0.92,
+      "bg": "v-px32147"
+    },
+    {
+      "id": "s013",
+      "cue": "v004",
+      "range": [
+        "@zu",
+        "@und#2"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px386668"
+    },
+    {
+      "id": "s014",
+      "cue": "v004",
+      "range": [
+        "@und#2",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px267171"
+    },
+    {
+      "id": "s015",
+      "cue": "v005",
+      "range": [
+        0,
+        "@denn"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bgDim": 0.28,
+      "chapterMark": "Die getarnte Festung",
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.58,
+      "params": {
+        "kicker": "KAPITEL 01",
+        "title": "Die getarnte Festung",
+        "subtitle": "Das Schweizer Réduit",
+        "place": "WELTKOMPASS / SCHWEIZ"
+      },
+      "clipFrom": 14.35,
+      "rate": 0.92,
+      "bg": "v-px318887"
+    },
+    {
+      "id": "s016",
+      "cue": "v005",
+      "range": [
+        "@denn",
+        "@sie"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 12.3,
+      "rate": 0.92,
+      "asset": "v-px318885"
+    },
+    {
+      "id": "s017",
+      "cue": "v005",
+      "range": [
+        "@sie",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.3,
+      "sourceIds": [],
+      "params": {
+        "kicker": "SCHWEIZ",
+        "value": "≈ 60 %",
+        "label": "Anteil des Alpenraums an der Landesfläche",
+        "at": "s+0.35",
+        "bar": 0.6,
+        "barLabel": "Gebirgsanteil an der Landesfläche"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.6,
+      "clipFrom": 18.79,
+      "rate": 0.92,
+      "bg": "v-px318415"
+    },
+    {
+      "id": "s018",
+      "cue": "v006",
+      "range": [
+        0,
+        "@umzingelt"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-terrain-schweiz",
+      "params": {
+        "to": [
+          8.56,
+          46.56
+        ],
+        "name": "Gotthardpass",
+        "wide": false,
+        "title": "Alpen-Réduit",
+        "subtitle": "Gotthardmassiv · 2.106 m"
+      },
+      "sourceIds": [
+        "NOAA NCEI · ETOPO 2022 Global Relief Model"
+      ],
+      "transition": "atlas-dissolve",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.52
+    },
+    {
+      "id": "s019",
+      "cue": "v006",
+      "range": [
+        "@umzingelt",
+        "@frankreich"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-gotthard-pass"
+      },
+      "params": {
+        "title": "Gotthardpass · Herz der Alpen",
+        "side": "right"
+      },
+      "clipFrom": 10.58,
+      "rate": 0.92,
+      "bg": "v-px319885"
+    },
+    {
+      "id": "s020",
+      "cue": "v006",
+      "range": [
+        "@frankreich",
+        "@also"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px83932"
+    },
+    {
+      "id": "s021",
+      "cue": "v006",
+      "range": [
+        "@also",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-gotthard-tunnel"
+      },
+      "params": {
+        "title": "Gotthardtunnel · Nordportal Göschenen",
+        "side": "right"
+      },
+      "clipFrom": 17.08,
+      "rate": 0.92,
+      "bg": "v-px318885"
+    },
+    {
+      "id": "s022",
+      "cue": "v007",
+      "range": [
+        0,
+        "@angriffs"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-schweiz-gfx",
+      "params": {
+        "mode": "reduit-cross-section"
+      },
+      "sourceIds": [
+        "HLS · Historisches Lexikon der Schweiz – Réduit"
+      ]
+    },
+    {
+      "id": "s023",
+      "cue": "v007",
+      "range": [
+        "@angriffs",
+        "@stadten"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px319885"
+    },
+    {
+      "id": "s024",
+      "cue": "v007",
+      "range": [
+        "@stadten",
+        "@dort"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px319856"
+    },
+    {
+      "id": "s025",
+      "cue": "v007",
+      "range": [
+        "@dort",
+        "@munitionslager"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-simplon-fortress"
+      },
+      "params": {
+        "title": "Festung Naters · Geschützstellung",
+        "side": "right"
+      },
+      "clipFrom": 11.94,
+      "rate": 0.92,
+      "bg": "v-px317506"
+    },
+    {
+      "id": "s026",
+      "cue": "v007",
+      "range": [
+        "@munitionslager",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px318887"
+    },
+    {
+      "id": "s027",
+      "cue": "v008",
+      "range": [
+        0,
+        "@wurden"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px28436"
+    },
+    {
+      "id": "s028",
+      "cue": "v008",
+      "range": [
+        "@wurden",
+        "@aufgemalte"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-villa-rose"
+      },
+      "params": {
+        "title": "Getarnter Bunker · Villa Rose (Gland)",
+        "side": "left"
+      },
+      "sfx": "paper",
+      "sfxOffset": 0.22,
+      "sfxGain": 0.55,
+      "clipFrom": 18.97,
+      "rate": 0.92,
+      "bg": "v-px317506"
+    },
+    {
+      "id": "s029",
+      "cue": "v008",
+      "range": [
+        "@aufgemalte",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-bunker-galmwald"
+      },
+      "params": {
+        "title": "Getarnter Betonbunker · Galmwald",
+        "side": "right"
+      },
+      "clipFrom": 16.68,
+      "rate": 0.92,
+      "bg": "v-px383161"
+    },
+    {
+      "id": "s030",
+      "cue": "v009",
+      "range": [
+        0,
+        "@passstra"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px147727"
+    },
+    {
+      "id": "s031",
+      "cue": "v009",
+      "range": [
+        "@passstra",
+        "@den#2"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.3,
+      "sourceIds": [],
+      "params": {
+        "kicker": "SCHWEIZ",
+        "value": "> 3.000",
+        "label": "Präparierte Brücken, Tunnel und Passstraßen im Kalten Krieg",
+        "at": "s+0.35"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.6,
+      "clipFrom": 16.53,
+      "rate": 0.92,
+      "bg": "v-px319885"
+    },
+    {
+      "id": "s032",
+      "cue": "v009",
+      "range": [
+        "@den#2",
+        "@knopfdruck"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-schoellenen"
+      },
+      "params": {
+        "title": "Schöllenenschlucht · Alpenübergang",
+        "side": "left"
+      },
+      "clipFrom": 11.88,
+      "rate": 0.92,
+      "bg": "v-px7033"
+    },
+    {
+      "id": "s033",
+      "cue": "v009",
+      "range": [
+        "@knopfdruck",
+        "@unpassierbar"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px32147"
+    },
+    {
+      "id": "s034",
+      "cue": "v009",
+      "range": [
+        "@unpassierbar",
+        "@ihr"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px83926"
+    },
+    {
+      "id": "s035",
+      "cue": "v009",
+      "range": [
+        "@ihr",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.45,
+      "rate": 0.92,
+      "asset": "v-px318885"
+    },
+    {
+      "id": "s036",
+      "cue": "v010",
+      "range": [
+        0,
+        "@aus"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px309705"
+    },
+    {
+      "id": "s037",
+      "cue": "v010",
+      "range": [
+        "@aus",
+        "@das"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.3,
+      "sourceIds": [],
+      "params": {
+        "kicker": "SCHWEIZ",
+        "value": "2014",
+        "label": "Rückbau der letzten dauerhaft installierten Sprengladungen",
+        "at": "s+0.35"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.6,
+      "clipFrom": 12.94,
+      "rate": 0.92,
+      "bg": "v-px29780"
+    },
+    {
+      "id": "s038",
+      "cue": "v010",
+      "range": [
+        "@das",
+        "@ein"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.54,
+      "rate": 0.92,
+      "asset": "v-px383840"
+    },
+    {
+      "id": "s039",
+      "cue": "v010",
+      "range": [
+        "@ein",
+        "@zahlen"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.47,
+      "rate": 0.92,
+      "asset": "v-px317505"
+    },
+    {
+      "id": "s040",
+      "cue": "v010",
+      "range": [
+        "@zahlen",
+        "@weihnachtsdekoration"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px318415"
+    },
+    {
+      "id": "s041",
+      "cue": "v010",
+      "range": [
+        "@weihnachtsdekoration",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 4.08,
+      "rate": 0.92,
+      "asset": "v-px319885"
+    },
+    {
+      "id": "s042",
+      "cue": "v011",
+      "range": [
+        0,
+        "@ein"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "HLS · Historisches Lexikon der Schweiz – Réduit"
+      ],
+      "params": {
+        "kicker": "SCHWEIZ",
+        "value": "> 500.000",
+        "label": "Soldaten im Kalten Krieg · Milizarmee & Réduit",
+        "at": "s+0.35"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.6,
+      "clipFrom": 17.14,
+      "rate": 0.92,
+      "bg": "v-px267171"
+    },
+    {
+      "id": "s043",
+      "cue": "v011",
+      "range": [
+        "@ein",
+        "@taucht"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px267172"
+    },
+    {
+      "id": "s044",
+      "cue": "v011",
+      "range": [
+        "@taucht",
+        "@und#3"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px13473"
+    },
+    {
+      "id": "s045",
+      "cue": "v011",
+      "range": [
+        "@und#3",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 5.9,
+      "rate": 0.92,
+      "asset": "v-px384244"
+    },
+    {
+      "id": "s046",
+      "cue": "v012",
+      "range": [
+        0,
+        "@und"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bgDim": 0.28,
+      "chapterMark": "Reich ohne Öl, reich ohne Meer",
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.58,
+      "params": {
+        "kicker": "KAPITEL 02",
+        "title": "Reich ohne Öl, reich ohne Meer",
+        "subtitle": "Vom armen Bergland zur Hochtechnologie",
+        "place": "WELTKOMPASS / SCHWEIZ"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "bg": "v-px383161"
+    },
+    {
+      "id": "s047",
+      "cue": "v012",
+      "range": [
+        "@und",
+        "@sogar"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px130471"
+    },
+    {
+      "id": "s048",
+      "cue": "v012",
+      "range": [
+        "@sogar",
+        "@armsten"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px27284"
+    },
+    {
+      "id": "s049",
+      "cue": "v012",
+      "range": [
+        "@armsten",
+        "@purem"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 5.17,
+      "rate": 0.92,
+      "asset": "v-px28436"
+    },
+    {
+      "id": "s050",
+      "cue": "v012",
+      "range": [
+        "@purem",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px44022"
+    },
+    {
+      "id": "s051",
+      "cue": "v013",
+      "range": [
+        0,
+        "@du"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px209132"
+    },
+    {
+      "id": "s052",
+      "cue": "v013",
+      "range": [
+        "@du",
+        "@bauen"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px262191"
+    },
+    {
+      "id": "s053",
+      "cue": "v013",
+      "range": [
+        "@bauen",
+        "@so"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px144362"
+    },
+    {
+      "id": "s054",
+      "cue": "v013",
+      "range": [
+        "@so",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-watchmaker-jura"
+      },
+      "params": {
+        "title": "Uhrmacherkunst · Vallée de Joux",
+        "side": "left"
+      },
+      "clipFrom": 5.78,
+      "rate": 0.92,
+      "bg": "v-px151868"
+    },
+    {
+      "id": "s055",
+      "cue": "v014",
+      "range": [
+        0,
+        "@aus"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-terrain-schweiz",
+      "params": {
+        "to": [
+          6.15,
+          46.2
+        ],
+        "name": "Genf & Jura",
+        "wide": false
+      },
+      "sourceIds": [
+        "NOAA NCEI · ETOPO 2022 Global Relief Model"
+      ],
+      "transition": "atlas-dissolve",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.52
+    },
+    {
+      "id": "s056",
+      "cue": "v014",
+      "range": [
+        "@aus",
+        "@strenge"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-geneva-jet"
+      },
+      "params": {
+        "title": "Genf · Wiege der Schweizer Uhrenindustrie",
+        "side": "left"
+      },
+      "clipFrom": 7.0,
+      "rate": 0.92,
+      "bg": "v-px44512"
+    },
+    {
+      "id": "s057",
+      "cue": "v014",
+      "range": [
+        "@strenge",
+        "@das#3"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px44509"
+    },
+    {
+      "id": "s058",
+      "cue": "v014",
+      "range": [
+        "@das#3",
+        "@langen"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px151868"
+    },
+    {
+      "id": "s059",
+      "cue": "v014",
+      "range": [
+        "@langen",
+        "@und#3"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 7.21,
+      "rate": 0.92,
+      "asset": "v-px318415"
+    },
+    {
+      "id": "s060",
+      "cue": "v014",
+      "range": [
+        "@und#3",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.68,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px209132"
+    },
+    {
+      "id": "s061",
+      "cue": "v015",
+      "range": [
+        0,
+        "@branche"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-roche-basel"
+      },
+      "params": {
+        "title": "Pharmastandort Basel · Roche-Türme",
+        "side": "right",
+        "focal": [
+          0.46,
+          0.34
+        ]
+      },
+      "clipFrom": 12.62,
+      "rate": 0.92,
+      "bg": "v-px13473"
+    },
+    {
+      "id": "s062",
+      "cue": "v015",
+      "range": [
+        "@branche",
+        "@wie"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px262189"
+    },
+    {
+      "id": "s063",
+      "cue": "v015",
+      "range": [
+        "@wie",
+        "@weltmarktfuhrer"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px45676"
+    },
+    {
+      "id": "s064",
+      "cue": "v015",
+      "range": [
+        "@weltmarktfuhrer",
+        "@finanzsektor"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.3,
+      "sourceIds": [],
+      "params": {
+        "kicker": "SCHWEIZ",
+        "value": "≈ 10 %",
+        "label": "Anteil des Finanzsektors an der Wirtschaftsleistung",
+        "at": "s+0.35",
+        "bar": 0.1,
+        "barLabel": "Finanzsektor · Rest: Industrie, Pharma & Dienste"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.6,
+      "clipFrom": 17.05,
+      "rate": 0.92,
+      "bg": "v-px13473"
+    },
+    {
+      "id": "s065",
+      "cue": "v015",
+      "range": [
+        "@finanzsektor",
+        "@aus#3"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px45678"
+    },
+    {
+      "id": "s066",
+      "cue": "v015",
+      "range": [
+        "@aus#3",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px7033"
+    },
+    {
+      "id": "s067",
+      "cue": "v016",
+      "range": [
+        0,
+        "@schweiz"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.3,
+      "sourceIds": [],
+      "params": {
+        "kicker": "SCHWEIZ",
+        "value": "1815",
+        "label": "Wiener Kongress · Anerkennung der bewaffneten Neutralität",
+        "at": "s+0.35"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.6,
+      "clipFrom": 19.47,
+      "rate": 0.92,
+      "bg": "v-px147727"
+    },
+    {
+      "id": "s068",
+      "cue": "v016",
+      "range": [
+        "@schweiz",
+        "@asche"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.87,
+      "rate": 0.92,
+      "asset": "v-px113104"
+    },
+    {
+      "id": "s069",
+      "cue": "v016",
+      "range": [
+        "@asche",
+        "@stabilitat"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-schweiz-gfx",
+      "params": {
+        "mode": "chf-stability"
+      },
+      "sourceIds": [
+        "EDA · Neutralität der Schweiz (Wiener Kongress 1815)"
+      ],
+      "bgDim": 0.35,
+      "clipFrom": 11.05,
+      "rate": 0.92,
+      "bg": "v-px267172"
+    },
+    {
+      "id": "s070",
+      "cue": "v016",
+      "range": [
+        "@stabilitat",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px44512"
+    },
+    {
+      "id": "s071",
+      "cue": "v017",
+      "range": [
+        0,
+        "@medianlohn"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-bahnhofstrasse"
+      },
+      "params": {
+        "title": "Bahnhofstrasse · Zürich",
+        "side": "right"
+      },
+      "clipFrom": 22.63,
+      "rate": 0.92,
+      "bg": "v-px384580"
+    },
+    {
+      "id": "s072",
+      "cue": "v017",
+      "range": [
+        "@medianlohn",
+        "@hartesten"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.3,
+      "sourceIds": [],
+      "params": {
+        "kicker": "SCHWEIZ",
+        "value": "≈ 6.800 CHF",
+        "label": "Brutto-Medianlohn pro Monat (Vollzeitstelle)",
+        "at": "s+0.35"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.6,
+      "clipFrom": 18.21,
+      "rate": 0.92,
+      "bg": "v-px383840"
+    },
+    {
+      "id": "s073",
+      "cue": "v017",
+      "range": [
+        "@hartesten",
+        "@ersten"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px47600"
+    },
+    {
+      "id": "s074",
+      "cue": "v017",
+      "range": [
+        "@ersten",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px47601"
+    },
+    {
+      "id": "s075",
+      "cue": "v018",
+      "range": [
+        0,
+        "@dir#2"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bgDim": 0.28,
+      "chapterMark": "Der Dreißig-Euro-Schock",
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.58,
+      "params": {
+        "kicker": "KAPITEL 03",
+        "title": "Der Dreißig-Euro-Schock",
+        "subtitle": "Warum trotzdem zehntausende bleiben",
+        "place": "WELTKOMPASS / SCHWEIZ"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "bg": "v-px17177"
+    },
+    {
+      "id": "s076",
+      "cue": "v018",
+      "range": [
+        "@dir#2",
+        "@glas"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px79907"
+    },
+    {
+      "id": "s077",
+      "cue": "v018",
+      "range": [
+        "@glas",
+        "@franken"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-schweiz-gfx",
+      "params": {
+        "mode": "zurich-receipt"
+      },
+      "bgDim": 0.25,
+      "sfx": "tick",
+      "sfxOffset": 0.6,
+      "sfxGain": 0.58,
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "bg": "v-px86799"
+    },
+    {
+      "id": "s078",
+      "cue": "v018",
+      "range": [
+        "@franken",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px384580"
+    },
+    {
+      "id": "s079",
+      "cue": "v019",
+      "range": [
+        0,
+        "@haarschnitt"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px15421"
+    },
+    {
+      "id": "s080",
+      "cue": "v019",
+      "range": [
+        "@haarschnitt",
+        "@ein#3"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-schweiz-gfx",
+      "params": {
+        "mode": "price-compare"
+      },
+      "bgDim": 0.35,
+      "sfx": "tick",
+      "sfxOffset": 0.4,
+      "sfxGain": 0.58,
+      "clipFrom": 6.16,
+      "rate": 0.92,
+      "bg": "v-px47600"
+    },
+    {
+      "id": "s081",
+      "cue": "v019",
+      "range": [
+        "@ein#3",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "BFS · Schweizerische Lohnstrukturerhebung (LSE)"
+      ],
+      "params": {
+        "kicker": "SCHWEIZ",
+        "value": "≈ 2.500 CHF",
+        "label": "Vollzeitplatz in einer Kindertagesstätte · pro Monat & Kind",
+        "at": "s+0.35"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.6,
+      "clipFrom": 7.33,
+      "rate": 0.92,
+      "bg": "v-px384769"
+    },
+    {
+      "id": "s082",
+      "cue": "v020",
+      "range": [
+        0,
+        "@grenze"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-terrain-schweiz",
+      "params": {
+        "to": [
+          9.17,
+          47.66
+        ],
+        "name": "Konstanz · Grenze",
+        "wide": false
+      },
+      "sourceIds": [
+        "NOAA NCEI · ETOPO 2022 Global Relief Model"
+      ],
+      "transition": "atlas-dissolve",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.52
+    },
+    {
+      "id": "s083",
+      "cue": "v020",
+      "range": [
+        "@grenze",
+        "@waldshut"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-grenze-konstanz"
+      },
+      "params": {
+        "title": "Grenzübergang Konstanz · Einkaufstourismus",
+        "side": "right"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "bg": "v-px32756"
+    },
+    {
+      "id": "s084",
+      "cue": "v020",
+      "range": [
+        "@waldshut",
+        "@einkaufstouristen"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px12379"
+    },
+    {
+      "id": "s085",
+      "cue": "v020",
+      "range": [
+        "@einkaufstouristen",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-zollamt-grenze"
+      },
+      "params": {
+        "title": "Zollgrenze · Deutschland – Schweiz",
+        "side": "right"
+      },
+      "clipFrom": 5.69,
+      "rate": 0.92,
+      "bg": "v-px1952"
+    },
+    {
+      "id": "s086",
+      "cue": "v021",
+      "range": [
+        0,
+        "@wenigsten"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px229465"
+    },
+    {
+      "id": "s087",
+      "cue": "v021",
+      "range": [
+        "@wenigsten",
+        "@ist"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px37427"
+    },
+    {
+      "id": "s088",
+      "cue": "v021",
+      "range": [
+        "@ist",
+        "@in"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.22,
+      "rate": 0.92,
+      "asset": "v-px267172"
+    },
+    {
+      "id": "s089",
+      "cue": "v021",
+      "range": [
+        "@in",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px44511"
+    },
+    {
+      "id": "s090",
+      "cue": "v022",
+      "range": [
+        0,
+        "@dafur"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-schweiz-gfx",
+      "params": {
+        "mode": "social-contract"
+      },
+      "bgDim": 0.35,
+      "clipFrom": 12.28,
+      "rate": 0.92,
+      "bg": "v-px384244"
+    },
+    {
+      "id": "s091",
+      "cue": "v022",
+      "range": [
+        "@dafur",
+        "@deine"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 7.71,
+      "rate": 0.92,
+      "asset": "v-px384580"
+    },
+    {
+      "id": "s092",
+      "cue": "v022",
+      "range": [
+        "@deine",
+        "@wie#2"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px143379"
+    },
+    {
+      "id": "s093",
+      "cue": "v022",
+      "range": [
+        "@wie#2",
+        "@belohnt"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px44510"
+    },
+    {
+      "id": "s094",
+      "cue": "v022",
+      "range": [
+        "@belohnt",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px384577"
+    },
+    {
+      "id": "s095",
+      "cue": "v023",
+      "range": [
+        0,
+        "@personlicher"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 17.0,
+      "rate": 0.92,
+      "asset": "v-px384243"
+    },
+    {
+      "id": "s096",
+      "cue": "v023",
+      "range": [
+        "@personlicher",
+        "@du#2"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px384769"
+    },
+    {
+      "id": "s097",
+      "cue": "v023",
+      "range": [
+        "@du#2",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px383840"
+    },
+    {
+      "id": "s098",
+      "cue": "v024",
+      "range": [
+        0,
+        "@polizeiliche"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bgDim": 0.28,
+      "chapterMark": "Tausend Regeln, direkte Macht",
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.58,
+      "params": {
+        "kicker": "KAPITEL 04",
+        "title": "Tausend Regeln, direkte Macht",
+        "subtitle": "Disziplin, Taktfahrplan und Volksabstimmung",
+        "place": "WELTKOMPASS / SCHWEIZ"
+      },
+      "clipFrom": 5.07,
+      "rate": 0.92,
+      "bg": "v-px384243"
+    },
+    {
+      "id": "s099",
+      "cue": "v024",
+      "range": [
+        "@polizeiliche",
+        "@kaufen"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 15.35,
+      "rate": 0.92,
+      "asset": "v-px384580"
+    },
+    {
+      "id": "s100",
+      "cue": "v024",
+      "range": [
+        "@kaufen",
+        "@und"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 12.17,
+      "rate": 0.92,
+      "asset": "v-px383840"
+    },
+    {
+      "id": "s101",
+      "cue": "v024",
+      "range": [
+        "@und",
+        "@kontrolleure"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px113104"
+    },
+    {
+      "id": "s102",
+      "cue": "v024",
+      "range": [
+        "@kontrolleure",
+        "@deiner"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 10.08,
+      "rate": 0.92,
+      "asset": "v-px384243"
+    },
+    {
+      "id": "s103",
+      "cue": "v024",
+      "range": [
+        "@deiner",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px384244"
+    },
+    {
+      "id": "s104",
+      "cue": "v025",
+      "range": [
+        0,
+        "@strikte"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 5.52,
+      "rate": 0.92,
+      "asset": "v-px7033"
+    },
+    {
+      "id": "s105",
+      "cue": "v025",
+      "range": [
+        "@strikte",
+        "@schon"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px317505"
+    },
+    {
+      "id": "s106",
+      "cue": "v025",
+      "range": [
+        "@schon",
+        "@disziplin"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px37825"
+    },
+    {
+      "id": "s107",
+      "cue": "v025",
+      "range": [
+        "@disziplin",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px263650"
+    },
+    {
+      "id": "s108",
+      "cue": "v026",
+      "range": [
+        0,
+        "@erreichen"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-sbb-clock"
+      },
+      "params": {
+        "title": "Schweizer Bahnhofsuhr · SBB-Takt",
+        "side": "left",
+        "focal": [
+          0.55,
+          0.32
+        ]
+      },
+      "sfx": "paper",
+      "sfxOffset": 0.22,
+      "sfxGain": 0.55,
+      "clipFrom": 6.98,
+      "rate": 0.92,
+      "bg": "v-px106537"
+    },
+    {
+      "id": "s109",
+      "cue": "v026",
+      "range": [
+        "@erreichen",
+        "@gilt"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.3,
+      "sourceIds": [],
+      "params": {
+        "kicker": "SCHWEIZ",
+        "value": "> 93 %",
+        "label": "Pünktlichkeit der SBB · ab 3 Minuten gilt ein Zug als verspätet",
+        "at": "s+0.35",
+        "bar": 0.93,
+        "barLabel": "Pünktlichkeitsquote (< 3 Min. Verspätung)"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.6,
+      "clipFrom": 6.33,
+      "rate": 0.92,
+      "bg": "v-px89480"
+    },
+    {
+      "id": "s110",
+      "cue": "v026",
+      "range": [
+        "@gilt",
+        "@er"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-sbb-train"
+      },
+      "params": {
+        "title": "Schweizer Bundesbahnen (SBB)",
+        "side": "left"
+      },
+      "clipFrom": 6.34,
+      "rate": 0.92,
+      "bg": "v-px263650"
+    },
+    {
+      "id": "s111",
+      "cue": "v026",
+      "range": [
+        "@er",
+        "@wenn"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px98669"
+    },
+    {
+      "id": "s112",
+      "cue": "v026",
+      "range": [
+        "@wenn",
+        "@ihn"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px89480"
+    },
+    {
+      "id": "s113",
+      "cue": "v026",
+      "range": [
+        "@ihn",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px106537"
+    },
+    {
+      "id": "s114",
+      "cue": "v027",
+      "range": [
+        0,
+        "@in"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-landsgemeinde"
+      },
+      "params": {
+        "title": "Direkte Demokratie · Landsgemeinde Glarus",
+        "side": "left"
+      },
+      "sfx": "paper",
+      "sfxOffset": 0.22,
+      "sfxGain": 0.55,
+      "clipFrom": 19.5,
+      "rate": 0.92,
+      "bg": "v-px29780"
+    },
+    {
+      "id": "s115",
+      "cue": "v027",
+      "range": [
+        "@in",
+        "@jahr"
+      ],
+      "label": false,
+      "kind": "document",
+      "asset": "p-stimmzettel",
+      "region": [
+        0.12,
+        0.22,
+        0.76,
+        0.24
+      ],
+      "highlight": "scan",
+      "sfx": "paper",
+      "sfxOffset": 0.2,
+      "sfxGain": 0.58
+    },
+    {
+      "id": "s116",
+      "cue": "v027",
+      "range": [
+        "@jahr",
+        "@uber"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "Bundeskanzlei · Abstimmung vom 11. März 2012 – Vorlage Nr. 557"
+      ],
+      "params": {
+        "kicker": "SCHWEIZ",
+        "value": "4× / Jahr",
+        "label": "Regelmäßige Volksabstimmungen direkt per Postumschlag",
+        "at": "s+0.35"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.6,
+      "clipFrom": 13.42,
+      "rate": 0.92,
+      "bg": "v-px147727"
+    },
+    {
+      "id": "s117",
+      "cue": "v027",
+      "range": [
+        "@uber",
+        "@daruber"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.61,
+      "rate": 0.92,
+      "asset": "v-px29780"
+    },
+    {
+      "id": "s118",
+      "cue": "v027",
+      "range": [
+        "@daruber",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 5.8,
+      "rate": 0.92,
+      "asset": "v-px130471"
+    },
+    {
+      "id": "s119",
+      "cue": "v028",
+      "range": [
+        0,
+        "@durfte"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-terrain-schweiz",
+      "params": {
+        "to": [
+          7.45,
+          46.95
+        ],
+        "name": "Bern · Bundeshaus",
+        "wide": false
+      },
+      "sourceIds": [
+        "NOAA NCEI · ETOPO 2022 Global Relief Model"
+      ],
+      "transition": "atlas-dissolve",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.52
+    },
+    {
+      "id": "s120",
+      "cue": "v028",
+      "range": [
+        "@durfte",
+        "@erhoht"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.43,
+      "rate": 0.92,
+      "asset": "v-px384577"
+    },
+    {
+      "id": "s121",
+      "cue": "v028",
+      "range": [
+        "@erhoht",
+        "@der#2"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 4.88,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px45676"
+    },
+    {
+      "id": "s122",
+      "cue": "v028",
+      "range": [
+        "@der#2",
+        "@schwachen"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-schweiz-gfx",
+      "params": {
+        "mode": "referendum-2012"
+      },
+      "sourceIds": [
+        "Bundeskanzlei · Abstimmung vom 11. März 2012 – Vorlage Nr. 557"
+      ],
+      "bgDim": 0.35,
+      "sfx": "tick",
+      "sfxOffset": 0.5,
+      "sfxGain": 0.58,
+      "clipFrom": 18.18,
+      "rate": 0.92,
+      "bg": "v-px7033"
+    },
+    {
+      "id": "s123",
+      "cue": "v028",
+      "range": [
+        "@schwachen",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px263767"
+    },
+    {
+      "id": "s124",
+      "cue": "v029",
+      "range": [
+        0,
+        "@steuern"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-bundeshaus"
+      },
+      "params": {
+        "title": "Bundeshaus & Bundesplatz · Bern",
+        "side": "left"
+      },
+      "sfx": "paper",
+      "sfxOffset": 0.22,
+      "sfxGain": 0.55,
+      "clipFrom": 13.56,
+      "rate": 0.92,
+      "bg": "v-px318415"
+    },
+    {
+      "id": "s125",
+      "cue": "v029",
+      "range": [
+        "@steuern",
+        "@land"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 7.1,
+      "rate": 0.92,
+      "asset": "v-px147727"
+    },
+    {
+      "id": "s126",
+      "cue": "v029",
+      "range": [
+        "@land",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "asset": "v-px7472"
+    },
+    {
+      "id": "s127",
+      "cue": "v030",
+      "range": [
+        0,
+        "@ist"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bgDim": 0.28,
+      "chapterMark": "Die Insel mitten in Europa",
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.58,
+      "params": {
+        "kicker": "KAPITEL 05",
+        "title": "Die Insel mitten in Europa",
+        "subtitle": "Neutralität, Bilaterale und Wachstum",
+        "place": "WELTKOMPASS / SCHWEIZ"
+      },
+      "clipFrom": 12.18,
+      "rate": 0.92,
+      "bg": "v-px319856"
+    },
+    {
+      "id": "s128",
+      "cue": "v030",
+      "range": [
+        "@ist",
+        "@einen"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-schweiz-gfx",
+      "params": {
+        "mode": "eu-island",
+        "kicker": "EUROPAPOLITIK",
+        "title": "Eine Insel mitten\nin der EU",
+        "badges": [
+          [
+            "KEIN EU-MITGLIED",
+            "Kein Euro · kein Sitz in Brüssel"
+          ],
+          [
+            "BILATERALE VERTRÄGE",
+            "Hunderte Einzelabkommen sichern den Handel"
+          ],
+          [
+            "> 50 % EXPORTE",
+            "Gehen direkt in die Europäische Union"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "EDA · Europapolitik & Bilaterale Abkommen"
+      ]
+    },
+    {
+      "id": "s129",
+      "cue": "v030",
+      "range": [
+        "@einen",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 5.5,
+      "rate": 0.92,
+      "asset": "v-px44509"
+    },
+    {
+      "id": "s130",
+      "cue": "v031",
+      "range": [
+        0,
+        "@exporte"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-terrain-schweiz",
+      "params": {
+        "to": [
+          7.59,
+          47.56
+        ],
+        "name": "Basel · Dreiländereck",
+        "wide": false
+      },
+      "sourceIds": [
+        "NOAA NCEI · ETOPO 2022 Global Relief Model"
+      ],
+      "transition": "atlas-dissolve",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.52
+    },
+    {
+      "id": "s131",
+      "cue": "v031",
+      "range": [
+        "@exporte",
+        "@bilateralen"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "BAZG · Außenhandelsstatistik"
+      ],
+      "params": {
+        "kicker": "SCHWEIZ",
+        "value": "> 50 %",
+        "label": "Anteil aller Schweizer Warenexporte in die Europäische Union",
+        "at": "s+0.35",
+        "bar": 0.52,
+        "barLabel": "Exporte in den EU-Binnenmarkt"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.6,
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "bg": "v-px134902"
+    },
+    {
+      "id": "s132",
+      "cue": "v031",
+      "range": [
+        "@bilateralen",
+        "@der"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px1952"
+    },
+    {
+      "id": "s133",
+      "cue": "v031",
+      "range": [
+        "@der",
+        "@uber#3"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-basel-sbb"
+      },
+      "params": {
+        "title": "Bahnhof Basel SBB · Grenzgänger-Drehkreuz",
+        "side": "right"
+      },
+      "clipFrom": 8.59,
+      "rate": 0.92,
+      "bg": "v-px7472"
+    },
+    {
+      "id": "s134",
+      "cue": "v031",
+      "range": [
+        "@uber#3",
+        "@grenzganger"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.3,
+      "sourceIds": [],
+      "params": {
+        "kicker": "SCHWEIZ",
+        "value": "> 300.000",
+        "label": "Deutsche Staatsbürger mit festem Wohnsitz in der Schweiz",
+        "at": "s+0.35"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.6,
+      "clipFrom": 6.61,
+      "rate": 0.92,
+      "bg": "v-px134902"
+    },
+    {
+      "id": "s135",
+      "cue": "v031",
+      "range": [
+        "@grenzganger",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.84,
+      "rate": 0.84,
+      "asset": "v-px12379"
+    },
+    {
+      "id": "s136",
+      "cue": "v032",
+      "range": [
+        0,
+        "@letzten"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-zurich-limmat"
+      },
+      "params": {
+        "title": "Zürich · Wachsende Metropole",
+        "side": "left"
+      },
+      "clipFrom": 11.33,
+      "rate": 0.92,
+      "bg": "v-px267171"
+    },
+    {
+      "id": "s137",
+      "cue": "v032",
+      "range": [
+        "@letzten",
+        "@menschen"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.3,
+      "sourceIds": [],
+      "params": {
+        "kicker": "SCHWEIZ",
+        "value": "> 9 Mio.",
+        "label": "Ständige Wohnbevölkerung der Schweiz",
+        "at": "s+0.35"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.6,
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "bg": "v-px41828"
+    },
+    {
+      "id": "s138",
+      "cue": "v032",
+      "range": [
+        "@menschen",
+        "@und#4"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px120697"
+    },
+    {
+      "id": "s139",
+      "cue": "v032",
+      "range": [
+        "@und#4",
+        "@neutralitat"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px121409"
+    },
+    {
+      "id": "s140",
+      "cue": "v032",
+      "range": [
+        "@neutralitat",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.36,
+      "rate": 0.92,
+      "asset": "v-px13473"
+    },
+    {
+      "id": "s141",
+      "cue": "v033",
+      "range": [
+        0,
+        "@sie"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 5.74,
+      "rate": 0.92,
+      "asset": "v-px383161"
+    },
+    {
+      "id": "s142",
+      "cue": "v033",
+      "range": [
+        "@sie",
+        "@mangel"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 5.81,
+      "rate": 0.92,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px262191"
+    },
+    {
+      "id": "s143",
+      "cue": "v033",
+      "range": [
+        "@mangel",
+        "@gegossen"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 5.91,
+      "rate": 0.92,
+      "asset": "v-px319856"
+    },
+    {
+      "id": "s144",
+      "cue": "v033",
+      "range": [
+        "@gegossen",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-zermatt-chalets"
+      },
+      "params": {
+        "title": "Walliser Chalets · Schweizer Alpen",
+        "side": "left"
+      },
+      "clipFrom": 11.34,
+      "rate": 0.92,
+      "bg": "v-px383161"
+    },
+    {
+      "id": "s145",
+      "cue": "v034",
+      "range": [
+        0,
+        "@wegen"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-terrain-schweiz",
+      "params": {
+        "to": [
+          8.22,
+          46.8
+        ],
+        "name": "Schweizer Alpen",
+        "wide": true
+      },
+      "sourceIds": [
+        "NOAA NCEI · ETOPO 2022 Global Relief Model"
+      ],
+      "transition": "atlas-dissolve",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.52
+    },
+    {
+      "id": "s146",
+      "cue": "v034",
+      "range": [
+        "@wegen",
+        "@schweiz"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 12.2,
+      "rate": 0.92,
+      "asset": "v-px317505"
+    },
+    {
+      "id": "s147",
+      "cue": "v034",
+      "range": [
+        "@schweiz",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.17,
+      "rate": 0.92,
+      "asset": "v-px386668"
+    },
+    {
+      "id": "s148",
+      "cue": "v035",
+      "range": [
+        0,
+        "@und"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.35,
+      "rate": 0.92,
+      "asset": "v-px229465"
+    },
+    {
+      "id": "s149",
+      "cue": "v035",
+      "range": [
+        "@und",
+        "@da"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.62,
+      "rate": 0.92,
+      "asset": "v-px267171"
+    },
+    {
+      "id": "s150",
+      "cue": "v035",
+      "range": [
+        "@da",
+        "@wissen"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-grindelwald-chalet"
+      },
+      "params": {
+        "title": "Schweizer Chalet vor der Eigernordwand",
+        "side": "left"
+      },
+      "clipFrom": 19.35,
+      "rate": 0.92,
+      "bg": "v-px267172"
+    },
+    {
+      "id": "s151",
+      "cue": "v035",
+      "range": [
+        "@wissen",
+        "@und#3"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.46,
+      "rate": 0.92,
+      "asset": "v-px317506"
+    },
+    {
+      "id": "s152",
+      "cue": "v035",
+      "range": [
+        "@und#3",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 20.05,
+      "rate": 0.92,
+      "asset": "v-px318887"
+    }
+  ],
+  "captions": {
+    "mode": "none"
+  },
+  "music": {
+    "status": "ready",
+    "preset": "channel-default",
+    "volume": 0.135,
+    "name": "Real Life",
+    "file": "audio/documentary/schweiz/greenrocketaudio-real-life-612733.mp3",
+    "rights": "greenrocketaudio · Pixabay Content License",
+    "where": [
+      "https://pixabay.com/music/search/612733/"
+    ],
+    "brief": "Ruhige, lizenzfreie Dokumentationsmusik (Clean-Playlist, kein Content-ID)"
+  }
+}

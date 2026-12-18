@@ -1,0 +1,14 @@
+{
+  "firstCue": "v044",
+  "lastCue": "v047",
+  "title": "Islands Verwandtschafts-App",
+  "opening": {
+    "kicker": "ÍSLENDINGABÓK · 2013",
+    "headline": ["Date geplant.", "Verwandt?"],
+    "shots": [
+      { "shot": "s115", "offset": 1.5, "seconds": 1.3 },
+      { "shot": "s113", "offset": 0.8, "seconds": 1.1 }
+    ],
+    "label": "Symbolbild"
+  }
+}

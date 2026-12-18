@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Thumbnail EP01 — Stille Muster (High-CTR)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1280px; height: 720px; overflow: hidden;
+    background: #141923;
+    font-family: Inter, 'Segoe UI', Arial, sans-serif;
+  }
+  .canvas {
+    position: relative; width: 1280px; height: 720px; overflow: hidden;
+    /* Nền xám than xanh sâu có chiều sâu, sáng tách rõ trên YouTube Dark Mode */
+    background:
+      radial-gradient(ellipse 68% 82% at 28% 52%, #232D3F 0%, #161C27 58%, #10151E 100%);
+  }
+
+  /* Chân dung người thật (Pixabay #4133121) đặt bên phải, giữ sáng rõ con mắt & đường viền mặt */
+  .portrait-wrap {
+    position: absolute;
+    right: -40px;
+    top: -12px;
+    width: 760px;
+    height: 750px;
+    /* Tách mềm mép trái vào nền xám than, giữ nguyên độ sáng sắc nét bên phải */
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.45) 16%, #000 38%, #000 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.45) 16%, #000 38%, #000 100%);
+  }
+  .portrait {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 54% 26%;
+    /* Tông màu trầm lạnh kiểu báo chí điện ảnh, tăng tương phản để tách nổi rõ trên Dark Mode */
+    filter: saturate(0.42) contrast(1.16) brightness(1.04);
+  }
+  /* Phủ tối nhẹ góc dưới phải để badge thời lượng 6:39 của YouTube nằm gọn trên vùng sạch */
+  .bottom-right-vignette {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 340px;
+    height: 160px;
+    background: radial-gradient(ellipse at 100% 100%, rgba(12,16,24,0.82) 0%, transparent 72%);
+    pointer-events: none;
+    z-index: 2;
+  }
+
+  /* Cụm nội dung bên trái chiếm ~56% chiều ngang */
+  .left {
+    position: absolute;
+    left: 52px;
+    top: 0;
+    bottom: 0;
+    width: 710px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    z-index: 4;
+  }
+
+  /* Nhãn cảnh báo phóng to gấp ~2.2 lần bản cũ, đọc tức thì ở 160px */
+  .badge {
+    display: inline-block;
+    padding: 15px 30px;
+    border-radius: 8px;
+    background: #EF4444;
+    color: #FFFFFF;
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+  }
+
+  /* Bong bóng tin nhắn thật (nền trắng kem sáng nổi bật trên Dark Mode) */
+  .bubble {
+    position: relative;
+    width: 100%;
+    padding: 36px 42px 26px 44px;
+    border-radius: 26px;
+    border-top-left-radius: 6px;
+    background: #F8F9FA;
+    color: #111111;
+    box-shadow:
+      0 26px 60px rgba(0, 0, 0, 0.58),
+      0 2px 0 rgba(255, 255, 255, 0.9) inset;
+  }
+  /* Đuôi bong bóng tin nhắn WhatsApp/SMS thật phía trên bên trái */
+  .bubble::before {
+    content: "";
+    position: absolute;
+    left: -20px;
+    top: 0;
+    width: 24px;
+    height: 28px;
+    background: #F8F9FA;
+    clip-path: polygon(100% 0, 0 0, 100% 100%);
+  }
+
+  .msg {
+    font-family: Inter, 'Segoe UI', Arial, sans-serif;
+    font-size: 74px;
+    font-weight: 900;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    color: #111111;
+  }
+  .hl {
+    color: #DC2626;
+    text-decoration: underline;
+    text-decoration-color: #EF4444;
+    text-decoration-thickness: 8px;
+    text-underline-offset: 10px;
+  }
+  .time {
+    margin-top: 10px;
+    text-align: right;
+    font-size: 23px;
+    font-weight: 600;
+    color: #6B7280;
+    letter-spacing: 0.03em;
+  }
+
+  /* Viền trong siêu mảnh sáng nhẹ giúp tách khung rõ trên nền đen YouTube Dark Mode */
+  .frame-edge {
+    position: absolute;
+    inset: 0;
+    border: 2px solid rgba(255, 255, 255, 0.10);
+    pointer-events: none;
+    z-index: 10;
+  }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="portrait-wrap">
+      <img class="portrait" src="thumb-portrait.jpg" alt="">
+    </div>
+    <div class="bottom-right-vignette"></div>
+
+    <div class="left">
+      <div class="badge">5 WARNSIGNALE</div>
+      <div class="bubble">
+        <div class="msg">„Du bist einfach <span class="hl">zu empfindlich</span>.“</div>
+        <div class="time">22:14</div>
+      </div>
+    </div>
+
+    <div class="frame-edge"></div>
+  </div>
+</body>
+</html>

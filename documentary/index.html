@@ -1,10 +1,11 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <title>Documentary player</title>
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="player.css">
+<link rel="stylesheet" href="portrait.css">
 </head>
 <body>
 <div id="stage">
@@ -35,7 +36,9 @@
 <script>
   window.DOC_GFX = window.DOC_GFX || {};
   (function () {
-    var s = (window.QUIZ_DATA && window.QUIZ_DATA.doc && window.QUIZ_DATA.doc.scripts) || [];
+    var doc = window.QUIZ_DATA && window.QUIZ_DATA.doc;
+    if (doc && doc.portrait) document.write('<script src="profiles/weltkompass/graphics/shorts-layouts.js"><\/script>');
+    var s = (doc && doc.scripts) || [];
     for (var i = 0; i < s.length; i++) if (/^\.\.\/[\w.\/-]+\.js$/.test(s[i])) document.write('<script src="' + s[i] + '"><\/script>');
   })();
 </script>

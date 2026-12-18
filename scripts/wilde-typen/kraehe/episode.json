@@ -1,0 +1,17 @@
+{
+  "episodeId": "kraehe",
+  "channelId": "wilde-typen",
+  "title": "Die Krähe – Die nachtragendste Mafia der Natur",
+  "language": "de-DE",
+  "assets": {
+    "flock": {"file":"images/documentary/kraehe/broll/flock.mp4","broll":{"pixabay":21944}},
+    "perch": {"file":"images/documentary/kraehe/broll/perch.mp4","broll":{"pixabay":110695}},
+    "call": {"file":"images/documentary/kraehe/broll/call.mp4","broll":{"pixabay":135785}},
+    "young": {"file":"images/documentary/kraehe/broll/young.mp4","broll":{"pixabay":301805}},
+    "forage": {"file":"images/documentary/kraehe/broll/forage.mp4","broll":{"pixabay":237806}},
+    "city": {"file":"images/documentary/kraehe/broll/city.mp4","broll":{"pixabay":334182}},
+    "eye": {"file":"images/documentary/kraehe/broll/eye.mp4","broll":{"pixabay":208240}},
+    "cars": {"file":"images/documentary/kraehe/broll/cars.mp4","broll":{"pixabay":1052}},
+    "light": {"file":"images/documentary/kraehe/broll/light.mp4","broll":{"pixabay":94174}}
+  }
+}

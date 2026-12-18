@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<title>WeltKompass · Norwegen</title>
+<style>
+  @font-face {
+    font-family: Anton;
+    src: url('../../../../fonts/kinetic-editorial/anton-latin.woff2') format('woff2');
+    font-display: block;
+  }
+  @font-face {
+    font-family: Montserrat;
+    src: url('../../svalbard-reindeer/graphics/montserrat-latin-700.woff2') format('woff2');
+    font-weight: 700;
+    font-display: block;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0c1a2a; }
+  main { position: relative; width: 1080px; height: 1920px; overflow: hidden; isolation: isolate; color: white; }
+  img { position: absolute; inset: 0 0 auto; width: 100%; height: 1335px; object-fit: cover; }
+  main[data-cover='svalbard-reindeer'] img { object-position: 34% center; }
+  main[data-cover='berg-lemming'] img { object-position: center 31%; filter: brightness(1.11) saturate(1.09); }
+  .shade {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(12, 26, 42, .62), transparent 20%, transparent 43%,
+      rgba(12, 26, 42, .49) 55%, #0c1a2a 70%);
+  }
+  .label {
+    position: absolute; top: 121px; left: 95px; right: 95px; margin: 0;
+    display: flex; align-items: center; gap: 17px;
+    font: 700 33px/1.1 Montserrat, sans-serif; letter-spacing: .13em;
+    text-shadow: 0 2px 12px #0c1a2a;
+  }
+  .label::before { content: ''; display: block; width: 31px; height: 5px; background: #ffd600; }
+  h1 {
+    position: absolute; top: 1086px; left: 80px; right: 80px; margin: 0;
+    display: grid; gap: 29px; text-align: center; white-space: nowrap;
+    font: 400 157px/.98 Anton, Impact, sans-serif; letter-spacing: .009em;
+    text-shadow: 0 8px 26px #07111b;
+  }
+  h1 span:last-child { color: #ffd600; }
+  a.credit {
+    position: absolute; left: 94px; right: 94px; bottom: 117px; text-align: center;
+    font: 700 22px/1.2 Montserrat, sans-serif; color: #ced8e4; text-decoration: none;
+  }
+</style>
+<main aria-labelledby="headline">
+  <img>
+  <div class="shade"></div>
+  <p class="label"></p>
+  <h1 id="headline"><span></span><span></span></h1>
+  <a class="credit"></a>
+</main>
+<script>
+  const covers = {
+    'svalbard-reindeer': {
+      label: 'SVALBARD-RENTIER',
+      lines: ['RUND GEGEN', 'DIE KÄLTE'],
+      file: '../../../../images/documentary/svalbard-reindeer/thumbnail/reindeer-photo.jpg',
+      alt: 'Svalbard-Rentier auf der Tundra',
+      credit: 'Foto · Vsevolod Rudyi · CC BY 4.0 · Ausschnitt',
+      source: 'https://commons.wikimedia.org/wiki/File:Rangifer_tarandus_platyrhynchus_399575419.jpg',
+    },
+    'berg-lemming': {
+      label: 'BERGLEMMING',
+      lines: ['KLEIN.', 'ABER LAUT.'],
+      file: '../../../../images/documentary/berg-lemming/hook.jpg',
+      alt: 'Berglemming zwischen Felsen',
+      credit: 'Foto · Mouagip · CC0 · Ausschnitt',
+      source: 'https://commons.wikimedia.org/wiki/File:Berglemming_2.JPG',
+    },
+  };
+  const key = new URLSearchParams(location.search).get('cover') || 'svalbard-reindeer';
+  const cover = covers[key];
+  document.querySelector('main').dataset.cover = key;
+  document.querySelector('.label').textContent = cover.label;
+  document.querySelectorAll('h1 span').forEach((line, index) => { line.textContent = cover.lines[index]; });
+  const photo = document.querySelector('img');
+  photo.src = cover.file;
+  photo.alt = cover.alt;
+  const credit = document.querySelector('.credit');
+  credit.textContent = cover.credit;
+  credit.href = cover.source;
+</script>
+</html>

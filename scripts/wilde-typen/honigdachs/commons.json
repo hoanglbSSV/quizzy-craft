@@ -1,0 +1,98 @@
+[
+ {
+  "id": "p-tail-up",
+  "titles": [
+   "Honey Badger (Mellivora capensis) (17181070118).jpg"
+  ],
+  "label": "Schwanz hoch, läuft (nach dem Aufwachen)",
+  "brief": "Honigdachs"
+ },
+ {
+  "id": "p-look-up",
+  "titles": [
+   "Mellivora capensis ssp. capensis.jpg"
+  ],
+  "label": "sitzt, schaut nach oben",
+  "brief": "Honigdachs"
+ },
+ {
+  "id": "p-side-walk",
+  "titles": [
+   "Ratel (Mellivora capensis) (52115937962).jpg"
+  ],
+  "label": "Seitenprofil gehend (Freisteller)",
+  "brief": "Honigdachs"
+ },
+ {
+  "id": "p-front-low",
+  "titles": [
+   "Honey Badger.jpg"
+  ],
+  "label": "frontal, geduckt, Blick in Kamera",
+  "brief": "Honigdachs"
+ },
+ {
+  "id": "p-road-grass",
+  "titles": [
+   "Ratel (Mellivora capensis) (52545666782).jpg"
+  ],
+  "label": "läuft am Grasrand",
+  "brief": "Honigdachs"
+ },
+ {
+  "id": "p-boss",
+  "titles": [
+   "Ratel (Mellivora capensis) (52752410576).jpg"
+  ],
+  "label": "frontal, Augen leuchten – Endgegner",
+  "brief": "Honigdachs"
+ },
+ {
+  "id": "p-road-cross",
+  "titles": [
+   "Ratel (Mellivora capensis) crossing the road ... (52719717021).jpg"
+  ],
+  "label": "überquert die Straße",
+  "brief": "Honigdachs"
+ },
+ {
+  "id": "p-toward",
+  "titles": [
+   "Ratel (Mellivora capensis) (52996834422).jpg"
+  ],
+  "label": "kommt auf Kamera zu",
+  "brief": "Honigdachs"
+ },
+ {
+  "id": "p-dry-grass",
+  "titles": [
+   "Ratel (Mellivora capensis) (54043837631).jpg"
+  ],
+  "label": "im trockenen Gras, Nacken/Rücken",
+  "brief": "Honigdachs"
+ },
+ {
+  "id": "p-pair-riverbed",
+  "titles": [
+   "Ratels (Mellivora capensis) pair in Timbavati dry riverbed ... (52488410060).jpg"
+  ],
+  "label": "Paar im trockenen Flussbett",
+  "brief": "Honigdachs"
+ },
+ {
+  "id": "p-bush-away",
+  "titles": [
+   "Honey Badger Kruger South Africa.jpg"
+  ],
+  "label": "im Busch, Kruger",
+  "brief": "Honigdachs"
+ },
+ {
+  "id": "p-burrow",
+  "titles": [
+   "Honey badger lying on hole - DPLA - f7d262216fb1c05de4ffdff40338e5cb.jpg"
+  ],
+  "label": "im Bau (Nickerchen)",
+  "brief": "Honigdachs"
+ }
+]

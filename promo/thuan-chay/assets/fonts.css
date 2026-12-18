@@ -1,0 +1,8 @@
+/* Montserrat (Google Fonts, OFL – fonts/montserrat/OFL.txt), bản variable đủ dấu tiếng Việt, tải cục bộ */
+@font-face {
+  font-family: 'Montserrat';
+  src: url('../../../fonts/montserrat/Montserrat-VF.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}

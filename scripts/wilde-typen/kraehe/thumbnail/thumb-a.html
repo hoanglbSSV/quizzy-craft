@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Wilde Typen · Die Krähe · Die Mafia der Natur!</title>
+  <link rel="stylesheet" href="../../schnabeltier/thumbnail/thumb.css">
+  <style>
+    :root {
+      --photo: url('../../../../images/documentary/kraehe/commons/front.jpg');
+      --photo-height: 2350px;
+      --crop-x: -250px;
+      --crop-y: 692px;
+      --subject-x: 49%;
+      --subject-y: 56%;
+      --eye-x: 48%;
+      --eye-y: 53%;
+      --headline-size: 151px;
+      --accent-size: 181px;
+    }
+    .blur { background: radial-gradient(ellipse at 70% 65%, #8f9d87, #4e584a 46%, #1d241f 82%); }
+    .sharp { mask-image: radial-gradient(ellipse 54% 26% at 49% 60%, #000 43%, transparent 100%); }
+    .badge-photo { background-image: url('../../../../images/documentary/kraehe/commons/flight.jpg'); }
+    .badge-photo::after { content: '✓'; background: #745006; }
+    .badge span { text-transform: uppercase; }
+  </style>
+</head>
+<body>
+  <div class="photo blur"></div>
+  <div class="photo sharp"></div>
+  <div class="photo lift"></div>
+  <div class="shade"></div>
+  <h1 class="headline"><span class="accent">Die Mafia</span><span>der Natur!</span></h1>
+  <div class="badge"><div class="badge-photo"></div><div><span>Vergessen?</span><span class="answer">Niemals!</span></div></div>
+</body>
+</html>

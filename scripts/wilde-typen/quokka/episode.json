@@ -1,0 +1,23 @@
+{
+  "episodeId": "quokka",
+  "channelId": "wilde-typen",
+  "title": "Der Quokka – Süßestes Tier, dunkelster Trick",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/quokka/audio",
+  "cueGaps": { "c01": 0.16, "c02": 0.22, "c03": 0.20, "c04": 0.36, "c05": 0.0 },
+  "outroSeconds": 0.16,
+  "music": { "file": "out/wilde-typen/quokka/audio/music-mixed.mp3", "bpm": 110, "volume": 0.14 },
+  "assets": {
+    "quokka_forest": { "file": "images/documentary/quokka/broll/quokka_forest.mp4", "credit": "md579 · Pixabay", "broll": { "pixabay": 81445 } },
+    "fox_hunt": { "file": "images/documentary/quokka/broll/fox_hunt.mp4", "credit": "mds524680 · Pixabay", "broll": { "pixabay": 70862 } },
+    "fox_stalk": { "file": "images/documentary/quokka/broll/fox_stalk.mp4", "credit": "MustaKor · Pixabay", "broll": { "pixabay": 273307 } }
+  },
+  "shortsBeats": [
+    { "tag": "pop", "cue": "c01", "at": "@Dieses", "db": -17 },
+    { "tag": "whoosh", "cue": "c03", "at": "@Raubtier", "db": -17 },
+    { "tag": "COMEDY_DROP", "cue": "c03", "at": "@Statt", "db": -17 },
+    { "tag": "thud", "cue": "c03", "at": "@fallen", "db": -17 },
+    { "tag": "COMEDY_DROP", "cue": "c05", "at": "@Immerhin", "db": -17 },
+    { "tag": "ding", "cue": "c05", "at": "@Selfie", "db": -17 }
+  ]
+}

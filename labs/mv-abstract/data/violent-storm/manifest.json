@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "slug": "violent-storm",
+  "title": "VIOLENT STORM",
+  "subtitle": "ABSTRACT STORM TELEMETRY // 01",
+  "dataDir": "labs/mv-abstract/data/violent-storm",
+  "audio": {
+    "master": "labs/mv/MV_1/VIOLENT STORM MP3.mp3",
+    "music": "labs/mv/MV_1/VIOLENT STORM MP3 [music].mp3",
+    "vocals": "labs/mv/MV_1/VIOLENT STORM MP3 [vocals].mp3"
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60
+  },
+  "seed": 73129,
+  "timingStatus": "draft"
+}

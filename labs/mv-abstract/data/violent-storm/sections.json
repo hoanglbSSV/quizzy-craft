@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "slug": "violent-storm",
+  "status": "aligned-stem",
+  "note": "Cấu trúc đo trực tiếp từ năng lượng music stem + vocal stem, tách rõ các đoạn cao trào Drop (0:45-1:12, 1:44-2:12, 2:42-3:08).",
+  "sections": [
+    { "id": "v1",    "label": "Verse I",          "mood": "verse",  "start": 0.0,   "end": 13.7  },
+    { "id": "p1",    "label": "Pre-Chorus I",     "mood": "pre",    "start": 13.7,  "end": 24.5  },
+    { "id": "i1",    "label": "Build",            "mood": "inst",   "start": 24.5,  "end": 27.5  },
+    { "id": "c1",    "label": "Chorus I",         "mood": "chorus", "start": 27.5,  "end": 45.1  },
+    { "id": "drop1", "label": "Storm Drop I",     "mood": "drop",   "start": 45.1,  "end": 72.0  },
+    { "id": "b1",    "label": "Aftermath",        "mood": "inst",   "start": 72.0,  "end": 75.6  },
+    { "id": "v1b",   "label": "Verse I (Reprise)","mood": "verse",  "start": 75.6,  "end": 88.8  },
+    { "id": "p1b",   "label": "Pre-Chorus II",    "mood": "pre",    "start": 88.8,  "end": 102.1 },
+    { "id": "c1b",   "label": "Chorus II // Drop","mood": "drop",   "start": 102.1, "end": 132.6 },
+    { "id": "v2",    "label": "Verse II // Seismic","mood": "verse2","start": 132.6, "end": 146.8 },
+    { "id": "p2",    "label": "Final Build",      "mood": "pre",    "start": 146.8, "end": 160.6 },
+    { "id": "drop2", "label": "Final Cataclysm",  "mood": "drop",   "start": 160.6, "end": 188.0 },
+    { "id": "outro", "label": "Outro",            "mood": "outro",  "start": 188.0, "end": 195.2653 }
+  ]
+}

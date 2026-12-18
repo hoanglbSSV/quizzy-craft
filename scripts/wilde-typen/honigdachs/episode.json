@@ -1,0 +1,177 @@
+{
+ "_note": "Manifest tối thiểu để dùng documentary/tools/pixabay.mjs (search/sheet/fetch). Kế hoạch shot đầy đủ sẽ bổ sung sau.",
+ "episodeId": "honigdachs",
+ "channelId": "wilde-typen",
+ "language": "de-DE",
+ "format": "portrait",
+ "assets": {
+  "v-px173139": {
+   "file": "images/documentary/honigdachs/broll/px173139.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 173139,
+    "match": "✓ hook c01 – rắn hổ mang bạnh cổ, nền tối (4K)"
+   }
+  },
+  "v-px7217": {
+   "file": "images/documentary/honigdachs/broll/px7217.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 7217,
+    "match": "✓ c03 – rắn lục sừng (Cerastes, sa mạc châu Phi), cận mắt"
+   }
+  },
+  "v-px7454": {
+   "file": "images/documentary/honigdachs/broll/px7454.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 7454,
+    "match": "✓ c03 – rắn lục sừng, toàn thân trên cát"
+   }
+  },
+  "v-px81447": {
+   "file": "images/documentary/honigdachs/broll/px81447.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 81447,
+    "match": "✓ c03 – rắn cuộn trên cát (4K)"
+   }
+  },
+  "v-px118221": {
+   "file": "images/documentary/honigdachs/broll/px118221.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 118221,
+    "match": "✓ c02 – hai sư tử cái đi trên thảo nguyên"
+   }
+  },
+  "v-px261073": {
+   "file": "images/documentary/honigdachs/broll/px261073.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 261073,
+    "match": "✓ c02 – sư tử cái + con, đồng cỏ có keo"
+   }
+  },
+  "v-px258584": {
+   "file": "images/documentary/honigdachs/broll/px258584.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 258584,
+    "match": "✓ c02 – linh cẩu đốm đi giữa bụi khô"
+   }
+  },
+  "v-px81456": {
+   "file": "images/documentary/honigdachs/broll/px81456.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 81456,
+    "match": "✓ c02 – linh cẩu uống nước (4K)"
+   }
+  },
+  "v-px111138": {
+   "file": "images/documentary/honigdachs/broll/px111138.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 111138,
+    "match": "✓ c06 – báo hoa mai nằm trên cành cây"
+   }
+  },
+  "v-px286878": {
+   "file": "images/documentary/honigdachs/broll/px286878.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 286878,
+    "match": "✓ c06 – báo nhìn thẳng ('fassungslos')"
+   }
+  },
+  "v-px111243": {
+   "file": "images/documentary/honigdachs/broll/px111243.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 111243,
+    "match": "✓ c06/c02 – bóng báo lúc hoàng hôn"
+   }
+  },
+  "v-px32093": {
+   "file": "images/documentary/honigdachs/broll/px32093.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 32093,
+    "match": "✓ c04 – tổ ong hoang trong hốc cây (4K)"
+   }
+  },
+  "v-px136407": {
+   "file": "images/documentary/honigdachs/broll/px136407.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 136407,
+    "match": "✓ c04 – tổ ong treo lộ thiên"
+   }
+  },
+  "v-px14816": {
+   "file": "images/documentary/honigdachs/broll/px14816.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 14816,
+    "match": "✓ c04 – đàn ong phủ kín tổ, cận"
+   }
+  },
+  "v-px34720": {
+   "file": "images/documentary/honigdachs/broll/px34720.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 34720,
+    "match": "✓ c04 – đàn ong bám cành"
+   }
+  },
+  "v-px267062": {
+   "file": "images/documentary/honigdachs/broll/px267062.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 267062,
+    "match": "✓ c04 – ong trên sáp/ấu trùng"
+   }
+  },
+  "v-px267036": {
+   "file": "images/documentary/honigdachs/broll/px267036.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 267036,
+    "match": "✓ c04 – ong trên sáp mật chảy"
+   }
+  },
+  "v-px292151": {
+   "file": "images/documentary/honigdachs/broll/px292151.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 292151,
+    "match": "✓ c02/c07 – voi + keo lúc hoàng hôn (4K)"
+   }
+  },
+  "v-px256955": {
+   "file": "images/documentary/honigdachs/broll/px256955.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 256955,
+    "match": "✓ c07 – thảo nguyên rộng có keo (4K)"
+   }
+  },
+  "v-px204990": {
+   "file": "images/documentary/honigdachs/broll/px204990.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 204990,
+    "match": "✓ c03 – mặt trời mọc trên đồng bằng ('vài tiếng sau', 4K)"
+   }
+  },
+  "v-px26315": {
+   "file": "images/documentary/honigdachs/broll/px26315.mp4",
+   "video": true,
+   "broll": {
+    "pixabay": 26315,
+    "match": "✓ c07 – chó Dackel lông dài trên cỏ (cắt bỏ mép trên có xe)"
+   }
+  }
+ }
+}

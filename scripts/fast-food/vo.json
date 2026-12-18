@@ -1,0 +1,34 @@
+{
+  "title": "FAST FOOD – Cái giá của sự tiện lợi (demo 30 giây đầu)",
+  "language": "vi",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "total": 30,
+  "rate": 5.0,
+  "scenes": [
+    { "id": "s01-fast-food", "label": "01 FAST + FOOD" },
+    { "id": "s02-cam-do", "label": "02 CÁM DỖ", "startsWithClip": "vo-03", "lead": 0.25 }
+  ],
+  "clips": [
+    {
+      "id": "vo-01",
+      "file": "audio/fast-food/vo-01.wav",
+      "at": 0.4,
+      "text": "Trong nhịp sống hiện đại, khi thời gian ngày càng trở nên quý giá, thức ăn nhanh – fast food – dần trở thành lựa chọn quen thuộc của nhiều người."
+    },
+    {
+      "id": "vo-02",
+      "file": "audio/fast-food/vo-02.wav",
+      "gap": 0.35,
+      "text": "Từ hamburger, pizza, khoai tây chiên đến gà rán, nước ngọt và các loại bánh kẹo, tất cả đều hấp dẫn bởi hương vị đậm đà, sự tiện lợi và khả năng đáp ứng nhanh chóng nhu cầu ăn uống."
+    },
+    {
+      "id": "vo-03",
+      "file": "audio/fast-food/vo-03.wav",
+      "gap": 0.5,
+      "minAt": 17.2,
+      "text": "Thế nhưng, đằng sau sự hấp dẫn ấy là những vấn đề đáng lo ngại. Khi trở thành thói quen tiêu thụ thường xuyên, thức ăn nhanh có thể góp phần gây mất cân bằng dinh dưỡng và làm gia tăng nhiều nguy cơ đối với sức khỏe."
+    }
+  ]
+}

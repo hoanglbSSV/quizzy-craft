@@ -1,0 +1,33 @@
+{
+  "episodeId": "schuhschnabel",
+  "channelId": "wilde-typen",
+  "title": "Der Schuhschnabel – Ein lebender Dinosaurier?",
+  "language": "de-DE",
+  "cueGaps": { "c01": 0.14, "c02": 0.18, "c03": 0.49, "c04": 0.49 },
+  "outroSeconds": 0.38,
+  "music": {
+    "file": "audio/wilde-typen/schuhschnabel/ovrsoull-investigative-pulse-454726.mp3",
+    "volume": 0.18
+  },
+  "assets": {
+    "ueno": {
+      "file": "images/documentary/schuhschnabel/broll/ueno.mp4",
+      "credit": "Nesnad · CC BY-SA 3.0"
+    },
+    "bow": {
+      "file": "images/documentary/schuhschnabel/broll/bow.mp4",
+      "credit": "Peter Handke · CC0 1.0"
+    },
+    "clatter": {
+      "file": "images/documentary/schuhschnabel/broll/clatter.mp4",
+      "credit": "Peter Handke · CC0 1.0"
+    }
+  },
+  "shortsBeats": [
+    { "tag": "whoosh", "cue": "c02", "at": "@Und", "db": -18 },
+    { "tag": "thud", "cue": "c03", "at": "@blitzschnell", "db": -16 },
+    { "tag": "COMEDY_DROP", "cue": "c04", "at": "@Das" },
+    { "tag": "COMEDY_DROP", "cue": "c05", "at": "@Ein" },
+    { "tag": "pop", "cue": "c05", "at": "@verbeugen", "db": -18 }
+  ]
+}

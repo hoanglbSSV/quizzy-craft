@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xem thử · Wilde Typen</title>
+  <style>
+    :root { color-scheme: dark; font: 16px/1.4 system-ui, sans-serif; }
+    body { margin: 0; color: #fff8ec; background: #100e0b; }
+    main { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; min-height: 480px; height: 100dvh; }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding: 10px 12px 0; }
+    nav a { color: inherit; text-decoration: none; border: 1px solid #ffffff38; border-radius: 20px; padding: 5px 14px; }
+    nav a[aria-current] { background: #ffd600; color: #161005; border-color: transparent; }
+    iframe { width: 100%; height: 100%; border: 0; pointer-events: none; }
+    footer { display: grid; justify-items: center; padding: 0 12px 12px; }
+    audio { width: min(100%, 480px); }
+    p { margin: 0 0 6px; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Chọn tập">
+      <a href="?episode=wombat" data-episode="wombat">Der Wombat</a>
+      <a href="?episode=waschbaer" data-episode="waschbaer">Der Waschbär</a>
+      <a href="?episode=capybara" data-episode="capybara">Capybara</a>
+      <a href="?episode=koala" data-episode="koala">Der Koala</a>
+      <a href="?episode=quokka" data-episode="quokka">Der Quokka</a>
+      <a href="?episode=schuhschnabel" data-episode="schuhschnabel">Der Schuhschnabel</a>
+    </nav>
+    <iframe title="Khung hình dọc Wilde Typen"></iframe>
+    <footer>
+      <p id="status" role="status">Đang tải bản xem thử…</p>
+      <audio aria-label="Phát bản xem thử và tua thời gian" controls preload="auto" hidden></audio>
+    </footer>
+  </main>
+  <script>
+    const selected = new URLSearchParams(location.search).get('episode');
+    const episodes = [...document.querySelectorAll('[data-episode]')];
+    const activeEpisode = episodes.find(link => link.dataset.episode === selected) ?? episodes[0];
+    const slug = activeEpisode.dataset.episode;
+    const frame = document.querySelector('iframe');
+    const audio = document.querySelector('audio');
+    const status = document.querySelector('#status');
+    const output = `../../out/wilde-typen/${slug}`;
+    activeEpisode.setAttribute('aria-current', 'page');
+    document.title = activeEpisode.textContent + ' · Wilde Typen';
+    let pending = false;
+    let ready = false;
+    let last = -1;
+
+    async function draw() {
+      if (!ready || pending) return;
+      const time = audio.ended ? frame.contentWindow.__quizTotalSeconds : audio.currentTime;
+      if (time === last) return;
+      pending = true;
+      last = time;
+      try {
+        await frame.contentWindow.__snapTo(last * 1000);
+      } finally {
+        pending = false;
+        if (audio.paused) requestAnimationFrame(draw);
+      }
+    }
+
+    function tick() {
+      requestAnimationFrame(tick);
+      if (!audio.paused) draw();
+    }
+
+    function showControls() {
+      if (!ready || audio.readyState < HTMLMediaElement.HAVE_METADATA) return;
+      status.hidden = true;
+      audio.hidden = false;
+    }
+
+    for (const event of ['seeking', 'seeked', 'pause', 'ended']) audio.addEventListener(event, draw);
+    audio.addEventListener('loadedmetadata', showControls);
+    function mixError() {
+      status.hidden = false;
+      status.textContent = 'Thiếu bản mix. Chạy lệnh --audio-only trong README của tập.';
+    }
+    audio.addEventListener('error', mixError);
+    frame.addEventListener('load', async () => {
+      if (!frame.getAttribute('src')) return;
+      try {
+        const player = frame.contentWindow;
+        if (!player.__quizReady) throw new Error('Thiếu dữ liệu dựng');
+        await player.__quizReady;
+        player.document.querySelector('#review').style.display = 'none';
+        const fit = () => {
+          const scale = Math.min(player.innerWidth / 1080, player.innerHeight / 1920);
+          const stage = player.document.querySelector('#stage');
+          stage.style.transform = `scale(${scale})`;
+          stage.style.left = `${(player.innerWidth - 1080 * scale) / 2}px`;
+        };
+        player.addEventListener('resize', fit);
+        fit();
+        ready = true;
+        showControls();
+        requestAnimationFrame(tick);
+      } catch {
+        status.textContent = 'Mở trang qua server của repo sau khi chạy lệnh build trong README.';
+      }
+    });
+    frame.src = `../../documentary/index.html?data=out/wilde-typen/${slug}/${slug}.js&t=0`;
+    fetch(`${output}/${slug}_mix.wav`)
+      .then(response => {
+        if (!response.ok) throw new Error('Thiếu bản mix');
+        return response.arrayBuffer();
+      })
+      .then(bytes => { audio.src = URL.createObjectURL(new Blob([bytes], { type: 'audio/wav' })); })
+      .catch(mixError);
+  </script>
+</body>
+</html>

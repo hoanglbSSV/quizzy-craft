@@ -1,0 +1,14 @@
+{
+  "voice": {
+    "c01": { "end": 2.66, "cuts": [] },
+    "c02": { "end": 10.55, "cuts": [[2.56, 2.87], [6.68, 6.96], [7.94, 8.18]] },
+    "c03": { "end": 9.78, "cuts": [[1.58, 1.81], [4.00, 4.36], [7.93, 8.15]] },
+    "c04": { "end": 9.76, "cuts": [[2.10, 2.30], [5.48, 5.90]] },
+    "c05": { "end": 8.055, "cuts": [[3.44, 3.60], [6.40, 6.59]] }
+  },
+  "music": {
+    "source": "audio/wilde-typen/honigdachs/backgroundmusicmaster-sneaky-mischief-382647.mp3",
+    "sourceBpm": 117.5,
+    "targetBpm": 112
+  }
+}

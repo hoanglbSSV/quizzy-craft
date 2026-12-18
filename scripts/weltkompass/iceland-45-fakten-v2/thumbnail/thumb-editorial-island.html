@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="de">
+<meta charset="UTF-8">
+<title>WeltKompass 01 · Island (Editorial Thumbnail)</title>
+<style>
+  @font-face {
+    font-family: "Anton";
+    src: url("../../../../fonts/kinetic-editorial/anton-latin.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: "Barlow Condensed";
+    src: url("../../../../fonts/impossible-hour/barlow-condensed-latin-700-normal.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    width: 1280px;
+    height: 720px;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #0b0f16;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .thumb {
+    position: relative;
+    width: 1280px;
+    height: 720px;
+    display: grid;
+    grid-template-columns: 640px 640px;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .panel {
+    position: relative;
+    width: 640px;
+    height: 720px;
+    overflow: hidden;
+    background: #0e131b;
+  }
+
+  .panel img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* Left half: Active Icelandic volcanic eruption with glowing lava fountain under twilight sky */
+  .photo-left {
+    object-position: 52% 40%;
+    transform: scale(1.08) translateY(-18px);
+    transform-origin: 52% 42%;
+    filter: contrast(1.10) saturate(1.06) brightness(1.02);
+  }
+
+  /* Right half: Peaceful snowy Vík í Mýrdal coastal village, red-roofed church & Reynisfjall cliff */
+  .photo-right {
+    object-position: 66% 52%;
+    transform: scale(1.05) translateY(-10px);
+    transform-origin: 66% 50%;
+    filter: contrast(1.10) saturate(1.14) brightness(0.97);
+  }
+
+  /* Subtle icy blue-white Nordic tone on village side */
+  .panel-right::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(190, 222, 248, 0.08) 0%, rgba(16, 32, 52, 0.06) 100%);
+    pointer-events: none;
+  }
+
+  /* Crisp 3px dark vertical center divider */
+  .divider {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 3px;
+    transform: translateX(-50%);
+    background: #0b0f16;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.40);
+    z-index: 20;
+  }
+
+  /* Smooth dark semi-transparent gradient along lower-left and bottom third */
+  .scrim {
+    position: absolute;
+    inset: 0;
+    z-index: 15;
+    pointer-events: none;
+    background:
+      linear-gradient(
+        180deg,
+        rgba(8, 12, 18, 0) 0%,
+        rgba(8, 12, 18, 0) 52%,
+        rgba(8, 12, 18, 0.28) 74%,
+        rgba(8, 12, 18, 0.72) 100%
+      ),
+      radial-gradient(
+        ellipse 66% 68% at 15% 88%,
+        rgba(8, 12, 18, 0.88) 0%,
+        rgba(8, 12, 18, 0.66) 44%,
+        rgba(8, 12, 18, 0.16) 76%,
+        rgba(8, 12, 18, 0) 100%
+      );
+  }
+
+  /* Top-left clean editorial red badge */
+  .kicker {
+    position: absolute;
+    top: 28px;
+    left: 34px;
+    z-index: 30;
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 18px 8px;
+    background: #D32F2F;
+    color: #ffffff;
+    font-family: "Barlow Condensed", Impact, sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 1;
+    letter-spacing: 0.085em;
+    text-transform: uppercase;
+    border-radius: 3px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45), 0 1px 3px rgba(0, 0, 0, 0.58);
+  }
+
+  /* Main headline positioned lower-left to center-left, keeping bottom-right clear for 21:40 badge */
+  .headline {
+    position: absolute;
+    left: 34px;
+    bottom: 46px;
+    z-index: 30;
+    margin: 0;
+    font-family: "Anton", Impact, sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    line-height: 0.94;
+    letter-spacing: 0.02em;
+    text-align: left;
+  }
+
+  .line-1 {
+    display: block;
+    color: #ffffff;
+    font-size: 118px;
+    text-shadow:
+      0 8px 26px rgba(0, 0, 0, 0.82),
+      0 2px 8px rgba(0, 0, 0, 0.94);
+  }
+
+  .line-2 {
+    display: block;
+    margin-top: 8px;
+    color: #FFC107;
+    font-size: 134px;
+    line-height: 0.90;
+    text-shadow:
+      0 10px 28px rgba(0, 0, 0, 0.84),
+      0 2px 8px rgba(0, 0, 0, 0.95);
+  }
+</style>
+<main class="thumb">
+  <section class="panel panel-left">
+    <img class="photo-left" src="../../../../images/documentary/iceland-45-fakten-v2/thumbnail/fagradalsfjall-lava.jpg" alt="Aktiver Vulkanausbruch auf Island mit glühender Lavafontäne">
+  </section>
+  <section class="panel panel-right">
+    <img class="photo-right" src="../../../../images/documentary/iceland-45-fakten-v2/thumbnail/vik-winter-village.jpg" alt="Verschneites Küstendorf Vík í Mýrdal mit roter Kirche und Steilküste auf Island">
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="kicker">FEUER &amp; EIS</div>
+  <h1 class="headline">
+    <span class="line-1">LEBEN AUF</span>
+    <span class="line-2">VULKANEN?</span>
+  </h1>
+</main>
+</html>

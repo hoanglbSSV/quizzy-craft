@@ -1,0 +1,77 @@
+﻿<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SFinance Huế · Reels</title>
+  <link rel="stylesheet" href="../fast-food/assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" aria-label="Video SFinance Huế">
+    <section id="hook" class="scene">
+      <img class="shot" src="assets/img_circle.jpg" alt="Đội SFinance Huế ngồi thành vòng tròn">
+      <div class="grade hook-grade"></div>
+      <div class="hook-copy">
+        <p class="hook-lead">CUỐI NĂM</p>
+        <h1 class="hook-question">CẦN VỐN?</h1>
+      </div>
+    </section>
+
+    <section id="lineup" class="scene">
+      <img class="shot lineup-shot" src="assets/img_lineup.jpg" alt="Đội SFinance Huế giơ nắm đấm">
+      <div class="team-split">
+        <div class="split-left"><img class="shot" src="assets/img_lineup.jpg" alt=""></div>
+        <div class="split-right"><img class="shot" src="assets/img_lineup.jpg" alt=""></div>
+      </div>
+      <div class="grade lineup-grade"></div>
+      <div class="lineup-copy">
+        <p class="lineup-lead">CÓ TEAM</p>
+        <h2 class="lineup-name">SFINANCE <em>HUẾ</em></h2>
+        <p class="lineup-service">Hỗ trợ tài chính tiêu dùng</p>
+      </div>
+    </section>
+
+    <section id="limit" class="scene">
+      <img class="shot" src="assets/img_stairs.jpg" alt="Đội SFinance Huế cầm quạt 100 triệu">
+      <div class="grade limit-grade"></div>
+      <div class="limit-copy">
+        <p class="limit-lead">HẠN MỨC ĐẾN</p>
+        <div class="amount"><strong>100</strong><span>TRIỆU</span></div>
+        <p class="eligibility">Hạn mức theo hồ sơ được duyệt</p>
+      </div>
+    </section>
+
+    <section id="benefits" class="scene">
+      <img class="shot" src="assets/img_stairs.jpg" alt="Các thành viên SFinance Huế trên bậc thang">
+      <div class="grade benefits-grade"></div>
+      <ul class="benefit-list">
+        <li>Chuẩn bị <strong>CCCD</strong></li>
+        <li><strong>Không thế chấp</strong> tài sản</li>
+        <li><strong>Có thể giải ngân trong ngày</strong><small>Sau khi hồ sơ được duyệt</small></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="scene">
+      <img class="shot" src="assets/img_stairs.jpg" alt="Đội SFinance Huế trên cầu thang">
+      <div class="grade contact-grade"></div>
+      <div class="contact-copy">
+        <h2>SFINANCE <em>HUẾ</em></h2>
+        <p class="contact-action">NHẮN TIN NGAY <span aria-hidden="true">↗</span></p>
+        <p class="contact-sub">Kiểm tra hạn mức miễn phí</p>
+        <p class="url">sfinance.com.vn</p>
+      </div>
+    </section>
+    <div id="impact" aria-hidden="true"></div>
+  </main>
+
+  <div id="review" hidden>
+    <button id="play" type="button">Phát xem thử</button>
+    <input id="seek" type="range" min="0" value="0" step="0.0166667" aria-label="Vị trí phát">
+    <output id="time" for="seek"></output>
+  </div>
+
+  <script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

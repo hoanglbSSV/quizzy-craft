@@ -1,0 +1,24 @@
+{
+  "river": {
+    "file": "images/documentary/schnabeltier/broll/tidbinbilla.mp4",
+    "cache": "tidbinbilla.webm",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/36/Platypus.ogv/Platypus.ogv.720p.vp9.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Platypus.ogv",
+    "credit": "Jim Buzbee",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "from": 28,
+    "length": 12
+  },
+  "aquarium": {
+    "file": "images/documentary/schnabeltier/broll/sydney.mp4",
+    "cache": "sydney.ogv",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/d/db/Ornithorhynchus_anatinus_-Sydney_Aquarium%2C_Sydney%2C_Australia_-swimming-6a.ogv",
+    "page": "https://commons.wikimedia.org/wiki/File:Ornithorhynchus_anatinus_-Sydney_Aquarium,_Sydney,_Australia_-swimming-6a.ogv",
+    "credit": "TheNickster",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "from": 47,
+    "length": 26
+  }
+}

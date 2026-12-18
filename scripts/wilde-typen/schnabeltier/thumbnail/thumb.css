@@ -1,0 +1,87 @@
+@font-face {
+  font-family: Anton;
+  src: url('../../../../fonts/kinetic-editorial/anton-latin.woff2') format('woff2');
+  font-display: block;
+}
+
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0d0b08; }
+body { font-family: Anton, Impact, sans-serif; }
+
+.photo {
+  position: absolute;
+  inset: 0;
+  background: var(--photo) var(--crop-x) var(--crop-y) / auto var(--photo-height) no-repeat;
+}
+.blur { filter: blur(14px) brightness(.76) saturate(1.05); transform: scale(1.035); }
+.sharp {
+  mask-image: radial-gradient(ellipse 68% 37% at var(--subject-x) var(--subject-y), #000 55%, transparent 100%);
+  filter: contrast(1.12) saturate(1.09);
+}
+.lift {
+  mask-image: radial-gradient(ellipse 21% 11% at var(--eye-x) var(--eye-y), #000 28%, transparent 100%);
+  filter: brightness(1.18) contrast(1.1) saturate(1.07);
+}
+.shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #0009, #0003 35%, transparent 51%, transparent 69%, #0008);
+}
+.headline {
+  position: absolute;
+  inset: 302px 30px auto;
+  margin: 0;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: var(--headline-size);
+  font-weight: 400;
+  line-height: 1.05;
+}
+.headline span {
+  display: block;
+  white-space: nowrap;
+  -webkit-text-stroke: 22px #000;
+  paint-order: stroke fill;
+  text-shadow: 0 15px #000, 0 26px 50px #000b;
+  color: #fff;
+}
+.headline span + span { margin-top: 24px; }
+.headline .accent { color: #ffd600; font-size: var(--accent-size); }
+
+.badge {
+  position: absolute;
+  left: 62px;
+  top: 1398px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 15px 45px 15px 15px;
+  border-radius: 150px;
+  background: #0a0806df;
+  box-shadow: 0 16px 50px #0009;
+}
+.badge-photo {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  box-sizing: border-box;
+  border: 8px solid #ffd600;
+  border-radius: 50%;
+  background: url('duck.jpg') center / cover;
+}
+.badge-photo::after {
+  content: '✕';
+  position: absolute;
+  right: -12px;
+  bottom: -8px;
+  width: 68px;
+  height: 68px;
+  box-sizing: border-box;
+  border: 6px solid #0a0806;
+  border-radius: 50%;
+  background: #e8401c;
+  color: white;
+  font: 700 41px/56px Arial, sans-serif;
+  text-align: center;
+}
+.badge span { display: block; color: white; font-size: 65px; line-height: 1; }
+.badge .answer { margin-top: 4px; color: #ffd600; font-size: 94px; }

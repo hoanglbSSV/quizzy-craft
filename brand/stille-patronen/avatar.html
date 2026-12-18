@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Avatar — Stille Patronen (800x800)</title>
+<style>
+  @font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('../../fonts/kinetic-editorial/plus-jakarta-sans-latin.woff2') format('woff2');
+    font-weight: 200 800;
+    font-display: block;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 800px; height: 800px; overflow: hidden;
+    background: #0F1419;
+  }
+  .canvas {
+    position: relative;
+    width: 800px; height: 800px; overflow: hidden;
+    background: radial-gradient(circle at 42% 36%, #182028 0%, #0F1419 58%, #0A0E12 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  /* Vân nhiễu film grain rất nhẹ */
+  .grain {
+    position: absolute; inset: 0; pointer-events: none; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.09'/%3E%3C/svg%3E");
+  }
+  /* Vòng tròn mờ tinh tế định vị vùng cắt tròn YouTube */
+  .ring {
+    position: absolute; inset: 56px; border-radius: 50%;
+    border: 1.5px solid rgba(255, 255, 255, 0.10);
+    pointer-events: none;
+  }
+  .mark {
+    position: relative; z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 38px;
+    transform: translateX(-10px);
+  }
+  /* Vạch dọc đỏ cảnh báo #E53935 bên trái chữ SP — đồng bộ vạch đỏ trên thumbnail */
+  .red-bar {
+    width: 24px;
+    height: 278px;
+    background: #E53935;
+    flex: none;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+  }
+  .letters {
+    font-family: 'Plus Jakarta Sans', Inter, 'Segoe UI', Arial, sans-serif;
+    font-size: 320px;
+    font-weight: 800;
+    line-height: 0.86;
+    letter-spacing: -0.055em;
+    color: #FFFFFF;
+    text-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+  }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="grain"></div>
+    <div class="ring"></div>
+    <div class="mark">
+      <div class="red-bar"></div>
+      <div class="letters">SP</div>
+    </div>
+  </div>
+</body>
+</html>

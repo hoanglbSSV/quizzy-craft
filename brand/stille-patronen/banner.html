@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Banner — Stille Patronen (2560x1440)</title>
+<style>
+  @font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('../../fonts/kinetic-editorial/plus-jakarta-sans-latin.woff2') format('woff2');
+    font-weight: 200 800;
+    font-display: block;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 2560px; height: 1440px; overflow: hidden;
+    background: #0F1419;
+  }
+  .canvas {
+    position: relative;
+    width: 2560px; height: 1440px; overflow: hidden;
+    background: #0F1419;
+  }
+  /* Ảnh thật đen trắng cửa kính đọng mưa (Pixabay #6243559) */
+  .photo {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: grayscale(100%) contrast(1.20) brightness(0.72);
+    opacity: 0.58;
+  }
+  /* Kéo tối mạnh ở chính giữa & bốn mép về xám đen than #0F1419 để chữ nổi sắc nét tuyệt đối */
+  .scrim {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 52% 42% at 50% 50%, rgba(15, 20, 25, 0.92) 0%, rgba(15, 20, 25, 0.72) 58%, rgba(15, 20, 25, 0.42) 100%),
+      linear-gradient(180deg, rgba(15, 20, 25, 0.78) 0%, rgba(15, 20, 25, 0.16) 28%, rgba(15, 20, 25, 0.16) 72%, rgba(15, 20, 25, 0.84) 100%);
+  }
+  .grain {
+    position: absolute; inset: 0; pointer-events: none; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.07'/%3E%3C/svg%3E");
+  }
+  /* Vùng an toàn YouTube (Mobile + Desktop + TV): 1546x423px nằm chính giữa */
+  .safe {
+    position: absolute;
+    left: 50%; top: 50%;
+    transform: translate(-50%, -50%);
+    width: 1500px; height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    z-index: 3;
+    padding: 0 36px;
+  }
+  .title-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 32px;
+  }
+  .red-accent {
+    width: 11px;
+    height: 92px;
+    background: #E53935;
+    flex: none;
+  }
+  .title {
+    font-family: 'Plus Jakarta Sans', Inter, 'Segoe UI', Arial, sans-serif;
+    font-size: 98px;
+    font-weight: 800;
+    line-height: 1.0;
+    letter-spacing: 0.22em;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    text-shadow: 0 10px 32px rgba(0, 0, 0, 0.65);
+    padding-left: 0.22em;
+  }
+  .divider {
+    width: 112px;
+    height: 4px;
+    background: #E53935;
+    margin: 28px 0 24px;
+  }
+  .subtitle {
+    font-family: 'Plus Jakarta Sans', Inter, 'Segoe UI', Arial, sans-serif;
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: 0.04em;
+    color: #CBD5E1;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.72);
+  }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="photo" src="banner-rain.jpg" alt="">
+    <div class="scrim"></div>
+    <div class="grain"></div>
+    <div class="safe">
+      <div class="title-row">
+        <div class="red-accent"></div>
+        <div class="title">STILLE PATRONEN</div>
+      </div>
+      <div class="divider"></div>
+      <div class="subtitle">Psychologie van manipulatie, narcisme &amp; relaties</div>
+    </div>
+  </div>
+</body>
+</html>

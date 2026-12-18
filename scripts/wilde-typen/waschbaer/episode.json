@@ -1,0 +1,87 @@
+{
+  "title": "Der Waschbär – Deutschlands frechster Einbrecher",
+  "channelId": "wilde-typen",
+  "language": "de-DE",
+  "assets": {
+    "climb": {
+      "file": "images/documentary/waschbaer/broll/climb.mp4",
+      "broll": {
+        "pixabay": 81448
+      }
+    },
+    "feeding": {
+      "file": "images/documentary/waschbaer/broll/feeding.mp4",
+      "broll": {
+        "pixabay": 30922
+      }
+    },
+    "rest": {
+      "file": "images/documentary/waschbaer/broll/rest.mp4",
+      "broll": {
+        "pixabay": 190276
+      }
+    },
+    "sniff": {
+      "file": "images/documentary/waschbaer/broll/sniff.mp4",
+      "broll": {
+        "pixabay": 314637
+      }
+    },
+    "reach": {
+      "file": "images/documentary/waschbaer/broll/reach.mp4",
+      "broll": {
+        "pixabay": 30232
+      }
+    },
+    "traffic": {
+      "file": "images/documentary/waschbaer/broll/traffic.mp4",
+      "broll": {
+        "pixabay": 126610
+      }
+    },
+    "bin": {
+      "file": "images/documentary/waschbaer/broll/bin.mp4",
+      "broll": {
+        "pixabay": 11843
+      }
+    },
+    "lock": {
+      "file": "images/documentary/waschbaer/broll/lock.mp4",
+      "broll": {
+        "pixabay": 20459
+      }
+    },
+    "ripples": {
+      "file": "images/documentary/waschbaer/broll/ripples.mp4",
+      "broll": {
+        "pixabay": 10767
+      }
+    },
+    "pond": {
+      "file": "images/documentary/waschbaer/broll/pond.mp4",
+      "credit": "Chris F · Pexels",
+      "download": "https://videos.pexels.com/video-files/16001772/16001772-hd_1920_1080_60fps.mp4"
+    },
+    "candy": {
+      "file": "images/documentary/waschbaer/broll/candy.mp4",
+      "credit": "Virendar Mishra Kaka · Pexels",
+      "download": "https://videos.pexels.com/video-files/10857344/10857344-hd_1920_1080_30fps.mp4"
+    }
+  },
+  "episodeId": "waschbaer",
+  "voiceDirectory": "out/wilde-typen/waschbaer/audio",
+  "music": {
+    "file": "out/wilde-typen/waschbaer/audio/music.mp3",
+    "bpm": 112,
+    "volume": 0.24
+  },
+  "cueGaps": {
+    "c01": 0.125,
+    "c02": 0.125,
+    "c03": 0.31,
+    "c04": 0.125,
+    "c05": 0.31,
+    "c06": 0.125
+  },
+  "outroSeconds": 4.2
+}

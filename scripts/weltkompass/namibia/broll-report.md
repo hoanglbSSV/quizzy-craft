@@ -1,0 +1,94 @@
+# B-roll – báo cáo ingest
+
+> Sinh bởi `node documentary/tools/broll.mjs ingest scripts/weltkompass/namibia/episode.json` – chạy lại sau mỗi lần thêm clip.
+
+**86/86 sẵn sàng** · thiếu 0 · lỗi 0. Danh sách cần tìm: [broll-shotlist.md](broll-shotlist.md).
+
+| | Asset | File | Kích thước | Giây | Ghi chú | Nguồn |
+|---|---|---|---|---|---|---|
+| ✅ | v-px284560 | `images/documentary/namibia/broll/px284560.mp4` | 1920×1080 h264 30fps | 16.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284560/) |
+| ✅ | v-px284561 | `images/documentary/namibia/broll/px284561.mp4` | 1920×1080 h264 30fps | 21.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284561/) |
+| ✅ | v-px284566 | `images/documentary/namibia/broll/px284566.mp4` | 1920×1080 h264 30fps | 20.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284566/) |
+| ✅ | v-px284578 | `images/documentary/namibia/broll/px284578.mp4` | 1920×1080 h264 30fps | 15.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284578/) |
+| ✅ | v-px86401 | `images/documentary/namibia/broll/px86401.mp4` | 1920×1080 h264 25fps | 42.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-86401/) |
+| ✅ | v-px284567 | `images/documentary/namibia/broll/px284567.mp4` | 1920×1080 h264 30fps | 10.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284567/) |
+| ✅ | v-px284572 | `images/documentary/namibia/broll/px284572.mp4` | 1920×1080 h264 30fps | 25.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284572/) |
+| ✅ | v-px218968 | `images/documentary/namibia/broll/px218968.mp4` | 1920×1080 h264 24fps | 10.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-218968/) |
+| ✅ | v-px284575 | `images/documentary/namibia/broll/px284575.mp4` | 1920×1080 h264 30fps | 20.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284575/) |
+| ✅ | v-px6133 | `images/documentary/namibia/broll/px6133.mp4` | 1920×1080 h264 24fps | 37.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-6133/) |
+| ✅ | v-px115473 | `images/documentary/namibia/broll/px115473.mp4` | 1920×1080 h264 24fps | 58.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-115473/) |
+| ✅ | v-px261863 | `images/documentary/namibia/broll/px261863.mp4` | 1920×1080 h264 24fps | 20.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-261863/) |
+| ✅ | v-px284558 | `images/documentary/namibia/broll/px284558.mp4` | 1920×1080 h264 30fps | 13.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284558/) |
+| ✅ | v-px218645 | `images/documentary/namibia/broll/px218645.mp4` | 1920×1080 h264 30fps | 18.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-218645/) |
+| ✅ | v-px181014 | `images/documentary/namibia/broll/px181014.mp4` | 1920×1080 h264 24fps | 16.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-181014/) |
+| ✅ | v-px224767 | `images/documentary/namibia/broll/px224767.mp4` | 1920×1080 h264 24fps | 17.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-224767/) |
+| ✅ | v-px20313 | `images/documentary/namibia/broll/px20313.mp4` | 1920×1080 h264 25fps | 68.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-20313/) |
+| ✅ | v-px23219 | `images/documentary/namibia/broll/px23219.mp4` | 1920×1080 h264 30fps | 44.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-23219/) |
+| ✅ | v-px38315 | `images/documentary/namibia/broll/px38315.mp4` | 1920×1080 h264 30fps | 60.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-38315/) |
+| ✅ | v-px3158 | `images/documentary/namibia/broll/px3158.mp4` | 1920×1080 h264 30fps | 50.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-3158/) |
+| ✅ | v-px15483 | `images/documentary/namibia/broll/px15483.mp4` | 1920×1080 h264 30fps | 27.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-15483/) |
+| ✅ | v-px226331 | `images/documentary/namibia/broll/px226331.mp4` | 1920×1080 h264 24fps | 47.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-226331/) |
+| ✅ | v-px261873 | `images/documentary/namibia/broll/px261873.mp4` | 1920×1080 h264 24fps | 33.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-261873/) |
+| ✅ | v-px2727 | `images/documentary/namibia/broll/px2727.mp4` | 1920×1080 h264 25fps | 15.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-2727/) |
+| ✅ | v-px72837 | `images/documentary/namibia/broll/px72837.mp4` | 1920×1080 h264 25fps | 40.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-72837/) |
+| ✅ | v-px152624 | `images/documentary/namibia/broll/px152624.mp4` | 1920×1080 h264 30fps | 28.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-152624/) |
+| ✅ | v-px230549 | `images/documentary/namibia/broll/px230549.mp4` | 1920×1080 h264 30fps | 16.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-230549/) |
+| ✅ | v-px374044 | `images/documentary/namibia/broll/px374044.mp4` | 1920×1080 h264 30fps | 11.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-374044/) |
+| ✅ | v-px50568 | `images/documentary/namibia/broll/px50568.mp4` | 1920×1080 h264 25fps | 19.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-50568/) |
+| ✅ | v-px284559 | `images/documentary/namibia/broll/px284559.mp4` | 1920×1080 h264 30fps | 16.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284559/) |
+| ✅ | v-px284579 | `images/documentary/namibia/broll/px284579.mp4` | 1920×1080 h264 30fps | 21.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284579/) |
+| ✅ | v-px284574 | `images/documentary/namibia/broll/px284574.mp4` | 1920×1080 h264 30fps | 20.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284574/) |
+| ✅ | v-px284573 | `images/documentary/namibia/broll/px284573.mp4` | 1920×1080 h264 30fps | 19.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284573/) |
+| ✅ | v-px284571 | `images/documentary/namibia/broll/px284571.mp4` | 1920×1080 h264 30fps | 14.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284571/) |
+| ✅ | v-px1354 | `images/documentary/namibia/broll/px1354.mp4` | 1920×1080 h264 30fps | 36.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-1354/) |
+| ✅ | v-px14345 | `images/documentary/namibia/broll/px14345.mp4` | 1920×1080 h264 24fps | 57.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-14345/) |
+| ✅ | v-px112478 | `images/documentary/namibia/broll/px112478.mp4` | 1920×1080 h264 30fps | 50.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-112478/) |
+| ✅ | v-px112489 | `images/documentary/namibia/broll/px112489.mp4` | 1920×1080 h264 30fps | 35.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-112489/) |
+| ✅ | v-px284563 | `images/documentary/namibia/broll/px284563.mp4` | 1920×1080 h264 30fps | 12.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284563/) |
+| ✅ | v-px147663 | `images/documentary/namibia/broll/px147663.mp4` | 1920×1080 h264 30fps | 26.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-147663/) |
+| ✅ | v-px26085 | `images/documentary/namibia/broll/px26085.mp4` | 1920×1080 h264 25fps | 72.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-26085/) |
+| ✅ | v-px9585 | `images/documentary/namibia/broll/px9585.mp4` | 1920×1080 h264 25fps | 40.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-9585/) |
+| ✅ | v-px26653 | `images/documentary/namibia/broll/px26653.mp4` | 1920×1080 h264 25fps | 59.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-26653/) |
+| ✅ | v-px3589 | `images/documentary/namibia/broll/px3589.mp4` | 1920×1080 h264 30fps | 61.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-3589/) |
+| ✅ | v-px361057 | `images/documentary/namibia/broll/px361057.mp4` | 1920×1080 h264 30fps | 41.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-361057/) |
+| ✅ | v-px258583 | `images/documentary/namibia/broll/px258583.mp4` | 1920×1080 h264 30fps | 18.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-258583/) |
+| ✅ | v-px218642 | `images/documentary/namibia/broll/px218642.mp4` | 1920×1080 h264 30fps | 11.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-218642/) |
+| ✅ | v-px218643 | `images/documentary/namibia/broll/px218643.mp4` | 1920×1080 h264 30fps | 11.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-218643/) |
+| ✅ | v-px363512 | `images/documentary/namibia/broll/px363512.mp4` | 1920×1080 h264 30fps | 15.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-363512/) |
+| ✅ | v-px70877 | `images/documentary/namibia/broll/px70877.mp4` | 1920×1080 h264 30fps | 12.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-70877/) |
+| ✅ | v-px284557 | `images/documentary/namibia/broll/px284557.mp4` | 1920×1080 h264 30fps | 21.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284557/) |
+| ✅ | v-px284569 | `images/documentary/namibia/broll/px284569.mp4` | 1920×1080 h264 30fps | 11.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284569/) |
+| ✅ | v-px140567 | `images/documentary/namibia/broll/px140567.mp4` | 1920×1080 h264 30fps | 58.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-140567/) |
+| ✅ | v-px218644 | `images/documentary/namibia/broll/px218644.mp4` | 1920×1080 h264 30fps | 11.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-218644/) |
+| ✅ | v-px210876 | `images/documentary/namibia/broll/px210876.mp4` | 1920×1080 h264 30fps | 30.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-210876/) |
+| ✅ | v-px284570 | `images/documentary/namibia/broll/px284570.mp4` | 1920×1080 h264 30fps | 15.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284570/) |
+| ✅ | v-px210875 | `images/documentary/namibia/broll/px210875.mp4` | 1920×1080 h264 24fps | 15.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-210875/) |
+| ✅ | v-px286263 | `images/documentary/namibia/broll/px286263.mp4` | 1920×1080 h264 25fps | 13.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-286263/) |
+| ✅ | v-px307786 | `images/documentary/namibia/broll/px307786.mp4` | 1920×1080 h264 25fps | 14.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-307786/) |
+| ✅ | v-px337904 | `images/documentary/namibia/broll/px337904.mp4` | 1920×1080 h264 25fps | 10.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-337904/) |
+| ✅ | v-px258584 | `images/documentary/namibia/broll/px258584.mp4` | 1920×1080 h264 30fps | 18.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-258584/) |
+| ✅ | v-px218215 | `images/documentary/namibia/broll/px218215.mp4` | 1920×1080 h264 30fps | 13.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-218215/) |
+| ✅ | v-px284555 | `images/documentary/namibia/broll/px284555.mp4` | 1920×1080 h264 30fps | 10.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284555/) |
+| ✅ | v-px284565 | `images/documentary/namibia/broll/px284565.mp4` | 1920×1080 h264 30fps | 16.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284565/) |
+| ✅ | v-px7686 | `images/documentary/namibia/broll/px7686.mp4` | 1920×1080 h264 24fps | 35.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-7686/) |
+| ✅ | v-px16139 | `images/documentary/namibia/broll/px16139.mp4` | 1920×1080 h264 24fps | 24.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-16139/) |
+| ✅ | v-px69307 | `images/documentary/namibia/broll/px69307.mp4` | 1920×1080 h264 24fps | 17.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-69307/) |
+| ✅ | v-px31925 | `images/documentary/namibia/broll/px31925.mp4` | 1920×1080 h264 25fps | 59.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-31925/) |
+| ✅ | v-px32488 | `images/documentary/namibia/broll/px32488.mp4` | 1920×1080 h264 25fps | 59.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-32488/) |
+| ✅ | v-px186070 | `images/documentary/namibia/broll/px186070.mp4` | 1920×1080 h264 24fps | 25.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-186070/) |
+| ✅ | v-px19987 | `images/documentary/namibia/broll/px19987.mp4` | 1920×1080 h264 25fps | 64.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-19987/) |
+| ✅ | v-px19988 | `images/documentary/namibia/broll/px19988.mp4` | 1920×1080 h264 25fps | 60.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-19988/) |
+| ✅ | v-px20439 | `images/documentary/namibia/broll/px20439.mp4` | 1920×1080 h264 25fps | 57.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-20439/) |
+| ✅ | v-px61950 | `images/documentary/namibia/broll/px61950.mp4` | 1920×1080 h264 30fps | 59.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-61950/) |
+| ✅ | v-px83889 | `images/documentary/namibia/broll/px83889.mp4` | 1920×1080 h264 30fps | 68.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-83889/) |
+| ✅ | v-px284577 | `images/documentary/namibia/broll/px284577.mp4` | 1920×1080 h264 30fps | 27.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284577/) |
+| ✅ | v-px284562 | `images/documentary/namibia/broll/px284562.mp4` | 1920×1080 h264 30fps | 15.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-284562/) |
+| ✅ | v-px277310 | `images/documentary/namibia/broll/px277310.mp4` | 1920×1080 h264 25fps | 13.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-277310/) |
+| ✅ | v-px69325 | `images/documentary/namibia/broll/px69325.mp4` | 1920×1080 h264 24fps | 16.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-69325/) |
+| ✅ | v-px86847 | `images/documentary/namibia/broll/px86847.mp4` | 1920×1080 h264 24fps | 71.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-86847/) |
+| ✅ | v-px218535 | `images/documentary/namibia/broll/px218535.mp4` | 1920×1080 h264 24fps | 16.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-218535/) |
+| ✅ | v-px214949 | `images/documentary/namibia/broll/px214949.mp4` | 1920×1080 h264 30fps | 27.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-214949/) |
+| ✅ | v-px70875 | `images/documentary/namibia/broll/px70875.mp4` | 1920×1080 h264 24fps | 20.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-70875/) |
+| ✅ | v-px117391 | `images/documentary/namibia/broll/px117391.mp4` | 1920×1080 h264 30fps | 60.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-117391/) |
+| ✅ | v-px119213 | `images/documentary/namibia/broll/px119213.mp4` | 1920×1080 h264 24fps | 12.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-119213/) |
+| ✅ | v-px73847 | `images/documentary/namibia/broll/px73847.mp4` | 1920×1080 h264 24fps | 14.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-73847/) |

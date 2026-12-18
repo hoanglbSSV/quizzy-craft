@@ -1,0 +1,1210 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "ep01-ijzige-stilte",
+  "title": "IJzige stilte: Waarom jij uiteindelijk altijd toegeeft",
+  "channelId": "schattenprofil",
+  "styleVersion": "v1",
+  "language": "nl-NL",
+  "format": "landscape",
+  "fps": 24,
+  "notes": "EP01 Stille Patronen (bản thị trường Hà Lan nl-NL, clone từ EP02 Stille Muster): 10 block VO giọng nam bản xứ Hà Lan Robert (cblS8WYNsiBLGnlV6jjx), 9 clip B-roll quay thật Pixabay, 4 đồ họa sp-quote/sp-chat/sp-term/sp-counter + sp-banner tiếng Hà Lan, 6 preset âm phụ tâm lý điện ảnh + 9 SFX WAV 48 kHz + 2 điểm im nhạc nền cao trào.",
+  "assets": {
+    "b-rain-dark": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/rain-dark.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 365580
+      },
+      "credit": "Pixabay #365580",
+      "brief": "Mưa đêm chảy trên cửa kính xanh lạnh"
+    },
+    "b-phone-blue": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/phone-blue.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 387303
+      },
+      "credit": "Pixabay #387303",
+      "brief": "Cận cảnh bàn tay cầm điện thoại ánh sáng xanh lạnh trong phòng tối"
+    },
+    "b-couch-cold": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/couch-cold.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 272641
+      },
+      "credit": "Pixabay #272641",
+      "brief": "Người đàn ông ngồi bất động một mình trên sofa trong phòng ánh xanh lạnh"
+    },
+    "b-rain-man": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/rain-man.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 211232
+      },
+      "credit": "Pixabay #211232",
+      "brief": "Người đàn ông nhìn qua cửa kính mưa đêm ánh mắt nặng trĩu"
+    },
+    "b-mirror-doubt": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/mirror-doubt.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 272662
+      },
+      "credit": "Pixabay #272662",
+      "brief": "Cô gái nhìn chính mình trong gương căn phòng xám lạnh"
+    },
+    "b-coffee-cold": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/coffee-cold.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 216597
+      },
+      "credit": "Pixabay #216597",
+      "brief": "Cận cảnh đen trắng người đàn ông cầm tách cà phê ánh mắt lạnh lùng"
+    },
+    "b-window-sad": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/window-sad.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 272653
+      },
+      "credit": "Pixabay #272653",
+      "brief": "Cô gái ôm trán trầm tư bên khung cửa sổ lạnh"
+    },
+    "b-walk-free": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/walk-free.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 282992
+      },
+      "credit": "Pixabay #282992",
+      "brief": "Người bước đi một mình thanh thản trên con đường rừng tĩnh lặng"
+    },
+    "b-door-light": {
+      "file": "images/documentary/ep02-eisiges-schweigen/broll/door-light.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "broll": {
+        "pixabay": 268569
+      },
+      "credit": "Pixabay #268569",
+      "brief": "Cánh cửa hé mở tia sáng trắng trong căn phòng tối"
+    }
+  },
+  "music": {
+    "file": "audio/documentary/roswell-airl-part-1/music/dark ambient documentary.mp3",
+    "preset": "channel-default",
+    "status": "ready",
+    "rights": "verified-local",
+    "filter": "highpass=f=45,volume='(1-0.90*between(t,15.40,16.65))*(1-0.90*between(t,312.15,313.15))':eval=frame"
+  },
+  "style": {
+    "look": {
+      "sourceLabel": "Bron"
+    },
+    "labels": {
+      "auto": {
+        "illustration": "Illustratie",
+        "reconstruction": "Reconstructie"
+      }
+    },
+    "sfx": {
+      "sub-drop": {
+        "gain": 0.9,
+        "steps": [
+          {
+            "tone": {
+              "f": 108,
+              "to": 36,
+              "d": 0.72,
+              "gain": 0.34,
+              "attack": 0.015
+            }
+          },
+          {
+            "noise": {
+              "type": "lowpass",
+              "f": 160,
+              "to": 60,
+              "d": 0.45,
+              "gain": 0.12,
+              "rise": 0.2
+            }
+          }
+        ]
+      },
+      "msg-tick": {
+        "gain": 0.72,
+        "steps": [
+          {
+            "tone": {
+              "f": 1480,
+              "d": 0.055,
+              "gain": 0.14,
+              "attack": 0.005
+            }
+          },
+          {
+            "tone": {
+              "at": 0.05,
+              "f": 1960,
+              "d": 0.085,
+              "gain": 0.11,
+              "attack": 0.005
+            }
+          }
+        ]
+      },
+      "heartbeat": {
+        "gain": 0.85,
+        "steps": [
+          {
+            "tone": {
+              "f": 68,
+              "to": 42,
+              "d": 0.18,
+              "gain": 0.36,
+              "attack": 0.012
+            }
+          },
+          {
+            "tone": {
+              "at": 0.26,
+              "f": 58,
+              "to": 38,
+              "d": 0.22,
+              "gain": 0.28,
+              "attack": 0.012
+            }
+          }
+        ]
+      },
+      "clock-tick": {
+        "gain": 0.68,
+        "steps": [
+          {
+            "noise": {
+              "type": "highpass",
+              "f": 2600,
+              "d": 0.032,
+              "gain": 0.22
+            }
+          },
+          {
+            "tone": {
+              "f": 920,
+              "to": 540,
+              "d": 0.03,
+              "gain": 0.14,
+              "attack": 0.003
+            }
+          },
+          {
+            "noise": {
+              "at": 0.48,
+              "type": "highpass",
+              "f": 2400,
+              "d": 0.032,
+              "gain": 0.18
+            }
+          },
+          {
+            "tone": {
+              "at": 0.48,
+              "f": 840,
+              "to": 500,
+              "d": 0.03,
+              "gain": 0.11,
+              "attack": 0.003
+            }
+          },
+          {
+            "noise": {
+              "at": 0.96,
+              "type": "highpass",
+              "f": 2600,
+              "d": 0.032,
+              "gain": 0.15
+            }
+          }
+        ]
+      },
+      "door-thud": {
+        "gain": 0.92,
+        "steps": [
+          {
+            "tone": {
+              "f": 96,
+              "to": 34,
+              "d": 0.32,
+              "gain": 0.45,
+              "attack": 0.006
+            }
+          },
+          {
+            "noise": {
+              "type": "lowpass",
+              "f": 420,
+              "to": 90,
+              "d": 0.28,
+              "gain": 0.32
+            }
+          }
+        ]
+      },
+      "air-swell": {
+        "gain": 0.78,
+        "steps": [
+          {
+            "noise": {
+              "type": "bandpass",
+              "f": 280,
+              "to": 1350,
+              "q": 0.9,
+              "d": 1.05,
+              "gain": 0.16,
+              "rise": 0.55
+            }
+          },
+          {
+            "tone": {
+              "at": 0.2,
+              "f": 220,
+              "to": 330,
+              "d": 0.85,
+              "gain": 0.06,
+              "attack": 0.3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "voice": [
+    {
+      "id": "v01",
+      "text": "Het begint zelden met een luide ruzie. Meestal is het maar één kleine zin. Je zegt dat iets je pijn heeft gedaan — of je zegt voor het eerst in weken rustig nee. En plotseling slaat de sfeer in de kamer om.\n\nGeen geschreeuw. Geen deur die dichtslaat. In plaats daarvan: stilte. Twee blauwe vinkjes op je scherm, maar geen antwoord. Een blik die dwars door je heen gaat, alsof je van glas bent. Aan de keukentafel wordt alleen nog het hoognodige gezegd — beleefd, koel, afgemeten.\n\nUren later voel je die zware knoop in je maag. Hoewel jij gekwetst bent, begin je aan jezelf te twijfelen. En aan het eind van de avond bied jij weer je excuses aan — alleen maar om die ijzige kou te laten stoppen.\n\nWaarom heeft stilte meer macht dan welk hard woord ook? En waarom trappen juist bedachtzame mensen steeds weer in precies deze val?",
+      "file": "audio/documentary/stille-patronen-ep01/v01-muted.flac",
+      "status": "ready",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "v02",
+      "text": "Voordat we dieper graven, moeten we één ding scherp scheiden: niet elke stilte is manipulatie.\n\nWanneer een ruzie oploopt en je hartslag te hoog is, is afstand nemen vaak het verstandigste. Gezond afstand nemen heeft echter een duidelijk kenmerk: het wordt aangekondigd. Iemand zegt: “Ik ben nu te overprikkeld, ik heb twee uur voor mezelf nodig, daarna praten we verder.” De verbinding blijft voelbaar, ook al is het even rustig.\n\nIJzige stilte werkt precies omgekeerd. Die komt zonder uitleg, zonder tijdskader en zonder brug terug. Het doel is niet om zelf tot rust te komen — maar om jou uit balans te brengen. Terwijl de ander van buiten volkomen kalm oogt, gaat er in jou een stil alarm af. Precies dat scheidt overbelasting van een stil machtsmiddel.",
+      "file": "audio/documentary/stille-patronen-ep01/v02.mp3",
+      "status": "ready",
+      "gapAfter": 0.55
+    },
+    {
+      "id": "v03",
+      "text": "Veel mensen schamen zich voor hoe heftig ze op die stilte reageren. Ze denken: “Stel je niet zo aan, de ander zegt toch helemaal niets.”\n\nPrecies dat is de denkfout. Ons brein is er niet op gebouwd om sociale buitensluiting zomaar van zich af te schudden. Hersenonderzoek laat zien: plotseling contact verbreken activeert vergelijkbare pijncentra als fysieke pijn. Wanneer een dierbare — partner, ouder of vriend — je ineens behandelt alsof je lucht bent, leest je zenuwstelsel dat als acuut gevaar: de band is verbroken.\n\nMeteen schiet je stressniveau omhoog, blijven je gedachten malen en slaap je onrustig. Zelfs op je werk check je voortdurend of er eindelijk een bericht is. Je bent niet zwak. Je zenuwstelsel wil de verbroken verbinding alleen zo snel mogelijk herstellen.",
+      "file": "audio/documentary/stille-patronen-ep01/v03.mp3",
+      "status": "ready",
+      "gapAfter": 0.55
+    },
+    {
+      "id": "v04",
+      "text": "Als iemand tegen je schreeuwt of je beledigt, heb je zichtbaar bewijs. Je weet meteen: dit ging over mijn grens.\n\nIJzige stilte daarentegen laat geen vingerafdrukken achter.\n\nVertel je later aan vrienden: “Hij heeft twee dagen nauwelijks met me gepraat”, dan is dat met één zin weg te vegen: “Ik was gewoon moe. Je zoekt er weer veel te veel achter.” Juist dat maakt deze tactiek zo aantrekkelijk. De ander lijkt beheerst, terwijl jij tegen een onzichtbare muur aanloopt en uiteindelijk als de onruststoker overkomt.\n\nHet destructieve gebeurt echter in je eigen hoofd. Stilte creëert een vacuüm — en een empathisch mens vult dat zelf in. Je speelt het laatste gesprek als een film opnieuw af. Was mijn toon te scherp? Was ik ondankbaar? Na zes uur ben je onzeker. Na vierentwintig uur zoek je de fout bij jezelf — want als het jouw schuld is, kun je sorry zeggen en stopt de pijn. De ander hoeft alleen maar te zwijgen tot jouw hoofd dit werk overneemt.",
+      "file": "audio/documentary/stille-patronen-ep01/v04.mp3",
+      "status": "ready",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "v05",
+      "text": "Veel mensen stellen zich iemand die zwijgt voor als een ijskoude schaker die in de kamer ernaast kwaadaardig uitdenkt hoe hij je breekt. In werkelijkheid is het vaak banaler — en juist daarom zo hardnekkig.\n\nAchter chronisch, straffend zwijgen schuilt zelden echte kracht. Meestal zit er een kwetsbaar ego achter dat kritiek of een duidelijk nee niet aankan zonder meteen weg te glijden in schaamte of woede. Een gesprek op gelijke hoogte zou betekenen dat je verantwoordelijkheid neemt — en precies dat voelt ondraaglijk.\n\nDus draaien ze de rollen om. Door nabijheid in te trekken, pakken ze de controle terug. Elk berichtje, elk “Kunnen we alsjeblieft praten?”, werkt op hun ego als een kalmeringsmiddel. Het geeft het signaal: ik heb de macht nog. Zolang jij erachteraan blijft lopen, hoeven zij hun eigen gedrag nooit onder ogen te zien.",
+      "file": "audio/documentary/stille-patronen-ep01/v05.mp3",
+      "status": "ready",
+      "gapAfter": 0.55
+    },
+    {
+      "id": "v06",
+      "text": "Als je eerlijk bent, ken je dit gevoel misschien al veel langer dan je huidige relatie.\n\nVeel mensen die sterk reageren op ijzige stilte, groeiden op in een omgeving waarin harmonie een overlevingsstrategie was. Misschien bepaalde thuis de stemming van één ouder de sfeer in het hele huis. Je leerde al vroeg om de lucht in seconden te lezen, stil te zijn en conflicten uit de weg te ruimen voordat ze uitbraken.\n\nAls volwassene draag je die fijne radar nog steeds met je mee. Spanning voelt niet alleen ongemakkelijk — ze voelt bedreigend.\n\nHier ontstaat de vicieuze cirkel. Zodra je toegeeft, je verontschuldigt voor niets of je grens intrekt zodat de rust terugkeert, leert de ander onbewust: als ik me terugtrek, krijg ik wat ik wil. Jij wilde alleen vrede — maar je hebt de prijs bepaald voor elk volgend conflict.",
+      "file": "audio/documentary/stille-patronen-ep01/v06.mp3",
+      "status": "ready",
+      "gapAfter": 0.65
+    },
+    {
+      "id": "v07",
+      "text": "Wat gebeurt er dus als je op een dag niet meer meespeelt met dit script?\n\nDe stilte valt weer in. Kille blikken, eenlettergrepige antwoorden. Je maag trekt samen. Je impuls schreeuwt: schrijf een lang bericht. Leg het nog één keer uit. Maak het weer goed.\n\nMaar deze keer doe je het niet.\n\nJe loopt er niet achteraan. Je blijft niet doorvragen. Je smeekt niet om een gesprek. Je ademt diep uit, laat je telefoon liggen en gaat verder met je dag. Vriendelijk, zakelijk, normaal — maar je vult het vacuüm niet langer met jouw angst.\n\nDe eerste uren voelen haast ondraaglijk, alsof jij zelf kil wordt. In werkelijkheid stop je voor het eerst met het dragen van de verantwoordelijkheid voor een muur die iemand anders heeft opgetrokken.",
+      "file": "audio/documentary/stille-patronen-ep01/v07.mp3",
+      "status": "ready",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "v08",
+      "text": "Laten we eerlijk zijn: als jij stopt met achteraan lopen, wordt de ander zelden opeens inzichtelijk. Wanneer een machtsmiddel niet meer werkt, ontstaat er onrust — en meestal volgt een van drie reacties.\n\nTen eerste: de luide kou. De stilte wordt demonstratief opgevoerd. Deuren slaan net iets te hard dicht, er wordt hoorbaar gezucht, of er worden vrolijke foto’s gepost terwijl jij nog steeds wordt genegeerd. De boodschap: kijk eens hoe onaangedaan ik ben — reageer je nu eindelijk?\n\nTen tweede: de plotselinge normaliteit. Na twee dagen ijstijd doet de ander alsof er niets is gebeurd. Een luchtige opmerking, een glimlach. Verleidelijk — maar speel je mee, dan verdwijnt jouw punt weer onder het tapijt.\n\nTen derde: het omkeren van de schuld. Helpt niets meer, dan komt het verwijt: “Jij hebt toch ook niets van je laten horen. Daaraan zie je hoe weinig ik je kan schelen.” Plotseling zit jij in de beklaagdenbank — omdat jij zijn muur niet hebt afgebroken.\n\nZodra je deze drie patronen herkent, verliezen ze hun macht. Je stapt uit de mist en ziet: het is maar een oud script dat niet meer werkt.",
+      "file": "audio/documentary/stille-patronen-ep01/v08.mp3",
+      "status": "ready",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "v09",
+      "text": "Hoe ga je er in de praktijk mee om, zonder zelf in een kinderachtig machtsspel te belanden? Het doel is niet om terug te zwijgen. Het doel is rustige helderheid.\n\nGaat de muur weer omhoog, dan volstaat één eerlijke zin — zonder verwijt, zonder verdediging, zonder twintig regels tekst: “Ik merk dat het nu stil tussen ons is. Als je er klaar voor bent om er rustig over te praten, ben ik er.”\n\nMeer niet. Je legt de bal neer en leeft je eigen leven verder. Je spreekt af met vrienden, gaat wandelen, doet je dingen. Je laat de deur op een kier — maar je gaat niet langer bibberend op de drempel zitten wachten op genade.\n\nEn doet de ander de volgende dag alsof er niets is gebeurd, dan zeg je rustig: “Fijn dat we weer normaal praten — toch vind ik het belangrijk om het punt van gisteren even kort uit te spreken.” Rustig, volwassen, zonder drama.",
+      "file": "audio/documentary/stille-patronen-ep01/v09.mp3",
+      "status": "ready",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "v10",
+      "text": "Uiteindelijk is die helderheid de eerlijkste test voor elke relatie — of dat nu in de liefde is of binnen je eigen familie.\n\nWie jou respecteert, kan in een ruzie best even overweldigd zijn en kort zwijgen. Laat je rustig de deur open, dan komt diegene terug, neemt verantwoordelijkheid en laat echte nabijheid toe. Maar laat iemand je telkens weer dagenlang in het luchtledige hangen tot je bezwijkt, dan is nabijheid geen geschenk meer — maar een betaalmiddel dat je wordt afgenomen zodra je niet meewerkt.\n\nDe belangrijkste vraag blijft simpel: hoeveel ruimte blijft er voor jou over in een band waarin je steeds moet raden of je op dit moment geliefd wordt — of gestraft?\n\nGrenzen stellen voelt in het begin zelden licht. Vaak komt er geen opluchting, maar een hardnekkig gevoel: schuld. Waar dat kunstmatige schuldgevoel vandaan komt — en wanneer jouw geweten helemaal niet je eigen stem is — bekijken we in de volgende video.",
+      "file": "audio/documentary/stille-patronen-ep01/v10.mp3",
+      "status": "ready",
+      "gapAfter": 0.9
+    }
+  ],
+  "shots": [
+    {
+      "id": "s00",
+      "cue": "v01",
+      "range": [
+        0,
+        "@Geen geschreeuw"
+      ],
+      "kind": "graphic",
+      "bg": "b-couch-cold",
+      "bgDim": 0.42,
+      "loop": true,
+      "motion": "slow-push",
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "STILLE PATRONEN · EP 01",
+        "kicker": "HET BEGIN",
+        "quote": "Eén kleine zin — en de sfeer slaat om.",
+        "at": "@kleine zin",
+        "sub": "Je zegt voor het eerst in weken rustig nee.",
+        "subAt": "@rustig nee"
+      },
+      "transition": "cut",
+      "sfx": "pulse"
+    },
+    {
+      "id": "s01",
+      "cue": "v01",
+      "range": [
+        "@Geen geschreeuw",
+        "@Uren later"
+      ],
+      "kind": "graphic",
+      "bg": "b-phone-blue",
+      "bgDim": 0.44,
+      "loop": true,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "STILLE PATRONEN · EP 01",
+        "kicker": "SILENT TREATMENT",
+        "quote": "Geen geschreeuw. In plaats daarvan: stilte.",
+        "at": "s+0.15",
+        "sub": "Twee blauwe vinkjes op je scherm — maar geen antwoord.",
+        "subAt": "@Twee blauwe",
+        "sub2": "Een blik die dwars door je heen gaat, alsof je van glas bent.",
+        "sub2At": "@Een blik"
+      },
+      "transition": "cut",
+      "sfxCues": [
+        {
+          "id": "sub-drop",
+          "at": "@In plaats daarvan",
+          "gain": 0.85
+        },
+        {
+          "id": "msg-tick",
+          "at": "@Twee blauwe",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "cue": "v01",
+      "range": [
+        "@Uren later",
+        1
+      ],
+      "kind": "graphic",
+      "bg": "b-rain-dark",
+      "bgDim": 0.3,
+      "loop": true,
+      "motion": "slow-push",
+      "graphic": "sp-banner",
+      "params": {
+        "kicker": "PSYCHOLOGIE · MANIPULATIE",
+        "title": "IJzige stilte",
+        "sub": "Waarom jij uiteindelijk steeds weer zelf toegeeft.",
+        "kickerAt": "s+0.35",
+        "titleAt": "s+1.0",
+        "subAt": "@excuses"
+      },
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "heartbeat",
+          "at": "@knoop in je maag",
+          "gain": 0.8
+        },
+        {
+          "id": "sub-drop",
+          "at": "@Waarom heeft",
+          "gain": 0.75
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "cue": "v02",
+      "range": [
+        0,
+        "@IJzige stilte"
+      ],
+      "kind": "graphic",
+      "bg": "b-couch-cold",
+      "bgDim": 0.8,
+      "loop": true,
+      "graphic": "sp-term",
+      "params": {
+        "kicker": "HET ONDERSCHEID",
+        "term": "Afstand vs. Straf",
+        "at": "s+0.25",
+        "definition": "Niet elke stilte is manipulatie — beslissend is of er een brug terug blijft.",
+        "defAt": "s+1.05",
+        "steps": [
+          {
+            "code": "01",
+            "label": "Gezond afstand nemen",
+            "desc": "Wordt aangekondigd, met een duidelijk tijdskader",
+            "at": "@Gezond"
+          },
+          {
+            "code": "02",
+            "label": "Voelbare verbinding",
+            "desc": "Doel is tot rust komen, niet straffen",
+            "at": "@verbinding"
+          }
+        ]
+      },
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxCues": [
+        {
+          "id": "heartbeat",
+          "at": "@hartslag",
+          "gain": 0.75
+        },
+        {
+          "id": "air-swell",
+          "at": "@verbinding",
+          "gain": 0.75
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "cue": "v02",
+      "range": [
+        "@IJzige stilte",
+        1
+      ],
+      "kind": "clip",
+      "asset": "b-couch-cold",
+      "loop": true,
+      "motion": "slow-push",
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "heartbeat",
+          "at": "@stil alarm",
+          "gain": 0.85
+        },
+        {
+          "id": "sub-drop",
+          "at": "@machtsmiddel",
+          "gain": 0.75
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "cue": "v03",
+      "range": [
+        0,
+        "@Meteen schiet"
+      ],
+      "kind": "graphic",
+      "bg": "b-rain-man",
+      "bgDim": 0.46,
+      "loop": true,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "HERSENONDERZOEK",
+        "kicker": "BIOLOGISCH ALARM",
+        "quote": "Plotseling contact verbreken doet pijn als fysieke pijn.",
+        "at": "s+0.45",
+        "sub": "Je zenuwstelsel leest abrupt negeren als acuut bindingsgevaar.",
+        "subAt": "@zenuwstelsel"
+      },
+      "transition": "dip-black",
+      "sfx": "pulse",
+      "sfxCues": [
+        {
+          "id": "sub-drop",
+          "at": "@band is verbroken",
+          "gain": 0.9
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "cue": "v03",
+      "range": [
+        "@Meteen schiet",
+        1
+      ],
+      "kind": "clip",
+      "asset": "b-rain-man",
+      "loop": true,
+      "motion": "slow-pull",
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "heartbeat",
+          "at": "@stressniveau",
+          "gain": 0.8
+        },
+        {
+          "id": "msg-tick",
+          "at": "@bericht",
+          "gain": 0.75
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "cue": "v04",
+      "range": [
+        0,
+        "@Vertel je"
+      ],
+      "kind": "graphic",
+      "bg": "b-rain-dark",
+      "bgDim": 0.46,
+      "loop": true,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "HET ONZICHTBARE WAPEN",
+        "kicker": "VERBORGEN MANIPULATIE",
+        "quote": "IJzige stilte laat geen vingerafdrukken achter.",
+        "at": "s+0.4",
+        "sub": "Geen hard woord — en toch kom jij uiteindelijk als onruststoker over.",
+        "subAt": "@vingerafdrukken"
+      },
+      "transition": "dip-black",
+      "sfx": "pulse",
+      "sfxCues": [
+        {
+          "id": "sub-drop",
+          "at": "@vingerafdrukken",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "cue": "v04",
+      "range": [
+        "@Vertel je",
+        "@Het destructieve"
+      ],
+      "kind": "graphic",
+      "bg": "b-phone-blue",
+      "bgDim": 0.84,
+      "loop": true,
+      "graphic": "sp-chat",
+      "params": {
+        "header": "Partner · Laatst gezien 22:18",
+        "tag": "GEEN VINGERAFDRUKKEN",
+        "messages": [
+          {
+            "side": "right",
+            "text": "Je hebt al twee dagen nauwelijks met me gepraat. Is alles oké?",
+            "time": "21:14",
+            "at": "s+0.5"
+          },
+          {
+            "side": "left",
+            "text": "Ik was gewoon moe.",
+            "time": "22:17",
+            "at": "@moe"
+          },
+          {
+            "side": "left",
+            "text": "Je zoekt er weer veel te veel achter.",
+            "time": "22:18",
+            "flag": "Afweer: jouw pijn wordt weggezet als overdrijving",
+            "at": "@zoekt"
+          }
+        ],
+        "noteDetail": "Geen openlijk verwijt — alleen een stille zin die je van binnen meteen onder druk zet.",
+        "noteAt": "@aantrekkelijk"
+      },
+      "transition": "cut",
+      "sfx": "ping",
+      "sfxCues": [
+        {
+          "id": "msg-tick",
+          "at": "@moe",
+          "gain": 0.8
+        },
+        {
+          "id": "msg-tick",
+          "at": "@zoekt",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "cue": "v04",
+      "range": [
+        "@Het destructieve",
+        1
+      ],
+      "kind": "graphic",
+      "bg": "b-mirror-doubt",
+      "bgDim": 0.7,
+      "loop": true,
+      "graphic": "sp-term",
+      "params": {
+        "kicker": "HET VACUÜM IN JE HOOFD",
+        "term": "Zelftwijfel-spiraal",
+        "at": "s+0.35",
+        "definition": "Wanneer de ander zwijgt, neemt jouw eigen hoofd de aanklacht over.",
+        "defAt": "s+1.15",
+        "steps": [
+          {
+            "code": "00u",
+            "label": "Heldere grens",
+            "desc": "Je weet nog precies wat je raakte",
+            "at": "@toon"
+          },
+          {
+            "code": "06u",
+            "label": "Onzekerheid",
+            "desc": "Was ik te scherp of ondankbaar?",
+            "at": "@uur"
+          },
+          {
+            "code": "24u",
+            "label": "Zelfverwijt",
+            "desc": "Je zegt sorry, zodat de pijn stopt",
+            "at": "@uur#2"
+          }
+        ]
+      },
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxCues": [
+        {
+          "id": "clock-tick",
+          "at": "@uur",
+          "gain": 0.85
+        },
+        {
+          "id": "clock-tick",
+          "at": "@uur#2",
+          "gain": 0.9
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "cue": "v05",
+      "range": [
+        0,
+        "@Dus draaien"
+      ],
+      "kind": "clip",
+      "asset": "b-coffee-cold",
+      "loop": true,
+      "motion": "drift-left",
+      "transition": "dip-black",
+      "sfxCues": [
+        {
+          "id": "sub-drop",
+          "at": "@kwetsbaar ego",
+          "gain": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "cue": "v05",
+      "range": [
+        "@Dus draaien",
+        1
+      ],
+      "kind": "graphic",
+      "bg": "b-phone-blue",
+      "bgDim": 0.84,
+      "loop": true,
+      "graphic": "sp-chat",
+      "params": {
+        "header": "Chat · Gelezen",
+        "tag": "CONTROLE IN PLAATS VAN VERANTWOORDELIJKHEID",
+        "messages": [
+          {
+            "side": "right",
+            "text": "Kunnen we alsjeblieft even praten?",
+            "time": "19:05",
+            "at": "s+0.6"
+          },
+          {
+            "side": "right",
+            "text": "Sorry als mijn toon net verkeerd overkwam...",
+            "time": "20:41",
+            "at": "@kalmeringsmiddel"
+          },
+          {
+            "side": "left",
+            "text": "…",
+            "time": "Gelezen",
+            "flag": "Jouw achteraan lopen kalmeert het kwetsbare ego",
+            "at": "@macht"
+          }
+        ],
+        "noteDetail": "Elk berichtje bevestigt het signaal: ik heb de controle nog.",
+        "noteAt": "@erachteraan"
+      },
+      "transition": "cut",
+      "sfx": "ping",
+      "sfxCues": [
+        {
+          "id": "msg-tick",
+          "at": "@kalmeringsmiddel",
+          "gain": 0.8
+        },
+        {
+          "id": "sub-drop",
+          "at": "@macht",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "cue": "v06",
+      "range": [
+        0,
+        "@Hier ontstaat"
+      ],
+      "kind": "clip",
+      "asset": "b-window-sad",
+      "loop": true,
+      "motion": "slow-push",
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "heartbeat",
+          "at": "@bedreigend",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "cue": "v06",
+      "range": [
+        "@Hier ontstaat",
+        1
+      ],
+      "kind": "graphic",
+      "bg": "b-mirror-doubt",
+      "bgDim": 0.5,
+      "loop": true,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "DE VICIEUZE CIRKEL",
+        "kicker": "HARMONIE ALS VALKUIL",
+        "quote": "Jij wilde alleen vrede — en hebt de prijs bepaald.",
+        "at": "s+0.35",
+        "sub": "Elk onterecht excuus traint de volgende terugtrekking.",
+        "subAt": "@onbewust"
+      },
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "sub-drop",
+          "at": "@prijs",
+          "gain": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s14a",
+      "cue": "v07",
+      "range": [
+        0,
+        "@Maar deze keer"
+      ],
+      "kind": "clip",
+      "asset": "b-phone-blue",
+      "loop": true,
+      "motion": "slow-push",
+      "transition": "dip-black",
+      "sfx": "pulse",
+      "sfxCues": [
+        {
+          "id": "heartbeat",
+          "at": "@maag",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s14b",
+      "cue": "v07",
+      "range": [
+        "@Maar deze keer",
+        "@Je ademt"
+      ],
+      "kind": "graphic",
+      "bg": "b-phone-blue",
+      "bgDim": 0.48,
+      "loop": true,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "HET KEERPUNT",
+        "kicker": "HET SCRIPT VERLATEN",
+        "quote": "Maar deze keer doe je het niet.",
+        "at": "s+0.12",
+        "sub": "Geen lange uitleg. Geen smeken om een gesprek.",
+        "subAt": "s+1.2"
+      },
+      "transition": "cut",
+      "sfxCues": [
+        {
+          "id": "sub-drop",
+          "at": "s+0.05",
+          "gain": 0.95
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "cue": "v07",
+      "range": [
+        "@Je ademt",
+        1
+      ],
+      "kind": "clip",
+      "asset": "b-walk-free",
+      "loop": true,
+      "motion": "slow-push",
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "air-swell",
+          "at": "@ademt diep uit",
+          "gain": 0.9
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "cue": "v08",
+      "range": [
+        0,
+        "@Zodra je"
+      ],
+      "kind": "graphic",
+      "bg": "b-rain-dark",
+      "bgDim": 0.78,
+      "loop": true,
+      "graphic": "sp-term",
+      "params": {
+        "kicker": "ALS STILTE NIET MEER WERKT",
+        "term": "3 typische tegenreacties",
+        "at": "s+0.35",
+        "definition": "Zodra jij niet meer achteraan loopt, volgt vrijwel altijd een van deze drie scripts.",
+        "defAt": "s+1.2",
+        "steps": [
+          {
+            "code": "01",
+            "label": "Luide kou",
+            "desc": "Demonstratief zuchten, deuren, gespeelde onverschilligheid",
+            "at": "@luide kou"
+          },
+          {
+            "code": "02",
+            "label": "Plotselinge normaliteit",
+            "desc": "Doen alsof er nooit iets is gebeurd",
+            "at": "@normaliteit"
+          },
+          {
+            "code": "03",
+            "label": "Schuldomkering",
+            "desc": "“Jij hebt toch ook niets laten horen.”",
+            "at": "@omkeren"
+          }
+        ]
+      },
+      "transition": "dip-black",
+      "sfx": "soft-whoosh",
+      "sfxCues": [
+        {
+          "id": "door-thud",
+          "at": "@Deuren slaan",
+          "gain": 0.95
+        },
+        {
+          "id": "ping",
+          "at": "@normaliteit",
+          "gain": 0.7
+        },
+        {
+          "id": "sub-drop",
+          "at": "@omkeren",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "cue": "v08",
+      "range": [
+        "@Zodra je",
+        1
+      ],
+      "kind": "clip",
+      "asset": "b-coffee-cold",
+      "loop": true,
+      "motion": "slow-pull",
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "air-swell",
+          "at": "@mist",
+          "gain": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "cue": "v09",
+      "range": [
+        0,
+        "@En doet de ander"
+      ],
+      "kind": "graphic",
+      "bg": "b-walk-free",
+      "bgDim": 0.82,
+      "loop": true,
+      "graphic": "sp-counter",
+      "params": {
+        "kicker": "PRAKTIJK · RUSTIGE HELDERHEID",
+        "avoidLabel": "NIET ZEGGEN",
+        "replyLabel": "RUSTIGE GRENS · JOUW ANTWOORD",
+        "avoid": "Twintig regels uitleg of zelf terugzwijgen",
+        "avoidAt": "s+0.45",
+        "reply": "“Ik merk dat het nu stil tussen ons is. Als je er klaar voor bent om er rustig over te praten, ben ik er.”",
+        "replyAt": "@Ik merk",
+        "note": "Meer niet. De deur op een kier laten — en je eigen leven verder leven.",
+        "noteAt": "@Meer niet"
+      },
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxCues": [
+        {
+          "id": "air-swell",
+          "at": "@deur op een kier",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s19",
+      "cue": "v09",
+      "range": [
+        "@En doet de ander",
+        1
+      ],
+      "kind": "graphic",
+      "bg": "b-door-light",
+      "bgDim": 0.82,
+      "loop": true,
+      "graphic": "sp-counter",
+      "params": {
+        "kicker": "BIJ PLOTSELINGE NORMALITEIT",
+        "avoidLabel": "NIET ZEGGEN",
+        "replyLabel": "RUSTIGE GRENS · JOUW ANTWOORD",
+        "avoid": "Meespelen en het onderwerp onder het tapijt vegen",
+        "avoidAt": "s+0.2",
+        "reply": "“Fijn dat we weer normaal praten — toch vind ik het belangrijk om het punt van gisteren even kort uit te spreken.”",
+        "replyAt": "@Fijn",
+        "note": "Rustig, volwassen, zonder drama.",
+        "noteAt": "@volwassen"
+      },
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "ping",
+          "at": "@Fijn",
+          "gain": 0.7
+        },
+        {
+          "id": "air-swell",
+          "at": "@volwassen",
+          "gain": 0.75
+        }
+      ]
+    },
+    {
+      "id": "s20a",
+      "cue": "v10",
+      "range": [
+        0,
+        "@De belangrijkste"
+      ],
+      "kind": "clip",
+      "asset": "b-door-light",
+      "loop": true,
+      "motion": "slow-push",
+      "transition": "dip-black",
+      "sfx": "pulse",
+      "sfxCues": [
+        {
+          "id": "sub-drop",
+          "at": "@betaalmiddel",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s20b",
+      "cue": "v10",
+      "range": [
+        "@De belangrijkste",
+        "@Grenzen stellen"
+      ],
+      "kind": "graphic",
+      "bg": "b-door-light",
+      "bgDim": 0.46,
+      "loop": true,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "DE EERLIJKSTE TEST",
+        "kicker": "NABIJHEID OF BETAALMIDDEL",
+        "quote": "Word je op dit moment geliefd — of gestraft?",
+        "at": "s+0.2",
+        "sub": "Echte nabijheid is geen drukmiddel dat verdwijnt zodra jij grenzen stelt.",
+        "subAt": "s+1.2"
+      },
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "pulse",
+          "at": "s+0.15",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s21",
+      "cue": "v10",
+      "range": [
+        "@Grenzen stellen",
+        1
+      ],
+      "kind": "graphic",
+      "bg": "b-door-light",
+      "bgDim": 0.3,
+      "loop": true,
+      "motion": "slow-push",
+      "graphic": "sp-banner",
+      "params": {
+        "kicker": "VOLGENDE VIDEO · EP 02",
+        "title": "Kunstmatige schuld",
+        "sub": "Wanneer jouw geweten helemaal niet je eigen stem is.",
+        "kickerAt": "s+0.35",
+        "titleAt": "s+1.05",
+        "subAt": "@geweten"
+      },
+      "transition": "dissolve-soft",
+      "sfxCues": [
+        {
+          "id": "sub-drop",
+          "at": "@schuld",
+          "gain": 0.9
+        },
+        {
+          "id": "air-swell",
+          "at": "@volgende video",
+          "gain": 0.75
+        }
+      ]
+    }
+  ],
+  "shortsBeats": [
+    {
+      "tag": "tick",
+      "cue": "v01",
+      "at": "@Twee",
+      "db": -18
+    },
+    {
+      "tag": "riser",
+      "cue": "v01",
+      "at": "@Waarom-0.8",
+      "db": -18
+    },
+    {
+      "tag": "thud",
+      "cue": "v03",
+      "at": "@verbroken",
+      "db": -18
+    },
+    {
+      "tag": "tick",
+      "cue": "v04",
+      "at": "@uur",
+      "db": -18
+    },
+    {
+      "tag": "tick",
+      "cue": "v04",
+      "at": "@uur#2",
+      "db": -18
+    },
+    {
+      "tag": "riser",
+      "cue": "v07",
+      "at": "@Maar-0.8",
+      "db": -18
+    },
+    {
+      "tag": "thud",
+      "cue": "v08",
+      "at": "@Deuren",
+      "db": -18
+    },
+    {
+      "tag": "whoosh",
+      "cue": "v09",
+      "at": "@rustige",
+      "db": -18
+    },
+    {
+      "tag": "ding",
+      "cue": "v10",
+      "at": "@geliefd",
+      "db": -18
+    }
+  ]
+}

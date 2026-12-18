@@ -1,0 +1,7046 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "norwegen",
+  "title": "Norwegen: Wie ein Land am Rand der Arktis die Regeln Europas neu schreibt",
+  "channelId": "weltkompass",
+  "styleVersion": "v2",
+  "language": "de-DE",
+  "format": "landscape",
+  "fps": 30,
+  "introMark": "Ein Land gegen die Geografie",
+  "assets": {
+    "earth-nasa": {
+      "file": "images/documentary/norwegen/globe-nasa.jpg",
+      "status": "ready",
+      "kind": "photo"
+    },
+    "p-s004": {
+      "file": "images/documentary/norwegen/commons/p-s004.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Adam Harangozó · CC0"
+    },
+    "p-s014": {
+      "file": "images/documentary/norwegen/commons/p-s014.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Bernt Rostad from Oslo, Norway · CC BY 2.0"
+    },
+    "p-s019": {
+      "file": "images/documentary/norwegen/commons/p-s019.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Wikimalte · CC BY-SA 4.0"
+    },
+    "p-s023": {
+      "file": "images/documentary/norwegen/commons/p-s023.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Aconcagua · CC BY-SA 3.0"
+    },
+    "p-s026": {
+      "file": "images/documentary/norwegen/commons/p-s026.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Markus Trienke · CC BY-SA 2.0"
+    },
+    "p-s032": {
+      "file": "images/documentary/norwegen/commons/p-s032.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Frokor · CC BY-SA 3.0"
+    },
+    "p-s034": {
+      "file": "images/documentary/norwegen/commons/p-s034.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Bengt-Inge Larsson · CC BY-SA 4.0"
+    },
+    "p-s039": {
+      "file": "images/documentary/norwegen/commons/p-s039.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Unknown author · Public domain"
+    },
+    "p-s043": {
+      "file": "images/documentary/norwegen/commons/p-s043.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Tomas Wangen · CC BY-SA 4.0"
+    },
+    "p-s045": {
+      "file": "images/documentary/norwegen/commons/p-s045.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Jorge Láscar from Melbourne, Australia · CC BY 2.0"
+    },
+    "p-s047": {
+      "file": "images/documentary/norwegen/commons/p-s047.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Giorgio Giorgetti · CC BY 2.0"
+    },
+    "d-s055": {
+      "file": "images/documentary/norwegen/commons/d-s055.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Oljedirektoratet - Norwegian Petroleum Directorate · CC BY-SA 4.0"
+    },
+    "p-s058": {
+      "file": "images/documentary/norwegen/commons/p-s058.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Knudsens Fotosenter / DEXTRA Photo · CC BY 4.0"
+    },
+    "p-s070": {
+      "file": "images/documentary/norwegen/commons/p-s070.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "gcardinal from Norway · CC BY 2.0"
+    },
+    "p-s075": {
+      "file": "images/documentary/norwegen/commons/p-s075.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Martin NH · CC BY-SA 3.0"
+    },
+    "p-s081": {
+      "file": "images/documentary/norwegen/commons/p-s081.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Arne F. Køpke / Per Hartun · CC BY-SA 4.0"
+    },
+    "p-s082": {
+      "file": "images/documentary/norwegen/commons/p-s082.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Ximonic (Simo Räsänen) · CC BY-SA 4.0"
+    },
+    "p-s088": {
+      "file": "images/documentary/norwegen/commons/p-s088.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Bjørn Erik Pedersen · CC BY-SA 3.0"
+    },
+    "d-s099": {
+      "file": "images/documentary/norwegen/documents/steuerlisten-muster.jpg",
+      "status": "ready",
+      "kind": "illustration"
+    },
+    "p-s113": {
+      "file": "images/documentary/norwegen/commons/p-s113.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Justis- og politidepartementet · CC BY 2.0"
+    },
+    "p-s119": {
+      "file": "images/documentary/norwegen/commons/p-s119.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Alequihdez · CC BY-SA 4.0"
+    },
+    "p-s122": {
+      "file": "images/documentary/norwegen/commons/p-s122.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "rheins · CC BY 3.0"
+    },
+    "p-s123": {
+      "file": "images/documentary/norwegen/commons/p-s123.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Peter Van den Bossche from Mechelen, Belgium · CC BY-SA 2.0"
+    },
+    "p-s124": {
+      "file": "images/documentary/norwegen/commons/p-s124.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Kommunikasjonsavdelingen NTFK · CC BY 2.0"
+    },
+    "p-s139": {
+      "file": "images/documentary/norwegen/commons/p-s139.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Christoph Strässler · CC BY-SA 2.0"
+    },
+    "p-s140": {
+      "file": "images/documentary/norwegen/commons/p-s140.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Bjoertvedt · CC BY-SA 3.0 no"
+    },
+    "d-s141": {
+      "file": "images/documentary/norwegen/documents/spitzbergenvertrag.jpg",
+      "status": "ready",
+      "kind": "photo"
+    },
+    "p-s144": {
+      "file": "images/documentary/norwegen/commons/p-s144.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Ssu · CC BY-SA 4.0"
+    },
+    "p-s146": {
+      "file": "images/documentary/norwegen/commons/p-s146.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Smudge 9000 · CC BY-SA 2.0"
+    },
+    "p-s148": {
+      "file": "images/documentary/norwegen/commons/p-s148.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "AWeith · CC BY-SA 4.0"
+    },
+    "p-s151": {
+      "file": "images/documentary/norwegen/commons/p-s151.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Кирилл Уютнов · CC BY-SA 4.0"
+    },
+    "p-s152": {
+      "file": "images/documentary/norwegen/commons/p-s152.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "AWeith · CC BY-SA 4.0"
+    },
+    "p-s153": {
+      "file": "images/documentary/norwegen/commons/p-s153.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Crop Trust · CC BY-SA 4.0"
+    },
+    "p-s161": {
+      "file": "images/documentary/norwegen/commons/p-s161.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Bjoertvedt · CC BY-SA 3.0 no"
+    },
+    "p-s165": {
+      "file": "images/documentary/norwegen/commons/p-s165.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "AWeith · CC BY-SA 4.0"
+    },
+    "p-s170": {
+      "file": "images/documentary/norwegen/commons/p-s170.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Carl Chun · Public domain"
+    },
+    "p-s173": {
+      "file": "images/documentary/norwegen/commons/p-s173.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Julien Seguinot from Lille, France · CC BY-SA 2.0"
+    },
+    "p-s178": {
+      "file": "images/documentary/norwegen/commons/p-s178.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "User: (WT-shared) Osopolar at wts wikivoyage · Public domain"
+    },
+    "p-s182": {
+      "file": "images/documentary/norwegen/commons/p-s182.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Javier Rodríguez · CC BY-SA 2.0"
+    },
+    "p-s186": {
+      "file": "images/documentary/norwegen/commons/p-s186.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Santeri Viinamäki · CC BY-SA 4.0"
+    },
+    "p-s187": {
+      "file": "images/documentary/norwegen/commons/p-s187.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Arnstein Bjone · CC BY-SA 4.0"
+    },
+    "p-s189": {
+      "file": "images/documentary/norwegen/commons/p-s189.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "kallerna · CC BY-SA 4.0"
+    },
+    "p-s192": {
+      "file": "images/documentary/norwegen/commons/p-s192.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Helge Høifødt · CC BY-SA 4.0"
+    },
+    "p-s196": {
+      "file": "images/documentary/norwegen/commons/p-s196.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Grendelkhan · CC BY-SA 4.0"
+    },
+    "p-s198": {
+      "file": "images/documentary/norwegen/commons/p-s198.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Dave Morris · CC BY 2.0"
+    },
+    "v-px47505": {
+      "file": "images/documentary/norwegen/broll/px47505.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "AndyFaeth · Pixabay",
+      "broll": {
+        "query": [
+          "driving inside Norwegian subsea tunnel",
+          "modern rock tunnel driving POV"
+        ],
+        "mustShow": "Fahrt durch einen norwegischen Felstunnel, Symbolbild",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 47505,
+        "match": "Fahrt durch einen norwegischen Felstunnel, Symbolbild"
+      }
+    },
+    "v-px89371": {
+      "file": "images/documentary/norwegen/broll/px89371.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "beanpotmedia · Pixabay",
+      "broll": {
+        "query": [
+          "Oslo Bjørvika skyline",
+          "Oslo waterfront Norway"
+        ],
+        "mustShow": "Bjørvika und Oper in Oslo, Ufer und Stadtbild",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 89371,
+        "match": "Bjørvika und Oper in Oslo, Ufer und Stadtbild"
+      }
+    },
+    "v-px45085": {
+      "file": "images/documentary/norwegen/broll/px45085.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "HotaruFilms · Pixabay",
+      "broll": {
+        "query": [
+          "Edinburgh Zoo penguin enclosure",
+          "Edinburgh Zoo king penguin"
+        ],
+        "mustShow": "Edinburgh mit Castle und historischer Skyline",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 45085,
+        "match": "Edinburgh mit Castle und historischer Skyline"
+      }
+    },
+    "v-px48873": {
+      "file": "images/documentary/norwegen/broll/px48873.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Hassas_Arts · Pixabay",
+      "broll": {
+        "query": [
+          "Norway fjord cliffs waterfall drone",
+          "western Norway fjord aerial"
+        ],
+        "mustShow": "Westnorwegische Tallandschaft mit Wasser, Straße und Häusern",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 48873,
+        "match": "Westnorwegische Tallandschaft mit Wasser, Straße und Häusern"
+      }
+    },
+    "v-px277847": {
+      "file": "images/documentary/norwegen/broll/px277847.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "u_flivu11rsh · Pixabay",
+      "broll": {
+        "query": [
+          "geirangerfjord aerial mist Norway",
+          "Geirangerfjord mountain drone"
+        ],
+        "mustShow": "Panorama aus Nordnorwegen, als allgemeiner Fjordhintergrund",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 277847,
+        "match": "Panorama aus Nordnorwegen, als allgemeiner Fjordhintergrund"
+      }
+    },
+    "v-px185226": {
+      "file": "images/documentary/norwegen/broll/px185226.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "OsloMetX · Pixabay",
+      "broll": {
+        "query": [
+          "Vestland archipelago aerial Norway",
+          "Norwegian skerries rocky coast drone"
+        ],
+        "mustShow": "Felsige norwegische Küste mit steil abfallenden Ufern, Symbolhintergrund für die Arktis",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 185226,
+        "match": "Felsige norwegische Küste mit steil abfallenden Ufern, Symbolhintergrund für die Arktis"
+      }
+    },
+    "v-px316005": {
+      "file": "images/documentary/norwegen/broll/px316005.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "u_kdpjuqs7g3 · Pixabay",
+      "broll": {
+        "query": [
+          "Norway jagged coastline aerial",
+          "Norwegian rocky headlands drone"
+        ],
+        "mustShow": "Norwegische Küste mit Wellen, ohne erkennbare Bauten",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 316005,
+        "match": "Norwegische Küste mit Wellen, ohne erkennbare Bauten"
+      }
+    },
+    "v-px215173": {
+      "file": "images/documentary/norwegen/broll/px215173.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "WestNL · Pixabay",
+      "broll": {
+        "query": [
+          "hand reading nautical chart wooden desk",
+          "paper sea map ruler closeup"
+        ],
+        "mustShow": "Wasserlauf in einem norwegischen Tal",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 215173,
+        "match": "Wasserlauf in einem norwegischen Tal"
+      }
+    },
+    "v-px112237": {
+      "file": "images/documentary/norwegen/broll/px112237.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Jona02 · Pixabay",
+      "broll": {
+        "query": [
+          "Sognefjord shoreline village boat",
+          "Sognefjord Norway waterfront houses"
+        ],
+        "mustShow": "Ruhige Wasserfläche und bewaldete Ufer in Norwegen",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 112237,
+        "match": "Ruhige Wasserfläche und bewaldete Ufer in Norwegen"
+      }
+    },
+    "v-px10211": {
+      "file": "images/documentary/norwegen/broll/px10211.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Pauline_17 · Pixabay",
+      "broll": {
+        "query": [
+          "Sognefjord deep blue water aerial",
+          "Sognefjord Norway drone cliffs"
+        ],
+        "mustShow": "Norwegisches Fjordufer und Bootsperspektive, Ort im Fjordsystem nicht bestimmt",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 10211,
+        "match": "Norwegisches Fjordufer und Bootsperspektive, Ort im Fjordsystem nicht bestimmt"
+      }
+    },
+    "v-px10752": {
+      "file": "images/documentary/norwegen/broll/px10752.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "diddi4 · Pixabay",
+      "broll": {
+        "query": [
+          "Norwegian glacier crevasses aerial",
+          "Jostedalsbreen glacier ice valley"
+        ],
+        "mustShow": "Norwegische Eislandschaft aus der Distanz, neutrale Meereskulisse",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 10752,
+        "match": "Norwegische Eislandschaft aus der Distanz, neutrale Meereskulisse"
+      }
+    },
+    "v-px12018": {
+      "file": "images/documentary/norwegen/broll/px12018.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Pauline_17 · Pixabay",
+      "broll": {
+        "query": [
+          "fjord ferry bow Norway",
+          "Norwegian car ferry mountains"
+        ],
+        "mustShow": "Lotsenboot beziehungsweise Wasserfläche im norwegischen Fjord",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 12018,
+        "match": "Lotsenboot beziehungsweise Wasserfläche im norwegischen Fjord"
+      }
+    },
+    "v-px12020": {
+      "file": "images/documentary/norwegen/broll/px12020.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Pauline_17 · Pixabay",
+      "broll": {
+        "query": [
+          "Norwegian car ferry loading ramp fjord",
+          "Norway ferry approaching dock"
+        ],
+        "mustShow": "Fahrt durch einen norwegischen Fjord aus der Schiffsperspektive",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 12020,
+        "match": "Fahrt durch einen norwegischen Fjord aus der Schiffsperspektive"
+      }
+    },
+    "v-px5715": {
+      "file": "images/documentary/norwegen/broll/px5715.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "VariousPhotography · Pixabay",
+      "broll": {
+        "query": [
+          "Laerdal tunnel driving Norway",
+          "Laerdalstunnelen entrance E16"
+        ],
+        "mustShow": "Symbolbild zum L?rdalstunnel: Nachtfahrt im beleuchteten Stra?entunnel",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 5715,
+        "match": "Symbolbild zum L?rdalstunnel: Nachtfahrt im beleuchteten Stra?entunnel"
+      }
+    },
+    "v-px277844": {
+      "file": "images/documentary/norwegen/broll/px277844.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "u_flivu11rsh · Pixabay",
+      "broll": {
+        "query": [
+          "Laerdal tunnel blue cave",
+          "Laerdalstunnelen illuminated cavern"
+        ],
+        "mustShow": "Norwegische Gebirgslandschaft mit dunklem Bergsee",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 277844,
+        "match": "Norwegische Gebirgslandschaft mit dunklem Bergsee"
+      }
+    },
+    "v-px143228": {
+      "file": "images/documentary/norwegen/broll/px143228.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "WestNL · Pixabay",
+      "broll": {
+        "query": [
+          "Boknafjord ferry aerial Norway",
+          "Rogaland coastal crossing Boknafjord"
+        ],
+        "mustShow": "Norwegische Nordseekulisse mit Boot im Hintergrund",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 143228,
+        "match": "Norwegische Nordseekulisse mit Boot im Hintergrund"
+      }
+    },
+    "v-px228866": {
+      "file": "images/documentary/norwegen/broll/px228866.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "OsloMetX · Pixabay",
+      "broll": {
+        "query": [
+          "Rjukan Telemark valley Norway aerial",
+          "Rjukan winter town mountain shadow"
+        ],
+        "mustShow": "Nordische Küstenansicht mit Siedlung, als atmosphärischer Kontext",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 228866,
+        "match": "Nordische Küstenansicht mit Siedlung, als atmosphärischer Kontext"
+      }
+    },
+    "v-px249483": {
+      "file": "images/documentary/norwegen/broll/px249483.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Yen_2003_tb · Pixabay",
+      "broll": {
+        "query": [
+          "Rjukan winter shadow town",
+          "Telemark snowy valley sunlight"
+        ],
+        "mustShow": "Winterlicht in einer norwegischen Berglandschaft als Hintergrund",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 249483,
+        "match": "Winterlicht in einer norwegischen Berglandschaft als Hintergrund"
+      }
+    },
+    "v-px6660": {
+      "file": "images/documentary/norwegen/broll/px6660.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "invisiblepower · Pixabay",
+      "broll": {
+        "query": [
+          "Rjukan town square winter shade",
+          "Rjukan mountain ridge sunlight"
+        ],
+        "mustShow": "Norwegische Berglandschaft im Winter bei Hafjell",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 6660,
+        "match": "Norwegische Berglandschaft im Winter bei Hafjell"
+      }
+    },
+    "v-px130866": {
+      "file": "images/documentary/norwegen/broll/px130866.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Michi_aus_Hopsten · Pixabay",
+      "broll": {
+        "query": [
+          "Rjukan town square sun patch",
+          "sunbeam on Rjukan market square Norway"
+        ],
+        "mustShow": "Fjordlandschaft in Norwegen mit tiefer Sonne",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 130866,
+        "match": "Fjordlandschaft in Norwegen mit tiefer Sonne"
+      }
+    },
+    "v-px1354": {
+      "file": "images/documentary/norwegen/broll/px1354.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "yandyproject · Pixabay",
+      "broll": {
+        "query": [
+          "Flamsbana railway Norway green train",
+          "Flam railway river valley Norway"
+        ],
+        "mustShow": "Nahaufnahme von Schienen aus fahrendem Zug, als Eisenbahn-Illustration",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 1354,
+        "match": "Nahaufnahme von Schienen aus fahrendem Zug, als Eisenbahn-Illustration"
+      }
+    },
+    "v-px133517": {
+      "file": "images/documentary/norwegen/broll/px133517.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Bonainktattoo · Pixabay",
+      "broll": {
+        "query": [
+          "Flam railway Norway departure from Flam",
+          "Flam station railway fjord"
+        ],
+        "mustShow": "Ausschnitt eines Eisenbahnwagens, Symbolbild für den Bahnverkehr",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 133517,
+        "match": "Ausschnitt eines Eisenbahnwagens, Symbolbild für den Bahnverkehr"
+      }
+    },
+    "v-px297131": {
+      "file": "images/documentary/norwegen/broll/px297131.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "u_xt0yuw3mrs · Pixabay",
+      "broll": {
+        "query": [
+          "Myrdal station Norway train",
+          "Flam railway Myrdal mountain station"
+        ],
+        "mustShow": "Norwegische Talansicht mit Siedlung und Agrarland",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 297131,
+        "match": "Norwegische Talansicht mit Siedlung und Agrarland"
+      }
+    },
+    "v-px47496": {
+      "file": "images/documentary/norwegen/broll/px47496.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Hassas_Arts · Pixabay",
+      "broll": {
+        "query": [
+          "Norwegian waterfall near railway",
+          "Norway mountain valley river"
+        ],
+        "mustShow": "Norwegischer Wasserfall mit Wehr und Zufahrtsweg",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 47496,
+        "match": "Norwegischer Wasserfall mit Wehr und Zufahrtsweg"
+      }
+    },
+    "v-px42395": {
+      "file": "images/documentary/norwegen/broll/px42395.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "RichardVanHenegouwen · Pixabay",
+      "broll": {
+        "query": [
+          "North Sea offshore platform horizon Norway",
+          "Norwegian offshore oil rig waves"
+        ],
+        "mustShow": "Offenes Meer und Schiffe in der Abenddämmerung",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 42395,
+        "match": "Offenes Meer und Schiffe in der Abenddämmerung"
+      }
+    },
+    "v-px32052": {
+      "file": "images/documentary/norwegen/broll/px32052.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "thenickmurphy · Pixabay",
+      "broll": {
+        "query": [
+          "Norwegian North Sea industrial vessel platform dusk",
+          "offshore supply ship Norway"
+        ],
+        "mustShow": "Fahrt eines Frachters auf offener See aus der Luft",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 32052,
+        "match": "Fahrt eines Frachters auf offener See aus der Luft"
+      }
+    },
+    "v-px143227": {
+      "file": "images/documentary/norwegen/broll/px143227.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "WestNL · Pixabay",
+      "broll": {
+        "query": [
+          "North Sea offshore oil platform Norwegian sector",
+          "offshore oil rig North Sea waves"
+        ],
+        "mustShow": "Ruhige offene Nordsee als neutrale Meereskulisse mit kaum sichtbarem Horizont",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 143227,
+        "match": "Ruhige offene Nordsee als neutrale Meereskulisse mit kaum sichtbarem Horizont"
+      }
+    },
+    "v-px28534": {
+      "file": "images/documentary/norwegen/broll/px28534.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "BreakDownPictures · Pixabay",
+      "broll": {
+        "query": [
+          "historic Norwegian fishing port boats",
+          "traditional Norwegian fishing harbor"
+        ],
+        "mustShow": "Blick auf ein Hafenbecken am Oslofjord",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 28534,
+        "match": "Blick auf ein Hafenbecken am Oslofjord"
+      }
+    },
+    "v-px48343": {
+      "file": "images/documentary/norwegen/broll/px48343.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "mariancroitoru · Pixabay",
+      "broll": {
+        "query": [
+          "Norway offshore worker platform walking",
+          "North Sea oil platform deck Norway"
+        ],
+        "mustShow": "Industrieanlage zur Erdölverarbeitung, Symbolbild",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 48343,
+        "match": "Industrieanlage zur Erdölverarbeitung, Symbolbild"
+      }
+    },
+    "v-px38246": {
+      "file": "images/documentary/norwegen/broll/px38246.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "KIMDAEJEUNG · Pixabay",
+      "broll": {
+        "query": [
+          "Norway industrial workshop machinery workers",
+          "metal fabrication workshop Norway"
+        ],
+        "mustShow": "Holzverarbeitende Werkstatt ohne erkennbare Ortsmerkmale",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 38246,
+        "match": "Holzverarbeitende Werkstatt ohne erkennbare Ortsmerkmale"
+      }
+    },
+    "v-px3134": {
+      "file": "images/documentary/norwegen/broll/px3134.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Life-Of-Vids · Pixabay",
+      "broll": {
+        "query": [
+          "international financial district street morning",
+          "global investment offices modern buildings"
+        ],
+        "mustShow": "Anonymes Büroviertel bei Nacht",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 3134,
+        "match": "Anonymes Büroviertel bei Nacht"
+      }
+    },
+    "v-px254616": {
+      "file": "images/documentary/norwegen/broll/px254616.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "borystr74 · Pixabay",
+      "broll": {
+        "query": [
+          "world financial center skyline international city",
+          "Norwegian asset management Oslo office"
+        ],
+        "mustShow": "Hafen und modernes Oslo von oben",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 254616,
+        "match": "Hafen und modernes Oslo von oben"
+      }
+    },
+    "v-px14108": {
+      "file": "images/documentary/norwegen/broll/px14108.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "FjesTV · Pixabay",
+      "broll": {
+        "query": [
+          "Oslo Storting street parliament",
+          "Oslo government district exterior"
+        ],
+        "mustShow": "Hafen und Grünfläche bei Moss als norwegischer Hintergrund",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 14108,
+        "match": "Hafen und Grünfläche bei Moss als norwegischer Hintergrund"
+      }
+    },
+    "v-px293084": {
+      "file": "images/documentary/norwegen/broll/px293084.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "RainMeditateHub · Pixabay",
+      "broll": {
+        "query": [
+          "calculating inflation newspaper coffee desk",
+          "inflation calculation budget desk"
+        ],
+        "mustShow": "Hände, Taschenrechner und Berichtsblätter als Arbeitssituation",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 293084,
+        "match": "Hände, Taschenrechner und Berichtsblätter als Arbeitssituation"
+      }
+    },
+    "v-px135040": {
+      "file": "images/documentary/norwegen/broll/px135040.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "bradfordhines · Pixabay",
+      "broll": {
+        "query": [
+          "Oslo public transport commuters city center",
+          "Oslo city street tram Norway"
+        ],
+        "mustShow": "Osloer Straßenverkehr aus der Distanz",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 135040,
+        "match": "Osloer Straßenverkehr aus der Distanz"
+      }
+    },
+    "v-px137736": {
+      "file": "images/documentary/norwegen/broll/px137736.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "bradfordhines · Pixabay",
+      "broll": {
+        "query": [
+          "Oslo parliament street people walking",
+          "Oslo Karl Johans gate pedestrian"
+        ],
+        "mustShow": "Straßenszene in Oslo mit öffentlichen Verkehrsmitteln",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 137736,
+        "match": "Straßenszene in Oslo mit öffentlichen Verkehrsmitteln"
+      }
+    },
+    "v-px254613": {
+      "file": "images/documentary/norwegen/broll/px254613.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "borystr74 · Pixabay",
+      "broll": {
+        "query": [
+          "Storting building facade Oslo",
+          "Norwegian parliament exterior flag"
+        ],
+        "mustShow": "Oslofjord und Inseln als Hintergrund für das Stadtmotiv",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 254613,
+        "match": "Oslofjord und Inseln als Hintergrund für das Stadtmotiv"
+      }
+    },
+    "v-px29440": {
+      "file": "images/documentary/norwegen/broll/px29440.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Buzzimilian · Pixabay",
+      "broll": {
+        "query": [
+          "Norway hydro dam water outlet",
+          "Norwegian reservoir snow melt dam"
+        ],
+        "mustShow": "Speichersee und Anlagentechnik als neutrale Wasserkraft-Illustration",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 29440,
+        "match": "Speichersee und Anlagentechnik als neutrale Wasserkraft-Illustration"
+      }
+    },
+    "v-px221999": {
+      "file": "images/documentary/norwegen/broll/px221999.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Nils_Vega · Pixabay",
+      "broll": {
+        "query": [
+          "Norway hydro reservoir low water level",
+          "Norwegian dam exposed shoreline"
+        ],
+        "mustShow": "Naturnahes Seeufer mit Bäumen als Illustration zum Zelten",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 221999,
+        "match": "Naturnahes Seeufer mit Bäumen als Illustration zum Zelten"
+      }
+    },
+    "v-px28528": {
+      "file": "images/documentary/norwegen/broll/px28528.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "BreakDownPictures · Pixabay",
+      "broll": {
+        "query": [
+          "Norwegian fishing harbor Vestland boats",
+          "west Norway fishery quay"
+        ],
+        "mustShow": "Fähranleger am Oslofjord als norwegischer Küstenhintergrund",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 28528,
+        "match": "Fähranleger am Oslofjord als norwegischer Küstenhintergrund"
+      }
+    },
+    "v-px3625": {
+      "file": "images/documentary/norwegen/broll/px3625.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Coverr-Free-Footage · Pixabay",
+      "broll": {
+        "query": [
+          "salmon nigiri sushi chef closeup",
+          "Japan sushi counter preparing salmon"
+        ],
+        "mustShow": "Japanisches Laufband-Sushi ohne Ortsbehauptung",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 3625,
+        "match": "Japanisches Laufband-Sushi ohne Ortsbehauptung"
+      }
+    },
+    "v-px11291": {
+      "file": "images/documentary/norwegen/broll/px11291.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "GreenCardShow · Pixabay",
+      "broll": {
+        "query": [
+          "salmon fillet fish market closeup",
+          "Atlantic salmon retail fish counter"
+        ],
+        "mustShow": "Hände beim Aufschneiden von Lachs, neutraler Hintergrund",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 11291,
+        "match": "Hände beim Aufschneiden von Lachs, neutraler Hintergrund"
+      }
+    },
+    "v-px22451": {
+      "file": "images/documentary/norwegen/broll/px22451.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Alanchevereau · Pixabay",
+      "broll": {
+        "query": [
+          "Norwegian cafe restaurant tables evening Oslo",
+          "Oslo restaurant street window"
+        ],
+        "mustShow": "Nahaufnahme von Kaffee und Frühstückstisch ohne Ortsangabe",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 22451,
+        "match": "Nahaufnahme von Kaffee und Frühstückstisch ohne Ortsangabe"
+      }
+    },
+    "v-px89372": {
+      "file": "images/documentary/norwegen/broll/px89372.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "beanpotmedia · Pixabay",
+      "broll": {
+        "query": [
+          "Oslo public square city hall pedestrians",
+          "Norway civic plaza daily life"
+        ],
+        "mustShow": "Festplassen in Bergen, öffentlicher städtischer Raum in Norwegen",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 89372,
+        "match": "Festplassen in Bergen, öffentlicher städtischer Raum in Norwegen"
+      }
+    },
+    "v-px87592": {
+      "file": "images/documentary/norwegen/broll/px87592.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "oybekostanov · Pixabay",
+      "broll": {
+        "query": [
+          "opening public budget papers desk",
+          "printed government report hand page turning"
+        ],
+        "mustShow": "Hände über Unterlagen, anonymisierte Büroillustration",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 87592,
+        "match": "Hände über Unterlagen, anonymisierte Büroillustration"
+      }
+    },
+    "v-px12446": {
+      "file": "images/documentary/norwegen/broll/px12446.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "tmeier1964 · Pixabay",
+      "broll": {
+        "query": [
+          "Oslo city hall pedestrians Norway",
+          "Oslo civic plaza daytime"
+        ],
+        "mustShow": "Brunnen und Laub in einem öffentlichen Park, ohne erkennbare Personen",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 12446,
+        "match": "Brunnen und Laub in einem öffentlichen Park, ohne erkennbare Personen"
+      }
+    },
+    "v-px221998": {
+      "file": "images/documentary/norwegen/broll/px221998.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Nils_Vega · Pixabay",
+      "broll": {
+        "query": [
+          "Norwegian city park families walking Oslo",
+          "Oslo park family afternoon"
+        ],
+        "mustShow": "Ruhiges Seeufer und Wald, ohne erkennbare Ortsmerkmale",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 221998,
+        "match": "Ruhiges Seeufer und Wald, ohne erkennbare Ortsmerkmale"
+      }
+    },
+    "v-px38057": {
+      "file": "images/documentary/norwegen/broll/px38057.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Engin_Akyurt · Pixabay",
+      "broll": {
+        "query": [
+          "person at home laptop keyboard finance",
+          "typing on laptop at kitchen desk"
+        ],
+        "mustShow": "Laptop und Tasse auf Schreibtisch, anonymes Büromotiv",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 38057,
+        "match": "Laptop und Tasse auf Schreibtisch, anonymes Büromotiv"
+      }
+    },
+    "v-px21710": {
+      "file": "images/documentary/norwegen/broll/px21710.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "SAHN_VIT · Pixabay",
+      "broll": {
+        "query": [
+          "financial documents side by side desk",
+          "paper columns abstract spreadsheet"
+        ],
+        "mustShow": "Buchrücken als neutraler Innenraum",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 21710,
+        "match": "Buchrücken als neutraler Innenraum"
+      }
+    },
+    "v-px8667": {
+      "file": "images/documentary/norwegen/broll/px8667.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Sephelonor · Pixabay",
+      "broll": {
+        "query": [
+          "hiking trail Norwegian mountains overcast",
+          "Norway hikers wearing rain jackets"
+        ],
+        "mustShow": "Gehbewegung und Waldweg als Friluftsliv-Illustration",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 8667,
+        "match": "Gehbewegung und Waldweg als Friluftsliv-Illustration"
+      }
+    },
+    "v-px3924": {
+      "file": "images/documentary/norwegen/broll/px3924.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Myriams-Fotos · Pixabay",
+      "broll": {
+        "query": [
+          "picking wild blueberries Norwegian forest",
+          "Norway berry picking hands forest"
+        ],
+        "mustShow": "Nahaufnahme von Bilbeeren und Händen beim Pflücken",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 3924,
+        "match": "Nahaufnahme von Bilbeeren und Händen beim Pflücken"
+      }
+    },
+    "v-px153663": {
+      "file": "images/documentary/norwegen/broll/px153663.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Engin_Akyurt · Pixabay",
+      "broll": {
+        "query": [
+          "backpacker packing tent Norway lake",
+          "Norway hiker leaving campsite clean"
+        ],
+        "mustShow": "Campingsituation mit Kessel im Freien als Illustration",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 153663,
+        "match": "Campingsituation mit Kessel im Freien als Illustration"
+      }
+    },
+    "v-px57233": {
+      "file": "images/documentary/norwegen/broll/px57233.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "AntoMes · Pixabay",
+      "broll": {
+        "query": [
+          "vocational carpentry workshop hands training",
+          "woodworking class tools close up"
+        ],
+        "mustShow": "Nahaufnahme von Holzbearbeitung ohne erkennbare Personen",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 57233,
+        "match": "Nahaufnahme von Holzbearbeitung ohne erkennbare Personen"
+      }
+    },
+    "v-px1310": {
+      "file": "images/documentary/norwegen/broll/px1310.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "klimkin · Pixabay",
+      "broll": {
+        "query": [
+          "Norway institutional walkway architecture",
+          "Norwegian civic building corridor empty"
+        ],
+        "mustShow": "Kamera fährt in einen Bibliotheksgang ohne Personen",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 1310,
+        "match": "Kamera fährt in einen Bibliotheksgang ohne Personen"
+      }
+    },
+    "v-px277843": {
+      "file": "images/documentary/norwegen/broll/px277843.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "u_flivu11rsh · Pixabay",
+      "broll": {
+        "query": [
+          "Norway Finnmark open country",
+          "Norwegian tundra wide"
+        ],
+        "mustShow": "Kühler norwegischer Berghintergrund ohne Bauten",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 277843,
+        "match": "Kühler norwegischer Berghintergrund ohne Bauten"
+      }
+    },
+    "v-px66726": {
+      "file": "images/documentary/norwegen/broll/px66726.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "AlexKopeykin · Pixabay",
+      "broll": {
+        "query": [
+          "father stroller Oslo city park Norway",
+          "parents walking pram Norwegian park"
+        ],
+        "mustShow": "Räder eines Kinderwagens und Weg aus niedriger Perspektive",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 66726,
+        "match": "Räder eines Kinderwagens und Weg aus niedriger Perspektive"
+      }
+    },
+    "v-px181177": {
+      "file": "images/documentary/norwegen/broll/px181177.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "OsloMetX · Pixabay",
+      "broll": {
+        "query": [
+          "Arctic mountains shore",
+          "Norway north coast"
+        ],
+        "mustShow": "Felsige nordnorwegische Küstenlandschaft als neutraler Polarhintergrund",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 181177,
+        "match": "Felsige nordnorwegische Küstenlandschaft als neutraler Polarhintergrund"
+      }
+    },
+    "v-px18283": {
+      "file": "images/documentary/norwegen/broll/px18283.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "zoltantot · Pixabay",
+      "broll": {
+        "query": [
+          "Longyearbyen old mine cableway towers",
+          "Svalbard coal mine structures Norway"
+        ],
+        "mustShow": "Karge nordnorwegische Berg- und Küstenlandschaft als Hintergrund",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 18283,
+        "match": "Karge nordnorwegische Berg- und Küstenlandschaft als Hintergrund"
+      }
+    },
+    "v-px320555": {
+      "file": "images/documentary/norwegen/broll/px320555.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "makabera · Pixabay",
+      "broll": {
+        "query": [
+          "Longyearbyen town pedestrian snow",
+          "Longyearbyen houses main street"
+        ],
+        "mustShow": "Blick über ruhiges Wasser und verschneite nordnorwegische Ufer",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 320555,
+        "match": "Blick über ruhiges Wasser und verschneite nordnorwegische Ufer"
+      }
+    },
+    "v-px14966": {
+      "file": "images/documentary/norwegen/broll/px14966.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "max_bbb · Pixabay",
+      "broll": {
+        "query": [
+          "arctic barents sea ice aerial",
+          "Svalbard floating sea ice drone"
+        ],
+        "mustShow": "Unidentifizierbare treibende Eisschollen, rein illustrativ",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 14966,
+        "match": "Unidentifizierbare treibende Eisschollen, rein illustrativ"
+      }
+    },
+    "v-px62017": {
+      "file": "images/documentary/norwegen/broll/px62017.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Neugiernase · Pixabay",
+      "broll": {
+        "query": [
+          "Arctic sea ice",
+          "Arctic fjord"
+        ],
+        "mustShow": "Karge arktische Berglandschaft und Tundra in der Dämmerung, Symbolbild",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 62017,
+        "match": "Karge arktische Berglandschaft und Tundra in der Dämmerung, Symbolbild"
+      }
+    },
+    "v-px74490": {
+      "file": "images/documentary/norwegen/broll/px74490.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "zoltantot · Pixabay",
+      "broll": {
+        "query": [
+          "Svalbard Global Seed Vault exterior",
+          "Plataberget Seed Vault winter Svalbard"
+        ],
+        "mustShow": "Nordnorwegische Tundren- und Meereslandschaft als Hintergrund",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 74490,
+        "match": "Nordnorwegische Tundren- und Meereslandschaft als Hintergrund"
+      }
+    },
+    "v-px265050": {
+      "file": "images/documentary/norwegen/broll/px265050.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "adege · Pixabay",
+      "broll": {
+        "query": [
+          "agricultural seeds samples envelopes closeup",
+          "crop seeds small trays research lab"
+        ],
+        "mustShow": "Zeitraffer keimender Nutzpflanzensamen, Symbolbild",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 265050,
+        "match": "Zeitraffer keimender Nutzpflanzensamen, Symbolbild"
+      }
+    },
+    "v-px132765": {
+      "file": "images/documentary/norwegen/broll/px132765.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "adege · Pixabay",
+      "broll": {
+        "query": [
+          "seed bank sample envelopes lab hands",
+          "seed conservation sample labeling"
+        ],
+        "mustShow": "Nahaufnahme von Samenkapseln, Symbolbild",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 132765,
+        "match": "Nahaufnahme von Samenkapseln, Symbolbild"
+      }
+    },
+    "v-px215175": {
+      "file": "images/documentary/norwegen/broll/px215175.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "WestNL · Pixabay",
+      "broll": {
+        "query": [
+          "Norway vegetation river valley",
+          "Norway field river"
+        ],
+        "mustShow": "Landschaft und Vegetation bei Øvre Eidfjord, neutraler Hintergrund",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 215175,
+        "match": "Landschaft und Vegetation bei Øvre Eidfjord, neutraler Hintergrund"
+      }
+    },
+    "v-px362290": {
+      "file": "images/documentary/norwegen/broll/px362290.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "LisaRedfern · Pixabay",
+      "broll": {
+        "query": [
+          "Gruve 3 Longyearbyen mine exterior",
+          "Arctic World Archive Svalbard mine"
+        ],
+        "mustShow": "Felsiges norwegisches Gebirge als Hintergrund",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 362290,
+        "match": "Felsiges norwegisches Gebirge als Hintergrund"
+      }
+    },
+    "v-px40890": {
+      "file": "images/documentary/norwegen/broll/px40890.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "MarandaP · Pixabay",
+      "broll": {
+        "query": [
+          "archival film reel closeup conservation",
+          "preservation film spool black and white"
+        ],
+        "mustShow": "Einige Archivfilmrollen in Nahaufnahme als Illustration",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 40890,
+        "match": "Einige Archivfilmrollen in Nahaufnahme als Illustration"
+      }
+    },
+    "v-px9597": {
+      "file": "images/documentary/norwegen/broll/px9597.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "artista_sk · Pixabay",
+      "broll": {
+        "query": [
+          "archival film spool closeup",
+          "archival film storage reel"
+        ],
+        "mustShow": "Laufender Film im Projektor als Illustration",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 9597,
+        "match": "Laufender Film im Projektor als Illustration"
+      }
+    },
+    "v-px9595": {
+      "file": "images/documentary/norwegen/broll/px9595.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "artista_sk · Pixabay",
+      "broll": {
+        "query": [
+          "film scanner archival records closeup",
+          "reading archival microfilm library desk"
+        ],
+        "mustShow": "Historisches Filmgerät als Illustration",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 9595,
+        "match": "Historisches Filmgerät als Illustration"
+      }
+    },
+    "v-px338901": {
+      "file": "images/documentary/norwegen/broll/px338901.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "TonyDias7 · Pixabay",
+      "broll": {
+        "query": [
+          "South Atlantic remote ocean horizon waves",
+          "southern ocean offshore aerial"
+        ],
+        "mustShow": "Abendlicht am offenen Meer, allgemeines Symbolbild",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 338901,
+        "match": "Abendlicht am offenen Meer, allgemeines Symbolbild"
+      }
+    },
+    "v-px36085": {
+      "file": "images/documentary/norwegen/broll/px36085.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "minehart · Pixabay",
+      "broll": {
+        "query": [
+          "Tromso snowy waterfront dusk winter",
+          "Tromso Norway blue hour city"
+        ],
+        "mustShow": "Tromsø und der Fjord in der Dämmerung als Hintergrund",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 36085,
+        "match": "Tromsø und der Fjord in der Dämmerung als Hintergrund"
+      }
+    },
+    "v-px36084": {
+      "file": "images/documentary/norwegen/broll/px36084.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "minehart · Pixabay",
+      "broll": {
+        "query": [
+          "Tromso city mountain view twilight",
+          "Tromso aerial winter neighborhood snow"
+        ],
+        "mustShow": "Perspektive über Tromsø und Nordnorwegens Bergwelt",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 36084,
+        "match": "Perspektive über Tromsø und Nordnorwegens Bergwelt"
+      }
+    },
+    "v-px18224": {
+      "file": "images/documentary/norwegen/broll/px18224.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Nathaniel_Stensen · Pixabay",
+      "broll": {
+        "query": [
+          "Tromso town lights polar twilight winter",
+          "Tromso residential street winter dusk"
+        ],
+        "mustShow": "Abendlicht über norwegischen Häusern an einem Fjord",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 18224,
+        "match": "Abendlicht über norwegischen Häusern an einem Fjord"
+      }
+    },
+    "v-px166292": {
+      "file": "images/documentary/norwegen/broll/px166292.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "6696758 · Pixabay",
+      "broll": {
+        "query": [
+          "Tromso northern lights city sky Norway",
+          "aurora borealis over Tromso winter"
+        ],
+        "mustShow": "Polarlicht über Bergen in Norwegen",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 166292,
+        "match": "Polarlicht über Bergen in Norwegen"
+      }
+    },
+    "v-px166807": {
+      "file": "images/documentary/norwegen/broll/px166807.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "AndyWolares · Pixabay",
+      "broll": {
+        "query": [
+          "traditional woodworking hand plane shavings",
+          "carpenter hand plane closeup workshop"
+        ],
+        "mustShow": "Tischlerhände mit Handhobel, Nahaufnahme",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 166807,
+        "match": "Tischlerhände mit Handhobel, Nahaufnahme"
+      }
+    },
+    "v-px166808": {
+      "file": "images/documentary/norwegen/broll/px166808.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "AndyWolares · Pixabay",
+      "broll": {
+        "query": [
+          "Norwegian cheese slicer brunost closeup",
+          "Ostehovel slicing brown cheese Norway"
+        ],
+        "mustShow": "Detail des Handhobels als Hintergrund der Abbildung zum Käsehobel",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 166808,
+        "match": "Detail des Handhobels als Hintergrund der Abbildung zum Käsehobel"
+      }
+    },
+    "v-px40106": {
+      "file": "images/documentary/norwegen/broll/px40106.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "inks19 · Pixabay",
+      "broll": {
+        "query": [
+          "cheese plane thin even slices closeup",
+          "Norwegian cheese slicer kitchen hands"
+        ],
+        "mustShow": "Frühstückstisch mit Brot und Käse als neutraler Kontext",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 40106,
+        "match": "Frühstückstisch mit Brot und Käse als neutraler Kontext"
+      }
+    },
+    "v-px30152": {
+      "file": "images/documentary/norwegen/broll/px30152.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Guyjass · Pixabay",
+      "broll": {
+        "query": [
+          "Holmenkollen Oslo metro snow forest",
+          "Oslo T Bane line 1 Norway"
+        ],
+        "mustShow": "Winterlandschaft mit Loipe, als neutraler Hintergrund",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 30152,
+        "match": "Winterlandschaft mit Loipe, als neutraler Hintergrund"
+      }
+    },
+    "v-px144661": {
+      "file": "images/documentary/norwegen/broll/px144661.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "NickyPe · Pixabay",
+      "broll": {
+        "query": [
+          "Oslo Nordmarka cross country ski forest",
+          "Holmenkollen groomed ski trail winter Oslo"
+        ],
+        "mustShow": "Langläufer aus der Distanz auf verschneiter Strecke",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 144661,
+        "match": "Langläufer aus der Distanz auf verschneiter Strecke"
+      }
+    },
+    "v-px378590": {
+      "file": "images/documentary/norwegen/broll/px378590.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Media_Hopper_Studio · Pixabay",
+      "broll": {
+        "query": [
+          "Edinburgh Zoo king penguins walking",
+          "Edinburgh Zoo penguin enclosure Scotland"
+        ],
+        "mustShow": "Edinburgh-Stadtbild, Hintergrund des Archivfotos",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 378590,
+        "match": "Edinburgh-Stadtbild, Hintergrund des Archivfotos"
+      }
+    },
+    "v-px45060": {
+      "file": "images/documentary/norwegen/broll/px45060.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "art_of_pboesken · Pixabay",
+      "broll": {
+        "query": [
+          "Norway fjord sunset calm water boat",
+          "Norwegian coastal sunset wide aerial"
+        ],
+        "mustShow": "Ruhige norwegische Küste und Abendhimmel, als landschaftlicher Ausklang",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 45060,
+        "match": "Ruhige norwegische Küste und Abendhimmel, als landschaftlicher Ausklang"
+      }
+    }
+  },
+  "sources": {
+    "befolkning": {
+      "title": "Statistics Norway",
+      "url": "https://www.ssb.no/en/befolkning/folketall/statistikk/befolkning",
+      "locator": "Chuỗi dân số"
+    },
+    "fonds": {
+      "title": "Norges Bank Investment Management",
+      "url": "https://www.nbim.no/en/news-and-insights/reports/2024/annual-report-2024/web-report-annual-report-2024/",
+      "locator": "Báo cáo 2024"
+    },
+    "anlagen": {
+      "title": "Norges Bank Investment Management",
+      "url": "https://www.nbim.no/en/investments/investment-areas/",
+      "locator": "Danh mục đầu tư"
+    },
+    "kueste": {
+      "title": "Kartverket",
+      "url": "https://kartverket.no/globalassets/til-sjos/nautiske-publikasjoner/den-norske-los-bind1-alminnelige-opplysninger.pdf#page=15",
+      "locator": "Den norske los I"
+    },
+    "sogne": {
+      "title": "Havforskningsinstituttet / Statsforvaltaren",
+      "url": "https://www.statsforvalteren.no/siteassets/fm-vestland/miljo-og-klima/verneomrade/marint-vern-sognefjorden/sognefjorden-kartlegging-ferdig-rapport-fra-hi_2024.pdf#page=5",
+      "locator": "Báo cáo khảo sát 2024"
+    },
+    "eiszeit": {
+      "title": "NVE",
+      "url": "https://publikasjoner.nve.no/diverse/1988/glasiologijostedalsbreen1988.pdf#page=45",
+      "locator": "Nghiên cứu địa mạo"
+    },
+    "tunnel": {
+      "title": "Statens vegvesen / Miljødirektoratet",
+      "url": "https://www.miljodirektoratet.no/sharepoint/downloaditem?id=01FM3LD2TJ6RDZVEY2CBEYZHKEGQ5NTVAQ#page=5",
+      "locator": "Tổng quan hầm đường bộ"
+    },
+    "laerdal": {
+      "title": "Statens vegvesen",
+      "url": "https://www.vegvesen.no/en/road-projects/project/e16lardalstunnelen",
+      "locator": "E16 Lærdal"
+    },
+    "eiksund": {
+      "title": "Store norske leksikon",
+      "url": "https://snl.no/Eiksundtunnelen",
+      "locator": "Eiksundtunnelen"
+    },
+    "rogfast": {
+      "title": "Statens vegvesen",
+      "url": "https://www.vegvesen.no/om-oss/presse/aktuelt/2024/11/seismikk-gjor-det-mulig-a-se-150-meter-inn-i-fjellet/",
+      "locator": "E39 Rogfast"
+    },
+    "rjukan": {
+      "title": "VisitRjukan",
+      "url": "https://visitrjukan.com/en/p/the-giant-sun-mirrors-in-rjukan/",
+      "locator": "Sonnenspiegel"
+    },
+    "rjukan-unesco": {
+      "title": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1486/",
+      "locator": "Rjukan–Notodden Industrial Heritage Site"
+    },
+    "flam": {
+      "title": "Norway's Best",
+      "url": "https://www.norwaysbest.com/en/flam/flam-railway-technical-information",
+      "locator": "Thông số Flåmsbana"
+    },
+    "oel": {
+      "title": "Norwegian Offshore Directorate / Ministry of Energy",
+      "url": "https://www.norskpetroleum.no/en/framework/norways-petroleum-history/",
+      "locator": "Lịch sử dầu mỏ"
+    },
+    "haushalt": {
+      "title": "Norwegian Ministry of Finance",
+      "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/economic-policy/id418083/",
+      "locator": "Fiscal policy framework"
+    },
+    "strom": {
+      "title": "Statistics Norway",
+      "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet/artikler/rekordhoy-stromproduksjon-i-2024-20250530",
+      "locator": "Điện năm 2024"
+    },
+    "wasserkraft": {
+      "title": "NVE",
+      "url": "https://www.nve.no/norwegian-energy-regulatory-authority/the-norwegian-energy-regulatory-authority/water-values-how-do-we-ensure-that-we-utilize-hydropower-in-the-best-possible-way/",
+      "locator": "Quản lý hồ chứa"
+    },
+    "elektro": {
+      "title": "Opplysningsrådet for veitrafikken",
+      "url": "https://ofv.no/aktuelt/2025/nybilsalget-i-2024-9-av-10-nye-personbiler-var-elbiler",
+      "locator": "Neuzulassungen 2024"
+    },
+    "elektro-politik": {
+      "title": "Norwegian EV Association",
+      "url": "https://elbil.no/ENGLISH/NORWEGIAN-EV-MARKET/",
+      "locator": "Ưu đãi và hạ tầng"
+    },
+    "lachs": {
+      "title": "Norwegian Seafood Council",
+      "url": "https://www.seafood.no/globalassets/markedsforing/materiell/laks/singapore/brosjyre-info-om-laks.pdf#page=2",
+      "locator": "Project Japan"
+    },
+    "preise": {
+      "title": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
+      "locator": "Comparative price levels"
+    },
+    "alkohol": {
+      "title": "Norwegian Ministry of Health and Care Services",
+      "url": "https://www.regjeringen.no/en/topics/health-and-care/public-health/alcohol-policy/id2528164/",
+      "locator": "Alcohol policy"
+    },
+    "vertrauen": {
+      "title": "OECD",
+      "url": "https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2024-results-country-notes_a8004759-en/norway_d9a67b9b-en.html",
+      "locator": "Trust survey · 2023"
+    },
+    "steuer": {
+      "title": "Skatteetaten",
+      "url": "https://www.skatteetaten.no/en/forms/search-the-tax-lists",
+      "locator": "Skattelistene"
+    },
+    "naturrecht": {
+      "title": "Miljødirektoratet",
+      "url": "https://www.miljodirektoratet.no/ansvarsomrader/friluftsliv/friluftsliv-og-allemannsretten/allemannsretten/",
+      "locator": "Allemannsretten"
+    },
+    "halden": {
+      "title": "Kriminalomsorgen",
+      "url": "https://www.kriminalomsorgen.no/fengsel/halden-fengsel",
+      "locator": "Halden fengsel"
+    },
+    "normalitaet": {
+      "title": "Kriminalomsorgen",
+      "url": "https://www.kriminalomsorgen.no/en/about-the-norwegian-correctional-service",
+      "locator": "Principle of normality"
+    },
+    "rueckfall": {
+      "title": "Ragnar Kristoffersen / KRUS",
+      "url": "https://www.cep-probation.org/wp-content/uploads/2019/01/VOL-2.3-Relapse-study-in-the-correctional-services-of-the-Nordic-countries.-Key-results-and-perspectives.pdf#page=3",
+      "locator": "Nordic relapse study"
+    },
+    "sprache": {
+      "title": "Kartverket",
+      "url": "https://www.kartverket.no/globalassets/til-lands/stadnamn/toponymicguidelinesnorway-2025-versjon-2.pdf#page=5",
+      "locator": "Toponymic Guidelines"
+    },
+    "nav": {
+      "title": "NAV",
+      "url": "https://www.nav.no/foreldrepenger",
+      "locator": "Foreldrepenger"
+    },
+    "svalbard": {
+      "title": "Stortinget",
+      "url": "https://www.stortinget.no/en/in-english/about-the-storting/historical-highlights/the-svalbard-treaty/",
+      "locator": "Svalbard Treaty"
+    },
+    "svalbard-entfernung": {
+      "title": "Herlingshaw và cộng sự",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10204596/1/herlingshaw-Science-highlights-from-the-kjell-henriksen-observatory-on-svalbard_2024.pdf#page=1",
+      "locator": "Trạm quan trắc Svalbard"
+    },
+    "svalbard-regeln": {
+      "title": "Norwegian Ministry of Justice",
+      "url": "https://www.regjeringen.no/en/documents/meld.-st.-26-20232024/id3041130/",
+      "locator": "White paper · 2024"
+    },
+    "eisbaer-regeln": {
+      "title": "Governor of Svalbard",
+      "url": "https://www.sysselmesteren.no/en/travel-in-svalbard/",
+      "locator": "Travel in Svalbard"
+    },
+    "eisbaer": {
+      "title": "Norwegian Polar Institute",
+      "url": "https://npolar.no/en/newsarticle/we-follow-the-polar-bear-step-by-step/",
+      "locator": "Barentssee-Population"
+    },
+    "saat": {
+      "title": "NordGen",
+      "url": "https://seedvault.nordgen.org/Information/Faq",
+      "locator": "Seed Vault FAQ"
+    },
+    "saat2024": {
+      "title": "NordGen",
+      "url": "https://www.nordgen.org/media/o3cf4vuq/seedvault-annualprogressreport2024.pdf",
+      "locator": "Seed Vault · Báo cáo 2024"
+    },
+    "archiv": {
+      "title": "Arctic World Archive",
+      "url": "https://arcticworldarchive.org/",
+      "locator": "Arctic World Archive"
+    },
+    "github": {
+      "title": "GitHub Archive Program",
+      "url": "https://archiveprogram.github.com/arctic-vault/",
+      "locator": "Arctic Code Vault"
+    },
+    "vatikan": {
+      "title": "Arctic World Archive",
+      "url": "https://arcticworldarchive.org/repository/vatican/",
+      "locator": "Vatican deposit"
+    },
+    "friedhof": {
+      "title": "Norwegian Government",
+      "url": "https://www.regjeringen.no/contentassets/729ba703498241d4b441a06ca51f4b34/horingsnotat-om-endring-av-forskrift-om-kirkegarder-i-longyearbyen-m.m..pdf",
+      "locator": "Hồ sơ về nghĩa trang Longyearbyen"
+    },
+    "friedhof-plan": {
+      "title": "Longyearbyen lokalstyre",
+      "url": "https://www.lokalstyre.no/download/18.7bea68b01969f7aacbdbbde/1746003604901/210615%20Planbeskrivelse%20Longyearbyen%20kirkeg%C3%A5rd.pdf",
+      "locator": "Quy hoạch nghĩa trang"
+    },
+    "bouvet": {
+      "title": "Norwegian Polar Institute",
+      "url": "https://npolar.no/en/themes/bouvetoya/",
+      "locator": "Bouvetøya"
+    },
+    "tristan": {
+      "title": "UK Joint Nature Conservation Committee",
+      "url": "https://data.jncc.gov.uk/data/a49fbe7c-378b-4246-a303-44b8ceb0865b/ot-nca-sup-sat-35-tri-mar2019.pdf#page=4",
+      "locator": "South Atlantic Natural Capital Project"
+    },
+    "licht": {
+      "title": "Visit Tromsø",
+      "url": "https://www.visittromso.no/seasons-in-tromso",
+      "locator": "Polarnacht und Mitternachtssonne"
+    },
+    "kaese": {
+      "title": "Patentstyret",
+      "url": "https://www.patentstyret.no/kundehistorier/ostehovel-i-100-ar",
+      "locator": "Ostehøvel i 100 år"
+    },
+    "brunost": {
+      "title": "TINE",
+      "url": "https://www.tine.no/merkevarer/tine-brunost/artikler/slik-lages-brunost",
+      "locator": "Slik lages brunost"
+    },
+    "t-bane": {
+      "title": "Ruter",
+      "url": "https://ruter.no/en/travel-tips/events",
+      "locator": "Vinter · Holmenkollen"
+    },
+    "nobel": {
+      "title": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/uploads/2025/12/Speakersmanuscript_All_Nobelprizes_2025_Nobelprizelessons.pdf#page=9",
+      "locator": "Nobel Prize lessons"
+    },
+    "testament": {
+      "title": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/alfred-nobel/alfred-nobels-will/",
+      "locator": "Di chúc Alfred Nobel"
+    },
+    "penguin": {
+      "title": "Edinburgh Zoo",
+      "url": "https://www.edinburghzoo.org.uk/news/major-general-sir-nils-olav-baron-bouvet-islands",
+      "locator": "Major General Sir Nils Olav III"
+    },
+    "noaa": {
+      "title": "NOAA NCEI",
+      "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+      "locator": "ETOPO 2022"
+    },
+    "globe": {
+      "title": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/",
+      "locator": "Blue Marble / Natural Earth"
+    },
+    "svalbard-facsimile": {
+      "title": "League of Nations Treaty Series",
+      "url": "https://treaties.un.org/doc/Publication/UNTS/LON/Volume%202/v2.pdf#page=15",
+      "locator": "Band 2, S. 15 · Faksimile"
+    }
+  },
+  "voice": [
+    {
+      "id": "v001",
+      "file": "audio/documentary/norwegen/v001.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.689,
+      "gapAfter": 0.06,
+      "text": "In Rjukan holen drei Spiegel die Wintersonne vom Berghang hinunter auf einen Platz zwischen dunklen Häusern. Norwegische Straßen verschwinden unter dem Meer. Und aus dem Öl der Nordsee entstand ein ungewöhnlicher Staatsschatz.",
+      "volume": 1.0274,
+      "direction": "Rjukan etwa RÜ-kan, die Silbe Rju zusammen sprechen."
+    },
+    {
+      "id": "v002",
+      "file": "audio/documentary/norwegen/v002.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.387,
+      "gapAfter": 0.06,
+      "text": "Der Staatsfonds hielt zweitausendvierundzwanzig im Schnitt rund anderthalb Prozent an den börsennotierten Unternehmen der Welt. Und ein Königspinguin trägt bei Norwegens Königsgarde den Ehrenrang eines Generalmajors.",
+      "volume": 0.9053
+    },
+    {
+      "id": "v003",
+      "file": "audio/documentary/norwegen/v003.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.223,
+      "gapAfter": 0.06,
+      "text": "Wie kommt ein Land mit rund fünfeinhalb Millionen Einwohnern zu so unterschiedlichen Antworten auf seine Lage? Wir folgen der Küste von den tiefen Fjorden bis zur Arktis und schauen, was dazwischen entstanden ist.",
+      "volume": 1.0416
+    },
+    {
+      "id": "v004",
+      "file": "audio/documentary/norwegen/v004.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.881,
+      "gapAfter": 0.06,
+      "text": "Auf der Karte fällt zuerst auf, wie selten ein direkter Weg von einem Ufer zum nächsten führt. Tiefe Fjorde reichen ins Land hinein. Davor liegen Inseln und schroffe Felsen dicht an dicht.",
+      "volume": 0.9528
+    },
+    {
+      "id": "v005",
+      "file": "audio/documentary/norwegen/v005.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.241,
+      "gapAfter": 0.06,
+      "text": "Kartverket zählt über zweihundertneununddreißigtausend Inseln. Die kleinsten Schären führt die Behörde gesondert. Mit Inseln und Buchten maß sie hunderttausendneunhundertfünfzehn Kilometer Küste. Das ist gut zweieinhalbmal um den Äquator.",
+      "volume": 0.8795
+    },
+    {
+      "id": "v006",
+      "file": "audio/documentary/norwegen/v006.wav",
+      "status": "ready",
+      "estimatedSeconds": 7.754,
+      "gapAfter": 0.06,
+      "text": "Feinere Karten erfassen mehr kleine Buchten und Vorsprünge. Dieselbe Küste kann deshalb auf zwei Karten verschieden lang ausfallen.",
+      "volume": 1.0883
+    },
+    {
+      "id": "v007",
+      "file": "audio/documentary/norwegen/v007.wav",
+      "status": "ready",
+      "estimatedSeconds": 10.809,
+      "gapAfter": 0.06,
+      "text": "Der Sognefjord, Norwegens längster Fjord, reicht mehr als zweihundert Kilometer weit ins Landesinnere. Zwischen steilem Fels und Ufer bleibt vielerorts kaum Platz für Häuser.",
+      "volume": 1.0381
+    },
+    {
+      "id": "v008",
+      "file": "audio/documentary/norwegen/v008.wav",
+      "status": "ready",
+      "estimatedSeconds": 10.231,
+      "gapAfter": 0.06,
+      "text": "Unter der Oberfläche setzt sich das Tal bis in eine Tiefe von eintausenddreihundertacht Metern fort. Gletscher schliffen den Fels ab und vertieften das Tal über lange Zeit.",
+      "volume": 1.0672
+    },
+    {
+      "id": "v009",
+      "file": "audio/documentary/norwegen/v009.wav",
+      "status": "ready",
+      "estimatedSeconds": 7.47,
+      "gapAfter": 0.06,
+      "text": "Als das Eis zurückwich, drang das Meer ins Tal vor. Vom Boot aus siehst du, wie steil die Felswände ins Wasser eintauchen.",
+      "volume": 1.1909
+    },
+    {
+      "id": "v010",
+      "file": "audio/documentary/norwegen/v010.wav",
+      "status": "ready",
+      "estimatedSeconds": 9.268,
+      "gapAfter": 0.06,
+      "text": "Über Generationen nahmen die Menschen ein Boot oder wichen auf Bergwege aus. An abgelegenen Küstenabschnitten ist die Fähre bis heute die einfachste Verbindung.",
+      "volume": 1.0677
+    },
+    {
+      "id": "v011",
+      "file": "audio/documentary/norwegen/v011.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.803,
+      "gapAfter": 0.06,
+      "text": "Bei viel Verkehr fallen Umwege stärker ins Gewicht. Eine feste Verbindung kann sich dann lohnen. Norwegens Straßen führen durch über eintausendzweihundert Tunnel. Manche sind kurz, andere durchqueren einen ganzen Gebirgszug.",
+      "volume": 1.0058
+    },
+    {
+      "id": "v012",
+      "file": "audio/documentary/norwegen/v012.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.897,
+      "gapAfter": 0.06,
+      "text": "Einer verbindet Lærdal und Aurland. Der Bergpass zwischen beiden Orten war im Winter unsicher. Der Lærdalstunnel misst vierundzwanzig Komma fünf eins Kilometer. Damit ist er der längste Straßentunnel der Welt.",
+      "volume": 0.9205,
+      "direction": "Lærdal etwa LÄR-dahl. Aurland etwa ÖÜR-lann."
+    },
+    {
+      "id": "v013",
+      "file": "audio/documentary/norwegen/v013.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.855,
+      "gapAfter": 0.06,
+      "text": "Kilometerweit siehst du dieselben Wände vor dir. Orientierungspunkte wie ein Dorf oder ein Gipfel fehlen. Drei große Hallen in blauem und warmem Licht unterbrechen diese Fahrt, ungefähr alle sechs Kilometer.",
+      "volume": 0.9331
+    },
+    {
+      "id": "v014",
+      "file": "audio/documentary/norwegen/v014.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.134,
+      "gapAfter": 0.06,
+      "text": "Unter einer Meerenge setzt der Tunnel tiefer an, im festen Gestein unter dem Boden des Fjords. Der Eiksundtunnel ist eine solche Verbindung zum Festland. Er erreicht zweihundertsiebenundachtzig Meter unter dem Meeresspiegel.",
+      "volume": 0.985,
+      "direction": "Eiksund etwa AIK-sünn."
+    },
+    {
+      "id": "v015",
+      "file": "audio/documentary/norwegen/v015.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.506,
+      "gapAfter": 0.06,
+      "text": "Weiter südlich entsteht Rogfast unter dem Boknafjord. Laut Planung führt der Tunnel bis auf dreihundertzweiundneunzig Meter Tiefe. Über lange Rampen gelangen die Fahrzeuge vom Portal bis unter den Meeresboden.",
+      "volume": 0.8825,
+      "direction": "Rogfast auf der ersten Silbe betonen."
+    },
+    {
+      "id": "v016",
+      "file": "audio/documentary/norwegen/v016.wav",
+      "status": "ready",
+      "estimatedSeconds": 10.729,
+      "gapAfter": 0.06,
+      "text": "Eine so tiefe Verbindung braucht auch Lüftung und sichere Fluchtwege. Sie gehören von Anfang an zur Planung. Die Fähre zeigt dir, wie viel Wasser zwischen den beiden Straßenanschlüssen liegt.",
+      "volume": 1.0
+    },
+    {
+      "id": "v017",
+      "file": "audio/documentary/norwegen/v017.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.932,
+      "gapAfter": 0.06,
+      "text": "Weiter im Landesinneren drängt sich Rjukan zwischen zwei Berghänge. Hier wird die Höhe zu einer anderen Schwierigkeit. Im Winter steht die Sonne so tief, dass die Hänge heller bleiben als die Häuser am Talboden.",
+      "volume": 1.0558
+    },
+    {
+      "id": "v018",
+      "file": "audio/documentary/norwegen/v018.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.781,
+      "gapAfter": 0.06,
+      "text": "Von September bis März liegt das Zentrum im Schatten der Berge. Seit zweitausenddreizehn fangen drei computergesteuerte Spiegel etwa vierhundertfünfzig Meter über der Stadt einen Teil dieses Lichts ein.",
+      "volume": 1.0274
+    },
+    {
+      "id": "v019",
+      "file": "audio/documentary/norwegen/v019.wav",
+      "status": "ready",
+      "estimatedSeconds": 9.897,
+      "gapAfter": 0.06,
+      "text": "Die Spiegel folgen der Sonne. Ihr Licht soll im Lauf des Tages unten denselben Platz treffen. Auf dem Platz genügen ein paar Schritte, um aus dem Schatten ins Licht zu treten.",
+      "volume": 1.0233
+    },
+    {
+      "id": "v020",
+      "file": "audio/documentary/norwegen/v020.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.204,
+      "gapAfter": 0.06,
+      "text": "Rjukan wuchs als Industriestadt. Flüsse und Höhenunterschiede lieferten den Fabriken in dieser Gegend früh elektrische Energie. An der Westküste stellte sich eine andere Frage. Wie kommt eine Eisenbahn den Berg hinauf?",
+      "volume": 0.975
+    },
+    {
+      "id": "v021",
+      "file": "audio/documentary/norwegen/v021.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.632,
+      "gapAfter": 0.06,
+      "text": "Die Flåmsbana führt von Flåm am Fjord auf rund zwanzig Kilometern bis hinauf in die Berge. Sie durchquert zwanzig Tunnel. Myrdal, der Bahnhof am oberen Ende, liegt etwa achthundertsechsundsechzig Meter über dem Meer.",
+      "volume": 0.9881,
+      "direction": "Flåmsbana etwa FLOHMS-ba-na; Myrdal etwa MÜR-dahl."
+    },
+    {
+      "id": "v022",
+      "file": "audio/documentary/norwegen/v022.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.549,
+      "gapAfter": 0.06,
+      "text": "Zwischen den Bahnhöfen liegen gut achthundertsechzig Höhenmeter. Für eine Strecke dieser Länge ist das ein steiler Aufstieg. Der Zug folgt dem Fluss. Zwischen den Tunneln rücken die Felsen dicht heran.",
+      "volume": 1.0096
+    },
+    {
+      "id": "v023",
+      "file": "audio/documentary/norwegen/v023.wav",
+      "status": "ready",
+      "estimatedSeconds": 9.921,
+      "gapAfter": 0.06,
+      "text": "An den Wasserfällen siehst du, wie steil die Strecke ansteigt. Was eine Bahnstrecke aufwendig macht, kann für ein Kraftwerk die wertvollste Eigenschaft eines ganzen Tals sein.",
+      "volume": 1.0225
+    },
+    {
+      "id": "v024",
+      "file": "audio/documentary/norwegen/v024.wav",
+      "status": "ready",
+      "estimatedSeconds": 10.999,
+      "gapAfter": 0.06,
+      "text": "Flåm kam so näher an das übrige Schienennetz heran. In Myrdal kannst du auf die Bergenbahn umsteigen. Unten am Wasser und oben am Bahnhof blickst du auf zwei ganz unterschiedliche Landschaften.",
+      "volume": 0.8737
+    },
+    {
+      "id": "v025",
+      "file": "audio/documentary/norwegen/v025.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.721,
+      "gapAfter": 0.06,
+      "text": "Spiegel, Tunnel und Schienen lösen örtliche Probleme. Bei jeder dieser Antworten geben Tal, Berg oder Fjord die Bedingungen vor. Weiter draußen auf dem Meer stellte sich die Frage nach den Bedingungen für ein anderes Geschäft.",
+      "volume": 0.9883
+    },
+    {
+      "id": "v026",
+      "file": "audio/documentary/norwegen/v026.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.272,
+      "gapAfter": 0.06,
+      "text": "Auf dem offenen Meer fand Norwegen einen Rohstoff, der seine öffentlichen Finanzen auf Jahrzehnte verändern sollte. Schwieriger war die Frage, was vom Reichtum bleibt, wenn die Förderung nachlässt.",
+      "volume": 1.0284
+    },
+    {
+      "id": "v027",
+      "file": "audio/documentary/norwegen/v027.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.014,
+      "gapAfter": 0.06,
+      "text": "Bevor Norwegen Erdöl förderte, lebte es unter anderem von Fischerei, Seehandel und Industrie. Das Land wusste also schon, wie man mit dem Meer und mit Wasserkraft Geld verdient.",
+      "volume": 1.0585
+    },
+    {
+      "id": "v028",
+      "file": "audio/documentary/norwegen/v028.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.147,
+      "gapAfter": 0.06,
+      "text": "Kurz vor Weihnachten neunzehnhundertneunundsechzig erfuhr Norwegens Regierung vom Fund des großen Ölfelds Ekofisk unter der Nordsee. Nun ging es um Eigentum und darum, welchen Teil vom Ertrag der Staat sichern konnte.",
+      "volume": 0.9069
+    },
+    {
+      "id": "v029",
+      "file": "audio/documentary/norwegen/v029.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.353,
+      "gapAfter": 0.06,
+      "text": "Neunzehnhunderteinundsiebzig begann die Förderung. Für die Arbeit auf dem Meer brauchte Norwegen Fachleute und zuverlässige Häfen. Bis der Ölfund regelmäßige Einnahmen brachte, dauerte es Jahre.",
+      "volume": 0.75
+    },
+    {
+      "id": "v030",
+      "file": "audio/documentary/norwegen/v030.wav",
+      "status": "ready",
+      "estimatedSeconds": 9.782,
+      "gapAfter": 0.06,
+      "text": "Das Erdöl brachte Geld in die Staatskasse. Der Anreiz war groß, gleich mehr auszugeben. Wenn alle um dieselben Fachkräfte werben, geraten andere Betriebe unter Druck.",
+      "volume": 1.0706
+    },
+    {
+      "id": "v031",
+      "file": "audio/documentary/norwegen/v031.wav",
+      "status": "ready",
+      "estimatedSeconds": 10.777,
+      "gapAfter": 0.06,
+      "text": "Norwegen beschloss, den staatlichen Nettozufluss aus dem Öl- und Gasgeschäft einem Auslandsfonds zuzuführen. So sollte aus einem endlichen Rohstoff ein breit gestreutes Vermögen werden.",
+      "volume": 0.75
+    },
+    {
+      "id": "v032",
+      "file": "audio/documentary/norwegen/v032.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.851,
+      "gapAfter": 0.06,
+      "text": "Der Fonds investiert das Geld vor allem in Aktien, daneben auch in Anleihen und andere Anlagen. Die Verteilung auf viele Märkte streut das Risiko. In einem schlechten Jahr kann der Fonds trotzdem verlieren.",
+      "volume": 1.0756
+    },
+    {
+      "id": "v033",
+      "file": "audio/documentary/norwegen/v033.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.302,
+      "gapAfter": 0.06,
+      "text": "Der Staatliche Pensionsfonds Ausland überweist Geld in den Haushalt. Dafür gilt eine besondere Regel. Seit zweitausendsiebzehn dienen drei Prozent erwartete reale Rendite als langfristiger Richtwert dafür, wie viel der Staat entnimmt.",
+      "volume": 0.9341
+    },
+    {
+      "id": "v034",
+      "file": "audio/documentary/norwegen/v034.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.135,
+      "gapAfter": 0.06,
+      "text": "Real heißt hier nach Abzug der Inflation. Der Richtwert soll die Kaufkraft des Vermögens erhalten. In einer Krise kann der Staat davon abweichen. Auf lange Sicht sollen die Entnahmen der erwarteten Rendite entsprechen.",
+      "volume": 0.75
+    },
+    {
+      "id": "v035",
+      "file": "audio/documentary/norwegen/v035.wav",
+      "status": "ready",
+      "estimatedSeconds": 10.663,
+      "gapAfter": 0.06,
+      "text": "Ob das gelingt, hängt von den Märkten und den Entscheidungen künftiger Regierungen ab. Im jährlichen Haushalt steht, welchen Betrag das Parlament beschließt und wie er sich zum Richtwert verhält.",
+      "volume": 1.0348
+    },
+    {
+      "id": "v036",
+      "file": "audio/documentary/norwegen/v036.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.364,
+      "gapAfter": 0.06,
+      "text": "Woher kommt der Strom im Land? Die Antwort beginnt in den Bergen. Wasserkraft und Wind lieferten zweitausendvierundzwanzig zusammen rund achtundneunzig Prozent der norwegischen Stromproduktion.",
+      "volume": 0.75
+    },
+    {
+      "id": "v037",
+      "file": "audio/documentary/norwegen/v037.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.75,
+      "gapAfter": 0.06,
+      "text": "Die Wasserkraft nutzt mehr als tausend Speicher. Windanlagen speisen unabhängig davon ins Netz ein. Schmelzwasser füllt im Frühjahr die Seen. Wenn der Strombedarf im Winter steigt, können die Betreiber Wasser freigeben.",
+      "volume": 1.1457
+    },
+    {
+      "id": "v038",
+      "file": "audio/documentary/norwegen/v038.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.414,
+      "gapAfter": 0.06,
+      "text": "Ein Speicher macht das Wasser auch Wochen oder Monate später verfügbar. Allerdings sinken die Reserven, wenn Niederschlag ausbleibt. Die Betreiber müssen deshalb auch längere trockene Phasen einkalkulieren.",
+      "volume": 1.0218
+    },
+    {
+      "id": "v039",
+      "file": "audio/documentary/norwegen/v039.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.305,
+      "gapAfter": 0.06,
+      "text": "Das Stromsystem erleichterte den Umstieg aufs Elektroauto. Steuerliche Vergünstigungen veränderten zugleich die Preise beim Kauf. Zweitausendvierundzwanzig waren laut Branchenverband achtundachtzig Komma neun Prozent der neu zugelassenen Pkw reine Elektroautos.",
+      "volume": 1.0083
+    },
+    {
+      "id": "v040",
+      "file": "audio/documentary/norwegen/v040.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.128,
+      "gapAfter": 0.06,
+      "text": "Die Zahl erfasst die Neuzulassungen eines Jahres. Im übrigen Fahrzeugbestand fahren ältere Antriebe noch lange mit. Die Kaufanreize wirkten über Jahre. Heute helfen Ladestationen auch auf langen Strecken.",
+      "volume": 0.75
+    },
+    {
+      "id": "v041",
+      "file": "audio/documentary/norwegen/v041.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.738,
+      "gapAfter": 0.06,
+      "text": "An der Westküste bleibt das Meer ein wichtiger Arbeitsplatz, auch abseits der Energiegewinnung. In geschützten Fjordbuchten liegen runde Becken, in denen Atlantischer Lachs für den Verkauf im Ausland heranwächst.",
+      "volume": 0.75
+    },
+    {
+      "id": "v042",
+      "file": "audio/documentary/norwegen/v042.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.101,
+      "gapAfter": 0.06,
+      "text": "In den achtziger Jahren warb eine norwegische Handelskampagne in Japan für Zuchtlachs als Zutat für Sushi. Japanische Köche und Händler mussten das Produkt erst annehmen. Der Erfolg kam erst mit der Zeit.",
+      "volume": 0.75
+    },
+    {
+      "id": "v043",
+      "file": "audio/documentary/norwegen/v043.wav",
+      "status": "ready",
+      "estimatedSeconds": 9.299,
+      "gapAfter": 0.06,
+      "text": "Du kannst norwegischen Lachs weit entfernt von seiner Aufzuchtbucht kaufen. Beim Einkauf in Norwegen liegen viele Preise deutlich über dem Durchschnitt der Europäischen Union.",
+      "volume": 0.75
+    },
+    {
+      "id": "v044",
+      "file": "audio/documentary/norwegen/v044.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.177,
+      "gapAfter": 0.06,
+      "text": "Für Getränke mit mehr als vier Komma sieben Volumenprozent Alkohol gelten im Einzelhandel besondere Regeln. Zuständig ist im regulären Verkauf Vinmonopolet. Seine Filialen haben kürzer geöffnet als die meisten Supermärkte.",
+      "volume": 0.8616
+    },
+    {
+      "id": "v045",
+      "file": "audio/documentary/norwegen/v045.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.01,
+      "gapAfter": 0.06,
+      "text": "Für Restaurants gelten eigene Lizenzen. Die Schwelle bestimmt hier vor allem, wo du eine Flasche kaufen kannst. Wann akzeptieren Menschen solche Regeln? Und was erwarten sie von den Behörden, die sich darum kümmern?",
+      "volume": 0.75
+    },
+    {
+      "id": "v046",
+      "file": "audio/documentary/norwegen/v046.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.354,
+      "gapAfter": 0.06,
+      "text": "Beim Ölfonds lässt sich die Entscheidung im jährlichen Haushalt nachlesen. Nun schauen wir auf den Alltag. Dort geht es um öffentliche Kontrolle und Privatleben und darum, welche Verantwortung mit einem Recht verbunden ist.",
+      "volume": 1.1098
+    },
+    {
+      "id": "v047",
+      "file": "audio/documentary/norwegen/v047.wav",
+      "status": "ready",
+      "estimatedSeconds": 9.228,
+      "gapAfter": 0.06,
+      "text": "Ein Bildschirm, ein Wanderweg und ein Osloer Park genügen dafür. An diesen drei Orten begegnen dir Regeln, über die im Alltag oft kaum jemand spricht.",
+      "volume": 0.9493
+    },
+    {
+      "id": "v048",
+      "file": "audio/documentary/norwegen/v048.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.6,
+      "gapAfter": 0.06,
+      "text": "Wie Vertrauen in Norwegen den Alltag prägt, lässt sich an einer Umfrage der OECD ablesen. Der Anteil der Menschen mit Vertrauen in die nationale Regierung lag dort über dem OECD-Durchschnitt.",
+      "volume": 0.75
+    },
+    {
+      "id": "v049",
+      "file": "audio/documentary/norwegen/v049.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.296,
+      "gapAfter": 0.06,
+      "text": "Jemand kann seiner Regierung grundsätzlich vertrauen und trotzdem mit einer einzelnen Entscheidung hadern. Interessanter wird die Umfrage neben einer konkreten Regel, bei der persönliche Daten und öffentliche Kontrolle aufeinandertreffen.",
+      "volume": 0.9917
+    },
+    {
+      "id": "v050",
+      "file": "audio/documentary/norwegen/v050.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.436,
+      "gapAfter": 0.06,
+      "text": "In den Steuerlisten stehen Nettoeinkommen, Nettovermögen und festgesetzte Steuer zu jedem veröffentlichten Eintrag. Wer selbst nachschaut, muss sich anmelden. Die betreffende Person sieht, wer ihre Angaben angesehen hat.",
+      "volume": 0.75
+    },
+    {
+      "id": "v051",
+      "file": "audio/documentary/norwegen/v051.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.609,
+      "gapAfter": 0.06,
+      "text": "Beim Einkommen steht dort die Größe aus der Steuerrechnung. Der Gehaltszettel kann ganz anders aussehen. Wenn du zwei Einträge vergleichst, kannst du die Gründe für ihre Unterschiede also nur begrenzt beurteilen.",
+      "volume": 0.75
+    },
+    {
+      "id": "v052",
+      "file": "audio/documentary/norwegen/v052.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.21,
+      "gapAfter": 0.06,
+      "text": "Die Listen machen öffentlich nachvollziehbar, welche Steuern der Staat festsetzt. Dass Abrufe sichtbar bleiben, begrenzt anonyme Neugier. Über die Veröffentlichung selbst wird in Norwegen diskutiert.",
+      "volume": 0.75
+    },
+    {
+      "id": "v053",
+      "file": "audio/documentary/norwegen/v053.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.462,
+      "gapAfter": 0.06,
+      "text": "Draußen begegnet dir Vertrauen anders. Friluftsliv heißt auf Norwegisch das Leben unter freiem Himmel. Dazu gehören ein ganzer Tag auf Skiern oder ein Spaziergang durch den Wald gleich hinter der Siedlung.",
+      "volume": 0.9812,
+      "direction": "Friluftsliv als zusammenhängendes norwegisches Wort sprechen."
+    },
+    {
+      "id": "v054",
+      "file": "audio/documentary/norwegen/v054.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.751,
+      "gapAfter": 0.06,
+      "text": "Das Jedermannsrecht heißt Allemannsretten. Auf geeignetem, unbewirtschaftetem Land darfst du wandern und Beeren sammeln. Dort darfst du in der Regel zwei Nächte am selben Platz zelten, ohne den Eigentümer zu fragen.",
+      "volume": 1.0381,
+      "direction": "Allemannsretten etwa AL-le-manns-ret-ten."
+    },
+    {
+      "id": "v055",
+      "file": "audio/documentary/norwegen/v055.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.863,
+      "gapAfter": 0.06,
+      "text": "Zum nächsten bewohnten Haus oder einer bewohnten Hütte hältst du mit dem Zelt mindestens hundertfünfzig Meter Abstand. Auf einem bestellten Feld gelten andere Regeln als im offenen Wald oder oberhalb der Baumgrenze.",
+      "volume": 0.989
+    },
+    {
+      "id": "v056",
+      "file": "audio/documentary/norwegen/v056.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.528,
+      "gapAfter": 0.06,
+      "text": "Gerade dort, wo du selten Zäune und Schilder siehst, helfen Regeln, auf die man sich verlassen kann. Rücksicht heißt dann etwa, einen Platz so zu hinterlassen, wie du ihn selbst gern vorgefunden hättest.",
+      "volume": 1.1297
+    },
+    {
+      "id": "v057",
+      "file": "audio/documentary/norwegen/v057.wav",
+      "status": "ready",
+      "estimatedSeconds": 9.563,
+      "gapAfter": 0.06,
+      "text": "In Halden nahe der schwedischen Grenze steht ein Gefängnis mit bewusst alltäglichen Innenräumen. Unterricht und Arbeit sollen Gefangene auf den späteren Alltag vorbereiten.",
+      "volume": 0.75
+    },
+    {
+      "id": "v058",
+      "file": "audio/documentary/norwegen/v058.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.813,
+      "gapAfter": 0.06,
+      "text": "Die Freiheitsentziehung gilt im norwegischen Vollzug als Strafe. Der übrige Alltag soll möglichst vertraut bleiben. Ob das gelingt, erfasst keine einzelne Zahl. Studien über Rückfälle untersuchen unterschiedliche Gruppen.",
+      "volume": 0.75
+    },
+    {
+      "id": "v059",
+      "file": "audio/documentary/norwegen/v059.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.307,
+      "gapAfter": 0.06,
+      "text": "Eine nordische Studie fand für eine frühere norwegische Vergleichsgruppe rund zwanzig Prozent erneute Verurteilungen innerhalb zweier Jahre. Die Gruppe umfasste Entlassene und Menschen im ambulanten Vollzug. Für Halden allein sagt dieser Wert wenig aus.",
+      "volume": 1.043
+    },
+    {
+      "id": "v060",
+      "file": "audio/documentary/norwegen/v060.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.906,
+      "gapAfter": 0.06,
+      "text": "Die Frage nach gemeinsamen Regeln und regionalen Unterschieden stellt sich auch bei der Sprache. Bokmål folgt der dänisch geprägten Schrifttradition. Nynorsk entstand aus norwegischen Dialekten und ist ebenfalls amtliche Schriftsprache.",
+      "volume": 1.1225,
+      "direction": "Bokmål etwa BUK-mohl; Nynorsk etwa NÜ-norschk."
+    },
+    {
+      "id": "v061",
+      "file": "audio/documentary/norwegen/v061.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.304,
+      "gapAfter": 0.06,
+      "text": "Die Kartenbehörde schätzt die Nutzung landesweit auf rund achtundachtzig Prozent für Bokmål und zwölf für Nynorsk. Im Westen bevorzugen manche Gemeinden Nynorsk für ihre Briefe und Formulare. Anderswo verwenden Verwaltungen überwiegend Bokmål.",
+      "volume": 1.1131
+    },
+    {
+      "id": "v062",
+      "file": "audio/documentary/norwegen/v062.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.123,
+      "gapAfter": 0.06,
+      "text": "Samische Sprachen gehören zu einer eigenen Sprachfamilie. Besondere Rechte gelten in einem eigens dafür vorgesehenen Verwaltungsgebiet. Mehrsprachige Schilder machen die verschiedenen Geschichten eines Orts an derselben Kreuzung sichtbar.",
+      "volume": 1.1586
+    },
+    {
+      "id": "v063",
+      "file": "audio/documentary/norwegen/v063.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.766,
+      "gapAfter": 0.06,
+      "text": "Auch die Zeit nach einer Geburt ist geregelt. Die Freistellung und die finanzielle Leistung sind eigene Ansprüche. Wenn beide Eltern berechtigt sind, gibt es im Regelfall neunundvierzig Wochen Elterngeld zum vollen Satz, bis zur Bemessungsgrenze.",
+      "volume": 1.1934
+    },
+    {
+      "id": "v064",
+      "file": "audio/documentary/norwegen/v064.wav",
+      "status": "ready",
+      "estimatedSeconds": 10.635,
+      "gapAfter": 0.06,
+      "text": "Ein Teil der Wochen ist für jeden Elternteil reserviert. Einen weiteren Abschnitt können beide untereinander aufteilen. Den eigenen Anspruch können beide mit ihrem Arbeitgeber einplanen.",
+      "volume": 1.193
+    },
+    {
+      "id": "v065",
+      "file": "audio/documentary/norwegen/v065.wav",
+      "status": "ready",
+      "estimatedSeconds": 9.552,
+      "gapAfter": 0.06,
+      "text": "Wie Familien diese Zeit nutzen, hängt von Berufen, Einkommen und der Betreuung nach der Elternzeit ab. Wie gut sich ein Anspruch nutzen lässt, entscheidet sich im Alltag.",
+      "volume": 1.1519
+    },
+    {
+      "id": "v066",
+      "file": "audio/documentary/norwegen/v066.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.003,
+      "gapAfter": 0.06,
+      "text": "Steuerlisten, Zelten und Elternzeit folgen verschiedenen Traditionen. In jedem Fall kommt es auf konkrete Bedingungen an. Die Bedingungen stehen fest, ob es um Daten, einen Zeltplatz oder Elterngeld geht.",
+      "volume": 1.2601
+    },
+    {
+      "id": "v067",
+      "file": "audio/documentary/norwegen/v067.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.407,
+      "gapAfter": 0.06,
+      "text": "Im hohen Norden muss Norwegen viele seiner Regeln an ganz andere Bedingungen anpassen. Dort liegt Spitzbergen, ein Teil des Landes, für den seit einem Jahrhundert ein internationaler Vertrag gilt.",
+      "volume": 1.1589,
+      "direction": "Tromsø etwa TRUM-sö."
+    },
+    {
+      "id": "v068",
+      "file": "audio/documentary/norwegen/v068.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.46,
+      "gapAfter": 0.06,
+      "text": "Vom Schiff aus verschwindet das Festland bald hinter dem Horizont. Auf Spitzbergen prägen Eis, lange Dunkelheit und die Entfernung zum Festland, wie Menschen arbeiten und was sie bewahren.",
+      "volume": 1.1869
+    },
+    {
+      "id": "v069",
+      "file": "audio/documentary/norwegen/v069.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.148,
+      "gapAfter": 0.06,
+      "text": "Rund achthundert Kilometer nördlich des Festlands liegt Svalbard, im Deutschen meist Spitzbergen genannt. So heißt auch die größte Insel der Gruppe. Am Ufer eines ihrer Fjorde liegt der Hauptort Longyearbyen.",
+      "volume": 0.75,
+      "direction": "Svalbard etwa SWAHL-bar; Longyearbyen etwa LONG-jir-bü-en."
+    },
+    {
+      "id": "v070",
+      "file": "audio/documentary/norwegen/v070.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.101,
+      "gapAfter": 0.06,
+      "text": "Hinter den Häusern beginnt die Tundra. Vieles für den Alltag kommt von weit her. Alte Gruben und die Reste von Seilbahnen erinnern daran, wie der Bergbau einst eine größere Siedlung entstehen ließ.",
+      "volume": 0.75
+    },
+    {
+      "id": "v071",
+      "file": "audio/documentary/norwegen/v071.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.297,
+      "gapAfter": 0.06,
+      "text": "Mehrere Staaten einigten sich nach dem Ersten Weltkrieg über Spitzbergen. Neunzehnhundertzwanzig unterzeichneten sie den Vertrag. Mit dem Inkrafttreten neunzehnhundertfünfundzwanzig wurde die norwegische Hoheit wirksam. Der Vertrag regelt auch die Gleichbehandlung der Vertragsstaaten.",
+      "volume": 0.75
+    },
+    {
+      "id": "v072",
+      "file": "audio/documentary/norwegen/v072.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.974,
+      "gapAfter": 0.06,
+      "text": "Mehr als vierzig Staaten sind Vertragsparteien. In bestimmten Bereichen gelten für ihre Bürger und Unternehmen gleiche Rechte. Für Spitzbergen selbst verlangt Norwegen grundsätzlich weder ein Visum noch eine Arbeits- oder Aufenthaltserlaubnis.",
+      "volume": 0.75
+    },
+    {
+      "id": "v073",
+      "file": "audio/documentary/norwegen/v073.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.492,
+      "gapAfter": 0.06,
+      "text": "Bei der Durchreise gelten die Einreiseregeln des Festlands. Auf Spitzbergen muss man für den eigenen Lebensunterhalt sorgen können. In Longyearbyen leben dadurch Menschen aus vielen Ländern, obwohl der Ort kaum größer als eine kleine Stadt ist.",
+      "volume": 1.0602
+    },
+    {
+      "id": "v074",
+      "file": "audio/documentary/norwegen/v074.wav",
+      "status": "ready",
+      "estimatedSeconds": 10.075,
+      "gapAfter": 0.06,
+      "text": "Wer die Siedlungen verlässt, muss die besonderen Vorschriften zum Schutz vor Eisbären beachten. Eisbären sind geschützt. Abstand hilft, Begegnungen in der Tundra zu vermeiden.",
+      "volume": 1.0602
+    },
+    {
+      "id": "v075",
+      "file": "audio/documentary/norwegen/v075.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.08,
+      "gapAfter": 0.06,
+      "text": "Die rund dreitausend Eisbären sind eine Schätzung von zweitausendvier für die gesamte Barentssee-Population. Die Tiere bewegen sich in der norwegischen und russischen Arktis. Ihr Vorkommen rund um Spitzbergen schwankt.",
+      "volume": 1.0922
+    },
+    {
+      "id": "v076",
+      "file": "audio/documentary/norwegen/v076.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.8,
+      "gapAfter": 0.06,
+      "text": "Eisbären nutzen das Meereis, um Robben zu jagen. Ihr Lebensraum wandert deshalb mit den Jahreszeiten. Vom Land aus erkennst du oft zuerst die Eiskante. Je nach Jahr liegt sie unterschiedlich weit draußen.",
+      "volume": 1.1129
+    },
+    {
+      "id": "v077",
+      "file": "audio/documentary/norwegen/v077.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.416,
+      "gapAfter": 0.06,
+      "text": "Über Longyearbyen liegt tief im Berg Platåberget ein Speicher. Von außen verrät ihn ein Portal im kahlen Hang. Im Global Seed Vault wird Saatgut aus vielen Ländern bei konstant minus achtzehn Grad Celsius gelagert.",
+      "volume": 1.0905,
+      "direction": "Platåberget etwa pla-TOH-bär-ge."
+    },
+    {
+      "id": "v078",
+      "file": "audio/documentary/norwegen/v078.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.102,
+      "gapAfter": 0.06,
+      "text": "Mehr als eins Komma zwei Millionen Proben lagen dort bereits zweitausendvierundzwanzig. Seither sind weitere hinzugekommen. Eine Probe umfasst Samen einer bestimmten Herkunft. Die Zahl beschreibt deshalb weder einzelne Samen noch verschiedene Arten.",
+      "volume": 0.75
+    },
+    {
+      "id": "v079",
+      "file": "audio/documentary/norwegen/v079.wav",
+      "status": "ready",
+      "estimatedSeconds": 9.978,
+      "gapAfter": 0.06,
+      "text": "Genbanken schicken Kopien und entscheiden weiterhin selbst über deren Entnahme. Geht anderswo eine Sammlung verloren, kann diese Reserve helfen, einen Teil des früheren Bestands wieder aufzubauen.",
+      "volume": 0.75
+    },
+    {
+      "id": "v080",
+      "file": "audio/documentary/norwegen/v080.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.002,
+      "gapAfter": 0.06,
+      "text": "Die Kälte bremst die Alterung. Genbanken überwachen, wie lange Samen keimfähig bleiben. Auf Spitzbergen gibt es noch einen weiteren Speicher, diesmal für Aufzeichnungen und digitale Kulturgüter.",
+      "volume": 0.75
+    },
+    {
+      "id": "v081",
+      "file": "audio/documentary/norwegen/v081.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.397,
+      "gapAfter": 0.06,
+      "text": "Das Arctic World Archive nutzt Spezialfilm und lagert ihn in einer ehemaligen Kohlegrube bei Longyearbyen. GitHub hat eine Kopie offenen Quellcodes hinterlegt. Auch die Vatikanische Bibliothek hat dort Bestände eingelagert.",
+      "volume": 0.75
+    },
+    {
+      "id": "v082",
+      "file": "audio/documentary/norwegen/v082.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.231,
+      "gapAfter": 0.06,
+      "text": "Der Filmanbieter nennt eine mögliche Haltbarkeit von bis zu tausend Jahren. Das ist eine Prognose. Entscheidend ist auch, dass spätere Generationen verstehen, wie sie die gespeicherten Aufzeichnungen wieder lesbar machen.",
+      "volume": 0.75
+    },
+    {
+      "id": "v083",
+      "file": "audio/documentary/norwegen/v083.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.869,
+      "gapAfter": 0.06,
+      "text": "Der kalte Boden bereitet der Siedlung Schwierigkeiten, etwa beim alten Friedhof von Longyearbyen. Dort werden seit rund neunzehnhundertfünfzig keine Särge mehr beigesetzt. Die örtlichen Vorschriften sehen grundsätzlich Urnengräber vor.",
+      "volume": 0.75
+    },
+    {
+      "id": "v084",
+      "file": "audio/documentary/norwegen/v084.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.394,
+      "gapAfter": 0.06,
+      "text": "Im Permafrost zersetzen sich organische Überreste langsam. Bei der örtlichen Planung spielt auch die Sicherung der Hänge eine Rolle. Aus den besonderen Bedingungen für Bestattungen entstand die Legende, in Longyearbyen sei sogar das Sterben verboten.",
+      "volume": 0.75
+    },
+    {
+      "id": "v085",
+      "file": "audio/documentary/norwegen/v085.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.125,
+      "gapAfter": 0.06,
+      "text": "Ein anderes norwegisch verwaltetes Gebiet liegt am fast entgegengesetzten Ende der Erde. Die Bouvetinsel im Südatlantik ist ein norwegisches Außengebiet. Fast die ganze Insel ist mit Eis bedeckt.",
+      "volume": 0.75
+    },
+    {
+      "id": "v086",
+      "file": "audio/documentary/norwegen/v086.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.7,
+      "gapAfter": 0.06,
+      "text": "Bis zur nächsten dauerhaft bewohnten Insel, Tristan da Cunha, sind es von dort über zweitausendzweihundert Kilometer. Auf Spitzbergen dagegen verbinden ein Flughafen und Forschungseinrichtungen die Siedlungen mit dem Festland.",
+      "volume": 0.75
+    },
+    {
+      "id": "v087",
+      "file": "audio/documentary/norwegen/v087.wav",
+      "status": "ready",
+      "estimatedSeconds": 9.076,
+      "gapAfter": 0.06,
+      "text": "Um Veränderungen bei Eis und Wetter zu erkennen, braucht die Forschung Beobachtungen über einzelne Winter hinaus. Für den Alltag zählt auch, was Licht und Wetter heute zulassen.",
+      "volume": 0.75
+    },
+    {
+      "id": "v088",
+      "file": "audio/documentary/norwegen/v088.wav",
+      "status": "ready",
+      "estimatedSeconds": 8.474,
+      "gapAfter": 0.06,
+      "text": "Bleiben wir im Norden, kehren aber aufs Festland zurück. Auch in Tromsø bestimmt die Sonne den Tagesrhythmus. Der Wechsel zwischen Dunkel und Hell fällt dir schon in der Stadt auf.",
+      "volume": 0.75
+    },
+    {
+      "id": "v089",
+      "file": "audio/documentary/norwegen/v089.wav",
+      "status": "ready",
+      "estimatedSeconds": 10.584,
+      "gapAfter": 0.06,
+      "text": "Im Winter dämmern die Nachmittage früh. In den Häusern brennt Licht, auf den Wegen bleiben Menschen unterwegs. Im Sommer kannst du denselben Fjord um Mitternacht bei Licht sehen. Beides gehört hier zum Alltag.",
+      "volume": 0.75
+    },
+    {
+      "id": "v090",
+      "file": "audio/documentary/norwegen/v090.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.783,
+      "gapAfter": 0.06,
+      "text": "In Tromsø bleibt die Sonne im Winter rund zwei Monate unter dem Horizont. Tagsüber gibt es Dämmerlicht. Im Sommer kehrt sich das um. Mehrere Wochen lang sinkt sie auch um Mitternacht nicht unter den Horizont.",
+      "volume": 1.1179
+    },
+    {
+      "id": "v091",
+      "file": "audio/documentary/norwegen/v091.wav",
+      "status": "ready",
+      "estimatedSeconds": 10.458,
+      "gapAfter": 0.06,
+      "text": "Mit dunklem Himmel und klarem Wetter sind die Bedingungen günstig, um nach oben zu schauen. Wenn Polarlicht sichtbar wird, verändert es seine Form über denselben Bergen, Häusern und Ufern.",
+      "volume": 1.0977
+    },
+    {
+      "id": "v092",
+      "file": "audio/documentary/norwegen/v092.wav",
+      "status": "ready",
+      "estimatedSeconds": 10.352,
+      "gapAfter": 0.06,
+      "text": "Der Wechsel zwischen Hell und Dunkel ist in Tromsø ausgeprägter als weiter im Süden. Manche Dinge am Frühstückstisch ähneln sich aber im ganzen Land, etwa die Art, Käse zu schneiden.",
+      "volume": 1.1927
+    },
+    {
+      "id": "v093",
+      "file": "audio/documentary/norwegen/v093.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.479,
+      "gapAfter": 0.06,
+      "text": "Der Tischler Thor Bjørklund aus Lillehammer nahm sich ein Werkzeug aus seiner Werkstatt zum Vorbild. Seinen Käsehobel ließ er sich neunzehnhundertfünfundzwanzig patentieren. Damit lässt sich Brunost in dünne Scheiben schneiden.",
+      "volume": 1.1915,
+      "direction": "Bjørklund etwa BJÖRK-lünn; Ostehøvel etwa US-te-hö-wel."
+    },
+    {
+      "id": "v094",
+      "file": "audio/documentary/norwegen/v094.wav",
+      "status": "ready",
+      "estimatedSeconds": 10.034,
+      "gapAfter": 0.06,
+      "text": "Brunost bekommt Farbe und Geschmack, wenn Molke erhitzt und eingedickt wird. In Scheiben passt er aufs Brot. Dem kleinen Hobel sieht man sein Vorbild aus der Werkstatt bis heute an.",
+      "volume": 1.1678
+    },
+    {
+      "id": "v095",
+      "file": "audio/documentary/norwegen/v095.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.579,
+      "gapAfter": 0.06,
+      "text": "In Oslo liegen zwischen Stadtalltag und Wintersport wenige Haltestellen. Die T-Bane fährt hinauf zum Holmenkollen. Im Winter sind auch Leute mit Skiern unterwegs. Von der Bahnstation aus erreichst du die Loipen zu Fuß.",
+      "volume": 1.2238,
+      "direction": "T-Bane als TEH-bah-ne, Holmenkollen mit Betonung auf HOL."
+    },
+    {
+      "id": "v096",
+      "file": "audio/documentary/norwegen/v096.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.671,
+      "gapAfter": 0.06,
+      "text": "Vormittags auf Skiern, nachmittags wieder im Zentrum. In Oslo liegen Wald und Stadt dafür nah genug beieinander. Unten am Wasser steht das Rathaus. Einmal im Jahr schaut die Welt auf dieses Gebäude am Hafen.",
+      "volume": 1.232
+    },
+    {
+      "id": "v097",
+      "file": "audio/documentary/norwegen/v097.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.794,
+      "gapAfter": 0.06,
+      "text": "Am zehnten Dezember wird in Oslo der Friedensnobelpreis verliehen. Die anderen Nobelpreise werden in Stockholm überreicht. Nobels Testament sah für die Auswahl des Friedenspreises ein vom norwegischen Parlament bestimmtes Komitee vor.",
+      "volume": 1.2017
+    },
+    {
+      "id": "v098",
+      "file": "audio/documentary/norwegen/v098.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.981,
+      "gapAfter": 0.06,
+      "text": "Auch die norwegische Königsgarde hat eine besondere Tradition. Sie führt uns diesmal bis nach Schottland. Edinburghs Zoo beherbergt den Königspinguin Sir Nils Olav den Dritten, das Ehrenmaskottchen der norwegischen Königsgarde.",
+      "volume": 1.2035
+    },
+    {
+      "id": "v099",
+      "file": "audio/documentary/norwegen/v099.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.178,
+      "gapAfter": 0.06,
+      "text": "Zweitausenddreiundzwanzig erhielt er den Ehrenrang eines Generalmajors. Seinen Namen trägt der dritte Pinguin dieser Tradition. Bei Besuchen der Garde gehört die Zeremonie bis heute zur Tradition.",
+      "volume": 1.172
+    },
+    {
+      "id": "v100",
+      "file": "audio/documentary/norwegen/v100.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.572,
+      "gapAfter": 0.06,
+      "text": "Von der Fjordfähre bis zum Käsehobel haben wir Entscheidungen gesehen, die für ganz bestimmte Umstände getroffen wurden. Manche prägen den Alltag wie Zugverbindungen und Wanderregeln. Andere sind auf viele Jahrzehnte angelegt.",
+      "volume": 1.2319
+    },
+    {
+      "id": "v101",
+      "file": "audio/documentary/norwegen/v101.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.533,
+      "gapAfter": 0.06,
+      "text": "Ob eine Entscheidung trägt, zeigt sich mit der Zeit. Für den Ölfonds gibt es jährliche Berichte. Beim Saatgut bleibt der Erfolg lange unsichtbar, wenn die Originale anderswo erhalten bleiben und die Kopien im Tresor.",
+      "volume": 1.123
+    },
+    {
+      "id": "v102",
+      "file": "audio/documentary/norwegen/v102.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.985,
+      "gapAfter": 0.06,
+      "text": "Norwegens Küste und die dunklen Winter lassen sich kaum ändern. Viele Antworten sind gerade aus diesen Grenzen entstanden. Beim Blick zurück auf das Land gehören Tunnel, Speicher und Regeln deshalb zur selben Geschichte.",
+      "volume": 1.1069
+    },
+    {
+      "id": "v103",
+      "file": "audio/documentary/norwegen/v103.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.369,
+      "gapAfter": 0.06,
+      "text": "Der Boknafjord und der Saatguttresor zeigen, was Planung unter schwierigen Bedingungen bewirken kann. Die geografische Lage bleibt. Vieles hängt davon ab, was Menschen miteinander vereinbaren und aus dieser Lage machen.",
+      "volume": 0.75
+    },
+    {
+      "id": "v104",
+      "file": "audio/documentary/norwegen/v104.wav",
+      "status": "ready",
+      "estimatedSeconds": 10.56,
+      "gapAfter": 0.06,
+      "text": "Die Küste verbindet Norwegen mit der Welt. Auf ihr reisen Waren und Menschen. Viele Wege beginnen klein. Etwa auf dem Marktplatz von Rjukan, auf den im Winter ein Stück Sonne fällt.",
+      "volume": 0.75
+    },
+    {
+      "id": "v105",
+      "file": "audio/documentary/norwegen/v105.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.906,
+      "gapAfter": 0,
+      "text": "Welche Regel oder welches Bauwerk in Norwegen hat dich am meisten überrascht? Schreib es uns in die Kommentare. Wenn du beim nächsten Mal wieder genauer auf die Weltkarte schauen willst, abonniere WeltKompass. Bis zur nächsten Reise.",
+      "volume": 0.75
+    }
+  ],
+  "shots": [
+    {
+      "id": "s001",
+      "cue": "v001",
+      "range": [
+        0,
+        0.4589
+      ],
+      "kind": "graphic",
+      "graphic": "wk-globe-norwegen",
+      "media": {
+        "earth": "earth-nasa"
+      },
+      "sourceIds": [
+        "globe"
+      ]
+    },
+    {
+      "id": "s002",
+      "cue": "v001",
+      "range": [
+        0.4589,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px47505",
+      "clipFrom": 11.9,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s003",
+      "cue": "v002",
+      "range": [
+        0,
+        0.52064
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px89371",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "fonds"
+      ],
+      "params": {
+        "value": "≈ 1,5 %",
+        "label": "Durchschnittlicher Aktienanteil weltweit · 2024",
+        "side": "left"
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s004",
+      "cue": "v002",
+      "range": [
+        0.52064,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px45085",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s004"
+      },
+      "params": {
+        "title": "Königspinguin im Edinburgh Zoo",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s005",
+      "cue": "v003",
+      "range": [
+        0,
+        0.4907
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-norwegen",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          7.05,
+          57.98
+        ],
+        "name": "Lindesnes",
+        "pitch": 40,
+        "from": [
+          7.05,
+          57.98
+        ],
+        "title": "Norwegen",
+        "dist": 19
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s006",
+      "cue": "v003",
+      "range": [
+        0.4907,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px48873",
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s007",
+      "cue": "v004",
+      "range": [
+        0,
+        0.50014
+      ],
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bg": "v-px277847",
+      "bgDim": 0.3,
+      "chapterMark": "Kapitel 1: Fjorde, Tunnel und Spiegel",
+      "params": {
+        "title": "Fjorde, Tunnel und Spiegel",
+        "kicker": "KAPITEL 1",
+        "subtitle": "Wie Norwegen die Natur überlistet",
+        "place": "WELTKOMPASS / NORWEGEN"
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s008",
+      "cue": "v004",
+      "range": [
+        0.50014,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px185226",
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s009",
+      "cue": "v005",
+      "range": [
+        0,
+        0.46812
+      ],
+      "sourceIds": [
+        "kueste"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "239.057",
+          "label": "Erfasste Inseln"
+        },
+        {
+          "date": "81.192",
+          "label": "Separat erfasste Schären"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Norwegens Inseln"
+        }
+      ]
+    },
+    {
+      "id": "s010",
+      "cue": "v005",
+      "range": [
+        0.46812,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px316005",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "kueste"
+      ],
+      "params": {
+        "value": "100.915 km",
+        "label": "Küstenlinie mit Inseln und Buchten · Kartverket",
+        "side": "right"
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s011",
+      "cue": "v006",
+      "range": [
+        0,
+        0.49363
+      ],
+      "sourceIds": [
+        "kueste"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "Grobe Karte",
+          "label": "Große Buchten"
+        },
+        {
+          "date": "Feine Karte",
+          "label": "Zusätzliche Einbuchtungen"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Wie man eine Küste misst"
+        }
+      ]
+    },
+    {
+      "id": "s012",
+      "cue": "v006",
+      "range": [
+        0.49363,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px215173",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s013",
+      "cue": "v007",
+      "range": [
+        0,
+        0.55501
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-norwegen",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          6.85,
+          61.17
+        ],
+        "name": "Sognefjord",
+        "pitch": 40
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s014",
+      "cue": "v007",
+      "range": [
+        0.55501,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px112237",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s014"
+      },
+      "params": {
+        "title": "Häuser am Sognefjord",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s015",
+      "cue": "v008",
+      "range": [
+        0,
+        0.57019
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px10211",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "sogne"
+      ],
+      "params": {
+        "value": "1.308 m",
+        "label": "Maximale Tiefe des Sognefjords",
+        "side": "left"
+      },
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s016",
+      "cue": "v008",
+      "range": [
+        0.57019,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px10752",
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s017",
+      "cue": "v009",
+      "range": [
+        0,
+        0.4886
+      ],
+      "sourceIds": [
+        "sogne"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "Eis",
+          "label": "Gletscher vertiefen das Tal"
+        },
+        {
+          "date": "Meer",
+          "label": "Wasser flutet das Tal"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Wie der Fjord entstand"
+        }
+      ]
+    },
+    {
+      "id": "s018",
+      "cue": "v009",
+      "range": [
+        0.4886,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px10211",
+      "clipFrom": 7.196,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s019",
+      "cue": "v010",
+      "range": [
+        0,
+        0.48509
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px12018",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s019"
+      },
+      "params": {
+        "title": "Überfahrt am Fjord",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s020",
+      "cue": "v010",
+      "range": [
+        0.48509,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px12020",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s021",
+      "cue": "v011",
+      "range": [
+        0,
+        0.43203
+      ],
+      "kind": "clip",
+      "asset": "v-px48873",
+      "clipFrom": 7.648
+    },
+    {
+      "id": "s022",
+      "cue": "v011",
+      "range": [
+        0.43203,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px47505",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "tunnel"
+      ],
+      "params": {
+        "value": "> 1.200",
+        "label": "Straßentunnel in Norwegen",
+        "side": "right"
+      },
+      "clipFrom": 0.15
+    },
+    {
+      "id": "s023",
+      "cue": "v012",
+      "range": [
+        0,
+        0.46507
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px215173",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s023"
+      },
+      "params": {
+        "title": "Lærdal und Aurland",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 5.349
+    },
+    {
+      "id": "s024",
+      "cue": "v012",
+      "range": [
+        0.46507,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px5715",
+      "clipFrom": 23.0,
+      "rate": 0.845,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s025",
+      "cue": "v013",
+      "range": [
+        0,
+        0.53808
+      ],
+      "kind": "clip",
+      "asset": "v-px47505",
+      "clipFrom": 23.0,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s026",
+      "cue": "v013",
+      "range": [
+        0.53808,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px277844",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s026"
+      },
+      "params": {
+        "title": "Lichthalle im Lærdalstunnel",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s027",
+      "cue": "v014",
+      "range": [
+        0,
+        0.45669
+      ],
+      "kind": "clip",
+      "asset": "v-px185226",
+      "clipFrom": 7.361
+    },
+    {
+      "id": "s028",
+      "cue": "v014",
+      "range": [
+        0.45669,
+        1
+      ],
+      "sourceIds": [
+        "eiksund"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "0 m",
+          "label": "Meeresspiegel"
+        },
+        {
+          "date": "−287 m",
+          "label": "Tiefster Punkt des Eiksundtunnels"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Unter der Meeresoberfläche"
+        }
+      ]
+    },
+    {
+      "id": "s029",
+      "cue": "v015",
+      "range": [
+        0,
+        0.53972
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px143228",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "rogfast"
+      ],
+      "params": {
+        "value": "−392 m",
+        "label": "Geplante maximale Tiefe von Rogfast",
+        "side": "left"
+      },
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s030",
+      "cue": "v015",
+      "range": [
+        0.53972,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px47505",
+      "clipFrom": 33.0,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s031",
+      "cue": "v016",
+      "range": [
+        0,
+        0.55912
+      ],
+      "sourceIds": [
+        "rogfast"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "Oberfläche",
+          "label": "Fährroute auf dem Wasser"
+        },
+        {
+          "date": "Unter dem Meer",
+          "label": "Tunnel, Lüftung und Fluchtwege"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Rogfast unter dem Boknafjord"
+        }
+      ]
+    },
+    {
+      "id": "s032",
+      "cue": "v016",
+      "range": [
+        0.55912,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px12018",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s032"
+      },
+      "params": {
+        "title": "Fährroute am Boknafjord",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 5.858
+    },
+    {
+      "id": "s033",
+      "cue": "v017",
+      "range": [
+        0,
+        0.50275
+      ],
+      "kind": "clip",
+      "asset": "v-px228866",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s034",
+      "cue": "v017",
+      "range": [
+        0.50275,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px249483",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s034"
+      },
+      "params": {
+        "title": "Rjukan im Winter",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s035",
+      "cue": "v018",
+      "range": [
+        0,
+        0.49589
+      ],
+      "kind": "clip",
+      "asset": "v-px6660",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s036",
+      "cue": "v018",
+      "range": [
+        0.49589,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px277844",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "rjukan"
+      ],
+      "params": {
+        "value": "450 m",
+        "label": "Spiegel über dem Marktplatz von Rjukan",
+        "side": "right"
+      },
+      "clipFrom": 7.36,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s037",
+      "cue": "v019",
+      "range": [
+        0,
+        0.55727
+      ],
+      "sourceIds": [
+        "rjukan"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "Berghang",
+          "label": "Spiegel folgen der Sonne"
+        },
+        {
+          "date": "Talboden",
+          "label": "Licht trifft den Marktplatz"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Ein Umweg für das Licht"
+        }
+      ]
+    },
+    {
+      "id": "s038",
+      "cue": "v019",
+      "range": [
+        0.55727,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px130866",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s039",
+      "cue": "v020",
+      "range": [
+        0,
+        0.55028
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px48873",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s039"
+      },
+      "params": {
+        "title": "Industrielandschaft Rjukan",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 14.854
+    },
+    {
+      "id": "s040",
+      "cue": "v020",
+      "range": [
+        0.55028,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px1354",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s041",
+      "cue": "v021",
+      "range": [
+        0,
+        0.42811
+      ],
+      "kind": "clip",
+      "asset": "v-px133517",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s042",
+      "cue": "v021",
+      "range": [
+        0.42811,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px297131",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "flam"
+      ],
+      "params": {
+        "value": "866 m",
+        "label": "Bahnhof Myrdal über dem Meer",
+        "side": "right"
+      },
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s043",
+      "cue": "v022",
+      "range": [
+        0,
+        0.51943
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px48873",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s043"
+      },
+      "params": {
+        "title": "Bergstrecke der Flåmsbana",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 23.362
+    },
+    {
+      "id": "s044",
+      "cue": "v022",
+      "range": [
+        0.51943,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px1354",
+      "clipFrom": 7.361,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s045",
+      "cue": "v023",
+      "range": [
+        0,
+        0.40328
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px47496",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s045"
+      },
+      "params": {
+        "title": "Kjosfossen an der Flåmsbana",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s046",
+      "cue": "v023",
+      "range": [
+        0.40328,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px215173",
+      "clipFrom": 12.59
+    },
+    {
+      "id": "s047",
+      "cue": "v024",
+      "range": [
+        0,
+        0.53546
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px277844",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s047"
+      },
+      "params": {
+        "title": "Umsteigen in Myrdal",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 14.601
+    },
+    {
+      "id": "s048",
+      "cue": "v024",
+      "range": [
+        0.53546,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px1354",
+      "clipFrom": 14.214,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s049",
+      "cue": "v025",
+      "range": [
+        0,
+        0.57575
+      ],
+      "kind": "clip",
+      "asset": "v-px10211",
+      "clipFrom": 12.319
+    },
+    {
+      "id": "s050",
+      "cue": "v025",
+      "range": [
+        0.57575,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px12018",
+      "clipFrom": 11.891,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s051",
+      "cue": "v026",
+      "range": [
+        0,
+        0.53218
+      ],
+      "kind": "clip",
+      "asset": "v-px42395",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s052",
+      "cue": "v026",
+      "range": [
+        0.53218,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px32052",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s053",
+      "cue": "v027",
+      "range": [
+        0,
+        0.54469
+      ],
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bg": "v-px143227",
+      "bgDim": 0.3,
+      "chapterMark": "Kapitel 2: Das Öl-Wunder",
+      "params": {
+        "title": "Das Öl-Wunder",
+        "kicker": "KAPITEL 2",
+        "subtitle": "Warum der Rohstoffboom keine Falle wurde",
+        "place": "WELTKOMPASS / NORWEGEN"
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s054",
+      "cue": "v027",
+      "range": [
+        0.54469,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px28534",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s055",
+      "cue": "v028",
+      "range": [
+        0,
+        0.54833
+      ],
+      "kind": "document",
+      "asset": "d-s055",
+      "sourceIds": [
+        "oel"
+      ],
+      "region": [
+        0.08,
+        0.12,
+        0.84,
+        0.24
+      ],
+      "highlight": "scan",
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Ekofisk in der Nordsee"
+        }
+      ],
+      "showCredit": true
+    },
+    {
+      "id": "s056",
+      "cue": "v028",
+      "range": [
+        0.54833,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px48343",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s057",
+      "cue": "v029",
+      "range": [
+        0,
+        0.52841
+      ],
+      "sourceIds": [
+        "oel"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "1969",
+          "label": "Ölfund"
+        },
+        {
+          "date": "1971",
+          "label": "Beginn der Förderung"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Ekofisk"
+        }
+      ]
+    },
+    {
+      "id": "s058",
+      "cue": "v029",
+      "range": [
+        0.52841,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px143228",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s058"
+      },
+      "params": {
+        "title": "Frühe Förderung in Ekofisk",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 8.112
+    },
+    {
+      "id": "s059",
+      "cue": "v030",
+      "range": [
+        0,
+        0.54463
+      ],
+      "kind": "clip",
+      "asset": "v-px32052",
+      "clipFrom": 6.696,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s060",
+      "cue": "v030",
+      "range": [
+        0.54463,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px38246",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s061",
+      "cue": "v031",
+      "range": [
+        0,
+        0.55664
+      ],
+      "sourceIds": [
+        "haushalt"
+      ],
+      "kind": "graphic",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Wohin das Ölgeld fließt",
+        "items": [
+          [
+            "Staat",
+            "Nettozufluss aus Öl und Gas"
+          ],
+          [
+            "Fonds",
+            "Anlagen im Ausland"
+          ],
+          [
+            "Haushalt",
+            "Transfer nach Haushaltsregel"
+          ]
+        ],
+        "variant": 2
+      }
+    },
+    {
+      "id": "s062",
+      "cue": "v031",
+      "range": [
+        0.55664,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px89371",
+      "clipFrom": 7.812
+    },
+    {
+      "id": "s063",
+      "cue": "v032",
+      "range": [
+        0,
+        0.49885
+      ],
+      "kind": "clip",
+      "asset": "v-px3134",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s064",
+      "cue": "v032",
+      "range": [
+        0.49885,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px254616",
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s065",
+      "cue": "v033",
+      "range": [
+        0,
+        0.45182
+      ],
+      "kind": "clip",
+      "asset": "v-px89371",
+      "clipFrom": 13.893
+    },
+    {
+      "id": "s066",
+      "cue": "v033",
+      "range": [
+        0.45182,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px14108",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "haushalt"
+      ],
+      "params": {
+        "value": "3,0 %",
+        "label": "Erwartete reale Rendite · Haushaltsrichtwert",
+        "side": "right"
+      },
+      "clipFrom": 0.12,
+      "rate": 0.938,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s067",
+      "cue": "v034",
+      "range": [
+        0,
+        0.49425
+      ],
+      "kind": "clip",
+      "asset": "v-px293084",
+      "clipFrom": 0.12,
+      "rate": 0.944,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s068",
+      "cue": "v034",
+      "range": [
+        0.49425,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px135040",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s069",
+      "cue": "v035",
+      "range": [
+        0,
+        0.45282
+      ],
+      "kind": "clip",
+      "asset": "v-px137736",
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s070",
+      "cue": "v035",
+      "range": [
+        0.45282,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px254613",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s070"
+      },
+      "params": {
+        "title": "Das Storting in Oslo",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s071",
+      "cue": "v036",
+      "range": [
+        0,
+        0.47738
+      ],
+      "kind": "clip",
+      "asset": "v-px215173",
+      "clipFrom": 19.813,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s072",
+      "cue": "v036",
+      "range": [
+        0.47738,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px47496",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "strom"
+      ],
+      "params": {
+        "value": "≈ 98 %",
+        "label": "Wasserkraft und Wind · Stromproduktion 2024",
+        "side": "right"
+      },
+      "clipFrom": 5.363
+    },
+    {
+      "id": "s073",
+      "cue": "v037",
+      "range": [
+        0,
+        0.47043
+      ],
+      "sourceIds": [
+        "wasserkraft",
+        "strom"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "Wasser",
+          "label": "Speicher und Turbine"
+        },
+        {
+          "date": "Wind",
+          "label": "Einspeisung bei Wind"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Zwei Wege ins Stromnetz"
+        }
+      ]
+    },
+    {
+      "id": "s074",
+      "cue": "v037",
+      "range": [
+        0.47043,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px29440",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s075",
+      "cue": "v038",
+      "range": [
+        0,
+        0.47967
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px112237",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s075"
+      },
+      "params": {
+        "title": "Speicherbecken in Norwegen",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 6.232
+    },
+    {
+      "id": "s076",
+      "cue": "v038",
+      "range": [
+        0.47967,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px221999",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s077",
+      "cue": "v039",
+      "range": [
+        0,
+        0.49814
+      ],
+      "kind": "clip",
+      "asset": "v-px135040",
+      "clipFrom": 7.56,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s078",
+      "cue": "v039",
+      "range": [
+        0.49814,
+        1
+      ],
+      "sourceIds": [
+        "elektro"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "88,9 %",
+          "label": "Reine Elektro-Pkw"
+        },
+        {
+          "date": "11,1 %",
+          "label": "Andere Antriebe"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Elektroautos bei Neuzulassungen"
+        }
+      ]
+    },
+    {
+      "id": "s079",
+      "cue": "v040",
+      "range": [
+        0,
+        0.5104
+      ],
+      "kind": "clip",
+      "asset": "v-px3134",
+      "clipFrom": 7.274,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s080",
+      "cue": "v040",
+      "range": [
+        0.5104,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px135040",
+      "clipFrom": 15.928,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s081",
+      "cue": "v041",
+      "range": [
+        0,
+        0.49402
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px28528",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s081"
+      },
+      "params": {
+        "title": "Fischwirtschaft an der Westküste",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s082",
+      "cue": "v041",
+      "range": [
+        0.49402,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px12018",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s082"
+      },
+      "params": {
+        "title": "Lachszucht in norwegischen Fjorden",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 19.015
+    },
+    {
+      "id": "s083",
+      "cue": "v042",
+      "range": [
+        0,
+        0.50929
+      ],
+      "sourceIds": [
+        "lachs"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "1980er",
+          "label": "Beginn der Handelsinitiative"
+        },
+        {
+          "date": "Danach",
+          "label": "Lachs findet Eingang in viele Sushi-Menüs"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Norwegischer Lachs in Japan"
+        }
+      ]
+    },
+    {
+      "id": "s084",
+      "cue": "v042",
+      "range": [
+        0.50929,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px3625",
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s085",
+      "cue": "v043",
+      "range": [
+        0,
+        0.43024
+      ],
+      "kind": "clip",
+      "asset": "v-px11291",
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s086",
+      "cue": "v043",
+      "range": [
+        0.43024,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px28528",
+      "clipFrom": 7.161
+    },
+    {
+      "id": "s087",
+      "cue": "v044",
+      "range": [
+        0,
+        0.45519
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px137736",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "alkohol"
+      ],
+      "params": {
+        "value": "> 4,7 % vol",
+        "label": "Schwelle für Vinmonopolet im Einzelhandel",
+        "side": "left"
+      },
+      "clipFrom": 6.191,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s088",
+      "cue": "v044",
+      "range": [
+        0.45519,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px14108",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s088"
+      },
+      "params": {
+        "title": "Vinmonopolet im Alltag",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 8.773,
+      "rate": 0.938
+    },
+    {
+      "id": "s089",
+      "cue": "v045",
+      "range": [
+        0,
+        0.50558
+      ],
+      "kind": "clip",
+      "asset": "v-px22451",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s090",
+      "cue": "v045",
+      "range": [
+        0.50558,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px89372",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s091",
+      "cue": "v046",
+      "range": [
+        0,
+        0.44916
+      ],
+      "kind": "clip",
+      "asset": "v-px87592",
+      "clipFrom": 0.12,
+      "rate": 0.974,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s092",
+      "cue": "v046",
+      "range": [
+        0.44916,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px12446",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s093",
+      "cue": "v047",
+      "range": [
+        0,
+        0.46364
+      ],
+      "kind": "clip",
+      "asset": "v-px221998",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s094",
+      "cue": "v047",
+      "range": [
+        0.46364,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px297131",
+      "clipFrom": 9.219,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s095",
+      "cue": "v048",
+      "range": [
+        0,
+        0.50724
+      ],
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bg": "v-px89372",
+      "bgDim": 0.3,
+      "chapterMark": "Kapitel 3: Vertrauen als System",
+      "params": {
+        "title": "Vertrauen als System",
+        "kicker": "KAPITEL 3",
+        "subtitle": "Was Bürger und Staat voneinander erwarten",
+        "place": "WELTKOMPASS / NORWEGEN"
+      },
+      "clipFrom": 7.36
+    },
+    {
+      "id": "s096",
+      "cue": "v048",
+      "range": [
+        0.50724,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px14108",
+      "clipFrom": 16.806,
+      "rate": 0.938,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s097",
+      "cue": "v049",
+      "range": [
+        0,
+        0.45112
+      ],
+      "kind": "clip",
+      "asset": "v-px293084",
+      "clipFrom": 7.024,
+      "rate": 0.944,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s098",
+      "cue": "v049",
+      "range": [
+        0.45112,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px38057",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s099",
+      "cue": "v050",
+      "range": [
+        0,
+        0.52253
+      ],
+      "kind": "document",
+      "asset": "d-s099",
+      "sourceIds": [
+        "steuer"
+      ],
+      "region": [
+        0.065,
+        0.41,
+        0.87,
+        0.23
+      ],
+      "highlight": "scan",
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Steuerlisten · schematische Darstellung"
+        }
+      ]
+    },
+    {
+      "id": "s100",
+      "cue": "v050",
+      "range": [
+        0.52253,
+        1
+      ],
+      "sourceIds": [
+        "steuer"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "Nachschlagen",
+          "label": "Suche nach Anmeldung"
+        },
+        {
+          "date": "Einsehen",
+          "label": "Betroffene sehen den Abruf"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Die Suche hinterlässt eine Spur"
+        }
+      ]
+    },
+    {
+      "id": "s101",
+      "cue": "v051",
+      "range": [
+        0,
+        0.49511
+      ],
+      "kind": "clip",
+      "asset": "v-px293084",
+      "clipFrom": 13.929,
+      "rate": 0.944,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s102",
+      "cue": "v051",
+      "range": [
+        0.49511,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px21710",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s103",
+      "cue": "v052",
+      "range": [
+        0,
+        0.4702
+      ],
+      "kind": "clip",
+      "asset": "v-px87592",
+      "clipFrom": 7.205,
+      "rate": 0.974,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s104",
+      "cue": "v052",
+      "range": [
+        0.4702,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px38057",
+      "clipFrom": 8.72,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s105",
+      "cue": "v053",
+      "range": [
+        0,
+        0.5235
+      ],
+      "kind": "clip",
+      "asset": "v-px8667",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s106",
+      "cue": "v053",
+      "range": [
+        0.5235,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px221998",
+      "clipFrom": 5.641,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s107",
+      "cue": "v054",
+      "range": [
+        0,
+        0.53431
+      ],
+      "kind": "clip",
+      "asset": "v-px3924",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s108",
+      "cue": "v054",
+      "range": [
+        0.53431,
+        1
+      ],
+      "sourceIds": [
+        "naturrecht"
+      ],
+      "kind": "graphic",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Das Jedermannsrecht",
+        "items": [
+          [
+            "Unterwegs",
+            "Wandern und Beeren sammeln"
+          ],
+          [
+            "Zelten",
+            "Meist bis zu zwei Nächte"
+          ],
+          [
+            "Rücksicht",
+            "Abstand und örtliche Regeln"
+          ]
+        ],
+        "variant": 0
+      }
+    },
+    {
+      "id": "s109",
+      "cue": "v055",
+      "range": [
+        0,
+        0.53836
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px221999",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "naturrecht"
+      ],
+      "params": {
+        "value": "150 m",
+        "label": "Mindestabstand beim Zelten zu bewohntem Haus oder bewohnter Hütte",
+        "side": "left"
+      },
+      "clipFrom": 7.362,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s110",
+      "cue": "v055",
+      "range": [
+        0.53836,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px297131",
+      "clipFrom": 15.471,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s111",
+      "cue": "v056",
+      "range": [
+        0,
+        0.49722
+      ],
+      "kind": "clip",
+      "asset": "v-px8667",
+      "clipFrom": 7.886,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s112",
+      "cue": "v056",
+      "range": [
+        0.49722,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px153663",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s113",
+      "cue": "v057",
+      "range": [
+        0,
+        0.57725
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px221998",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s113"
+      },
+      "params": {
+        "title": "Gefängnis Halden",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 12.882
+    },
+    {
+      "id": "s114",
+      "cue": "v057",
+      "range": [
+        0.57725,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px57233",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s115",
+      "cue": "v058",
+      "range": [
+        0,
+        0.53658
+      ],
+      "sourceIds": [
+        "halden"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "Drinnen",
+          "label": "Unterricht und Arbeit"
+        },
+        {
+          "date": "Draußen",
+          "label": "Vorbereitung auf den Alltag"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Das Prinzip der Normalität"
+        }
+      ]
+    },
+    {
+      "id": "s116",
+      "cue": "v058",
+      "range": [
+        0.53658,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px38057",
+      "clipFrom": 15.962,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s117",
+      "cue": "v059",
+      "range": [
+        0,
+        0.53839
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px1310",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "rueckfall"
+      ],
+      "params": {
+        "value": "≈ 20 %",
+        "label": "Norwegische Vergleichsgruppe · erneute Verurteilung in zwei Jahren",
+        "side": "left"
+      },
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s118",
+      "cue": "v059",
+      "range": [
+        0.53839,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px87592",
+      "clipFrom": 13.581,
+      "rate": 0.974,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s119",
+      "cue": "v060",
+      "range": [
+        0,
+        0.43621
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px21710",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s119"
+      },
+      "params": {
+        "title": "Amtliche Schriftsprachen",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 7.284
+    },
+    {
+      "id": "s120",
+      "cue": "v060",
+      "range": [
+        0.43621,
+        1
+      ],
+      "sourceIds": [
+        "sprache"
+      ],
+      "kind": "graphic",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Sprachen in Norwegen",
+        "items": [
+          [
+            "Bokmål",
+            "Rund 88 Prozent"
+          ],
+          [
+            "Nynorsk",
+            "Rund 12 Prozent"
+          ],
+          [
+            "Samische Sprachen",
+            "Rechte im Verwaltungsgebiet"
+          ]
+        ],
+        "variant": 0
+      }
+    },
+    {
+      "id": "s121",
+      "cue": "v061",
+      "range": [
+        0,
+        0.46969
+      ],
+      "kind": "clip",
+      "asset": "v-px1310",
+      "clipFrom": 9.065,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s122",
+      "cue": "v061",
+      "range": [
+        0.46969,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px297131",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s122"
+      },
+      "params": {
+        "title": "Nynorsk in Westnorwegen",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 22.712
+    },
+    {
+      "id": "s123",
+      "cue": "v062",
+      "range": [
+        0,
+        0.54751
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px277843",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s123"
+      },
+      "params": {
+        "title": "Samisch und Norwegisch auf Schildern",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s124",
+      "cue": "v062",
+      "range": [
+        0.54751,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px130866",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s124"
+      },
+      "params": {
+        "title": "Mehrsprachige Ortsnamen",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 5.804
+    },
+    {
+      "id": "s125",
+      "cue": "v063",
+      "range": [
+        0,
+        0.46934
+      ],
+      "kind": "clip",
+      "asset": "v-px66726",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s126",
+      "cue": "v063",
+      "range": [
+        0.46934,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px12446",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "nav"
+      ],
+      "params": {
+        "value": "49 Wochen",
+        "label": "Elterngeld bei vollem Satz · Regelfall",
+        "side": "right"
+      },
+      "clipFrom": 8.778,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s127",
+      "cue": "v064",
+      "range": [
+        0,
+        0.56411
+      ],
+      "sourceIds": [
+        "nav"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "Quote",
+          "label": "Für jeden Elternteil reserviert"
+        },
+        {
+          "date": "Gemeinsam",
+          "label": "Teil zur freien Aufteilung"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Wie die Zeit verteilt wird"
+        }
+      ]
+    },
+    {
+      "id": "s128",
+      "cue": "v064",
+      "range": [
+        0.56411,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px66726",
+      "clipFrom": 7.823,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s129",
+      "cue": "v065",
+      "range": [
+        0,
+        0.58742
+      ],
+      "kind": "clip",
+      "asset": "v-px221999",
+      "clipFrom": 15.529,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s130",
+      "cue": "v065",
+      "range": [
+        0.58742,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px12446",
+      "clipFrom": 17.386,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s131",
+      "cue": "v066",
+      "range": [
+        0,
+        0.54334
+      ],
+      "kind": "clip",
+      "asset": "v-px221998",
+      "clipFrom": 19.645,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s132",
+      "cue": "v066",
+      "range": [
+        0.54334,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px8667",
+      "clipFrom": 14.86,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s133",
+      "cue": "v067",
+      "range": [
+        0,
+        0.47936
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-norwegen",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          18.96,
+          69.65
+        ],
+        "name": "Tromsø",
+        "pitch": 40,
+        "dist": 19
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s134",
+      "cue": "v067",
+      "range": [
+        0.47936,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px277847",
+      "clipFrom": 7.305,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s135",
+      "cue": "v068",
+      "range": [
+        0,
+        0.48176
+      ],
+      "kind": "clip",
+      "asset": "v-px143228",
+      "clipFrom": 14.768,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s136",
+      "cue": "v068",
+      "range": [
+        0.48176,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px10752",
+      "clipFrom": 5.82,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s137",
+      "cue": "v069",
+      "range": [
+        0,
+        0.51121
+      ],
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bg": "v-px277847",
+      "bgDim": 0.3,
+      "chapterMark": "Kapitel 4: Spitzbergen und die Arktis",
+      "params": {
+        "title": "Spitzbergen und die Arktis",
+        "kicker": "KAPITEL 4",
+        "subtitle": "Leben und Forschen am Rand der Arktis",
+        "place": "WELTKOMPASS / NORWEGEN"
+      },
+      "clipFrom": 14.546
+    },
+    {
+      "id": "s138",
+      "cue": "v069",
+      "range": [
+        0.51121,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-norwegen",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          15.63,
+          78.22
+        ],
+        "name": "Longyearbyen",
+        "pitch": 40,
+        "dist": 19
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s139",
+      "cue": "v070",
+      "range": [
+        0,
+        0.46501
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px181177",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s139"
+      },
+      "params": {
+        "title": "Longyearbyen im Adventdalen",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s140",
+      "cue": "v070",
+      "range": [
+        0.46501,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px18283",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s140"
+      },
+      "params": {
+        "title": "Bergbauspuren bei Longyearbyen",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s141",
+      "cue": "v071",
+      "range": [
+        0,
+        0.45163
+      ],
+      "kind": "document",
+      "asset": "d-s141",
+      "sourceIds": [
+        "svalbard-facsimile"
+      ],
+      "region": [
+        0.53,
+        0.29,
+        0.3,
+        0.23
+      ],
+      "highlight": "scan",
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Spitzbergenvertrag · Paris, 9. Februar 1920"
+        }
+      ]
+    },
+    {
+      "id": "s142",
+      "cue": "v071",
+      "range": [
+        0.45163,
+        1
+      ],
+      "sourceIds": [
+        "svalbard"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "1920",
+          "label": "Unterzeichnung"
+        },
+        {
+          "date": "1925",
+          "label": "Inkrafttreten"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Der Vertrag über Spitzbergen"
+        }
+      ]
+    },
+    {
+      "id": "s143",
+      "cue": "v072",
+      "range": [
+        0,
+        0.54232
+      ],
+      "kind": "clip",
+      "asset": "v-px18283",
+      "clipFrom": 7.361
+    },
+    {
+      "id": "s144",
+      "cue": "v072",
+      "range": [
+        0.54232,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px12020",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s144"
+      },
+      "params": {
+        "title": "Flughafen Svalbard",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 6.195
+    },
+    {
+      "id": "s145",
+      "cue": "v073",
+      "range": [
+        0,
+        0.5408
+      ],
+      "kind": "clip",
+      "asset": "v-px277847",
+      "clipFrom": 21.999,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s146",
+      "cue": "v073",
+      "range": [
+        0.5408,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px320555",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s146"
+      },
+      "params": {
+        "title": "Longyearbyen als Wohnort",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s147",
+      "cue": "v074",
+      "range": [
+        0,
+        0.48971
+      ],
+      "kind": "clip",
+      "asset": "v-px185226",
+      "clipFrom": 14.602,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s148",
+      "cue": "v074",
+      "range": [
+        0.48971,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px10752",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s148"
+      },
+      "params": {
+        "title": "Eisbären in der Arktis",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 13.062
+    },
+    {
+      "id": "s149",
+      "cue": "v075",
+      "range": [
+        0,
+        0.49653
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px14966",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "eisbaer"
+      ],
+      "params": {
+        "value": "≈ 3.000",
+        "label": "Barentssee-Population · Schätzung 2004",
+        "side": "left"
+      },
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s150",
+      "cue": "v075",
+      "range": [
+        0.49653,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px320555",
+      "clipFrom": 7.618
+    },
+    {
+      "id": "s151",
+      "cue": "v076",
+      "range": [
+        0,
+        0.50753
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px62017",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s151"
+      },
+      "params": {
+        "title": "Ringelrobbe",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s152",
+      "cue": "v076",
+      "range": [
+        0.50753,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px10752",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s152"
+      },
+      "params": {
+        "title": "Meereis vor Spitzbergen",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 19.506
+    },
+    {
+      "id": "s153",
+      "cue": "v077",
+      "range": [
+        0,
+        0.55739
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px74490",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s153"
+      },
+      "params": {
+        "title": "Eingang zum Global Seed Vault",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s154",
+      "cue": "v077",
+      "range": [
+        0.55739,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px18283",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "saat"
+      ],
+      "params": {
+        "value": "−18 °C",
+        "label": "Lagertemperatur im Global Seed Vault",
+        "side": "right"
+      },
+      "clipFrom": 15.64
+    },
+    {
+      "id": "s155",
+      "cue": "v078",
+      "range": [
+        0,
+        0.49913
+      ],
+      "sourceIds": [
+        "saat2024"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "> 1,2 Mio.",
+          "label": "Saatgutproben bereits 2024"
+        },
+        {
+          "date": "Proben",
+          "label": "Kopien aus Genbanken"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Vorrat in Spitzbergen"
+        }
+      ]
+    },
+    {
+      "id": "s156",
+      "cue": "v078",
+      "range": [
+        0.49913,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px265050",
+      "clipFrom": 10,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s157",
+      "cue": "v079",
+      "range": [
+        0,
+        0.40478
+      ],
+      "sourceIds": [
+        "saat"
+      ],
+      "kind": "graphic",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Eine Sicherheitskopie für Genbanken",
+        "items": [
+          [
+            "Genbank",
+            "Hinterlegt eine Kopie"
+          ],
+          [
+            "Tresor",
+            "Bewahrt die Probe"
+          ],
+          [
+            "Eigentümer",
+            "Fordert sie bei Bedarf zurück"
+          ]
+        ],
+        "variant": 1
+      }
+    },
+    {
+      "id": "s158",
+      "cue": "v079",
+      "range": [
+        0.40478,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px132765",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s159",
+      "cue": "v080",
+      "range": [
+        0,
+        0.47083
+      ],
+      "kind": "clip",
+      "asset": "v-px215175",
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s160",
+      "cue": "v080",
+      "range": [
+        0.47083,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px62017",
+      "clipFrom": 7.351,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s161",
+      "cue": "v081",
+      "range": [
+        0,
+        0.48382
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px362290",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s161"
+      },
+      "params": {
+        "title": "Eine ehemalige Kohlegrube als Archiv",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s162",
+      "cue": "v081",
+      "range": [
+        0.48382,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px40890",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s163",
+      "cue": "v082",
+      "range": [
+        0,
+        0.47121
+      ],
+      "kind": "clip",
+      "asset": "v-px9597",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s164",
+      "cue": "v082",
+      "range": [
+        0.47121,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px9595",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s165",
+      "cue": "v083",
+      "range": [
+        0,
+        0.49963
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px277843",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s165"
+      },
+      "params": {
+        "title": "Alter Friedhof von Longyearbyen",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 8.547
+    },
+    {
+      "id": "s166",
+      "cue": "v083",
+      "range": [
+        0.49963,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px181177",
+      "clipFrom": 6.525,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s167",
+      "cue": "v084",
+      "range": [
+        0,
+        0.52091
+      ],
+      "kind": "clip",
+      "asset": "v-px62017",
+      "clipFrom": 14.475,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s168",
+      "cue": "v084",
+      "range": [
+        0.52091,
+        1
+      ],
+      "sourceIds": [
+        "friedhof"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "Seit etwa 1950",
+          "label": "Keine Sargbestattungen am alten Friedhof"
+        },
+        {
+          "date": "Heute",
+          "label": "Urnengräber im örtlichen Regelwerk"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Bestattungen in Longyearbyen"
+        }
+      ]
+    },
+    {
+      "id": "s169",
+      "cue": "v085",
+      "range": [
+        0,
+        0.46616
+      ],
+      "kind": "clip",
+      "asset": "v-px316005",
+      "clipFrom": 8.997,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s170",
+      "cue": "v085",
+      "range": [
+        0.46616,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px143227",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s170"
+      },
+      "params": {
+        "title": "Bouvetinsel · historisch koloriert",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 7.362
+    },
+    {
+      "id": "s171",
+      "cue": "v086",
+      "range": [
+        0,
+        0.49239
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px338901",
+      "bgDim": 0.25,
+      "sourceIds": [
+        "bouvet"
+      ],
+      "params": {
+        "value": "> 2.200 km",
+        "label": "Bouvetinsel bis zur dauerhaft bewohnten Insel Tristan da Cunha",
+        "side": "left"
+      },
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s172",
+      "cue": "v086",
+      "range": [
+        0.49239,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-norwegen",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          16.4,
+          78.9
+        ],
+        "name": "Spitzbergen",
+        "pitch": 40,
+        "dist": 19
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s173",
+      "cue": "v087",
+      "range": [
+        0,
+        0.5658
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px18283",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s173"
+      },
+      "params": {
+        "title": "Forschungsort Ny-Ålesund",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 22.881
+    },
+    {
+      "id": "s174",
+      "cue": "v087",
+      "range": [
+        0.5658,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px62017",
+      "clipFrom": 22.174,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s175",
+      "cue": "v088",
+      "range": [
+        0,
+        0.53491
+      ],
+      "kind": "clip",
+      "asset": "v-px36085",
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s176",
+      "cue": "v088",
+      "range": [
+        0.53491,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px36084",
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s177",
+      "cue": "v089",
+      "range": [
+        0,
+        0.50934
+      ],
+      "kind": "clip",
+      "asset": "v-px18224",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s178",
+      "cue": "v089",
+      "range": [
+        0.50934,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px143227",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s178"
+      },
+      "params": {
+        "title": "Sommerlicht in Nordnorwegen",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 14.603
+    },
+    {
+      "id": "s179",
+      "cue": "v090",
+      "range": [
+        0,
+        0.50914
+      ],
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bg": "v-px166292",
+      "bgDim": 0.3,
+      "chapterMark": "Kapitel 5: Polarlicht und Alltag",
+      "params": {
+        "title": "Polarlicht und Alltag",
+        "kicker": "KAPITEL 5",
+        "subtitle": "Alltag zwischen Polarnacht und Mitternachtssonne",
+        "place": "WELTKOMPASS / NORWEGEN"
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s180",
+      "cue": "v090",
+      "range": [
+        0.50914,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px130866",
+      "clipFrom": 13.045,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s181",
+      "cue": "v091",
+      "range": [
+        0,
+        0.45656
+      ],
+      "kind": "clip",
+      "asset": "v-px36084",
+      "clipFrom": 5.364,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s182",
+      "cue": "v091",
+      "range": [
+        0.45656,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px166292",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s182"
+      },
+      "params": {
+        "title": "Polarlicht über Tromsø",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 7.362
+    },
+    {
+      "id": "s183",
+      "cue": "v092",
+      "range": [
+        0,
+        0.42891
+      ],
+      "sourceIds": [
+        "licht"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "Winter",
+          "label": "Polarnacht und Dämmerung"
+        },
+        {
+          "date": "Sommer",
+          "label": "Mitternachtssonne"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Das Jahr in Tromsø"
+        }
+      ]
+    },
+    {
+      "id": "s184",
+      "cue": "v092",
+      "range": [
+        0.42891,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px22451",
+      "clipFrom": 7.435,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s185",
+      "cue": "v093",
+      "range": [
+        0,
+        0.48066
+      ],
+      "kind": "clip",
+      "asset": "v-px166807",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s186",
+      "cue": "v093",
+      "range": [
+        0.48066,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px166808",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s186"
+      },
+      "params": {
+        "title": "Bjørklunds Käsehobel",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s187",
+      "cue": "v094",
+      "range": [
+        0,
+        0.59788
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px22451",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s187"
+      },
+      "params": {
+        "title": "Brunost mit Käsehobel",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 14.649
+    },
+    {
+      "id": "s188",
+      "cue": "v094",
+      "range": [
+        0.59788,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px40106",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s189",
+      "cue": "v095",
+      "range": [
+        0,
+        0.52796
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px30152",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s189"
+      },
+      "params": {
+        "title": "Mit der T-Bane zum Holmenkollen",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s190",
+      "cue": "v095",
+      "range": [
+        0.52796,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px1354",
+      "clipFrom": 20.626,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s191",
+      "cue": "v096",
+      "range": [
+        0,
+        0.53138
+      ],
+      "kind": "clip",
+      "asset": "v-px144661",
+      "clipFrom": 0.12,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s192",
+      "cue": "v096",
+      "range": [
+        0.53138,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px254613",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s192"
+      },
+      "params": {
+        "title": "Das Osloer Rathaus am Hafen",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 7.257
+    },
+    {
+      "id": "s193",
+      "cue": "v097",
+      "range": [
+        0,
+        0.53587
+      ],
+      "sourceIds": [
+        "nobel"
+      ],
+      "kind": "graphic",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Zwei Städte am 10. Dezember",
+        "items": [
+          [
+            "Oslo",
+            "Friedensnobelpreis"
+          ],
+          [
+            "Stockholm",
+            "Übrige Nobelpreise"
+          ]
+        ],
+        "variant": 2
+      }
+    },
+    {
+      "id": "s194",
+      "cue": "v097",
+      "range": [
+        0.53587,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px14108",
+      "clipFrom": 23.466,
+      "rate": 0.938,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s195",
+      "cue": "v098",
+      "range": [
+        0,
+        0.43924
+      ],
+      "kind": "clip",
+      "asset": "v-px45085",
+      "clipFrom": 7.36
+    },
+    {
+      "id": "s196",
+      "cue": "v098",
+      "range": [
+        0.43924,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px378590",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s196"
+      },
+      "params": {
+        "title": "Nils Olav in Edinburgh · Archivfoto",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s197",
+      "cue": "v099",
+      "range": [
+        0,
+        0.5367
+      ],
+      "sourceIds": [
+        "penguin"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "Edinburgh",
+          "label": "Königspinguin im Zoo"
+        },
+        {
+          "date": "2023",
+          "label": "Beförderung zum Generalmajor"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Sir Nils Olav"
+        }
+      ]
+    },
+    {
+      "id": "s198",
+      "cue": "v099",
+      "range": [
+        0.5367,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px45085",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-s198"
+      },
+      "params": {
+        "title": "Pinguine im Edinburgh Zoo · Archivfoto",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 14.744
+    },
+    {
+      "id": "s199",
+      "cue": "v100",
+      "range": [
+        0,
+        0.4771
+      ],
+      "kind": "clip",
+      "asset": "v-px12020",
+      "clipFrom": 13.435,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s200",
+      "cue": "v100",
+      "range": [
+        0.4771,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px8667",
+      "clipFrom": 22.1,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s201",
+      "cue": "v101",
+      "range": [
+        0,
+        0.47856
+      ],
+      "kind": "clip",
+      "asset": "v-px38057",
+      "clipFrom": 23.202,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s202",
+      "cue": "v101",
+      "range": [
+        0.47856,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px265050",
+      "clipFrom": 18.366,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s203",
+      "cue": "v102",
+      "range": [
+        0,
+        0.54269
+      ],
+      "kind": "clip",
+      "asset": "v-px10211",
+      "clipFrom": 21.461
+    },
+    {
+      "id": "s204",
+      "cue": "v102",
+      "range": [
+        0.54269,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px316005",
+      "clipFrom": 15.426
+    },
+    {
+      "id": "s205",
+      "cue": "v103",
+      "range": [
+        0,
+        0.48493
+      ],
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bg": "v-px45060",
+      "bgDim": 0.3,
+      "chapterMark": "Fazit und Ausblick",
+      "params": {
+        "title": "Fazit und Ausblick",
+        "kicker": "WELTKOMPASS",
+        "subtitle": "Was von der Reise bleibt",
+        "place": "WELTKOMPASS / NORWEGEN"
+      },
+      "clipFrom": 0.12
+    },
+    {
+      "id": "s206",
+      "cue": "v103",
+      "range": [
+        0.48493,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-norwegen",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          10.75,
+          59.91
+        ],
+        "name": "Norwegen",
+        "pitch": 40,
+        "dist": 30,
+        "title": "Norwegen"
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s207",
+      "cue": "v104",
+      "range": [
+        0,
+        0.43762
+      ],
+      "kind": "clip",
+      "asset": "v-px12020",
+      "clipFrom": 20.676,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s208",
+      "cue": "v104",
+      "range": [
+        0.43762,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px130866",
+      "clipFrom": 20.131,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s209",
+      "cue": "v105",
+      "range": [
+        0,
+        0.48767
+      ],
+      "kind": "clip",
+      "asset": "v-px338901",
+      "clipFrom": 7.123,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    },
+    {
+      "id": "s210",
+      "cue": "v105",
+      "range": [
+        0.48767,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px45060",
+      "clipFrom": 7.361,
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Symbolbild"
+        }
+      ]
+    }
+  ],
+  "music": {
+    "status": "none"
+  },
+  "captions": {
+    "mode": "none"
+  }
+}

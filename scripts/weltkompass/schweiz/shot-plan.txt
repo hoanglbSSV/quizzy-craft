@@ -1,0 +1,36 @@
+# Cue | Micro-shots in order: C chapter, M 3D terrain, P Commons photo-card, G custom Schweiz gfx, S big-stat, D document scan, B B-roll clip
+001 B:chalet-meadow B:chalet-close P:villa-rose-side P:artilleriewerk B:alps-cliff
+002 P:bunker-wollishofen S:bunker-360k B:zurich-street
+003 G:europe-landlocked M:schweiz-wide B:alps-peaks
+004 P:landwasser B:swiss-train-red B:zurich-lake
+005 C:reduit B:alps-peaks S:alpen-60
+006 M:gotthard P:gotthard-pass B:pass-winding P:gotthard-tunnel
+007 G:reduit-cross-section B:tunnel-pov B:alps-gorge P:simplon-fortress B:alps-cliff
+008 B:barn-hill P:villa-rose P:bunker-galmwald
+009 B:bridge-bern S:spreng-3000 P:schoellenen B:swiss-train-snow B:pass-glacier B:alps-cliff
+010 B:bridge-lucerne S:spreng-2014 B:zurich-residential B:chalet-village B:alps-winter-village B:tunnel-pov
+011 S:soldaten-500k B:zurich-lake B:basel-night B:zurich-bus
+012 C:wirtschaft B:cows-mist B:cows-pasture B:alpine-hut B:cows-stream
+013 B:watch-macro B:watch-gears-silver B:watch-gears-gold P:watchmaker-jura
+014 M:genf-jura P:geneva-jet B:geneva-rhone B:watch-pocket B:alps-winter-village B:watch-macro
+015 P:roche-basel B:pharma-lab B:pharma-line S:finanz-10 B:pharma-tech B:basel-night
+016 S:neutral-1815 B:bern-sunset G:chf-stability B:geneva-lake
+017 P:bahnhofstrasse S:medianlohn B:supermarket-aisle B:supermarket-cart
+018 C:preise B:pizza-prep G:zurich-receipt B:zurich-street
+019 B:butcher-beef G:price-compare S:kita-2500
+020 M:zurich-grenze P:grenze-konstanz B:highway-dusk P:zollamt-grenze
+021 B:lucerne-lake-drone B:lake-relax B:zurich-lake-2 B:geneva-harbor
+022 G:social-contract B:zurich-street-2 B:pharma-lab-tech B:geneva-tram B:lucerne-street
+023 B:zurich-residential B:zurich-park B:zurich-street-3
+024 C:regeln B:zurich-street-3 B:zurich-residential B:bern-residential B:zurich-street-2 B:lucerne-street
+025 B:bern-sunset B:chalet-meadow B:tram-interior B:train-station-red
+026 P:sbb-clock S:sbb-93 P:sbb-train B:train-lavaux B:train-lauterbrunnen B:train-station-snow
+027 P:landsgemeinde D:stimmzettel S:abstimmung-4x B:chalet-close B:cows-golden
+028 M:bern B:zurich-bus B:pharma-line G:referendum-2012 B:geneva-lake
+029 P:bundeshaus B:bridge-bern B:basel-tram
+030 C:europa G:eu-island B:geneva-rhone
+031 M:basel S:export-50 B:highway-snow P:basel-sbb S:deutsche-300k B:bern-highway
+032 P:zurich-limmat S:neun-mio B:crane-tower B:housing-build B:basel-night
+033 B:sihlsee-twilight B:watch-gears-silver B:alps-gorge P:zermatt-chalets
+034 M:alpen-fazit B:chalet-village B:swiss-train-red
+035 B:lucerne-lake-drone B:sihlsee-twilight P:grindelwald-chalet B:chalet-meadow B:alps-peaks

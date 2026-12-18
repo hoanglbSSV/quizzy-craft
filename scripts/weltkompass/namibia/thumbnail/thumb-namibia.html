@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WeltKompass · Namibia</title>
+<style>
+  @font-face {
+    font-family: Anton;
+    src: url("../../../../fonts/kinetic-editorial/anton-latin.woff2") format("woff2");
+    font-display: swap;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    width: 1280px;
+    height: 720px;
+    margin: 0;
+    color: #fff2d9;
+    background: #122237;
+  }
+
+  main {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding-left: 80px;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .room {
+    position: absolute;
+    z-index: -2;
+    inset: 0 0 0 auto;
+    width: 995px;
+    height: 100%;
+    object-fit: cover;
+    object-position: 55% center;
+  }
+
+  main::before {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: linear-gradient(90deg, #122237 17%, #122237 23%, #122237e8 33%, #122237a8 43%, #12223712 60%, transparent 77%),
+                linear-gradient(0deg, #12223775, transparent 36%);
+    content: "";
+  }
+
+  h1 {
+    margin: -10px 0 0;
+    font: 400 120px/.99 Anton, Impact, sans-serif;
+    letter-spacing: .015em;
+    text-shadow: 0 4px 16px #1420317d;
+  }
+
+  h1::before {
+    display: block;
+    width: 83px;
+    height: 9px;
+    margin-bottom: 25px;
+    background: #ff6b00;
+    content: "";
+  }
+
+  span {
+    display: block;
+    color: #ff8a38;
+  }
+</style>
+<main>
+  <img class="room" alt="Ein mit Sand gefülltes Haus in Kolmannskuppe" src="../../../../images/documentary/namibia/commons/kolmanskop-room.jpg">
+  <h1>VERSUNKEN<span>IM SAND</span></h1>
+</main>
+</html>

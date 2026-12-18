@@ -1,0 +1,13 @@
+{
+  "firstCue": "v012",
+  "lastCue": "v015",
+  "title": "Wie Island mit Erdwärme Tomaten zieht",
+  "opening": {
+    "kicker": "ISLAND",
+    "headline": ["Tomaten im", "Winter?"],
+    "shots": [
+      { "shot": "s033", "offset": 0.5, "seconds": 1.1 },
+      { "shot": "s029", "offset": 3.7, "seconds": 1.3 }
+    ]
+  }
+}

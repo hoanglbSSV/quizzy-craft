@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>SIM MobiFone MF159 – 30s</title>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- bộ lọc nhoè theo phương ngang (whip pan / slide): stdDeviation do app.js đặt theo t -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="hb0" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feGaussianBlur id="hb0g" stdDeviation="0 0"/></filter>
+  <filter id="hb1" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feGaussianBlur id="hb1g" stdDeviation="0 0"/></filter>
+  <filter id="vb0" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feGaussianBlur id="vb0g" stdDeviation="0 0"/></filter>
+</svg>
+
+<div id="stage">
+ <div id="world">
+
+  <!-- ===== 1. HOOK 0–3s (+ gọi lại 12,6–13,5s cho luồng sáng) ===== -->
+  <div class="scene" id="scHook">
+    <div id="hkBg" class="layer"></div>
+    <div class="col" id="col0"><video data-clip="1a"></video><div class="colTint"></div>
+      <div class="badge"><i class="batt"><i></i></i><b data-t="zeroMb"></b></div>
+      <div class="hkT"><span class="plate red" data-t="hook.0.0"></span><span class="plate" data-t="hook.0.1"></span></div></div>
+    <div class="col" id="col1"><video data-clip="1b"></video><div class="colTint"></div>
+      <div class="badge"><i class="batt"><i></i></i><b data-t="zeroMb"></b></div>
+      <div class="hkT"><span class="plate" data-t="hook.1.0"></span><span class="plate red" data-t="hook.1.1"></span></div></div>
+    <div class="col" id="col2"><video data-clip="1c"></video><div class="colTint"></div>
+      <div class="badge"><i class="batt"><i></i></i><b data-t="zeroMb"></b></div>
+      <div class="hkT"><span class="plate" data-t="hook.2.0"></span><span class="plate red" data-t="hook.2.1"></span></div></div>
+    <i class="divider" id="dv1" style="left:637px"></i><i class="divider" id="dv2" style="left:1277px"></i>
+    <div id="sweep"></div>
+  </div>
+
+  <!-- ===== 2. SHIPPER 3–7s ===== -->
+  <div class="scene" id="scShip">
+    <div class="clip" id="shClip" style="background:#EEF0F2"><video data-clip="shipper"></video></div>
+    <div class="scrim r"></div>
+    <div class="hl" id="shH" style="left:1080px;top:76px"><span class="plate big" data-t="ship.h.0"></span><span class="plate big" data-t="ship.h.1"></span></div>
+    <div class="phone" id="shPhone" style="left:1053px;top:240px;scale:.82">
+      <div class="scr map">
+        <svg viewBox="0 0 270 560" class="mapSvg">
+          <rect width="270" height="560" fill="#E9EDF1"/>
+          <g fill="#D7DDE4"><rect x="14" y="20" width="96" height="120" rx="8"/><rect x="150" y="20" width="106" height="80" rx="8"/><rect x="150" y="130" width="106" height="150" rx="8"/><rect x="14" y="175" width="96" height="140" rx="8"/><rect x="14" y="350" width="96" height="190" rx="8"/><rect x="150" y="315" width="106" height="100" rx="8"/><rect x="150" y="450" width="106" height="90" rx="8"/></g>
+          <g stroke="#fff" stroke-width="20" fill="none"><path d="M130 0V560"/><path d="M0 157H270"/><path d="M0 333H270"/><path d="M0 432H130"/><path d="M130 116H270"/></g>
+          <path id="shRoute" d="M60 540 V432 H130 V157 H210 V60" fill="none" stroke="#0066B3" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+          <g id="shPin" transform="translate(210 52)"><path d="M0 0c-14-18-20-26-20-36a20 20 0 0 1 40 0c0 10-6 18-20 36z" fill="#ED1C24"/><circle cy="-36" r="7" fill="#fff"/></g>
+          <g id="shMe"><circle r="17" fill="rgba(0,102,179,.22)"/><circle r="9" fill="#0066B3" stroke="#fff" stroke-width="3"/></g>
+        </svg>
+        <div class="dim" id="shDim"></div>
+        <div class="spin" id="shSpin"></div>
+        <div class="lost" id="shLost"><svg viewBox="0 0 24 24"><path d="M2 8.5a15 15 0 0 1 20 0M5.5 12a10 10 0 0 1 13 0M9 15.5a5 5 0 0 1 6 0" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="19" r="1.6" fill="#fff"/><path d="M3 3l18 18" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg><span data-t="ship.lost"></span></div>
+      </div>
+    </div>
+    <div class="order" id="od0"><i class="pkg"></i><div><b data-t="ship.orders.0"></b><small></small></div><span class="stamp sm" data-t="ship.stamp"></span></div>
+    <div class="order" id="od1"><i class="pkg"></i><div><b data-t="ship.orders.1"></b><small></small></div><span class="stamp sm" data-t="ship.stamp"></span></div>
+    <div class="order" id="od2"><i class="pkg"></i><div><b data-t="ship.orders.2"></b><small></small></div><span class="stamp sm" data-t="ship.stamp"></span></div>
+    <div class="timer" id="shTimer"><svg viewBox="0 0 180 180"><circle cx="90" cy="90" r="74" fill="#fff" stroke="#F3D3D5" stroke-width="12"/><circle id="shRing" cx="90" cy="90" r="74" fill="none" stroke="#ED1C24" stroke-width="12" stroke-linecap="round" transform="rotate(-90 90 90)" stroke-dasharray="465 465"/></svg><small data-t="ship.timer"></small><b id="shClock">00:30</b></div>
+    <div class="eq" id="shEq"><span class="chip dark" data-t="ship.eqA"></span><i>=</i><span class="chip red" data-t="ship.eqB"></span></div>
+  </div>
+
+  <!-- ===== 3. CHỦ SHOP 7–10s ===== -->
+  <div class="scene" id="scShop">
+    <div class="clip" id="spClip" style="background:#F5EBD3"><video data-clip="shop"></video></div>
+    <div class="scrim l"></div>
+    <div class="hl" id="spH" style="left:96px;top:76px"><span class="plate big" data-t="shop.h.0"></span><span class="plate big" data-t="shop.h.1"></span></div>
+    <div class="callCard" id="spCall">
+      <div class="rings"><i></i><i></i><i></i></div>
+      <div class="ava"><svg viewBox="0 0 64 64"><circle cx="32" cy="24" r="12" fill="#fff"/><path d="M10 58c2-14 12-20 22-20s20 6 22 20z" fill="#fff"/></svg></div>
+      <b id="spName">Khách hàng 01</b><small data-t="shop.calling"></small>
+      <div class="clock" id="spClock">00:00</div>
+      <div class="hang"><svg viewBox="0 0 24 24"><path d="M3 14c5-5 13-5 18 0l-2.4 2.6-3.6-1.4v-2.4a10 10 0 0 0-6 0v2.4l-3.6 1.4z" fill="#fff"/></svg></div>
+    </div>
+    <div class="cost" id="spCost"><span class="plate red sm" data-t="shop.cost"></span><b id="spCostN">0đ</b><i class="up">▲</i></div>
+    <div class="wallet" id="spWallet"><svg viewBox="0 0 220 160"><rect x="6" y="30" width="200" height="124" rx="22" fill="#8A5A3B"/><rect x="6" y="30" width="200" height="40" rx="18" fill="#A06A46"/><rect x="140" y="78" width="74" height="48" rx="14" fill="#6F4630"/><circle cx="170" cy="102" r="9" fill="#F4C542"/></svg></div>
+    <div id="spCoins"></div>
+    <div class="bubble" id="spB0"><i class="ph"></i><span data-t="shop.alo"></span></div>
+    <div class="bubble" id="spB1"><i class="ph"></i><span data-t="shop.alo"></span></div>
+    <div class="eq" id="spEq"><span class="chip dark" data-t="shop.eqA"></span><i>=</i><span class="chip red" data-t="shop.eqB"></span></div>
+  </div>
+
+  <!-- ===== 4. HỌC SINH 10–13s ===== -->
+  <div class="scene" id="scStud">
+    <div class="clip" id="stClip"><video data-clip="student"></video></div>
+    <div class="scrim r"></div>
+    <div class="hl" id="stH" style="left:1080px;top:76px"><span class="plate big" data-t="stud.h.0"></span><span class="plate big" data-t="stud.h.1"></span></div>
+    <div class="cls" id="stCls">
+      <div class="bar"><i></i><i></i><i></i><span data-t="stud.cls"></span><em id="stLive"><i></i><span data-t="stud.live"></span></em></div>
+      <div class="view" id="stView">
+        <svg viewBox="0 0 760 420" class="lesson">
+          <rect width="760" height="420" fill="#F4F6F9"/>
+          <rect x="300" y="40" width="420" height="270" rx="12" fill="#fff" stroke="#C9D3DE" stroke-width="4"/>
+          <g id="stBoard" stroke="#2C3E50" stroke-width="7" stroke-linecap="round" fill="none"><path d="M340 95h150"/><path d="M340 140h250"/><path d="M340 185h190"/><path d="M340 230h220"/><path d="M560 95l40 50m0-50l-40 50"/></g>
+          <g id="stTeacher" transform="translate(150 420)">
+            <path d="M-110 0c6-82 46-120 110-120s104 38 110 120z" fill="#3E6C9E"/>
+            <path d="M-30-118l30 40 30-40z" fill="#fff"/>
+            <rect x="-16" y="-150" width="32" height="34" rx="10" fill="#F0C29A"/>
+            <circle cy="-196" r="52" fill="#F4CDA7"/>
+            <path d="M-56-200c0-44 26-64 56-64s58 20 56 64c-10-24-30-34-56-34s-46 10-56 34z" fill="#2B2B33"/>
+            <circle cx="40" cy="-262" r="22" fill="#2B2B33"/>
+            <circle cx="-18" cy="-196" r="5" fill="#2B2B33"/><circle cx="18" cy="-196" r="5" fill="#2B2B33"/>
+            <path id="stMouth" d="M-12-170q12 10 24 0" stroke="#B5584A" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <g id="stArm"><path d="M70-90l110-60" stroke="#3E6C9E" stroke-width="30" stroke-linecap="round"/><path d="M180-150l60-36" stroke="#5D3A1A" stroke-width="6" stroke-linecap="round"/></g>
+          </g>
+        </svg>
+        <div class="dim" id="stDim"></div>
+        <div class="spin" id="stSpin"></div>
+        <div class="lostTxt" id="stLost"><span data-t="stud.lost"></span></div>
+      </div>
+      <div class="tools"><i class="nb" id="stNb"></i><i class="pen" id="stPen"></i><span class="sig" id="stSig"><i></i><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="qm" id="stQ0">?</div><div class="qm" id="stQ1">?</div><div class="qm" id="stQ2">?</div>
+    <div class="eq" id="stEq"><span class="chip dark" data-t="stud.eqA"></span><i>=</i><span class="chip red" data-t="stud.eqB"></span></div>
+  </div>
+
+  <!-- ===== 5. GIẢI PHÁP 13–16s ===== -->
+  <div class="scene" id="scSol">
+    <div class="clip" id="soClip"><video data-clip="hoitu"></video></div>
+    <div id="soShade"></div>
+    <div id="soGlow"></div>
+    <div class="soLabel" id="soLabel" data-t="sol.label"></div>
+    <div class="sim3d" id="soSim"><div class="simCard"><img src="assets/sim-5g.png" alt=""><i class="gloss"></i></div></div>
+    <div class="bigName" id="soName"><span class="mfBadge" data-t="sol.name"></span></div>
+    <div class="ribbon" id="soRib"><i class="ok"></i><span data-t="sol.ribbon"></span></div>
+  </div>
+
+  <!-- ===== 6. DATA 16–20s ===== -->
+  <div class="scene" id="scData">
+    <div class="clip" id="dRide"><video data-clip="ride"></video></div>
+    <div class="clip" id="dStudy"><video data-clip="study"></video></div>
+    <div class="miniMap" id="dMap"><svg viewBox="0 0 330 200"><rect width="330" height="200" rx="18" fill="#fff"/><g stroke="#E3E8EE" stroke-width="14"><path d="M0 70H330M0 150H330M90 0V200M230 0V200"/></g><path id="dRoute" d="M30 170 H90 V70 H230 V30" fill="none" stroke="#0066B3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle id="dDot" r="10" fill="#0066B3" stroke="#fff" stroke-width="4"/></svg><b>4G/5G ✓</b></div>
+    <span class="stamp blue" id="dStamp" data-t="data.delivered"></span>
+    <div class="liveChip" id="dLive"><i></i><span data-t="data.live"></span></div>
+    <div id="dPanel"><div id="dPanelFx"></div></div>
+    <div id="dContent">
+      <svg id="dStreams" viewBox="-400 0 800 560"><g fill="none" stroke-linecap="round"><path d="M0 120C-160 200-260 260-250 420"/><path d="M0 120C-60 220-90 300-80 420"/><path d="M0 120C60 220 90 300 80 420"/><path d="M0 120C160 200 260 260 250 420"/></g></svg>
+      <img class="dSim" src="assets/sim-5g.png" alt="">
+      <div class="dNum"><b id="dNumN">0</b><span data-t="data.unit"></span></div>
+      <div class="dLbl" data-t="data.monthLabel"></div>
+      <div class="dDay" id="dDay"><span data-t="data.day"></span></div>
+      <div class="dChip" id="dChA"><i>✓</i><span data-t="data.a"></span></div>
+      <div class="dChip" id="dChB"><i>✓</i><span data-t="data.b"></span></div>
+    </div>
+  </div>
+
+  <!-- ===== 7. GỌI MIỄN PHÍ 20–23,2s ===== -->
+  <div class="scene" id="scCall">
+    <div class="clip" id="cClip"><video data-clip="shopwin"></video></div>
+    <div class="cBubble" id="cBub"><i class="ph"></i><span data-t="call.bubble"></span><em data-t="call.free"></em></div>
+    <span class="stamp" id="cStamp" data-t="call.stamp"></span>
+    <div class="phone" id="cPhone" style="left:950px;top:214px">
+      <div class="scr callScr"><div class="scrRed" id="cRed"></div>
+        <div class="cTop"><small data-t="call.calling"></small><b data-t="call.caller"></b><span id="cClock">00:00</span></div>
+        <div class="ava"><svg viewBox="0 0 64 64"><circle cx="32" cy="24" r="12" fill="#fff"/><path d="M10 58c2-14 12-20 22-20s20 6 22 20z" fill="#fff"/></svg></div>
+        <div class="freeTag" id="cTag" data-t="call.free"></div>
+        <div class="hang"><svg viewBox="0 0 24 24"><path d="M3 14c5-5 13-5 18 0l-2.4 2.6-3.6-1.4v-2.4a10 10 0 0 0-6 0v2.4l-3.6 1.4z" fill="#fff"/></svg></div>
+      </div>
+    </div>
+    <div class="feat" id="cB1"><em class="tagRed" data-t="call.free"></em><small data-t="call.inTitle"></small><b data-t="call.inBig"></b></div>
+    <div class="feat" id="cB2"><b data-t="call.outBig"></b><small data-t="call.outTitle"></small></div>
+    <div id="cStreak"></div>
+  </div>
+
+  <!-- ===== 8. GIÁ 23,2–26s ===== -->
+  <div class="scene" id="scPrice">
+    <div id="pBg" class="layer"></div><div id="pRays" class="layer"></div>
+    <div class="sim3d" id="pSim"><div class="simCard"><img src="assets/sim-5g.png" alt=""><i class="gloss"></i></div></div>
+    <div id="pBlock">
+      <div class="pTag mfBadge" data-t="price.tag"></div>
+      <div class="pPre" data-t="price.pre"></div>
+      <div class="pVal" id="pVal"><b id="pNum">0</b><span data-t="price.cur"></span><i class="pSheen"></i></div>
+      <div class="pUnit" data-t="price.unit"></div>
+    </div>
+    <div class="note" id="pNote" data-t="price.note"></div>
+  </div>
+
+  <!-- ===== 9. END FRAME 26–30s ===== -->
+  <div class="scene" id="scEnd">
+    <div class="clip" id="eClip"><video data-clip="end"></video></div>
+    <div id="eGlow"></div>
+    <img class="eLogo" id="eLogo" src="assets/mobifone-logo-white-red.png" alt="MobiFone">
+    <div class="sim3d" id="eSim"><div class="simCard"><img src="assets/sim-5g.png" alt=""><i class="gloss"></i></div></div>
+    <div class="eName" id="eName"><small data-t="end.pack"></small><b class="mfBadge" data-t="end.name"></b><span data-t="end.price"></span></div>
+    <div class="eHead" id="eHead"><div data-t="end.head.0"></div><div data-t="end.head.1"></div></div>
+    <div class="cta" id="eCta"><span data-t="end.cta"></span><i class="arr"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></i><i class="ring" id="eRing"></i></div>
+    <div class="eUrl" id="eUrl"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 12h19M12 2.5c3 3 3 16 0 19M12 2.5c-3 3-3 16 0 19" fill="none" stroke="currentColor" stroke-width="2"/></svg><span data-t="end.url"></span></div>
+    <div class="note" id="eNote" data-t="price.note"></div>
+  </div>
+
+  <img id="cornerLogo" src="assets/mobifone-logo-white-red.png" alt="">
+ </div>
+ <canvas id="fx" width="1920" height="1080" class="layer"></canvas>
+ <div id="flash" class="layer"></div>
+</div>
+
+<!-- Thanh review NGOÀI khung video: chỉ hiện khi xem trực tiếp (không có khi render) -->
+<div id="review">
+  <button id="rvPlay">❚❚</button>
+  <input id="rvBar" type="range" min="0" max="30" step="0.01" value="0">
+  <span id="rvTime">0.00 / 30.00</span>
+  <span id="rvJump"></span>
+  <span id="rvStatus"></span>
+</div>
+
+<script src="mf159-launch.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

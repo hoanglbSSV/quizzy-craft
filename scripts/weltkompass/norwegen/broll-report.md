@@ -1,0 +1,89 @@
+# B-roll – báo cáo ingest
+
+> Sinh bởi `node documentary/tools/broll.mjs ingest scripts/weltkompass/norwegen/episode.json` – chạy lại sau mỗi lần thêm clip.
+
+**81/81 sẵn sàng** · thiếu 0 · lỗi 0. Danh sách cần tìm: [broll-shotlist.md](broll-shotlist.md).
+
+| | Asset | File | Kích thước | Giây | Ghi chú | Nguồn |
+|---|---|---|---|---|---|---|
+| ✅ | v-px47505 | `images/documentary/norwegen/broll/px47505.mp4` | 1920×1080 h264 25fps | 44.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-47505/) |
+| ✅ | v-px89371 | `images/documentary/norwegen/broll/px89371.mp4` | 1920×1080 h264 30fps | 26.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-89371/) |
+| ✅ | v-px45085 | `images/documentary/norwegen/broll/px45085.mp4` | 1920×1080 h264 24fps | 59.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-45085/) |
+| ✅ | v-px48873 | `images/documentary/norwegen/broll/px48873.mp4` | 1920×1080 h264 30fps | 59.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-48873/) |
+| ✅ | v-px277847 | `images/documentary/norwegen/broll/px277847.mp4` | 1920×1080 h264 25fps | 30.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-277847/) |
+| ✅ | v-px185226 | `images/documentary/norwegen/broll/px185226.mp4` | 1920×1080 h264 25fps | 20.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-185226/) |
+| ✅ | v-px316005 | `images/documentary/norwegen/broll/px316005.mp4` | 1920×1080 h264 30fps | 26.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-316005/) |
+| ✅ | v-px215173 | `images/documentary/norwegen/broll/px215173.mp4` | 1920×1080 h264 30fps | 60.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-215173/) |
+| ✅ | v-px112237 | `images/documentary/norwegen/broll/px112237.mp4` | 1920×1080 h264 30fps | 21.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-112237/) |
+| ✅ | v-px10211 | `images/documentary/norwegen/broll/px10211.mp4` | 1920×1080 h264 25fps | 43.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-10211/) |
+| ✅ | v-px10752 | `images/documentary/norwegen/broll/px10752.mp4` | 1920×1080 h264 15fps | 63.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-10752/) |
+| ✅ | v-px12018 | `images/documentary/norwegen/broll/px12018.mp4` | 1920×1080 h264 25fps | 32.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-12018/) |
+| ✅ | v-px12020 | `images/documentary/norwegen/broll/px12020.mp4` | 1920×1080 h264 25fps | 41.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-12020/) |
+| ✅ | v-px5715 | `images/documentary/norwegen/broll/px5715.mp4` | 1920×1080 h264 30fps | 29.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-5715/) |
+| ✅ | v-px277844 | `images/documentary/norwegen/broll/px277844.mp4` | 1920×1080 h264 25fps | 21.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-277844/) |
+| ✅ | v-px143228 | `images/documentary/norwegen/broll/px143228.mp4` | 1920×1080 h264 30fps | 27.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-143228/) |
+| ✅ | v-px228866 | `images/documentary/norwegen/broll/px228866.mp4` | 1920×1080 h264 25fps | 16.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-228866/) |
+| ✅ | v-px249483 | `images/documentary/norwegen/broll/px249483.mp4` | 1920×1080 h264 30fps | 8.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-249483/) |
+| ✅ | v-px6660 | `images/documentary/norwegen/broll/px6660.mp4` | 1920×1080 h264 30fps | 12.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-6660/) |
+| ✅ | v-px130866 | `images/documentary/norwegen/broll/px130866.mp4` | 1920×1080 h264 25fps | 66.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-130866/) |
+| ✅ | v-px1354 | `images/documentary/norwegen/broll/px1354.mp4` | 1920×1080 h264 30fps | 36.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-1354/) |
+| ✅ | v-px133517 | `images/documentary/norwegen/broll/px133517.mp4` | 1920×1080 h264 30fps | 9.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-133517/) |
+| ✅ | v-px297131 | `images/documentary/norwegen/broll/px297131.mp4` | 1920×1080 h264 30fps | 37.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-297131/) |
+| ✅ | v-px47496 | `images/documentary/norwegen/broll/px47496.mp4` | 1920×1080 h264 30fps | 19.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-47496/) |
+| ✅ | v-px42395 | `images/documentary/norwegen/broll/px42395.mp4` | 1920×1080 h264 30fps | 25.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-42395/) |
+| ✅ | v-px32052 | `images/documentary/norwegen/broll/px32052.mp4` | 1920×1080 h264 24fps | 26.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-32052/) |
+| ✅ | v-px143227 | `images/documentary/norwegen/broll/px143227.mp4` | 1920×1080 h264 30fps | 23.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-143227/) |
+| ✅ | v-px28534 | `images/documentary/norwegen/broll/px28534.mp4` | 1920×1080 h264 25fps | 11.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-28534/) |
+| ✅ | v-px48343 | `images/documentary/norwegen/broll/px48343.mp4` | 1920×1080 h264 30fps | 14.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-48343/) |
+| ✅ | v-px38246 | `images/documentary/norwegen/broll/px38246.mp4` | 1920×1080 h264 30fps | 55.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-38246/) |
+| ✅ | v-px3134 | `images/documentary/norwegen/broll/px3134.mp4` | 1920×1080 h264 24fps | 54.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-3134/) |
+| ✅ | v-px254616 | `images/documentary/norwegen/broll/px254616.mp4` | 1920×1080 h264 30fps | 10.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-254616/) |
+| ✅ | v-px14108 | `images/documentary/norwegen/broll/px14108.mp4` | 1920×1080 h264 25fps | 30.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-14108/) |
+| ✅ | v-px293084 | `images/documentary/norwegen/broll/px293084.mp4` | 1920×1080 h264 30fps | 20.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-293084/) |
+| ✅ | v-px135040 | `images/documentary/norwegen/broll/px135040.mp4` | 1920×1080 h264 30fps | 40.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-135040/) |
+| ✅ | v-px137736 | `images/documentary/norwegen/broll/px137736.mp4` | 1920×1080 h264 30fps | 14.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-137736/) |
+| ✅ | v-px254613 | `images/documentary/norwegen/broll/px254613.mp4` | 1920×1080 h264 30fps | 14.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-254613/) |
+| ✅ | v-px29440 | `images/documentary/norwegen/broll/px29440.mp4` | 1920×1080 h264 24fps | 22.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-29440/) |
+| ✅ | v-px221999 | `images/documentary/norwegen/broll/px221999.mp4` | 1920×1080 h264 30fps | 60.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-221999/) |
+| ✅ | v-px28528 | `images/documentary/norwegen/broll/px28528.mp4` | 1920×1080 h264 25fps | 16.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-28528/) |
+| ✅ | v-px3625 | `images/documentary/norwegen/broll/px3625.mp4` | 1920×1080 h264 30fps | 16.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-3625/) |
+| ✅ | v-px11291 | `images/documentary/norwegen/broll/px11291.mp4` | 1920×1080 h264 25fps | 22.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-11291/) |
+| ✅ | v-px22451 | `images/documentary/norwegen/broll/px22451.mp4` | 1920×1080 h264 25fps | 31.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-22451/) |
+| ✅ | v-px89372 | `images/documentary/norwegen/broll/px89372.mp4` | 1920×1080 h264 30fps | 45.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-89372/) |
+| ✅ | v-px87592 | `images/documentary/norwegen/broll/px87592.mp4` | 1920×1080 h264 25fps | 21.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-87592/) |
+| ✅ | v-px12446 | `images/documentary/norwegen/broll/px12446.mp4` | 1920×1080 h264 25fps | 59.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-12446/) |
+| ✅ | v-px221998 | `images/documentary/norwegen/broll/px221998.mp4` | 1920×1080 h264 30fps | 58.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-221998/) |
+| ✅ | v-px38057 | `images/documentary/norwegen/broll/px38057.mp4` | 1920×1080 h264 25fps | 33.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-38057/) |
+| ✅ | v-px21710 | `images/documentary/norwegen/broll/px21710.mp4` | 1920×1080 h264 30fps | 15.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-21710/) |
+| ✅ | v-px8667 | `images/documentary/norwegen/broll/px8667.mp4` | 1920×1080 h264 25fps | 40.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-8667/) |
+| ✅ | v-px3924 | `images/documentary/norwegen/broll/px3924.mp4` | 1920×1080 h264 30fps | 16.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-3924/) |
+| ✅ | v-px153663 | `images/documentary/norwegen/broll/px153663.mp4` | 1920×1080 h264 30fps | 33.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-153663/) |
+| ✅ | v-px57233 | `images/documentary/norwegen/broll/px57233.mp4` | 1920×1080 h264 30fps | 39.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-57233/) |
+| ✅ | v-px1310 | `images/documentary/norwegen/broll/px1310.mp4` | 1920×1080 h264 25fps | 17.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-1310/) |
+| ✅ | v-px277843 | `images/documentary/norwegen/broll/px277843.mp4` | 1920×1080 h264 25fps | 19.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-277843/) |
+| ✅ | v-px66726 | `images/documentary/norwegen/broll/px66726.mp4` | 1920×1080 h264 25fps | 14.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-66726/) |
+| ✅ | v-px181177 | `images/documentary/norwegen/broll/px181177.mp4` | 1920×1080 h264 25fps | 20.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-181177/) |
+| ✅ | v-px18283 | `images/documentary/norwegen/broll/px18283.mp4` | 1920×1080 h264 24fps | 30.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-18283/) |
+| ✅ | v-px320555 | `images/documentary/norwegen/broll/px320555.mp4` | 1920×1080 h264 25fps | 17.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-320555/) |
+| ✅ | v-px14966 | `images/documentary/norwegen/broll/px14966.mp4` | 1920×1080 h264 30fps | 34.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-14966/) |
+| ✅ | v-px62017 | `images/documentary/norwegen/broll/px62017.mp4` | 1920×1080 h264 25fps | 29.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-62017/) |
+| ✅ | v-px74490 | `images/documentary/norwegen/broll/px74490.mp4` | 1920×1080 h264 30fps | 10.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-74490/) |
+| ✅ | v-px265050 | `images/documentary/norwegen/broll/px265050.mp4` | 1920×1080 h264 25fps | 60.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-265050/) |
+| ✅ | v-px132765 | `images/documentary/norwegen/broll/px132765.mp4` | 1920×1080 h264 30fps | 40.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-132765/) |
+| ✅ | v-px215175 | `images/documentary/norwegen/broll/px215175.mp4` | 1920×1080 h264 30fps | 40.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-215175/) |
+| ✅ | v-px362290 | `images/documentary/norwegen/broll/px362290.mp4` | 1920×1080 h264 24fps | 8.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-362290/) |
+| ✅ | v-px40890 | `images/documentary/norwegen/broll/px40890.mp4` | 1920×1080 h264 30fps | 21.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-40890/) |
+| ✅ | v-px9597 | `images/documentary/norwegen/broll/px9597.mp4` | 1920×1080 h264 24fps | 19.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-9597/) |
+| ✅ | v-px9595 | `images/documentary/norwegen/broll/px9595.mp4` | 1920×1080 h264 25fps | 16.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-9595/) |
+| ✅ | v-px338901 | `images/documentary/norwegen/broll/px338901.mp4` | 1920×1080 h264 30fps | 38.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-338901/) |
+| ✅ | v-px36085 | `images/documentary/norwegen/broll/px36085.mp4` | 1920×1080 h264 24fps | 35.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-36085/) |
+| ✅ | v-px36084 | `images/documentary/norwegen/broll/px36084.mp4` | 1920×1080 h264 24fps | 29.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-36084/) |
+| ✅ | v-px18224 | `images/documentary/norwegen/broll/px18224.mp4` | 1920×1080 h264 24fps | 8.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-18224/) |
+| ✅ | v-px166292 | `images/documentary/norwegen/broll/px166292.mp4` | 1920×1080 h264 30fps | 31.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-166292/) |
+| ✅ | v-px166807 | `images/documentary/norwegen/broll/px166807.mp4` | 1920×1080 h264 25fps | 8.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-166807/) |
+| ✅ | v-px166808 | `images/documentary/norwegen/broll/px166808.mp4` | 1920×1080 h264 25fps | 8.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-166808/) |
+| ✅ | v-px40106 | `images/documentary/norwegen/broll/px40106.mp4` | 1920×1080 h264 30fps | 16.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-40106/) |
+| ✅ | v-px30152 | `images/documentary/norwegen/broll/px30152.mp4` | 1920×1080 h264 25fps | 54.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-30152/) |
+| ✅ | v-px144661 | `images/documentary/norwegen/broll/px144661.mp4` | 1920×1080 h264 30fps | 16.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-144661/) |
+| ✅ | v-px378590 | `images/documentary/norwegen/broll/px378590.mp4` | 1920×1080 h264 25fps | 20.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-378590/) |
+| ✅ | v-px45060 | `images/documentary/norwegen/broll/px45060.mp4` | 1920×1080 h264 24fps | 42.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-45060/) |

@@ -1,0 +1,146 @@
+{
+  "fuji-boat": {
+    "pixabay": 257186,
+    "match": "Fuji über dem Kawaguchi-See, Ausflugsboot, Drohnenflug"
+  },
+  "fuji-shoji": {
+    "pixabay": 129122,
+    "match": "Fuji spiegelt sich im Shōji-See"
+  },
+  "fuji-sea": {
+    "pixabay": 189286,
+    "match": "Fuji über dem Meer bei Sonnenuntergang, Wellen im Vordergrund"
+  },
+  "vulkan": {
+    "pixabay": 30142,
+    "match": "Aschewolke über einem aktiven Vulkan auf Kyūshū"
+  },
+  "inseln": {
+    "pixabay": 110743,
+    "match": "Japanische Bucht mit Inseln, Fischerboot und Aquakultur, Drohne"
+  },
+  "land": {
+    "pixabay": 111801,
+    "match": "Ländliche Flusslandschaft in Japan mit Feldern und Kirschbäumen, Drohne"
+  },
+  "okinawa": {
+    "pixabay": 226564,
+    "match": "Weißer Strand und türkises Riffwasser auf Okinawa"
+  },
+  "sturm": {
+    "pixabay": 214942,
+    "match": "Stürmische See vor einer bewaldeten Felseninsel in Japan"
+  },
+  "biei": {
+    "pixabay": 303073,
+    "match": "Weite Hügellandschaft bei Biei auf Hokkaidō"
+  },
+  "schneedorf": {
+    "pixabay": 266006,
+    "match": "Bergdorf Shirakawa-gō mit Strohdachhäusern im Schneetreiben"
+  },
+  "alpen": {
+    "pixabay": 370500,
+    "match": "Tateyama in den Japanischen Alpen, Bergkiefern im Vordergrund"
+  },
+  "tokio-turm": {
+    "pixabay": 163655,
+    "match": "Hochhausmeer von Tokio vom Tokyo Tower aus"
+  },
+  "skytree": {
+    "pixabay": 256109,
+    "match": "Tokio am Abend mit Tokyo Skytree"
+  },
+  "bucht": {
+    "pixabay": 213815,
+    "match": "Bucht von Tokio mit Rainbow Bridge unter Wolken"
+  },
+  "tokio-sonne": {
+    "pixabay": 243075,
+    "match": "Tokio aus der Luft im Sonnenuntergang, Skytree im Bild"
+  },
+  "shibuya": {
+    "pixabay": 236768,
+    "match": "Menschenmenge an der Shibuya-Kreuzung",
+    "minRate": 0.9
+  },
+  "kreuzung": {
+    "pixabay": 325563,
+    "match": "Belebte Kreuzung in Tokio von oben",
+    "minRate": 0.9
+  },
+  "neon": {
+    "pixabay": 380567,
+    "match": "Leuchtreklamen mit japanischer Schrift bei Nacht"
+  },
+  "osaka": {
+    "pixabay": 235285,
+    "match": "Dōtonbori-Kanal in Osaka mit Reklamen und Passanten",
+    "minRate": 0.9
+  },
+  "asakusa": {
+    "pixabay": 42087,
+    "match": "Besucher vor dem Sensō-ji in Asakusa, Tokio",
+    "minRate": 0.9
+  },
+  "shinkansen": {
+    "pixabay": 66410,
+    "match": "Shinkansen fährt an einem Bahnsteig in Tokio vorbei",
+    "minRate": 0.8
+  },
+  "bahnsteig": {
+    "pixabay": 31889,
+    "match": "Fahrgast wartet am Bahnsteig, Pendlerzug fährt ein",
+    "minRate": 0.9
+  },
+  "gleise": {
+    "pixabay": 48589,
+    "match": "Bahnhof mit Gleisen und Bahnsteigen von oben, Japan"
+  },
+  "regionalbahn": {
+    "pixabay": 84908,
+    "match": "Regionalzug der Ōmi-Bahn an einem alten Holzbahnhof in Shiga"
+  },
+  "kyoto-nacht": {
+    "pixabay": 153086,
+    "match": "Gasse in Kyoto mit Pagode bei Schneefall in der Nacht"
+  },
+  "schrein": {
+    "pixabay": 147520,
+    "match": "Yahiko-Schrein im Schnee mit Besuchern"
+  },
+  "tsukubai": {
+    "pixabay": 304115,
+    "match": "Japanischer Garten mit Bambusrohr und Wasserbecken"
+  },
+  "taiko": {
+    "pixabay": 30538,
+    "match": "Taiko-Trommelgruppe bei einem Fest im Freien",
+    "minRate": 0.9
+  },
+  "altes-haus": {
+    "pixabay": 260384,
+    "match": "Altes Holzhaus mit Eiszapfen in einem Schneedorf"
+  },
+  "vorort": {
+    "pixabay": 130680,
+    "match": "Wohnstraße mit Einfamilienhäusern und Stromleitungen in Tokio"
+  },
+  "buero": {
+    "pixabay": 143366,
+    "match": "Bürogebäude und Ampel an einer Straße in Tokio"
+  },
+  "osaka-nacht": {
+    "pixabay": 356866,
+    "match": "Schnellstraßen und Brücke an der Bucht von Osaka bei Nacht, Drohne"
+  },
+  "osaka-kreuzung": {
+    "pixabay": 180386,
+    "match": "Kreuzung in Osaka bei Nacht von oben, Autos und Fußgänger",
+    "minRate": 0.85
+  },
+  "bahnuebergang": {
+    "pixabay": 174787,
+    "match": "Vorortbahn mit Bahnübergang und Signalen zwischen Wohnhäusern"
+  }
+}

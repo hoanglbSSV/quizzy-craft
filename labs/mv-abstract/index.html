@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920, initial-scale=1.0" />
+  <link rel="icon" href="data:," />
+  <title>Violent Storm — Abstract MV</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/node_modules/three/build/three.module.js",
+      "three/addons/": "/node_modules/three/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="gl" width="1920" height="1080"></canvas>
+    <canvas id="hud" width="1920" height="1080"></canvas>
+  </div>
+
+  <div id="ui">
+    <div class="ui-row">
+      <button id="playBtn">Play (Space)</button>
+      <span id="timeTxt">00:00.00 / 03:15.27</span>
+      <input id="scrub" type="range" min="0" max="195.265" step="0.01" value="0" />
+      <div id="secBtns" class="ui-row" style="gap:4px"></div>
+    </div>
+    <div class="ui-row">
+      <div id="cueInfo">Đang tải...</div>
+      <span class="hint">↑/↓ chọn cue · S đặt start · E đặt end · V duyệt · D tải lyrics.json</span>
+      <button id="dlBtn">Tải lyrics.json (D)</button>
+    </div>
+  </div>
+
+  <audio id="audio" preload="auto"></audio>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

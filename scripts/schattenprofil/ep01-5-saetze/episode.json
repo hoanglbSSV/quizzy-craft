@@ -1,0 +1,528 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "ep01-5-saetze",
+  "title": "Verdeckter Narzissmus: 5 Sätze, die dich sofort warnen",
+  "channelId": "schattenprofil",
+  "styleVersion": "v1",
+  "language": "de-DE",
+  "format": "landscape",
+  "fps": 24,
+  "notes": "EP01 bản QA fix hoàn chỉnh: sửa đè chữ s02/s22 bằng sp-banner, cắt tạp âm đuôi v12, thay 3 clip B-roll rõ nét đúng tông editorial (0 lặp clip), sửa chữ trung tính s05, và đồng bộ staggered reveal theo words.json (Whisper).",
+  "assets": {
+    "b-argument": {
+      "file": "images/documentary/schattenprofil-ep01/broll/argument-dark.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "credit": "Pixabay #272647",
+      "brief": "Cô gái áo đen ôm mặt khóc trong khi người đàn ông phía sau lạnh lùng bấm điện thoại"
+    },
+    "b-shadow-person": {
+      "file": "images/documentary/schattenprofil-ep01/broll/shadow-person.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "credit": "Pixabay #92590",
+      "brief": "Mưa rơi trên cửa kính tối, bóng cây ảm đạm"
+    },
+    "b-phone-night": {
+      "file": "images/documentary/schattenprofil-ep01/broll/phone-night.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "credit": "Pixabay #202987",
+      "brief": "Cận cảnh tay nhắn tin trên điện thoại"
+    },
+    "b-office-stress": {
+      "file": "images/documentary/schattenprofil-ep01/broll/office-stress.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "credit": "Pixabay #215751",
+      "brief": "Nhân viên văn phòng châu Âu làm việc muộn với laptop dưới ánh đèn bàn trầm"
+    },
+    "b-chess": {
+      "file": "images/documentary/schattenprofil-ep01/broll/chess-dark.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "credit": "Pixabay #32384",
+      "brief": "Bàn cờ vua trong ánh sáng tối điện ảnh"
+    },
+    "b-solitude-window": {
+      "file": "images/documentary/schattenprofil-ep01/broll/solitude-window.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "credit": "Pixabay #40797",
+      "brief": "Bóng người đứng trầm tư trước khung cửa kính nhìn ra thành phố đêm"
+    },
+    "b-walk-away": {
+      "file": "images/documentary/schattenprofil-ep01/broll/walk-away.mp4",
+      "kind": "clip",
+      "status": "ready",
+      "credit": "Pixabay #5278",
+      "brief": "Người đi bộ trong đêm mưa phố ướt"
+    }
+  },
+  "music": {
+    "file": "audio/documentary/roswell-airl-part-1/music/dark ambient documentary.mp3",
+    "preset": "channel-default",
+    "status": "ready",
+    "rights": "verified-local"
+  },
+  "voice": [
+    {
+      "id": "v01",
+      "text": "Wenn jemand nach einem Streit plötzlich ruhig bleibt und sagt: „Du bist einfach zu empfindlich“ — dann ist das selten ein Missverständnis. Oft ist es ein gezielter Test. Ein Test, wie weit man deine Grenzen verschieben kann, bevor du an dir selbst zweifelst.\n\nDie gefährlichsten Manipulatoren schreien nicht. Sie wirken höflich, verletzt oder sogar fürsorglich. Genau das macht verdeckten Narzissmus so schwer erkennbar. In den nächsten Minuten hörst du fünf Sätze, die harmlos klingen — aber ein klares Warnsignal sind. Besonders Satz fünf übersehen fast alle, weil er wie echte Liebe verpackt ist.",
+      "file": "audio/documentary/schattenprofil-ep01/v01.mp3",
+      "status": "ready",
+      "gapAfter": 0.5
+    },
+    {
+      "id": "v02",
+      "text": "Bei dem Wort Narzissmus denken die meisten an laute Selbstdarsteller. Menschen, die im Mittelpunkt stehen müssen und offen prahlen. Doch verdeckter Narzissmus funktioniert genau umgekehrt.\n\nDiese Menschen inszenieren sich als leise Opfer, als unverstandene Helfer oder als moralisch überlegen. Sie greifen dich nicht frontal an. Stattdessen nutzen sie Zweifel, Schuldgefühle und kleine Spitzen im Alltag — in Beziehungen, in der Familie oder am Arbeitsplatz. Und ihre stärkste Waffe sind scheinbar ganz normale Sätze.",
+      "file": "audio/documentary/schattenprofil-ep01/v02.mp3",
+      "status": "ready",
+      "gapAfter": 0.55
+    },
+    {
+      "id": "v03",
+      "text": "Satz eins: „Du bist einfach zu empfindlich.“\n\nStell dir vor, dein Partner macht vor Freunden einen abwertenden Witz über dich. Auf dem Heimweg sprichst du ihn ruhig darauf an. Statt einer Entschuldigung verdreht er die Augen und sagt: „Mein Gott, man darf bei dir gar nichts mehr sagen. Du bist einfach zu empfindlich.“\n\nIn diesem Moment passiert etwas Entscheidendes. Das Thema ist plötzlich nicht mehr sein respektloses Verhalten — sondern deine angeblich falsche Reaktion. Psychologisch ist das eine klassische Form von Gaslighting. Wenn du diesen Satz oft genug hörst, beginnst du, deine eigenen Gefühle zu zensieren, nur um den Frieden zu wahren.",
+      "file": "audio/documentary/schattenprofil-ep01/v03.mp3",
+      "status": "ready",
+      "gapAfter": 0.45
+    },
+    {
+      "id": "v04",
+      "text": "Die größte Falle ist, dich jetzt zu rechtfertigen oder zu entschuldigen. Sobald du sagst: „Vielleicht übertreibe ich wirklich“, hat die Manipulation funktioniert.\n\nAntworte stattdessen ruhig und ohne Lautstärke: „Meine Gefühle stehen hier nicht zur Debatte. Es geht um den respektlosen Kommentar von vorhin.“ Ein verdeckter Narzisst rechnet mit Verteidigung — nicht mit ruhiger Klarheit.",
+      "file": "audio/documentary/schattenprofil-ep01/v04.mp3",
+      "status": "ready",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "v05",
+      "text": "Satz zwei: „Nach allem, was ich für dich getan habe...“\n\nDiesen Satz kennst du vielleicht aus der eigenen Familie. Du sagst zum ersten Mal ein Wochenende ab, weil du erschöpft bist. Zwei Minuten später blinkt dein Handy. Eine Nachricht deiner Mutter: „Schon gut. Mach dir keine Umstände. Nach allem, was ich für dich aufgegeben habe, bin ich es gewohnt, allein zu bleiben.“\n\nHier wird Fürsorge rückwirkend in eine Rechnung verwandelt. Echte Hilfe wird freiwillig gegeben. Verdeckte Narzissten hingegen nutzen frühere Gefallen als unsichtbare Kette. Sie müssen dir nichts verbieten — ein einziges Schuldgefühl reicht, damit du dich selbst bestrafst und nachgibst.",
+      "file": "audio/documentary/schattenprofil-ep01/v05.mp3",
+      "status": "ready",
+      "gapAfter": 0.45
+    },
+    {
+      "id": "v06",
+      "text": "Erkläre dich nicht in langen Sprachnachrichten. Jede Rechtfertigung zeigt dem Manipulator, dass der Hebel funktioniert.\n\nSag stattdessen knapp: „Ich schätze, was du früher getan hast. Trotzdem brauche ich dieses Wochenende für mich.“ Kurz, höflich, unumstößlich. Danach beendest du die Diskussion.",
+      "file": "audio/documentary/schattenprofil-ep01/v06.mp3",
+      "status": "ready",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "v07",
+      "text": "Satz drei: „Das habe ich so nie gesagt.“\n\nDu weißt noch genau, welches Versprechen letzte Woche gegeben wurde oder welcher verletzende Satz im Streit gefallen ist. Doch wenn du es ansprichst, schaut dich dein Gegenüber völlig ruhig an und behauptet: „Das bildest du dir ein. Das habe ich so nie gesagt.“\n\nManchmal geht es sogar einen Schritt weiter. Plötzlich bist du derjenige, der immer alles falsch versteht und Streit sucht. In der Psychologie nennt man dieses Muster DARVO: erst abstreiten, dann angreifen, und am Ende die Rollen von Täter und Opfer komplett umdrehen. Am Ende entschuldigst du dich für etwas, das der andere ausgelöst hat.",
+      "file": "audio/documentary/schattenprofil-ep01/v07.mp3",
+      "status": "ready",
+      "gapAfter": 0.45
+    },
+    {
+      "id": "v08",
+      "text": "Versuche nicht, einen Menschen zu überzeugen, der gar nicht an der Wahrheit interessiert ist. Endlose Beweisketten kosten dich nur Energie.\n\nBleib bei deiner Realität und sag schlicht: „Ich weiß genau, was ich gehört habe. Wenn wir das unterschiedlich erinnern, klären wir das schriftlich.“ Sobald Dinge festgehalten werden, verliert Nebelwerfen sofort seine Macht.",
+      "file": "audio/documentary/schattenprofil-ep01/v08.mp3",
+      "status": "ready",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "v09",
+      "text": "Satz vier: „Ohne mich würdest du das nie schaffen.“\n\nManchmal klingt dieser Satz wie Fürsorge: „Ich regle das lieber für dich, du bist da zu gutgläubig.“ Oder im Job: „Lass mich das präsentieren, sonst wirkt es unsicher.“\n\nAuf den ersten Blick wirkt das hilfreich. Doch über Monate hinweg pflanzt dieser Satz einen leisen Zweifel in deinen Kopf: dass du allein nicht stark genug bist, falsche Entscheidungen triffst und auf diese eine Person angewiesen bleibst. Genau das ist das Ziel. Wer sich klein fühlt, geht nicht — und stellt keine unbequemen Fragen mehr.",
+      "file": "audio/documentary/schattenprofil-ep01/v09.mp3",
+      "status": "ready",
+      "gapAfter": 0.45
+    },
+    {
+      "id": "v10",
+      "text": "Lass dir deine Selbstständigkeit nicht stückweise abnehmen. Schon kleine eigene Entscheidungen bauen dein Vertrauen wieder auf.\n\nEine wirksame Antwort ist: „Danke für deine Einschätzung. Ich übernehme das selbst und trage auch die Verantwortung dafür.“ Wer ruhig Verantwortung übernimmt, entzieht dem anderen die Kontrolle.",
+      "file": "audio/documentary/schattenprofil-ep01/v10.mp3",
+      "status": "ready",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "v11",
+      "text": "Und jetzt der gefährlichste Satz von allen — Satz fünf: „Ich sage dir das nur, weil ich dich liebe.“\n\nDieser Satz kommt fast immer direkt nach einer Abwertung. Kritik an deinem Aussehen, an deinen Freunden oder an deinen Zielen wird mit genau diesem Satz versiegelt. Und plötzlich steckst du in einer psychologischen Zwickmühle: Wenn du dich wehrst, wirkst du undankbar gegenüber jemandem, der es angeblich nur gut meint.\n\nDoch echte Zuneigung macht dich nicht dauerhaft klein, ängstlich oder abhängig. Liebe setzt keine Angst ein, um Kontrolle zu behalten. Wenn Verletzung immer wieder als Fürsorge verkauft wird, dann schützt dieser Mensch nicht dich — sondern seine Macht über dich. Sag klar: „Wenn du es gut meinst, dann sag es respektvoll. Sonst beende ich dieses Gespräch.“",
+      "file": "audio/documentary/schattenprofil-ep01/v11.mp3",
+      "status": "ready",
+      "gapAfter": 0.6
+    },
+    {
+      "id": "v12",
+      "text": "Ein einzelner dieser Sätze im Streit macht noch niemanden zum Narzissten. Entscheidend ist das Muster: Passiert es immer wieder, und gehst du nach fast jedem Gespräch mit Schuldgefühlen und Selbstzweifeln hinaus?\n\nWenn du beginnst, ruhige Grenzen zu setzen, passiert allerdings etwas Unerwartetes. Viele Manipulatoren ändern plötzlich ihre komplette Taktik — manche brechen in Tränen aus, andere ziehen sich eiskalt zurück. Was genau im Kopf eines Narzissten passiert, wenn du ihn komplett ignorierst, zeigen wir im nächsten Video.",
+      "file": "audio/documentary/schattenprofil-ep01/v12.mp3",
+      "status": "ready",
+      "gapAfter": 0.9
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "cue": "v01",
+      "range": [0, "@Die gefährlichsten"],
+      "kind": "graphic",
+      "bg": "b-shadow-person",
+      "bgDim": 0.45,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "WARNSIGNAL",
+        "kicker": "VERDECKTER NARZISSMUS",
+        "quote": "„Du bist einfach zu empfindlich.“",
+        "at": "@Du bist",
+        "sub": "Selten ein Missverständnis — oft ein gezielter Test.",
+        "subAt": "@selten",
+        "sub2": "Wie weit man deine Grenzen verschieben kann, bevor du an dir selbst zweifelst.",
+        "sub2At": "@Grenzen"
+      },
+      "transition": "cut",
+      "sfx": "pulse"
+    },
+    {
+      "id": "s02",
+      "cue": "v01",
+      "range": ["@Die gefährlichsten", 1],
+      "kind": "graphic",
+      "bg": "b-shadow-person",
+      "bgDim": 0.25,
+      "loop": true,
+      "motion": "slow-push",
+      "graphic": "sp-banner",
+      "params": {
+        "kicker": "5 SÄTZE · DUNKLE PSYCHOLOGIE",
+        "title": "Verdeckter Narzissmus",
+        "sub": "Harmlos verpackt — aber ein klares Warnsignal.",
+        "kickerAt": "@verdeckten",
+        "titleAt": "@fünf Sätze",
+        "subAt": "@Warnsignal"
+      },
+      "transition": "dissolve-soft"
+    },
+    {
+      "id": "s03",
+      "cue": "v02",
+      "range": [0, "@Sie greifen"],
+      "kind": "graphic",
+      "graphic": "sp-term",
+      "params": {
+        "kicker": "DER UNTERSCHIED",
+        "term": "Verdeckter Narzissmus",
+        "at": "s+0.2",
+        "definition": "Kein lautes Prahlen — sondern Kontrolle durch leise Rollenbilder im Alltag.",
+        "defAt": "@umgekehrt",
+        "steps": [
+          { "code": "01", "label": "Leises Opfer", "desc": "Inszeniert sich als verletzt", "at": "@Opfer" },
+          { "code": "02", "label": "Unverstandener Helfer", "desc": "Hilfe als stiller Druck", "at": "@Helfer" },
+          { "code": "03", "label": "Moralisch überlegen", "desc": "Subtile Abwertung von oben", "at": "@moralisch" }
+        ]
+      },
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh"
+    },
+    {
+      "id": "s04",
+      "cue": "v02",
+      "range": ["@Sie greifen", 1],
+      "kind": "clip",
+      "asset": "b-chess",
+      "motion": "drift-left",
+      "transition": "dissolve-soft"
+    },
+    {
+      "id": "s05",
+      "cue": "v03",
+      "range": [0, "@Auf dem Heimweg"],
+      "kind": "graphic",
+      "bg": "b-argument",
+      "bgDim": 0.45,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "SATZ 01",
+        "kicker": "GASLIGHTING",
+        "quote": "„Du bist einfach zu empfindlich.“",
+        "at": "@Du bist",
+        "sub": "Vom respektlosen Verhalten ablenken — und dir die Schuld geben.",
+        "subAt": "@Stell dir"
+      },
+      "transition": "dip-black",
+      "sfx": "pulse"
+    },
+    {
+      "id": "s06",
+      "cue": "v03",
+      "range": ["@Auf dem Heimweg", "@Psychologisch"],
+      "kind": "clip",
+      "asset": "b-argument",
+      "loop": true,
+      "motion": "slow-push",
+      "transition": "dissolve-soft"
+    },
+    {
+      "id": "s07",
+      "cue": "v03",
+      "range": ["@Psychologisch", 1],
+      "kind": "graphic",
+      "graphic": "sp-term",
+      "params": {
+        "kicker": "PSYCHOLOGISCHER MECHANISMUS",
+        "term": "Gaslighting",
+        "at": "@Gaslighting",
+        "definition": "Deine eigene Wahrnehmung wird systematisch entwertet, bis du deine Gefühle selbst zensierst.",
+        "defAt": "@zensieren"
+      },
+      "transition": "dissolve-soft"
+    },
+    {
+      "id": "s08",
+      "cue": "v04",
+      "range": [0, 1],
+      "kind": "graphic",
+      "graphic": "sp-counter",
+      "params": {
+        "kicker": "DEINE GEGENREAKTION · SATZ 01",
+        "avoid": "„Vielleicht übertreibe ich wirklich...“",
+        "avoidAt": "@Falle",
+        "reply": "„Meine Gefühle stehen hier nicht zur Debatte. Es geht um den respektlosen Kommentar von vorhin.“",
+        "replyAt": "@Meine Gefühle",
+        "note": "Ruhig, sachlich, ohne Rechtfertigung.",
+        "noteAt": "@rechnet"
+      },
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh"
+    },
+    {
+      "id": "s09",
+      "cue": "v05",
+      "range": [0, "@Du sagst"],
+      "kind": "graphic",
+      "bg": "b-phone-night",
+      "bgDim": 0.45,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "SATZ 02",
+        "kicker": "SCHULDGEFÜHLE ALS WAFFE",
+        "quote": "„Nach allem, was ich für dich getan habe...“",
+        "at": "@Nach allem",
+        "sub": "Frühere Fürsorge wird rückwirkend zur Rechnung.",
+        "subAt": "@Familie"
+      },
+      "transition": "dip-black",
+      "sfx": "pulse"
+    },
+    {
+      "id": "s10",
+      "cue": "v05",
+      "range": ["@Du sagst", "@Verdeckte Narzissten"],
+      "kind": "graphic",
+      "graphic": "sp-chat",
+      "params": {
+        "header": "Mutter · Heute 21:42",
+        "tag": "EMOTIONALE ERPRESSUNG",
+        "messages": [
+          { "side": "right", "text": "Ich bin diese Woche völlig erschöpft und schaffe es am Sonntag leider nicht.", "time": "21:40", "at": "@Wochenende" },
+          { "side": "left", "text": "Schon gut. Mach dir keine Umstände.", "time": "21:41", "at": "@Schon gut" },
+          { "side": "left", "text": "Nach allem, was ich für dich aufgegeben habe, bin ich es gewohnt, allein zu bleiben.", "time": "21:42", "flag": "Manipulation: Unsichtbare Schuld-Rechnung", "at": "@aufgegeben" }
+        ],
+        "noteAt": "@Rechnung"
+      },
+      "transition": "cut",
+      "sfx": "ping"
+    },
+    {
+      "id": "s11",
+      "cue": "v05",
+      "range": ["@Verdeckte Narzissten", 1],
+      "kind": "clip",
+      "asset": "b-phone-night",
+      "motion": "slow-pull",
+      "transition": "dissolve-soft"
+    },
+    {
+      "id": "s12",
+      "cue": "v06",
+      "range": [0, 1],
+      "kind": "graphic",
+      "graphic": "sp-counter",
+      "params": {
+        "kicker": "DEINE GEGENREAKTION · SATZ 02",
+        "avoid": "Lange Rechtfertigungen und Sprachnachrichten",
+        "avoidAt": "@Sprachnachrichten",
+        "reply": "„Ich schätze, was du früher getan hast. Trotzdem brauche ich dieses Wochenende für mich.“",
+        "replyAt": "@Ich schätze",
+        "note": "Kurz, höflich, unumstößlich — dann Thema beenden.",
+        "noteAt": "@Kurz"
+      },
+      "transition": "dissolve-soft"
+    },
+    {
+      "id": "s13",
+      "cue": "v07",
+      "range": [0, "@Manchmal geht"],
+      "kind": "graphic",
+      "bg": "b-chess",
+      "bgDim": 0.45,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "SATZ 03",
+        "kicker": "REALITÄTSVERZERRUNG",
+        "quote": "„Das habe ich so nie gesagt.“",
+        "at": "@Das habe",
+        "sub": "Wenn deine Erinnerung systematisch in Zweifel gezogen wird.",
+        "subAt": "@Versprechen",
+        "sub2": "„Das bildest du dir ein.“ — der erste Schritt zur Rollenumkehr.",
+        "sub2At": "@bildest"
+      },
+      "transition": "dip-black",
+      "sfx": "pulse"
+    },
+    {
+      "id": "s14",
+      "cue": "v07",
+      "range": ["@Manchmal geht", 1],
+      "kind": "graphic",
+      "graphic": "sp-term",
+      "params": {
+        "kicker": "BEKANNTES MANIPULATIONSMUSTER",
+        "term": "DARVO",
+        "at": "s+0.25",
+        "definition": "Wie Täter sich im Streit blitzschnell als das eigentliche Opfer inszenieren.",
+        "defAt": "@DARVO",
+        "steps": [
+          { "code": "D", "label": "Deny", "desc": "Alles abstreiten", "at": "@abstreiten" },
+          { "code": "A", "label": "Attack", "desc": "Dich angreifen", "at": "@angreifen" },
+          { "code": "RVO", "label": "Reverse", "desc": "Täter & Opfer umdrehen", "at": "@umdrehen" }
+        ]
+      },
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh"
+    },
+    {
+      "id": "s15",
+      "cue": "v08",
+      "range": [0, 1],
+      "kind": "graphic",
+      "graphic": "sp-counter",
+      "params": {
+        "kicker": "DEINE GEGENREAKTION · SATZ 03",
+        "avoid": "Endlose Beweisketten im Streit",
+        "avoidAt": "@überzeugen",
+        "reply": "„Ich weiß genau, was ich gehört habe. Wenn wir das unterschiedlich erinnern, klären wir das schriftlich.“",
+        "replyAt": "@Ich weiß",
+        "note": "Schriftlichkeit entzieht Gaslighting sofort die Basis.",
+        "noteAt": "@Sobald"
+      },
+      "transition": "dissolve-soft"
+    },
+    {
+      "id": "s16",
+      "cue": "v09",
+      "range": [0, "@Auf den ersten"],
+      "kind": "graphic",
+      "bg": "b-office-stress",
+      "bgDim": 0.45,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "SATZ 04",
+        "kicker": "SCHLEICHENDE ABHÄNGIGKEIT",
+        "quote": "„Ohne mich würdest du das nie schaffen.“",
+        "at": "@Ohne mich",
+        "sub": "Als Hilfe getarnt — in Wahrheit systematischer Abbau deines Selbstvertrauens.",
+        "subAt": "@Fürsorge",
+        "sub2": "„Lass mich das präsentieren, sonst wirkt es unsicher.“",
+        "sub2At": "@Job"
+      },
+      "transition": "dip-black",
+      "sfx": "pulse"
+    },
+    {
+      "id": "s17",
+      "cue": "v09",
+      "range": ["@Auf den ersten", 1],
+      "kind": "clip",
+      "asset": "b-office-stress",
+      "loop": true,
+      "motion": "drift-right",
+      "transition": "dissolve-soft"
+    },
+    {
+      "id": "s18",
+      "cue": "v10",
+      "range": [0, 1],
+      "kind": "graphic",
+      "graphic": "sp-counter",
+      "params": {
+        "kicker": "DEINE GEGENREAKTION · SATZ 04",
+        "avoid": "Die Entscheidung aus Angst abgeben",
+        "avoidAt": "@Selbstständigkeit",
+        "reply": "„Danke für deine Einschätzung. Ich übernehme das selbst und trage auch die Verantwortung dafür.“",
+        "replyAt": "@Danke für",
+        "note": "Selbstständigkeit beendet leise Kontrolle.",
+        "noteAt": "@entzieht"
+      },
+      "transition": "dissolve-soft"
+    },
+    {
+      "id": "s19",
+      "cue": "v11",
+      "range": [0, "@Doch echte"],
+      "kind": "graphic",
+      "bg": "b-solitude-window",
+      "bgDim": 0.45,
+      "loop": true,
+      "graphic": "sp-quote",
+      "params": {
+        "badge": "SATZ 05 · GEFÄHRLICHSTER",
+        "kicker": "KONTROLLE IM NAMEN DER LIEBE",
+        "quote": "„Ich sage dir das nur, weil ich dich liebe.“",
+        "at": "@Ich sage",
+        "sub": "Abwertung versiegelt mit Fürsorge — die perfekte Zwickmühle.",
+        "subAt": "@Abwertung",
+        "sub2": "Wenn du dich wehrst, wirkst du plötzlich undankbar.",
+        "sub2At": "@Zwickmühle"
+      },
+      "transition": "dip-black",
+      "sfx": "pulse"
+    },
+    {
+      "id": "s20",
+      "cue": "v11",
+      "range": ["@Doch echte", "@Sag klar"],
+      "kind": "clip",
+      "asset": "b-solitude-window",
+      "loop": true,
+      "motion": "slow-pull",
+      "transition": "dissolve-soft"
+    },
+    {
+      "id": "s21",
+      "cue": "v11",
+      "range": ["@Sag klar", 1],
+      "kind": "graphic",
+      "graphic": "sp-counter",
+      "params": {
+        "kicker": "DEINE GEGENREAKTION · SATZ 05",
+        "avoid": "Schweigen aus Angst, undankbar zu wirken",
+        "avoidAt": "s+0.15",
+        "reply": "„Wenn du es gut meinst, dann sag es respektvoll. Sonst beende ich dieses Gespräch.“",
+        "replyAt": "@Wenn du es",
+        "note": "Echte Liebe braucht keine Angst.",
+        "noteAt": "@Sonst"
+      },
+      "transition": "dissolve-soft"
+    },
+    {
+      "id": "s22",
+      "cue": "v12",
+      "range": [0, 1],
+      "kind": "graphic",
+      "bg": "b-walk-away",
+      "bgDim": 0.25,
+      "motion": "slow-push",
+      "graphic": "sp-banner",
+      "params": {
+        "kicker": "NÄCHSTES VIDEO",
+        "title": "Wenn du ihn ignorierst",
+        "sub": "Was genau im Kopf eines Narzissten passiert.",
+        "kickerAt": "@Was genau",
+        "titleAt": "@ignorierst",
+        "subAt": "@nächsten"
+      },
+      "transition": "dissolve-soft"
+    }
+  ]
+}

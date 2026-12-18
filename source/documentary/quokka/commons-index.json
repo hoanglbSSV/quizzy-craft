@@ -1,0 +1,86 @@
+{
+  "smile_leaf": {
+    "file": "images/documentary/quokka/commons/smile_leaf.jpg",
+    "credit": "K-Nyaka",
+    "license": "Pixabay",
+    "source": "https://pixabay.com/photos/video-camera-animal-cute-smile-3618442/"
+  },
+  "eat_side": {
+    "file": "images/documentary/quokka/commons/eat_side.jpg",
+    "credit": "Storme22k",
+    "license": "Pixabay",
+    "source": "https://pixabay.com/photos/quokka-mammal-eating-cute-8710738/"
+  },
+  "face_sun": {
+    "file": "images/documentary/quokka/commons/face_sun.jpg",
+    "credit": "HamzaJaved00",
+    "license": "Pixabay",
+    "source": "https://pixabay.com/photos/animal-quokka-mammal-species-fauna-7797863/"
+  },
+  "quokka_bush": {
+    "file": "images/documentary/quokka/commons/quokka_bush.jpg",
+    "credit": "Redkite",
+    "license": "Pixabay",
+    "source": "https://pixabay.com/photos/quokka-australia-rottnest-1062825/"
+  },
+  "eat_calm": {
+    "file": "images/documentary/quokka/commons/eat_calm.jpg",
+    "credit": "K-Nyaka",
+    "license": "Pixabay",
+    "source": "https://pixabay.com/photos/video-camera-animal-cute-smile-3618434/"
+  },
+  "quokka_ocean": {
+    "file": "images/documentary/quokka/commons/quokka_ocean.jpg",
+    "credit": "xiSerge",
+    "license": "Pixabay",
+    "source": "https://pixabay.com/photos/quokka-mammal-wildlife-australia-7951598/"
+  },
+  "quokka_vert": {
+    "file": "images/documentary/quokka/commons/quokka_vert.jpg",
+    "credit": "Storme22k",
+    "license": "Pixabay",
+    "source": "https://pixabay.com/photos/quokka-marsupial-mammal-wallaby-8951868/"
+  },
+  "rottnest_bike": {
+    "file": "images/documentary/quokka/commons/rottnest_bike.jpg",
+    "credit": "foursummers",
+    "license": "Pixabay",
+    "source": "https://pixabay.com/photos/quokka-animal-wildlife-australia-2676171/"
+  },
+  "smile_close": {
+    "file": "images/documentary/quokka/commons/smile_close.jpg",
+    "credit": "PerasNevadas",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quokka_sonriendo.jpg"
+  },
+  "curious_wide": {
+    "file": "images/documentary/quokka/commons/curious_wide.jpg",
+    "credit": "Matthew.crompton",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Curious_Quokka.jpg"
+  },
+  "selfie_real": {
+    "file": "images/documentary/quokka/commons/selfie_real.jpg",
+    "credit": "Drbethsnow",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quokka_selfie.jpg"
+  },
+  "mother_joey": {
+    "file": "images/documentary/quokka/commons/mother_joey.jpg",
+    "credit": "JamesHenstridge",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quokka_and_Joey_at_the_Rottnest_Bakery,_July_2026.jpg"
+  },
+  "joey_pair": {
+    "file": "images/documentary/quokka/commons/joey_pair.jpg",
+    "credit": "Nestek",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quokkas_Closeup.jpg"
+  },
+  "cold_stare": {
+    "file": "images/documentary/quokka/commons/cold_stare.jpg",
+    "credit": "James Henstridge",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quokka_near_Caroline_Thomson_Cabins_(close_up),_July_2026.jpg"
+  }
+}

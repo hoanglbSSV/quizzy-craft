@@ -1,0 +1,11 @@
+{
+  "firstCue": "v058",
+  "lastCue": "v061",
+  "title": "NATO-Mitglied ohne Armee",
+  "opening": {
+    "kicker": "ISLAND",
+    "headline": ["In der NATO.", "Ohne Armee?"],
+    "shots": [{ "shot": "s145", "offset": 0, "seconds": 2.4 }],
+    "photo": { "shot": "s147", "label": "Satellitenbild" }
+  }
+}

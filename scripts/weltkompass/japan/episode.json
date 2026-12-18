@@ -1,0 +1,5392 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "japan",
+  "title": "Japan: Warum dieses Land gleichzeitig in der Zukunft und in der Vergangenheit lebt",
+  "channelId": "weltkompass",
+  "styleVersion": "v2",
+  "language": "de-DE",
+  "format": "landscape",
+  "fps": 30,
+  "introMark": "Ein Land zwischen zwei Zeiten",
+  "budget": {
+    "clipSegments": {
+      "maxSegments": 7
+    }
+  },
+  "assets": {
+    "p-v002-2": {
+      "file": "images/documentary/japan/commons/p-v002-2.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Culture Japon · CC BY-SA 4.0"
+    },
+    "p-v003-1": {
+      "file": "images/documentary/japan/commons/p-v003-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "urbzoo · CC BY 2.0"
+    },
+    "p-v006-2": {
+      "file": "images/documentary/japan/commons/p-v006-2.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0"
+    },
+    "d-v011-1": {
+      "file": "images/documentary/japan/commons/d-v011-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Inō, Tadataka · Public domain"
+    },
+    "p-v019-1": {
+      "file": "images/documentary/japan/commons/p-v019-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Katsushika Hokusai Indianapolis Museum of Art · CC BY-SA 4.0"
+    },
+    "p-v022-1": {
+      "file": "images/documentary/japan/commons/p-v022-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "T.KISHIMOTO · CC BY-SA 4.0"
+    },
+    "p-v023-1": {
+      "file": "images/documentary/japan/commons/p-v023-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Doricono · CC BY-SA 4.0"
+    },
+    "p-v025-1": {
+      "file": "images/documentary/japan/commons/p-v025-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "シンラ · CC0"
+    },
+    "p-v029-2": {
+      "file": "images/documentary/japan/commons/p-v029-2.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "京浜にけ at Japanese Wikipedia · CC BY-SA 3.0"
+    },
+    "p-v031-1": {
+      "file": "images/documentary/japan/commons/p-v031-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Kunitaka NIIDATE · CC BY-SA 2.0"
+    },
+    "d-v035-1": {
+      "file": "images/documentary/japan/commons/d-v035-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Utagawa Hiroshige · Public domain"
+    },
+    "p-v036-1": {
+      "file": "images/documentary/japan/commons/p-v036-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "sodai gomi · CC BY 2.0"
+    },
+    "p-v042-1": {
+      "file": "images/documentary/japan/commons/p-v042-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "mrhayata from Tokyo, Japan · CC BY-SA 2.0"
+    },
+    "p-v049-1": {
+      "file": "images/documentary/japan/commons/p-v049-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Mitch Altman · CC BY-SA 2.0"
+    },
+    "p-v051-2": {
+      "file": "images/documentary/japan/commons/p-v051-2.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0"
+    },
+    "p-v053-2": {
+      "file": "images/documentary/japan/commons/p-v053-2.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Momiji.Takinogawa · CC BY-SA 4.0"
+    },
+    "p-v055-1": {
+      "file": "images/documentary/japan/commons/p-v055-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Nesnad · CC BY 4.0"
+    },
+    "p-v056-2": {
+      "file": "images/documentary/japan/commons/p-v056-2.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "MASA · CC BY-SA 3.0"
+    },
+    "d-v059-1": {
+      "file": "images/documentary/japan/commons/d-v059-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "National Diet Library · Public domain"
+    },
+    "p-v060-2": {
+      "file": "images/documentary/japan/commons/p-v060-2.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Karl Baron from Malmö, Sweden · CC BY 2.0"
+    },
+    "p-v061-1": {
+      "file": "images/documentary/japan/commons/p-v061-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Mokkie · CC BY-SA 3.0"
+    },
+    "p-v063-2": {
+      "file": "images/documentary/japan/commons/p-v063-2.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "George N · CC BY 2.0"
+    },
+    "p-v068-2": {
+      "file": "images/documentary/japan/commons/p-v068-2.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Adam Jones from Kelowna, BC, Canada · CC BY-SA 2.0"
+    },
+    "p-v071-1": {
+      "file": "images/documentary/japan/commons/p-v071-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Corpse Reviver · CC BY-SA 3.0"
+    },
+    "p-v075-1": {
+      "file": "images/documentary/japan/commons/p-v075-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Kuroshio no Neko · CC BY 4.0"
+    },
+    "p-v076-2": {
+      "file": "images/documentary/japan/commons/p-v076-2.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Sgroey · CC BY-SA 4.0"
+    },
+    "p-v079-1": {
+      "file": "images/documentary/japan/commons/p-v079-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Phasmatisnox · CC BY 3.0"
+    },
+    "p-v083-1": {
+      "file": "images/documentary/japan/commons/p-v083-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Corpse Reviver · CC BY-SA 3.0"
+    },
+    "p-v084-1": {
+      "file": "images/documentary/japan/commons/p-v084-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Mr.ちゅらさん · CC BY-SA 4.0"
+    },
+    "p-v086-2": {
+      "file": "images/documentary/japan/commons/p-v086-2.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Ximonic (Simo Räsänen) · CC BY-SA 4.0"
+    },
+    "d-v087-2": {
+      "file": "images/documentary/japan/commons/d-v087-2.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Dokudami · CC BY-SA 4.0"
+    },
+    "p-v089-2": {
+      "file": "images/documentary/japan/commons/p-v089-2.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Zairon · CC BY 4.0"
+    },
+    "p-v091-1": {
+      "file": "images/documentary/japan/commons/p-v091-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "lienyuan lee · CC BY 3.0"
+    },
+    "p-v092-1": {
+      "file": "images/documentary/japan/commons/p-v092-1.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Haragayato · CC BY-SA 4.0"
+    },
+    "v-px129122": {
+      "file": "images/documentary/japan/broll/px129122.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "ochii_kai · Pixabay",
+      "broll": {
+        "query": [
+          "mount fuji",
+          "fuji shinkansen",
+          "japan mountains"
+        ],
+        "mustShow": "Fuji spiegelt sich im Shōji-See",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 129122,
+        "match": "Fuji spiegelt sich im Shōji-See"
+      }
+    },
+    "v-px48589": {
+      "file": "images/documentary/japan/broll/px48589.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Heztherock · Pixabay",
+      "broll": {
+        "query": [
+          "japan",
+          "japan city",
+          "japan train"
+        ],
+        "mustShow": "Bahnhof mit Gleisen und Bahnsteigen von oben, Japan",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 48589,
+        "match": "Bahnhof mit Gleisen und Bahnsteigen von oben, Japan"
+      }
+    },
+    "v-px213815": {
+      "file": "images/documentary/japan/broll/px213815.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Kanenori · Pixabay",
+      "broll": {
+        "query": [
+          "tokyo aerial",
+          "tokyo skyline",
+          "tokyo night"
+        ],
+        "mustShow": "Bucht von Tokio mit Rainbow Bridge unter Wolken",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 213815,
+        "match": "Bucht von Tokio mit Rainbow Bridge unter Wolken"
+      }
+    },
+    "v-px304115": {
+      "file": "images/documentary/japan/broll/px304115.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "MasterAndMargarita · Pixabay",
+      "broll": {
+        "query": [
+          "japanese pottery",
+          "japanese"
+        ],
+        "mustShow": "Japanischer Garten mit Bambusrohr und Wasserbecken",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 304115,
+        "match": "Japanischer Garten mit Bambusrohr und Wasserbecken"
+      }
+    },
+    "v-px163655": {
+      "file": "images/documentary/japan/broll/px163655.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "kokanish · Pixabay",
+      "broll": {
+        "query": [
+          "tokyo subway",
+          "tokyo tower",
+          "japan"
+        ],
+        "mustShow": "Hochhausmeer von Tokio vom Tokyo Tower aus",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 163655,
+        "match": "Hochhausmeer von Tokio vom Tokyo Tower aus"
+      }
+    },
+    "v-px214942": {
+      "file": "images/documentary/japan/broll/px214942.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Kanenori · Pixabay",
+      "broll": {
+        "query": [
+          "bullet train japan",
+          "japan countryside",
+          "japan rice field"
+        ],
+        "mustShow": "Stürmische See vor einer bewaldeten Felseninsel in Japan",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 214942,
+        "match": "Stürmische See vor einer bewaldeten Felseninsel in Japan"
+      }
+    },
+    "v-px260384": {
+      "file": "images/documentary/japan/broll/px260384.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Kanenori · Pixabay",
+      "broll": {
+        "query": [
+          "japan village",
+          "japan mountains",
+          "japan typhoon"
+        ],
+        "mustShow": "Altes Holzhaus mit Eiszapfen in einem Schneedorf",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 260384,
+        "match": "Altes Holzhaus mit Eiszapfen in einem Schneedorf"
+      }
+    },
+    "v-px266006": {
+      "file": "images/documentary/japan/broll/px266006.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Kanenori · Pixabay",
+      "broll": {
+        "query": [
+          "japan village",
+          "japan mountains",
+          "convenience store japan"
+        ],
+        "mustShow": "Bergdorf Shirakawa-gō mit Strohdachhäusern im Schneetreiben",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 266006,
+        "match": "Bergdorf Shirakawa-gō mit Strohdachhäusern im Schneetreiben"
+      }
+    },
+    "v-px42087": {
+      "file": "images/documentary/japan/broll/px42087.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "MingMedia · Pixabay",
+      "broll": {
+        "query": [
+          "tokyo subway",
+          "kyoto temple",
+          "japan temple"
+        ],
+        "mustShow": "Besucher vor dem Sensō-ji in Asakusa, Tokio",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 42087,
+        "match": "Besucher vor dem Sensō-ji in Asakusa, Tokio"
+      }
+    },
+    "v-px153086": {
+      "file": "images/documentary/japan/broll/px153086.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Kanenori · Pixabay",
+      "broll": {
+        "query": [
+          "kyoto temple",
+          "kyoto",
+          "japan snow"
+        ],
+        "mustShow": "Gasse in Kyoto mit Pagode bei Schneefall in der Nacht",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 153086,
+        "match": "Gasse in Kyoto mit Pagode bei Schneefall in der Nacht"
+      }
+    },
+    "v-px356866": {
+      "file": "images/documentary/japan/broll/px356866.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Janhom · Pixabay",
+      "broll": {
+        "query": [
+          "osaka",
+          "japan",
+          "japan city"
+        ],
+        "mustShow": "Schnellstraßen und Brücke an der Bucht von Osaka bei Nacht, Drohne",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 356866,
+        "match": "Schnellstraßen und Brücke an der Bucht von Osaka bei Nacht, Drohne"
+      }
+    },
+    "v-px189286": {
+      "file": "images/documentary/japan/broll/px189286.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "kimsooin32 · Pixabay",
+      "broll": {
+        "query": [
+          "fuji shinkansen",
+          "japan mountains",
+          "japan"
+        ],
+        "mustShow": "Fuji über dem Meer bei Sonnenuntergang, Wellen im Vordergrund",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 189286,
+        "match": "Fuji über dem Meer bei Sonnenuntergang, Wellen im Vordergrund"
+      }
+    },
+    "v-px110743": {
+      "file": "images/documentary/japan/broll/px110743.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "25880231 · Pixabay",
+      "broll": {
+        "query": [
+          "japan village",
+          "japan island",
+          "japan forest"
+        ],
+        "mustShow": "Japanische Bucht mit Inseln, Fischerboot und Aquakultur, Drohne",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 110743,
+        "match": "Japanische Bucht mit Inseln, Fischerboot und Aquakultur, Drohne"
+      }
+    },
+    "v-px226564": {
+      "file": "images/documentary/japan/broll/px226564.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Kanenori · Pixabay",
+      "broll": {
+        "query": [
+          "japan village",
+          "japan island",
+          "okinawa"
+        ],
+        "mustShow": "Weißer Strand und türkises Riffwasser auf Okinawa",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 226564,
+        "match": "Weißer Strand und türkises Riffwasser auf Okinawa"
+      }
+    },
+    "v-px303073": {
+      "file": "images/documentary/japan/broll/px303073.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "u_x91fjukxjb · Pixabay",
+      "broll": {
+        "query": [
+          "hokkaido"
+        ],
+        "mustShow": "Weite Hügellandschaft bei Biei auf Hokkaidō",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 303073,
+        "match": "Weite Hügellandschaft bei Biei auf Hokkaidō"
+      }
+    },
+    "v-px370500": {
+      "file": "images/documentary/japan/broll/px370500.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "atsushi1984 · Pixabay",
+      "broll": {
+        "query": [
+          "japan mountains",
+          "japan"
+        ],
+        "mustShow": "Tateyama in den Japanischen Alpen, Bergkiefern im Vordergrund",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 370500,
+        "match": "Tateyama in den Japanischen Alpen, Bergkiefern im Vordergrund"
+      }
+    },
+    "v-px257186": {
+      "file": "images/documentary/japan/broll/px257186.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "ochii_kai · Pixabay",
+      "broll": {
+        "query": [
+          "mount fuji",
+          "fuji shinkansen"
+        ],
+        "mustShow": "Fuji über dem Kawaguchi-See, Ausflugsboot, Drohnenflug",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 257186,
+        "match": "Fuji über dem Kawaguchi-See, Ausflugsboot, Drohnenflug"
+      }
+    },
+    "v-px235285": {
+      "file": "images/documentary/japan/broll/px235285.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Kanenori · Pixabay",
+      "broll": {
+        "query": [
+          "bullet train japan",
+          "tokyo night",
+          "osaka"
+        ],
+        "mustShow": "Dōtonbori-Kanal in Osaka mit Reklamen und Passanten",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 235285,
+        "match": "Dōtonbori-Kanal in Osaka mit Reklamen und Passanten"
+      }
+    },
+    "v-px30142": {
+      "file": "images/documentary/japan/broll/px30142.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "DeltaWorks · Pixabay",
+      "broll": {
+        "query": [
+          "japan mountains",
+          "japan volcano",
+          "japan"
+        ],
+        "mustShow": "Aschewolke über einem aktiven Vulkan auf Kyūshū",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 30142,
+        "match": "Aschewolke über einem aktiven Vulkan auf Kyūshū"
+      }
+    },
+    "v-px111801": {
+      "file": "images/documentary/japan/broll/px111801.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "25880231 · Pixabay",
+      "broll": {
+        "query": [
+          "japan countryside",
+          "cherry blossom japan"
+        ],
+        "mustShow": "Ländliche Flusslandschaft in Japan mit Feldern und Kirschbäumen, Drohne",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 111801,
+        "match": "Ländliche Flusslandschaft in Japan mit Feldern und Kirschbäumen, Drohne"
+      }
+    },
+    "v-px130680": {
+      "file": "images/documentary/japan/broll/px130680.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "hsukusuke · Pixabay",
+      "broll": {
+        "query": [
+          "tokyo train station",
+          "tokyo subway",
+          "japan"
+        ],
+        "mustShow": "Wohnstraße mit Einfamilienhäusern und Stromleitungen in Tokio",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 130680,
+        "match": "Wohnstraße mit Einfamilienhäusern und Stromleitungen in Tokio"
+      }
+    },
+    "v-px174787": {
+      "file": "images/documentary/japan/broll/px174787.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Luster2739 · Pixabay",
+      "broll": {
+        "query": [
+          "japanese calligraphy",
+          "japanese pottery",
+          "japanese tea"
+        ],
+        "mustShow": "Vorortbahn mit Bahnübergang und Signalen zwischen Wohnhäusern",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 174787,
+        "match": "Vorortbahn mit Bahnübergang und Signalen zwischen Wohnhäusern"
+      }
+    },
+    "v-px243075": {
+      "file": "images/documentary/japan/broll/px243075.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Natures_Embrace · Pixabay",
+      "broll": {
+        "query": [
+          "tokyo aerial",
+          "tokyo skyline",
+          "tokyo night"
+        ],
+        "mustShow": "Tokio aus der Luft im Sonnenuntergang, Skytree im Bild",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 243075,
+        "match": "Tokio aus der Luft im Sonnenuntergang, Skytree im Bild"
+      }
+    },
+    "v-px143366": {
+      "file": "images/documentary/japan/broll/px143366.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Emir_Saleh · Pixabay",
+      "broll": {
+        "query": [
+          "tokyo subway",
+          "japan",
+          "tokyo"
+        ],
+        "mustShow": "Bürogebäude und Ampel an einer Straße in Tokio",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 143366,
+        "match": "Bürogebäude und Ampel an einer Straße in Tokio"
+      }
+    },
+    "v-px236768": {
+      "file": "images/documentary/japan/broll/px236768.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "JayShawflybydrones · Pixabay",
+      "broll": {
+        "query": [
+          "shibuya crossing",
+          "japan",
+          "japan city"
+        ],
+        "mustShow": "Menschenmenge an der Shibuya-Kreuzung",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 236768,
+        "match": "Menschenmenge an der Shibuya-Kreuzung"
+      }
+    },
+    "v-px256109": {
+      "file": "images/documentary/japan/broll/px256109.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Kanenori · Pixabay",
+      "broll": {
+        "query": [
+          "tokyo aerial",
+          "tokyo skyline",
+          "tokyo night"
+        ],
+        "mustShow": "Tokio am Abend mit Tokyo Skytree",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 256109,
+        "match": "Tokio am Abend mit Tokyo Skytree"
+      }
+    },
+    "v-px380567": {
+      "file": "images/documentary/japan/broll/px380567.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "u_0uzfwvuep4 · Pixabay",
+      "broll": {
+        "query": [
+          "tokyo skyline",
+          "tokyo subway",
+          "tokyo street"
+        ],
+        "mustShow": "Leuchtreklamen mit japanischer Schrift bei Nacht",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 380567,
+        "match": "Leuchtreklamen mit japanischer Schrift bei Nacht"
+      }
+    },
+    "v-px31889": {
+      "file": "images/documentary/japan/broll/px31889.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "viarami · Pixabay",
+      "broll": {
+        "query": [
+          "japan",
+          "japan city",
+          "japan train"
+        ],
+        "mustShow": "Fahrgast wartet am Bahnsteig, Pendlerzug fährt ein",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 31889,
+        "match": "Fahrgast wartet am Bahnsteig, Pendlerzug fährt ein"
+      }
+    },
+    "v-px84908": {
+      "file": "images/documentary/japan/broll/px84908.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Luster2739 · Pixabay",
+      "broll": {
+        "query": [
+          "japan countryside",
+          "japan",
+          "japan train"
+        ],
+        "mustShow": "Regionalzug der Ōmi-Bahn an einem alten Holzbahnhof in Shiga",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 84908,
+        "match": "Regionalzug der Ōmi-Bahn an einem alten Holzbahnhof in Shiga"
+      }
+    },
+    "v-px66410": {
+      "file": "images/documentary/japan/broll/px66410.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "魔理沙のズボラ飯 · Pixabay",
+      "broll": {
+        "query": [
+          "shinkansen",
+          "fuji shinkansen",
+          "tokyo train station"
+        ],
+        "mustShow": "Shinkansen fährt an einem Bahnsteig in Tokio vorbei",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 66410,
+        "match": "Shinkansen fährt an einem Bahnsteig in Tokio vorbei"
+      }
+    },
+    "v-px180386": {
+      "file": "images/documentary/japan/broll/px180386.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Kanenori · Pixabay",
+      "broll": {
+        "query": [
+          "bullet train japan",
+          "tokyo night",
+          "osaka"
+        ],
+        "mustShow": "Kreuzung in Osaka bei Nacht von oben, Autos und Fußgänger",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 180386,
+        "match": "Kreuzung in Osaka bei Nacht von oben, Autos und Fußgänger"
+      }
+    },
+    "v-px325563": {
+      "file": "images/documentary/japan/broll/px325563.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "MagicTV · Pixabay",
+      "broll": {
+        "query": [
+          "tokyo subway",
+          "tokyo"
+        ],
+        "mustShow": "Belebte Kreuzung in Tokio von oben",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 325563,
+        "match": "Belebte Kreuzung in Tokio von oben"
+      }
+    },
+    "v-px147520": {
+      "file": "images/documentary/japan/broll/px147520.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "Japan-coutry-movie · Pixabay",
+      "broll": {
+        "query": [
+          "kyoto temple",
+          "kyoto",
+          "japanese"
+        ],
+        "mustShow": "Yahiko-Schrein im Schnee mit Besuchern",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 147520,
+        "match": "Yahiko-Schrein im Schnee mit Besuchern"
+      }
+    },
+    "v-px30538": {
+      "file": "images/documentary/japan/broll/px30538.mp4",
+      "kind": "video",
+      "status": "ready",
+      "credit": "3632036 · Pixabay",
+      "broll": {
+        "query": [
+          "japanese calligraphy",
+          "japanese pottery",
+          "japanese tea"
+        ],
+        "mustShow": "Taiko-Trommelgruppe bei einem Fest im Freien",
+        "avoid": "Hochformat, sichtbare Logos, Wasserzeichen, KI-Material, falsche Ortszuordnung",
+        "pixabay": 30538,
+        "match": "Taiko-Trommelgruppe bei einem Fest im Freien"
+      }
+    }
+  },
+  "sources": {
+    "inseln": {
+      "title": "GSI Japan",
+      "url": "https://www.gsi.go.jp/kihonjohochousa/islands_index.html",
+      "locator": "Inselzählung 2023"
+    },
+    "ino": {
+      "title": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:Ino_maps",
+      "locator": "Karte von Inō Tadataka, 1821"
+    },
+    "bevoelkerung": {
+      "title": "Statistics Bureau Japan",
+      "url": "https://www.stat.go.jp/english/data/jinsui/2024np/",
+      "locator": "Bevölkerung 2024"
+    },
+    "tokio": {
+      "title": "Statistics Bureau Japan",
+      "url": "https://www.stat.go.jp/english/data/kokusei/2020/summary/pdf/all.pdf#page=17",
+      "locator": "Volkszählung 2020"
+    },
+    "akiya": {
+      "title": "Statistics Bureau Japan",
+      "url": "https://www.stat.go.jp/english/info/news/20241030.html",
+      "locator": "Wohnungserhebung 2023"
+    },
+    "akiya-gesetz": {
+      "title": "MLIT",
+      "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_fr3_000035.html",
+      "locator": "Gesetz über leerstehende Häuser, 2015"
+    },
+    "vulkane": {
+      "title": "JMA",
+      "url": "https://www.data.jma.go.jp/vois/data/tokyo/STOCK/kaisetsu/katsukazan_toha/katsukazan_toha.html",
+      "locator": "Aktive Vulkane (111)"
+    },
+    "beben": {
+      "title": "Cabinet Office Japan",
+      "url": "https://www.bousai.go.jp/1info/pdf/saigaipanf_e.pdf#page=3",
+      "locator": "Erdbeben M ≥ 6, 2004–2013"
+    },
+    "tohoku": {
+      "title": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/official20110311054624120_30/executive",
+      "locator": "M 9.1 Tōhoku, 11.03.2011"
+    },
+    "aneyoshi": {
+      "title": "New York Times",
+      "url": "https://www.nytimes.com/2011/04/21/world/asia/21stones.html",
+      "locator": "Tsunami-Stein von Aneyoshi, 2011"
+    },
+    "bauen": {
+      "title": "MLIT",
+      "url": "https://www.mlit.go.jp/jutakukentiku/build/taishin/jisinnbousaisuisinkaigi/jisinnsiryou3.pdf#page=1",
+      "locator": "Erdbebennorm 1981 / Kobe 1995"
+    },
+    "skytree": {
+      "title": "Tokyo Skytree",
+      "url": "https://www.tokyo-skytree.jp/about/spec/structure/",
+      "locator": "Tragwerk und Shinbashira"
+    },
+    "gcans": {
+      "title": "MLIT Edogawa",
+      "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000812778.pdf#page=5",
+      "locator": "G-Cans, Kasukabe"
+    },
+    "tokaido": {
+      "title": "JR Central",
+      "url": "https://global.jr-central.co.jp/en/company/about/history.html",
+      "locator": "Shinkansen seit 1964"
+    },
+    "jreast": {
+      "title": "JR East",
+      "url": "https://www.jreast.co.jp/e/",
+      "locator": "Tōhoku-Shinkansen, 320 km/h"
+    },
+    "jrsicher": {
+      "title": "JR Central",
+      "url": "https://company.jr-central.co.jp/sustainability/materiality/service/",
+      "locator": "Tōkaidō-Shinkansen, Geschäftsjahr 2025"
+    },
+    "maglev": {
+      "title": "JR Central",
+      "url": "https://scmaglev.jr-central-global.com/",
+      "locator": "Rekordfahrt 2015, 603 km/h"
+    },
+    "shinjuku": {
+      "title": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/busiest-station",
+      "locator": "Bahnhof Shinjuku"
+    },
+    "sarin": {
+      "title": "Tokyo Metropolitan Government",
+      "url": "https://www.english.metro.tokyo.lg.jp/w/000-101-010900",
+      "locator": "Bahnhofsmülleimer nach 1995"
+    },
+    "automaten": {
+      "title": "GS1 Japan, nach JVMA",
+      "url": "https://www.gs1jp.org/assets/img/pdf/GS1-Japan-Handbook_2024-2025.pdf#page=65",
+      "locator": "Verkaufs- und Serviceautomaten 2023"
+    },
+    "digital": {
+      "title": "Digital Agency",
+      "url": "https://www.digital.go.jp/en",
+      "locator": "Gründung 2021"
+    },
+    "disketten": {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/technology/japan-declares-victory-war-floppy-disks-2024-07-03/",
+      "locator": "Disketten-Vorschriften, 07/2024"
+    },
+    "hanko": {
+      "title": "Cabinet Office Japan",
+      "url": "https://www.cao.go.jp/minister/2009_t_kono/kaiken/20201113kaiken.html",
+      "locator": "Reform der Stempelpflicht, 11/2020"
+    },
+    "bargeld": {
+      "title": "METI",
+      "url": "https://www.meti.go.jp/english/press/2025/0331_002.html",
+      "locator": "Bargeldlos-Quote 2024"
+    },
+    "alter": {
+      "title": "Statistics Bureau Japan",
+      "url": "https://www.stat.go.jp/data/topics/topi1420.html",
+      "locator": "Ältere Bevölkerung 2024"
+    },
+    "hundert": {
+      "title": "MHLW",
+      "url": "https://www.mhlw.go.jp/stf/newpage_63425.html",
+      "locator": "Hundertjährige, September 2025"
+    },
+    "geburten": {
+      "title": "MHLW",
+      "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai24/index.html",
+      "locator": "Geburten 2024"
+    },
+    "pflege": {
+      "title": "MHLW",
+      "url": "https://www.mhlw.go.jp/stf/newpage_41379.html",
+      "locator": "Personalbedarf 2040 gegenüber 2022"
+    },
+    "auslaender": {
+      "title": "Immigration Services Agency",
+      "url": "https://www.moj.go.jp/isa/content/001454330.pdf#page=20",
+      "locator": "Ausländische Einwohner, Ende 2024"
+    },
+    "roboter": {
+      "title": "IFR",
+      "url": "https://ifr.org/ifr-press-releases/news/record-of-4-million-robots-working-in-factories-worldwide",
+      "locator": "World Robotics"
+    },
+    "konbini": {
+      "title": "Japan Franchise Association",
+      "url": "https://www.jfa-fc.or.jp/particle/70.html",
+      "locator": "Convenience Stores 2024"
+    },
+    "konbini-notfall": {
+      "title": "Cabinet Office Japan",
+      "url": "https://www.bousai.go.jp/kohou/oshirase/pdf/20170627_01kisya.pdf",
+      "locator": "Katastrophenschutz 2017"
+    },
+    "kanji": {
+      "title": "Agency for Cultural Affairs",
+      "url": "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/kanji/",
+      "locator": "Jōyō-Kanji (2.136)"
+    },
+    "schrift": {
+      "title": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:Iroha",
+      "locator": "Iroha-Gedicht"
+    },
+    "schnee": {
+      "title": "JMA",
+      "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?block_no=47575&prec_no=31",
+      "locator": "Klimanormalwerte 1991–2020, Aomori"
+    },
+    "ise": {
+      "title": "Jingu Shrine Office",
+      "url": "https://www.isejingu.or.jp/en/",
+      "locator": "Shikinen Sengū"
+    },
+    "kongo": {
+      "title": "Kongō Gumi",
+      "url": "https://www.kongogumi.co.jp/",
+      "locator": "Kongō Gumi, gegr. 578"
+    },
+    "noaa": {
+      "title": "NOAA NCEI",
+      "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+      "locator": "ETOPO 2022"
+    },
+    "usgs": {
+      "title": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/search/",
+      "locator": "Starke Beben seit 1923"
+    }
+  },
+  "voice": [
+    {
+      "id": "v001",
+      "file": "audio/documentary/japan/v001.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.25,
+      "gapAfter": 0,
+      "text": "Im Morgenlicht spiegelt sich der Fuji im stillen Wasser eines Bergsees, als wäre hier seit Jahrhunderten nichts geschehen. Doch nur gut eine Stunde entfernt rauschen Hochgeschwindigkeitszüge im Abstand weniger Minuten durch die Bahnhöfe von Tokio.",
+      "volume": 0.93
+    },
+    {
+      "id": "v002",
+      "file": "audio/documentary/japan/v002.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.94,
+      "gapAfter": 0,
+      "text": "In den Büros dieser Metropole liegt neben vielen Computern bis heute ein kleiner Stempel aus Holz oder Horn. Er ersetzt oft die Unterschrift. Und manches Formular reiste noch vor wenigen Jahren per Fax von Schreibtisch zu Schreibtisch.",
+      "volume": 0.9363
+    },
+    {
+      "id": "v003",
+      "file": "audio/documentary/japan/v003.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.48,
+      "gapAfter": 0,
+      "text": "Am Rand der Hauptstadt liegt tief unter der Erde eine Halle aus Beton, so hoch wie ein Wohnhaus mit acht Stockwerken. Sie wartet auf den Tag, an dem ein Taifun die Flüsse über die Ufer treibt.",
+      "volume": 0.9912
+    },
+    {
+      "id": "v004",
+      "file": "audio/documentary/japan/v004.wav",
+      "status": "ready",
+      "estimatedSeconds": 10.67,
+      "gapAfter": 0,
+      "text": "Und während die Städte wachsen, stehen im ganzen Land rund neun Millionen Wohnungen und Häuser leer. Viele davon liegen in Bergdörfern, in denen abends nur noch wenige Fenster leuchten.",
+      "volume": 0.8787
+    },
+    {
+      "id": "v005",
+      "file": "audio/documentary/japan/v005.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.78,
+      "gapAfter": 0,
+      "text": "Japan wirkt manchmal wie ein Land, das gleichzeitig in der Zukunft und in der Vergangenheit lebt. Leuchtreklamen und Roboter auf der einen Seite, Tempelglocken und uralte Rituale auf der anderen.",
+      "volume": 0.9178
+    },
+    {
+      "id": "v006",
+      "file": "audio/documentary/japan/v006.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.54,
+      "gapAfter": 0,
+      "text": "Wie passt das zusammen, auf einem Archipel, der zu den geologisch unruhigsten Orten der Erde gehört? Die Antwort beginnt tief unter dem Meeresboden und endet in einem kleinen Laden an der Ecke, der niemals schließt.",
+      "volume": 0.8932
+    },
+    {
+      "id": "v007",
+      "file": "audio/documentary/japan/v007.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.406,
+      "gapAfter": 0.12,
+      "text": "Wir reisen vom Feuerring über die Gleise des Shinkansen und die Megacity Tokio bis in die stillen Dörfer der Berge. Und wir schauen, was ein Land zusammenhält, das sich ständig auf die nächste Katastrophe vorbereitet.",
+      "volume": 0.9512
+    },
+    {
+      "id": "v008",
+      "file": "audio/documentary/japan/v008.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.23,
+      "gapAfter": 0,
+      "text": "Auf der Weltkarte sieht Japan aus wie ein schmaler Bogen aus Inseln am westlichen Rand des Pazifiks. Von den Wäldern Hokkaidōs im Norden bis zu den Korallenstränden Okinawas im Süden sind es rund dreitausend Kilometer.",
+      "volume": 1.0135
+    },
+    {
+      "id": "v009",
+      "file": "audio/documentary/japan/v009.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.94,
+      "gapAfter": 0,
+      "text": "Im Süden wachsen Korallen in türkisem Wasser, während der Norden monatelang unter Schnee liegt. Dazwischen liegen die vier großen Hauptinseln Honshū, Hokkaidō, Kyūshū und Shikoku.",
+      "volume": 1.0037,
+      "direction": "Hokkaidō etwa hok-KAI-doh. Honshū etwa HONN-schuu; Kyūshū etwa KJUU-schuu; Shikoku etwa schi-KO-ku."
+    },
+    {
+      "id": "v010",
+      "file": "audio/documentary/japan/v010.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.14,
+      "gapAfter": 0,
+      "text": "Kalte Winde aus Sibirien nehmen über dem Japanischen Meer Feuchtigkeit auf und laden sie an den Bergen als Schnee ab. In der Stadt Aomori im Norden von Honshū fallen so im Mittel mehr als fünfeinhalb Meter Schnee pro Winter.",
+      "volume": 0.9675,
+      "direction": "Aomori etwa a-o-MO-ri."
+    },
+    {
+      "id": "v011",
+      "file": "audio/documentary/japan/v011.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.51,
+      "gapAfter": 0,
+      "text": "Wie viele Inseln es insgesamt sind, wusste allerdings lange niemand ganz genau. Jahrzehntelang nannten Schulbücher sechstausendachthundertzweiundfünfzig Inseln, eine Zählung der Küstenwache aus dem Jahr neunzehnhundertsiebenundachtzig.",
+      "volume": 1.0303
+    },
+    {
+      "id": "v012",
+      "file": "audio/documentary/japan/v012.wav",
+      "status": "ready",
+      "estimatedSeconds": 16.45,
+      "gapAfter": 0,
+      "text": "Zweitausenddreiundzwanzig zählte die Vermessungsbehörde GSI neu, diesmal mit digitalen Karten statt mit Papier und Lineal. Das Ergebnis überraschte selbst Fachleute: vierzehntausendeinhundertfünfundzwanzig Inseln, mehr als doppelt so viele wie bisher.",
+      "volume": 1.0902
+    },
+    {
+      "id": "v013",
+      "file": "audio/documentary/japan/v013.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.68,
+      "gapAfter": 0,
+      "text": "Das Land war nicht gewachsen. Gezählt wurden nun alle natürlichen Eilande mit mindestens hundert Metern Küstenlinie. Viele davon sind kaum mehr als Felsen in der Brandung, auf denen niemand lebt und kaum etwas wächst.",
+      "volume": 0.9961
+    },
+    {
+      "id": "v014",
+      "file": "audio/documentary/japan/v014.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.37,
+      "gapAfter": 0,
+      "text": "Auf den großen Inseln wiederum ist Platz knapp: Rund drei Viertel der Landesfläche bestehen aus Bergen und Hügelland. Die meisten Hänge sind steil und dicht bewaldet, kaum geeignet für Städte, Straßen oder Felder.",
+      "volume": 1.0918
+    },
+    {
+      "id": "v015",
+      "file": "audio/documentary/japan/v015.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.1,
+      "gapAfter": 0,
+      "text": "Felder, Bahnlinien und Dörfer drängen sich deshalb in schmale Täler und auf die wenigen Ebenen an der Küste. Knapp hundertvierundzwanzig Millionen Menschen teilen sich so vergleichsweise wenig nutzbares Land.",
+      "volume": 1.0799
+    },
+    {
+      "id": "v016",
+      "file": "audio/documentary/japan/v016.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.53,
+      "gapAfter": 0,
+      "text": "Die größte zusammenhängende Ebene des Landes ist die Kantō-Ebene. Auf ihr wächst heute der Großraum Tokio. Unter all dem arbeitet die Erde ohne Pause, denn vor Japans Küsten treffen vier tektonische Platten aufeinander.",
+      "volume": 1.0661,
+      "direction": "Kantō etwa KANN-toh."
+    },
+    {
+      "id": "v017",
+      "file": "audio/documentary/japan/v017.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.41,
+      "gapAfter": 0,
+      "text": "Im Osten taucht die Pazifische Platte unter das Land, von Süden schiebt sich die Philippinische Platte heran. In großer Tiefe beginnt das Gestein zu schmelzen. Die Schmelze steigt auf und speist eine lange Kette von Vulkanen.",
+      "volume": 1.1403
+    },
+    {
+      "id": "v018",
+      "file": "audio/documentary/japan/v018.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.08,
+      "gapAfter": 0,
+      "text": "Die Wetterbehörde führt hundertelf aktive Vulkane, das sind rund sieben Prozent aller aktiven Vulkane der Erde. Der bekannteste ist zugleich der höchste Berg des Landes: der Fuji mit dreitausendsiebenhundertsechsundsiebzig Metern.",
+      "volume": 1.1409
+    },
+    {
+      "id": "v019",
+      "file": "audio/documentary/japan/v019.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.84,
+      "gapAfter": 0,
+      "text": "Zuletzt brach er siebzehnhundertsieben aus. Damals rieselte Asche bis auf die Dächer von Edo, dem heutigen Tokio. Seitdem ist es ruhig am Gipfel. Doch Fachleute zählen ihn weiterhin zu den aktiven Vulkanen, die genau beobachtet werden.",
+      "volume": 0.9886
+    },
+    {
+      "id": "v020",
+      "file": "audio/documentary/japan/v020.wav",
+      "status": "ready",
+      "estimatedSeconds": 15.22,
+      "gapAfter": 0,
+      "text": "Noch häufiger als Vulkane melden sich die Erdbeben. In einem gewöhnlichen Jahr registriert die Wetterbehörde rund zweitausend spürbare Erschütterungen. Rund ein Fünftel aller starken Beben der Erde ab Magnitude sechs ereignet sich in und um Japan.",
+      "volume": 0.9594
+    },
+    {
+      "id": "v021",
+      "file": "audio/documentary/japan/v021.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.74,
+      "gapAfter": 0,
+      "text": "Am elften März zweitausendelf riss der Meeresboden vor der Küste von Tōhoku auf, mit einer Magnitude von neun. Der Tsunami traf hunderte Kilometer Küste. Mehr als achtzehntausend Menschen starben oder gelten bis heute als vermisst.",
+      "volume": 0.9748,
+      "direction": "Tōhoku etwa TOH-ho-ku."
+    },
+    {
+      "id": "v022",
+      "file": "audio/documentary/japan/v022.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.58,
+      "gapAfter": 0,
+      "text": "An dieser Küste stehen alte Steintafeln, die schon vor Generationen vor solchen Wellen warnten. Im Dorf Aneyoshi mahnt ein Stein: Baut eure Häuser nicht unterhalb dieser Stelle. Die Häuser oberhalb blieben zweitausendelf verschont.",
+      "volume": 1.0182,
+      "direction": "Aneyoshi etwa a-ne-JO-schi."
+    },
+    {
+      "id": "v023",
+      "file": "audio/documentary/japan/v023.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.848,
+      "gapAfter": 0.12,
+      "text": "Heute schützen neue Deiche, Fluchttürme und Warnsysteme die Küste, oft deutlich höher als vor der Katastrophe. Erdbebenwarnungen erreichen jedes Handy im betroffenen Gebiet, oft Sekunden bevor die starken Wellen eintreffen.",
+      "volume": 1.0726
+    },
+    {
+      "id": "v024",
+      "file": "audio/documentary/japan/v024.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.56,
+      "gapAfter": 0,
+      "text": "Aus jeder großen Katastrophe zog Japan Konsequenzen, vor allem beim Bauen. Seit neunzehnhunderteinundachtzig gilt ein strengerer Standard: Neubauten sollen auch sehr starke Beben überstehen, ohne einzustürzen.",
+      "volume": 0.78
+    },
+    {
+      "id": "v025",
+      "file": "audio/documentary/japan/v025.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.11,
+      "gapAfter": 0,
+      "text": "Beim Beben von Kobe neunzehnhundertfünfundneunzig stürzten vor allem Gebäude ein, die vor diesem Stichtag errichtet worden waren. Heute stehen viele Hochhäuser in Tokio auf Gummilagern, über denen der Boden bei einem Beben hin und her schwingen kann.",
+      "volume": 0.78
+    },
+    {
+      "id": "v026",
+      "file": "audio/documentary/japan/v026.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.86,
+      "gapAfter": 0,
+      "text": "Das Gebäude selbst bleibt dabei erstaunlich ruhig, ähnlich wie ein Glas auf einem Tablett, das man vorsichtig verschiebt. Andere Türme tragen in den oberen Etagen Dämpfer, die gegen die Schwingung arbeiten und ihre Energie schlucken.",
+      "volume": 0.78
+    },
+    {
+      "id": "v027",
+      "file": "audio/documentary/japan/v027.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.11,
+      "gapAfter": 0,
+      "text": "Der Tokyo Skytree, sechshundertvierunddreißig Meter hoch, greift dafür sogar auf ein Prinzip alter Holzpagoden zurück. In seiner Mitte steht ein Betonschaft, der sich getrennt vom Stahlmantel bewegt, wie der zentrale Pfeiler einer Pagode.",
+      "volume": 0.78
+    },
+    {
+      "id": "v028",
+      "file": "audio/documentary/japan/v028.wav",
+      "status": "ready",
+      "estimatedSeconds": 15.72,
+      "gapAfter": 0,
+      "text": "Neben den Beben bringt fast jeder Spätsommer eine zweite Gefahr: Taifune ziehen vom Pazifik heran und bringen gewaltige Regenmengen. Für Tokio ist das besonders heikel. Große Teile des Ostens liegen in flachen Flussniederungen, manche sogar unter dem Meeresspiegel.",
+      "volume": 0.78
+    },
+    {
+      "id": "v029",
+      "file": "audio/documentary/japan/v029.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.926,
+      "gapAfter": 0.12,
+      "text": "Deshalb bauten Ingenieure nördlich der Hauptstadt, unter der Stadt Kasukabe, ein gewaltiges unterirdisches Ableitungssystem. Offiziell heißt es Metropolitan Area Outer Underground Discharge Channel. Bekannt ist es unter dem Namen G-Cans.",
+      "volume": 0.78,
+      "direction": "Kasukabe etwa ka-su-KA-be; G-Cans englisch: dschi-kens."
+    },
+    {
+      "id": "v030",
+      "file": "audio/documentary/japan/v030.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.01,
+      "gapAfter": 0,
+      "text": "Fünf Schächte, jeder rund siebzig Meter tief, nehmen das Hochwasser kleiner Flüsse auf, bevor diese über die Ufer treten. Ein Tunnel von gut sechs Kilometern Länge führt das Wasser dann in eine riesige Halle unter der Erde.",
+      "volume": 0.8508
+    },
+    {
+      "id": "v031",
+      "file": "audio/documentary/japan/v031.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.45,
+      "gapAfter": 0,
+      "text": "Diese Halle ist hundertsiebenundsiebzig Meter lang, fast achtzig Meter breit und mehr als fünfundzwanzig Meter hoch. Neunundfünfzig Pfeiler, jeder rund fünfhundert Tonnen schwer, tragen die Decke und halten das Bauwerk gegen den Auftrieb des Grundwassers.",
+      "volume": 0.8512
+    },
+    {
+      "id": "v032",
+      "file": "audio/documentary/japan/v032.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.84,
+      "gapAfter": 0,
+      "text": "Von dort drücken Pumpen, angetrieben von Gasturbinen aus dem Flugzeugbau, bis zu zweihundert Kubikmeter Wasser pro Sekunde in den Fluss Edogawa. Das entspricht etwa einem Fünfundzwanzig-Meter-Schwimmbecken, in jeder einzelnen Sekunde.",
+      "volume": 0.8214,
+      "direction": "Edogawa etwa e-do-GA-wa."
+    },
+    {
+      "id": "v033",
+      "file": "audio/documentary/japan/v033.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.826,
+      "gapAfter": 0.12,
+      "text": "Seit der Inbetriebnahme sind die Überschwemmungsschäden im Einzugsgebiet deutlich zurückgegangen. Es ist ein Bauwerk, das man fast nie sieht, und das genau dann am meisten leistet, wenn draußen das Unwetter tobt.",
+      "volume": 0.8278
+    },
+    {
+      "id": "v034",
+      "file": "audio/documentary/japan/v034.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.23,
+      "gapAfter": 0,
+      "text": "Ein Land, dessen Boden ständig in Bewegung ist, könnte chaotisch wirken. Doch Japans Alltag läuft oft auf die Minute genau. Nirgendwo zeigt sich das deutlicher als bei der Eisenbahn, und ganz besonders beim Shinkansen.",
+      "volume": 0.9964
+    },
+    {
+      "id": "v035",
+      "file": "audio/documentary/japan/v035.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.71,
+      "gapAfter": 0,
+      "text": "Die Geschichte beginnt an einer alten Handelsstraße, dem Tōkaidō. Er verband Edo, das heutige Tokio, mit Kyoto. Zu Fuß waren Reisende auf dieser Strecke rund zwei Wochen unterwegs.",
+      "volume": 1.06,
+      "direction": "Tōkaidō etwa TOH-kai-doh."
+    },
+    {
+      "id": "v036",
+      "file": "audio/documentary/japan/v036.wav",
+      "status": "ready",
+      "estimatedSeconds": 15.41,
+      "gapAfter": 0,
+      "text": "Neunzehnhundertvierundsechzig fuhr hier der erste Hochgeschwindigkeitszug der Welt, neun Tage vor den Olympischen Spielen in Tokio. Er brauchte von Tokio nach Osaka vier Stunden. Heute schaffen die schnellsten Züge die Strecke in zwei Stunden und einundzwanzig Minuten.",
+      "volume": 1.0545
+    },
+    {
+      "id": "v037",
+      "file": "audio/documentary/japan/v037.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.87,
+      "gapAfter": 0,
+      "text": "Die Nozomi-Züge fahren dabei bis zu zweihundertfünfundachtzig Kilometer pro Stunde, zur Spitzenzeit bis zu zwölfmal pro Stunde und Richtung. Im Norden, auf der Tōhoku-Strecke, erreichen die Züge sogar dreihundertzwanzig Kilometer pro Stunde.",
+      "volume": 1.0856,
+      "direction": "Nozomi etwa no-SO-mi."
+    },
+    {
+      "id": "v038",
+      "file": "audio/documentary/japan/v038.wav",
+      "status": "ready",
+      "estimatedSeconds": 8.81,
+      "gapAfter": 0,
+      "text": "Das Netz reicht inzwischen von Hokkaidō bis in den Süden von Kyūshū. Bemerkenswert ist aber nicht nur das Tempo, sondern vor allem die Zuverlässigkeit.",
+      "volume": 1.0529
+    },
+    {
+      "id": "v039",
+      "file": "audio/documentary/japan/v039.wav",
+      "status": "ready",
+      "estimatedSeconds": 15.33,
+      "gapAfter": 0,
+      "text": "Auf dem Tōkaidō-Shinkansen liegt die durchschnittliche Verspätung pro Zug meist bei etwa einer Minute, Unwetter und Erdbeben eingerechnet. Und seit neunzehnhundertvierundsechzig ist kein Fahrgast bei einer Entgleisung oder einem Zusammenstoß eines Shinkansen ums Leben gekommen.",
+      "volume": 1.0405
+    },
+    {
+      "id": "v040",
+      "file": "audio/documentary/japan/v040.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.7,
+      "gapAfter": 0,
+      "text": "Ein Grund dafür sind eigene Trassen ohne einen einzigen Bahnübergang. Ein anderer ist ein Frühwarnsystem für Erdbeben. Seismometer an der Küste und entlang der Strecken erfassen die ersten, noch schwachen Erdbebenwellen.",
+      "volume": 1.0944
+    },
+    {
+      "id": "v041",
+      "file": "audio/documentary/japan/v041.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.85,
+      "gapAfter": 0,
+      "text": "Bevor die zerstörerischen Wellen eintreffen, schaltet das System den Fahrstrom ab, und die Züge bremsen automatisch. Beim großen Beben von zweitausendelf entgleiste so kein einziger Zug, der mit Fahrgästen unterwegs war.",
+      "volume": 1.1089
+    },
+    {
+      "id": "v042",
+      "file": "audio/documentary/japan/v042.wav",
+      "status": "ready",
+      "estimatedSeconds": 17.59,
+      "gapAfter": 0,
+      "text": "Hinter der Pünktlichkeit stehen viele unscheinbare Abläufe. Lokführer und Schaffner zeigen mit dem Finger auf Signale und sprechen laut aus, was sie sehen. Das wirkt ungewöhnlich, senkt aber nachweislich die Zahl der Fehler. In Tokio reinigen Teams einen ganzen Shinkansen in etwa sieben Minuten.",
+      "volume": 1.068
+    },
+    {
+      "id": "v043",
+      "file": "audio/documentary/japan/v043.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.58,
+      "gapAfter": 0,
+      "text": "Ganz anders als die Schnellstrecken wirken die kleinen Regionalbahnen, die gemächlich an Reisfeldern und Holzbahnhöfen vorbeifahren. Viele dieser Linien verlieren Fahrgäste, weil die Bevölkerung auf dem Land schrumpft. Dieses Thema begegnet uns später noch.",
+      "volume": 1.0706
+    },
+    {
+      "id": "v044",
+      "file": "audio/documentary/japan/v044.wav",
+      "status": "ready",
+      "estimatedSeconds": 15.27,
+      "gapAfter": 0,
+      "text": "Und die Zukunft fährt schon Probe: Zwischen Tokio und Nagoya entsteht eine Magnetschwebebahn, der Chūō-Shinkansen. Ein Testzug erreichte zweitausendfünfzehn sechshundertdrei Kilometer pro Stunde. Das ist bis heute Weltrekord für Schienenfahrzeuge.",
+      "volume": 1.0486,
+      "direction": "Chūō etwa TSCHUU-oh."
+    },
+    {
+      "id": "v045",
+      "file": "audio/documentary/japan/v045.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.81,
+      "gapAfter": 0,
+      "text": "Weil die Tunnel unter den Japanischen Alpen schwierig zu bauen sind, wird die Strecke wohl frühestens in den Dreißigerjahren eröffnet. Schon heute aber hält die Bahn den größten Ballungsraum Japans zusammen: den Großraum Tokio.",
+      "volume": 0.9474
+    },
+    {
+      "id": "v046",
+      "file": "audio/documentary/japan/v046.wav",
+      "status": "ready",
+      "estimatedSeconds": 16.5,
+      "gapAfter": 0,
+      "text": "In Tokio und den drei Nachbarpräfekturen Kanagawa, Saitama und Chiba leben fast siebenunddreißig Millionen Menschen. Lange galt diese Region als größte Stadtregion der Welt. Nach einer neuen Zählmethode der Vereinten Nationen liegen Jakarta und Dhaka inzwischen vorn.",
+      "volume": 0.9309
+    },
+    {
+      "id": "v047",
+      "file": "audio/documentary/japan/v047.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.85,
+      "gapAfter": 0,
+      "text": "An der Größenordnung ändert das wenig. Jeden Morgen strömen Millionen Pendler aus den Vororten in die Zentren. Allein der Bahnhof Shinjuku zählte vor der Pandemie rund dreieinhalb Millionen Fahrgäste am Tag, mehr als jeder andere Bahnhof der Welt.",
+      "volume": 0.9522,
+      "direction": "Shinjuku etwa SCHIN-dschu-ku."
+    },
+    {
+      "id": "v048",
+      "file": "audio/documentary/japan/v048.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.4,
+      "gapAfter": 0,
+      "text": "Trotz dieser Menschenmengen wirkt vieles erstaunlich geordnet. Markierungen auf dem Bahnsteig zeigen genau, wo sich die Türen öffnen. Die Wartenden stellen sich links und rechts davon in Reihen auf und lassen zuerst die Aussteigenden heraus.",
+      "volume": 1.0
+    },
+    {
+      "id": "v049",
+      "file": "audio/documentary/japan/v049.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.28,
+      "gapAfter": 0,
+      "text": "Zur Hauptverkehrszeit helfen in manchen Bahnhöfen Angestellte sogar dabei, die letzten Fahrgäste sanft in die vollen Waggons zu schieben. Was von außen wie Gedränge aussieht, folgt festen Regeln, die fast alle kennen und einhalten.",
+      "volume": 0.9969
+    },
+    {
+      "id": "v050",
+      "file": "audio/documentary/japan/v050.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.66,
+      "gapAfter": 0,
+      "text": "Auffällig ist auch, was auf den Gehwegen fehlt: öffentliche Mülleimer. Trotzdem liegt kaum Abfall herum. Nach dem Giftgasanschlag auf die Tokioter U-Bahn neunzehnhundertfünfundneunzig wurden viele Behälter aus Sicherheitsgründen entfernt.",
+      "volume": 0.983
+    },
+    {
+      "id": "v051",
+      "file": "audio/documentary/japan/v051.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.899,
+      "gapAfter": 0.12,
+      "text": "Seither nehmen die meisten Menschen ihren Abfall einfach mit nach Hause und trennen ihn dort sorgfältig. Viele Gemeinden unterscheiden mehr als ein Dutzend Sorten, jede mit eigenen Abholtagen und genauen Regeln.",
+      "volume": 1.0001
+    },
+    {
+      "id": "v052",
+      "file": "audio/documentary/japan/v052.wav",
+      "status": "ready",
+      "estimatedSeconds": 16.88,
+      "gapAfter": 0,
+      "text": "Wer abends durch Akihabara oder Shibuya läuft, fühlt sich wie in einem Science-Fiction-Film: Leuchtreklamen, Bildschirme, Menschenströme. Akihabara war nach dem Krieg ein Markt für Radioteile. Heute ist das Viertel ein Zentrum für Elektronik, Anime und Videospiele.",
+      "volume": 1.0322,
+      "direction": "Akihabara etwa a-ki-ha-BA-ra."
+    },
+    {
+      "id": "v053",
+      "file": "audio/documentary/japan/v053.wav",
+      "status": "ready",
+      "estimatedSeconds": 8.56,
+      "gapAfter": 0,
+      "text": "Viele Trends, die später um die Welt gehen, tauchen hier zuerst in den Schaufenstern auf. Und an fast jeder Ecke leuchtet ein Getränkeautomat.",
+      "volume": 1.0387
+    },
+    {
+      "id": "v054",
+      "file": "audio/documentary/japan/v054.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.24,
+      "gapAfter": 0,
+      "text": "In ganz Japan stehen knapp vier Millionen Automaten aller Art, gut die Hälfte davon für Getränke. Sie stehen an Bahnsteigen, vor Wohnhäusern und an Landstraßen, wo kilometerweit kein Geschäft zu finden ist.",
+      "volume": 1.0188
+    },
+    {
+      "id": "v055",
+      "file": "audio/documentary/japan/v055.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.15,
+      "gapAfter": 0,
+      "text": "Auch beim Essen übernimmt oft die Technik: In vielen Nudelküchen bestellst und bezahlst du vorher an einem Ticketautomaten. In manchen Restaurants und Hotels rollen inzwischen sogar Roboter mit den Tellern durch den Raum.",
+      "volume": 1.0856
+    },
+    {
+      "id": "v056",
+      "file": "audio/documentary/japan/v056.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.1,
+      "gapAfter": 0,
+      "text": "Doch hinter dieser futuristischen Oberfläche arbeitet vieles erstaunlich analog. Lange spielte das Faxgerät in Behörden, Arztpraxen und kleinen Firmen eine wichtige Rolle, etwa für Bestellungen und Meldungen.",
+      "volume": 1.047
+    },
+    {
+      "id": "v057",
+      "file": "audio/documentary/japan/v057.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.82,
+      "gapAfter": 0,
+      "text": "Als sich während der Pandemie zweitausendzwanzig die Fälle häuften, meldeten Gesundheitsämter Infektionen anfangs noch per Fax. Erst danach kam ein zentrales Online-System, und zweitausendeinundzwanzig gründete der Staat eine eigene Digitalbehörde.",
+      "volume": 1.0801
+    },
+    {
+      "id": "v058",
+      "file": "audio/documentary/japan/v058.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.91,
+      "gapAfter": 0,
+      "text": "Noch zweitausendvierundzwanzig musste diese Behörde mehr als tausend Vorschriften ändern, die Disketten oder CDs für Anträge verlangten. Das zeigt, wie lange bewährte Abläufe in Japan bestehen bleiben, auch wenn die Technik längst weiter ist.",
+      "volume": 1.0974
+    },
+    {
+      "id": "v059",
+      "file": "audio/documentary/japan/v059.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.93,
+      "gapAfter": 0,
+      "text": "Das bekannteste Beispiel ist der Hanko, ein persönlicher Namensstempel, meist in roter Tusche abgedrückt. Bei Verträgen, Bankkonten oder Paketen ersetzte er jahrzehntelang die Unterschrift.",
+      "volume": 1.0846,
+      "direction": "Hanko etwa HANN-ko."
+    },
+    {
+      "id": "v060",
+      "file": "audio/documentary/japan/v060.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.96,
+      "gapAfter": 0,
+      "text": "Zweitausendzwanzig strich die Regierung die Stempelpflicht für fast alle Verwaltungsverfahren. Im Alltag verschwindet der Hanko trotzdem nur langsam. Für viele gehört er einfach dazu, wie ein Schlüssel oder ein Ausweis.",
+      "volume": 1.1403
+    },
+    {
+      "id": "v061",
+      "file": "audio/documentary/japan/v061.wav",
+      "status": "ready",
+      "estimatedSeconds": 15.54,
+      "gapAfter": 0,
+      "text": "Ähnlich ist es beim Bezahlen. Lange zahlten die meisten Menschen in Japan fast alles bar, oft mit Geldbörsen voller Münzen. Zweitausendvierundzwanzig lag der Anteil bargeldloser Zahlungen erstmals über vierzig Prozent, bei zweiundvierzig Komma acht Prozent.",
+      "volume": 1.123
+    },
+    {
+      "id": "v062",
+      "file": "audio/documentary/japan/v062.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.55,
+      "gapAfter": 0,
+      "text": "Doch gerade kleine Gaststätten, Tempel und Marktstände nehmen oft nur Scheine und Münzen. Viele schätzen Bargeld als verlässlich, auch in einem Land, in dem nach einem Erdbeben schnell einmal der Strom ausfällt.",
+      "volume": 1.1552
+    },
+    {
+      "id": "v063",
+      "file": "audio/documentary/japan/v063.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.63,
+      "gapAfter": 0,
+      "text": "Neben der Technik prägt ein dichtes Netz ungeschriebener Regeln das Leben auf engem Raum. In Zügen wird kaum telefoniert, Handys bleiben auf lautlos, und Gespräche werden leise geführt.",
+      "volume": 0.9338
+    },
+    {
+      "id": "v064",
+      "file": "audio/documentary/japan/v064.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.64,
+      "gapAfter": 0,
+      "text": "Viele vermeiden es auch, im Gehen zu essen. Stattdessen bleibt man kurz neben dem Automaten oder dem Imbissstand stehen. Solche Regeln stehen in keinem Gesetz. Sie wirken, weil fast alle davon ausgehen, dass sich auch die anderen daran halten.",
+      "volume": 0.8963
+    },
+    {
+      "id": "v065",
+      "file": "audio/documentary/japan/v065.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.65,
+      "gapAfter": 0,
+      "text": "Mitten zwischen den Hochhäusern stehen Schreine und Tempel, oft seit Jahrhunderten an derselben Stelle. Der Sensō-ji in Asakusa gilt als ältester Tempel Tokios. Nach der Überlieferung wurde er im siebten Jahrhundert gegründet.",
+      "volume": 1.0123,
+      "direction": "Sensō-ji etwa SEN-soh-dschi; Asakusa etwa a-SAK-sa."
+    },
+    {
+      "id": "v066",
+      "file": "audio/documentary/japan/v066.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.407,
+      "gapAfter": 0.12,
+      "text": "Vor einem Schrein verbeugst du dich zweimal, klatschst zweimal in die Hände und verbeugst dich noch einmal. Selbst Menschen, die sich nicht als religiös bezeichnen, besuchen zu Neujahr einen Schrein und ziehen ein Orakel aus Papier.",
+      "volume": 1.0619
+    },
+    {
+      "id": "v067",
+      "file": "audio/documentary/japan/v067.wav",
+      "status": "ready",
+      "estimatedSeconds": 15.25,
+      "gapAfter": 0,
+      "text": "Hinter Neonlicht und Hochgeschwindigkeitszügen verändert sich Japan in einem Tempo, das man auf den Straßen kaum sieht. Zweitausendacht erreichte die Bevölkerung mit rund hundertachtundzwanzig Millionen Menschen ihren Höchststand. Seitdem schrumpft sie.",
+      "volume": 0.812
+    },
+    {
+      "id": "v068",
+      "file": "audio/documentary/japan/v068.wav",
+      "status": "ready",
+      "estimatedSeconds": 16.53,
+      "gapAfter": 0,
+      "text": "Zweitausendvierundzwanzig kamen nur noch rund sechshundertsechsundachtzigtausend Kinder mit japanischer Staatsangehörigkeit zur Welt, so wenige wie nie seit Beginn der Statistik. Gleichzeitig werden die Menschen sehr alt. Fast drei von zehn Einwohnern sind fünfundsechzig Jahre oder älter.",
+      "volume": 0.9135
+    },
+    {
+      "id": "v069",
+      "file": "audio/documentary/japan/v069.wav",
+      "status": "ready",
+      "estimatedSeconds": 9.1,
+      "gapAfter": 0,
+      "text": "Das ist der höchste Anteil unter allen Ländern mit mehr als hunderttausend Einwohnern. Und fast hunderttausend Menschen in Japan sind inzwischen hundert Jahre oder älter.",
+      "volume": 0.8685
+    },
+    {
+      "id": "v070",
+      "file": "audio/documentary/japan/v070.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.86,
+      "gapAfter": 0,
+      "text": "Weniger Kinder, mehr Ältere: Das verändert ganze Regionen. Junge Menschen ziehen für Studium und Arbeit in die großen Städte. Zurück bleiben Dörfer, in denen Schulen schließen und Busse nur noch selten fahren.",
+      "volume": 0.8698
+    },
+    {
+      "id": "v071",
+      "file": "audio/documentary/japan/v071.wav",
+      "status": "ready",
+      "estimatedSeconds": 18.5,
+      "gapAfter": 0,
+      "text": "Bis zum Jahr zweitausendvierzig könnten in der Pflege nach Schätzungen des Gesundheitsministeriums rund fünfhundertsiebzigtausend Fachkräfte fehlen. Lange setzte Japan kaum auf Einwanderung. Inzwischen leben aber fast dreikommaacht Millionen ausländische Staatsangehörige im Land, so viele wie nie zuvor.",
+      "volume": 0.8934
+    },
+    {
+      "id": "v072",
+      "file": "audio/documentary/japan/v072.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.188,
+      "gapAfter": 0.12,
+      "text": "Viele arbeiten in der Pflege, in Fabriken, auf dem Bau oder in Konbini, wo Personal besonders knapp ist. Die sichtbarste Folge des Wandels aber sind leere Häuser, auf Japanisch Akiya.",
+      "volume": 0.8654,
+      "direction": "Akiya etwa A-ki-ja. Konbini etwa KON-bi-ni."
+    },
+    {
+      "id": "v073",
+      "file": "audio/documentary/japan/v073.wav",
+      "status": "ready",
+      "estimatedSeconds": 15.39,
+      "gapAfter": 0,
+      "text": "Laut der großen Wohnungserhebung des Statistikamts standen zweitausenddreiundzwanzig rund neun Millionen Wohnungen und Häuser leer. Das ist fast jede siebte Wohnung im Land. Ein Teil davon sind Ferienhäuser oder Wohnungen, die gerade zur Miete angeboten werden.",
+      "volume": 0.937
+    },
+    {
+      "id": "v074",
+      "file": "audio/documentary/japan/v074.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.35,
+      "gapAfter": 0,
+      "text": "Doch rund dreikommaneun Millionen stehen leer, ohne dass sie vermietet, verkauft oder als Zweitwohnung genutzt werden. Warum verfällt so ein Haus, statt verkauft zu werden? Oft erben Kinder das Elternhaus, leben aber längst in der Stadt.",
+      "volume": 1.0168
+    },
+    {
+      "id": "v075",
+      "file": "audio/documentary/japan/v075.wav",
+      "status": "ready",
+      "estimatedSeconds": 15.08,
+      "gapAfter": 0,
+      "text": "Ein Abriss kostet Geld, und auf einem bebauten Grundstück fällt die Grundsteuer oft deutlich niedriger aus als auf einem leeren. Viele alte Holzhäuser gelten zudem als schwer verkäuflich, weil Käuferinnen und Käufer in Japan traditionell Neubauten bevorzugen.",
+      "volume": 1.0
+    },
+    {
+      "id": "v076",
+      "file": "audio/documentary/japan/v076.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.86,
+      "gapAfter": 0,
+      "text": "Seit zweitausendfünfzehn dürfen Gemeinden besonders verfallene Häuser offiziell als Gefahr einstufen. Dann entfällt der Steuervorteil, und im äußersten Fall lässt die Gemeinde das Haus auf Kosten der Eigentümer abreißen.",
+      "volume": 1.0415
+    },
+    {
+      "id": "v077",
+      "file": "audio/documentary/japan/v077.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.93,
+      "gapAfter": 0,
+      "text": "Gemeinden sammeln solche Häuser deshalb in sogenannten Akiya-Banken und geben sie teils für sehr wenig Geld ab. Manche Familien ziehen tatsächlich aufs Land, renovieren ein altes Bauernhaus und eröffnen dort eine Pension oder ein Café.",
+      "volume": 1.0107
+    },
+    {
+      "id": "v078",
+      "file": "audio/documentary/japan/v078.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.36,
+      "gapAfter": 0,
+      "text": "Andere Dörfer setzen auf ihre Feste, damit die Gemeinschaft erhalten bleibt, auch wenn viele Mitwirkende längst in der Stadt wohnen. Wo Menschen fehlen, springt die Technik ein. Fabriken automatisieren ihre Produktion seit Jahrzehnten konsequent.",
+      "volume": 0.9745
+    },
+    {
+      "id": "v079",
+      "file": "audio/documentary/japan/v079.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.41,
+      "gapAfter": 0,
+      "text": "Japan zählt weltweit zu den Ländern mit den meisten Industrierobotern im Verhältnis zur Zahl der Beschäftigten. Im Supermarkt scannen Kundinnen und Kunden ihre Einkäufe zunehmend selbst, und in Pflegeheimen werden Roboter getestet, die beim Heben helfen.",
+      "volume": 0.9988
+    },
+    {
+      "id": "v080",
+      "file": "audio/documentary/japan/v080.wav",
+      "status": "ready",
+      "estimatedSeconds": 15.029,
+      "gapAfter": 0.12,
+      "text": "Die alternde Gesellschaft macht Japan damit zu einer Art Labor für Lösungen, die andere Länder bald ebenfalls brauchen könnten. Auch Deutschland altert, nur ein paar Jahre später. Was in Japan heute ausprobiert wird, kann also auch für uns lehrreich sein.",
+      "volume": 1.0508
+    },
+    {
+      "id": "v081",
+      "file": "audio/documentary/japan/v081.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.01,
+      "gapAfter": 0,
+      "text": "Wenn du verstehen willst, wie dieser Alltag trotz allem so reibungslos läuft, dann geh nachts in einen Konbini. Mehr als fünfundfünfzigtausend dieser Nachbarschaftsläden gibt es im Land, die meisten sind rund um die Uhr geöffnet.",
+      "volume": 0.9505
+    },
+    {
+      "id": "v082",
+      "file": "audio/documentary/japan/v082.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.78,
+      "gapAfter": 0,
+      "text": "Das Vorbild kam aus Amerika: Der erste Laden einer großen Kette öffnete neunzehnhundertvierundsiebzig in Tokio. Inzwischen hat sich das Verhältnis umgekehrt. Die Muttergesellschaft von 7-Eleven gehört heute einem japanischen Konzern.",
+      "volume": 0.9983
+    },
+    {
+      "id": "v083",
+      "file": "audio/documentary/japan/v083.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.13,
+      "gapAfter": 0,
+      "text": "Hier bekommst du frische Reisbällchen, Bento-Boxen und heißen Kaffee, zu jeder Uhrzeit. Du kannst aber auch Strom- und Steuerrechnungen bezahlen, Pakete verschicken, Konzertkarten abholen oder Dokumente ausdrucken.",
+      "volume": 1.0536
+    },
+    {
+      "id": "v084",
+      "file": "audio/documentary/japan/v084.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.16,
+      "gapAfter": 0,
+      "text": "Mit der persönlichen My-Number-Karte druckst du in vielen Filialen sogar amtliche Bescheinigungen aus, etwa eine Meldebescheinigung. Damit übernimmt der Laden an der Ecke Aufgaben, für die man in Deutschland oft noch einen Termin auf dem Amt braucht.",
+      "volume": 1.0107
+    },
+    {
+      "id": "v085",
+      "file": "audio/documentary/japan/v085.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.86,
+      "gapAfter": 0,
+      "text": "Nach schweren Erdbeben zeigt sich, wie wichtig dieses Netz ist. Seit zweitausendsiebzehn sind die großen Konbini-Ketten offiziell in den Katastrophenschutz eingebunden und liefern im Notfall Wasser und Lebensmittel.",
+      "volume": 1.0331
+    },
+    {
+      "id": "v086",
+      "file": "audio/documentary/japan/v086.wav",
+      "status": "ready",
+      "estimatedSeconds": 9.99,
+      "gapAfter": 0,
+      "text": "Ein ganz anderes Netz begegnet dir auf jedem Schild: die japanische Schrift. Im Alltag mischen sich drei eigene Schriftsysteme, oft in einem einzigen Satz.",
+      "volume": 1.0305
+    },
+    {
+      "id": "v087",
+      "file": "audio/documentary/japan/v087.wav",
+      "status": "ready",
+      "estimatedSeconds": 17.65,
+      "gapAfter": 0,
+      "text": "Kanji kamen einst aus China. Jedes Zeichen trägt eine Bedeutung, und für den Alltag empfiehlt der Staat zweitausendeinhundertsechsunddreißig davon. Dazu kommen zwei Silbenschriften mit je sechsundvierzig Grundzeichen: Hiragana für grammatische Endungen und Katakana vor allem für Fremdwörter.",
+      "volume": 1.0583,
+      "direction": "Kanji etwa KANN-dschi."
+    },
+    {
+      "id": "v088",
+      "file": "audio/documentary/japan/v088.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.99,
+      "gapAfter": 0,
+      "text": "Das Wort Konbini selbst schreibt man in Katakana. Es ist eine Verkürzung des englischen Ausdrucks Convenience Store. Und lateinische Buchstaben, auf Japanisch Rōmaji, tauchen auf Bahnhofsschildern, in der Werbung und auf jeder Tastatur auf.",
+      "volume": 1.0533,
+      "direction": "Rōmaji etwa ROH-ma-dschi."
+    },
+    {
+      "id": "v089",
+      "file": "audio/documentary/japan/v089.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.77,
+      "gapAfter": 0,
+      "text": "Wie eng Bewahren und Erneuern hier zusammenhängen, zeigt sich besonders in Ise, am wichtigsten Heiligtum des Shintō. Alle zwanzig Jahre wird der innere Schrein vollständig neu gebaut, direkt neben dem alten Platz, zuletzt zweitausenddreizehn.",
+      "volume": 1.0233,
+      "direction": "Ise etwa I-se; Shintō etwa SCHIN-toh."
+    },
+    {
+      "id": "v090",
+      "file": "audio/documentary/japan/v090.wav",
+      "status": "ready",
+      "estimatedSeconds": 11.48,
+      "gapAfter": 0,
+      "text": "Seit rund dreizehnhundert Jahren geben Zimmerleute so ihr Wissen von Generation zu Generation weiter. Das Gebäude ist neu, und doch hat es dieselbe Form wie vor Jahrhunderten.",
+      "volume": 1.0796
+    },
+    {
+      "id": "v091",
+      "file": "audio/documentary/japan/v091.wav",
+      "status": "ready",
+      "estimatedSeconds": 17.66,
+      "gapAfter": 0,
+      "text": "Auch in der Wirtschaft zeigt sich dieser lange Atem. Das Bauunternehmen Kongō Gumi wurde im Jahr fünfhundertachtundsiebzig gegründet, um einen Tempel in Osaka zu errichten. Es gilt als eines der ältesten Unternehmen der Welt und baut bis heute Tempel, inzwischen als Teil eines größeren Konzerns.",
+      "volume": 0.9957,
+      "direction": "Kongō Gumi etwa KON-goh GU-mi."
+    },
+    {
+      "id": "v092",
+      "file": "audio/documentary/japan/v092.wav",
+      "status": "ready",
+      "estimatedSeconds": 13.34,
+      "gapAfter": 0,
+      "text": "Und dann ist da Kintsugi: Zerbrochene Keramik wird mit Urushi-Lack geklebt, und die Bruchlinien werden mit Goldpulver betont. Statt den Schaden zu verstecken, wird er zu einem sichtbaren Teil der Geschichte des Gegenstands.",
+      "volume": 0.9612,
+      "direction": "Kintsugi etwa kin-TSU-gi; Urushi etwa u-RU-schi."
+    },
+    {
+      "id": "v093",
+      "file": "audio/documentary/japan/v093.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.622,
+      "gapAfter": 0.12,
+      "text": "Vielleicht beschreibt kaum ein Bild Japan besser: ein Land, das nach jedem Beben, jedem Tsunami und jedem Taifun wieder aufbaut. Nicht, indem es die Risse leugnet, sondern indem es aus ihnen lernt.",
+      "volume": 0.8712
+    },
+    {
+      "id": "v094",
+      "file": "audio/documentary/japan/v094.wav",
+      "status": "ready",
+      "estimatedSeconds": 15.98,
+      "gapAfter": 0,
+      "text": "Hochgeschwindigkeitszüge und Holzstempel, Flutkathedralen unter der Erde und leere Bauernhäuser in den Bergen: Das alles ist Japan. Was so widersprüchlich wirkt, hat einen gemeinsamen Ursprung: das Leben auf einem Boden, der niemals ganz zur Ruhe kommt.",
+      "volume": 0.8865
+    },
+    {
+      "id": "v095",
+      "file": "audio/documentary/japan/v095.wav",
+      "status": "ready",
+      "estimatedSeconds": 12.67,
+      "gapAfter": 0,
+      "text": "Dieser Boden hat eine Gesellschaft geformt, die vorausplant, Regeln ernst nimmt und lieber bewahrt, was sich bewährt hat. Gleichzeitig zwingt der demografische Wandel das Land, sich schneller zu erneuern als je zuvor.",
+      "volume": 0.9301
+    },
+    {
+      "id": "v096",
+      "file": "audio/documentary/japan/v096.wav",
+      "status": "ready",
+      "estimatedSeconds": 14.269,
+      "gapAfter": 0,
+      "text": "Welche Eigenheit Japans überrascht dich am meisten: der Shinkansen, die Konbini oder der Hanko neben dem Laptop? Schreib es in die Kommentare. Wenn du weiter mit uns auf die Weltkarte schauen willst, abonniere WeltKompass. Bis zur nächsten Reise.",
+      "volume": 0.8667
+    }
+  ],
+  "shots": [
+    {
+      "id": "s001",
+      "cue": "v001",
+      "range": [
+        0,
+        0.50807
+      ],
+      "kind": "clip",
+      "asset": "v-px129122",
+      "clipFrom": 0.3
+    },
+    {
+      "id": "s002",
+      "cue": "v001",
+      "range": [
+        0.50807,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px48589",
+      "clipFrom": 0.3,
+      "rate": 0.804
+    },
+    {
+      "id": "s003",
+      "cue": "v002",
+      "range": [
+        0,
+        0.49426
+      ],
+      "kind": "clip",
+      "asset": "v-px213815",
+      "clipFrom": 0.3,
+      "rate": 0.758
+    },
+    {
+      "id": "s004",
+      "cue": "v002",
+      "range": [
+        0.49426,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px304115",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v002-2"
+      },
+      "params": {
+        "title": "Ein persönlicher Hanko",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.3
+    },
+    {
+      "id": "s005",
+      "cue": "v003",
+      "range": [
+        0,
+        0.64547
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px163655",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v003-1"
+      },
+      "params": {
+        "title": "Die Säulenhalle von G-Cans",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.3,
+      "rate": 0.742
+    },
+    {
+      "id": "s006",
+      "cue": "v003",
+      "range": [
+        0.64547,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px214942",
+      "clipFrom": 0.3,
+      "rate": 0.737
+    },
+    {
+      "id": "s007",
+      "cue": "v004",
+      "range": [
+        0,
+        0.55389
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px260384",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "akiya"
+      ],
+      "params": {
+        "value": "≈ 9 Mio.",
+        "label": "Leerstehende Wohnungen und Häuser · 2023",
+        "side": "left"
+      },
+      "clipFrom": 0.3,
+      "rate": 0.963
+    },
+    {
+      "id": "s008",
+      "cue": "v004",
+      "range": [
+        0.55389,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px266006",
+      "clipFrom": 0.3,
+      "rate": 0.724
+    },
+    {
+      "id": "s009",
+      "cue": "v005",
+      "range": [
+        0,
+        0.53311
+      ],
+      "kind": "clip",
+      "asset": "v-px42087",
+      "clipFrom": 0.3
+    },
+    {
+      "id": "s010",
+      "cue": "v005",
+      "range": [
+        0.53311,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px153086",
+      "clipFrom": 0.3,
+      "rate": 0.98
+    },
+    {
+      "id": "s011",
+      "cue": "v006",
+      "range": [
+        0,
+        0.49123
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-japan",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          138.25,
+          36.2
+        ],
+        "name": "Japan",
+        "pitch": 40,
+        "from": [
+          138.25,
+          36.2
+        ],
+        "wide": true,
+        "title": "Japan"
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s012",
+      "cue": "v006",
+      "range": [
+        0.49123,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px356866",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v006-2"
+      },
+      "params": {
+        "title": "Ein Konbini bei Nacht",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.3,
+      "rate": 0.851
+    },
+    {
+      "id": "s013",
+      "cue": "v007",
+      "range": [
+        0,
+        0.53522
+      ],
+      "kind": "clip",
+      "asset": "v-px129122",
+      "clipFrom": 11.33
+    },
+    {
+      "id": "s014",
+      "cue": "v007",
+      "range": [
+        0.53522,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px189286",
+      "clipFrom": 0.3,
+      "rate": 0.767
+    },
+    {
+      "id": "s015",
+      "cue": "v008",
+      "range": [
+        0,
+        0.46561
+      ],
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bg": "v-px110743",
+      "bgDim": 0.3,
+      "chapterMark": "Kapitel 1: Leben auf dem Feuerring",
+      "params": {
+        "kicker": "KAPITEL 1",
+        "title": "Leben auf dem Feuerring",
+        "subtitle": "Ein Archipel auf vier Erdplatten",
+        "place": "WELTKOMPASS / JAPAN"
+      },
+      "clipFrom": 0.3
+    },
+    {
+      "id": "s016",
+      "cue": "v008",
+      "range": [
+        0.46561,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-japan",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          142.8,
+          43.4
+        ],
+        "name": "Hokkaidō",
+        "pitch": 40
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s017",
+      "cue": "v009",
+      "range": [
+        0,
+        0.50503
+      ],
+      "kind": "clip",
+      "asset": "v-px226564",
+      "clipFrom": 0.3
+    },
+    {
+      "id": "s018",
+      "cue": "v009",
+      "range": [
+        0.50503,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-japan",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          138.0,
+          36.4
+        ],
+        "name": "Honshū",
+        "pitch": 40
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s019",
+      "cue": "v010",
+      "range": [
+        0,
+        0.55516
+      ],
+      "kind": "clip",
+      "asset": "v-px266006",
+      "clipFrom": 4.97,
+      "rate": 0.724
+    },
+    {
+      "id": "s020",
+      "cue": "v010",
+      "range": [
+        0.55516,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px303073",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "schnee"
+      ],
+      "params": {
+        "value": "5,67 m",
+        "label": "Mittlerer Schneefall pro Jahr in Aomori · JMA",
+        "side": "right"
+      },
+      "clipFrom": 0.3,
+      "rate": 0.741
+    },
+    {
+      "id": "s021",
+      "cue": "v011",
+      "range": [
+        0,
+        0.3812
+      ],
+      "kind": "document",
+      "asset": "d-v011-1",
+      "sourceIds": [
+        "ino"
+      ],
+      "showCredit": true,
+      "region": [
+        0.08,
+        0.14,
+        0.84,
+        0.3
+      ],
+      "highlight": "scan",
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Inō Tadatakas Küstenkarte Japans, 1821"
+        }
+      ]
+    },
+    {
+      "id": "s022",
+      "cue": "v011",
+      "range": [
+        0.3812,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px110743",
+      "clipFrom": 7.85
+    },
+    {
+      "id": "s023",
+      "cue": "v012",
+      "range": [
+        0,
+        0.50578
+      ],
+      "kind": "clip",
+      "asset": "v-px214942",
+      "clipFrom": 4.52,
+      "rate": 0.737
+    },
+    {
+      "id": "s024",
+      "cue": "v012",
+      "range": [
+        0.50578,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px226564",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "inseln"
+      ],
+      "params": {
+        "value": "14.125",
+        "label": "Inseln Japans · neue Zählung 2023",
+        "side": "right"
+      },
+      "clipFrom": 17.45
+    },
+    {
+      "id": "s025",
+      "cue": "v013",
+      "range": [
+        0,
+        0.58281
+      ],
+      "kind": "clip",
+      "asset": "v-px189286",
+      "clipFrom": 6.05,
+      "rate": 0.767
+    },
+    {
+      "id": "s026",
+      "cue": "v013",
+      "range": [
+        0.58281,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px214942",
+      "clipFrom": 11.88,
+      "rate": 0.737
+    },
+    {
+      "id": "s027",
+      "cue": "v014",
+      "range": [
+        0,
+        0.5632
+      ],
+      "kind": "clip",
+      "asset": "v-px370500",
+      "clipFrom": 0.3
+    },
+    {
+      "id": "s028",
+      "cue": "v014",
+      "range": [
+        0.5632,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px257186",
+      "clipFrom": 0.3
+    },
+    {
+      "id": "s029",
+      "cue": "v015",
+      "range": [
+        0,
+        0.56198
+      ],
+      "kind": "clip",
+      "asset": "v-px303073",
+      "clipFrom": 6.19,
+      "rate": 0.741
+    },
+    {
+      "id": "s030",
+      "cue": "v015",
+      "range": [
+        0.56198,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px235285",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "bevoelkerung"
+      ],
+      "params": {
+        "value": "≈ 124 Mio.",
+        "label": "Einwohner Japans · Oktober 2024",
+        "side": "right"
+      },
+      "clipFrom": 0.3,
+      "rate": 0.903
+    },
+    {
+      "id": "s031",
+      "cue": "v016",
+      "range": [
+        0,
+        0.51755
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-japan",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          139.7,
+          35.9
+        ],
+        "name": "Kantō-Ebene",
+        "pitch": 40
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s032",
+      "cue": "v016",
+      "range": [
+        0.51755,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-japan",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          143.2,
+          38.3
+        ],
+        "name": "Japangraben",
+        "pitch": 40,
+        "seismic": true
+      },
+      "sourceIds": [
+        "usgs"
+      ]
+    },
+    {
+      "id": "s033",
+      "cue": "v017",
+      "range": [
+        0,
+        0.48397
+      ],
+      "kind": "clip",
+      "asset": "v-px110743",
+      "clipFrom": 17.6
+    },
+    {
+      "id": "s034",
+      "cue": "v017",
+      "range": [
+        0.48397,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px30142",
+      "clipFrom": 0.3
+    },
+    {
+      "id": "s035",
+      "cue": "v018",
+      "range": [
+        0,
+        0.50284
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px370500",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "vulkane"
+      ],
+      "params": {
+        "value": "111",
+        "label": "Aktive Vulkane in Japan · JMA",
+        "side": "left"
+      },
+      "clipFrom": 9.61
+    },
+    {
+      "id": "s036",
+      "cue": "v018",
+      "range": [
+        0.50284,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px257186",
+      "clipFrom": 10.48
+    },
+    {
+      "id": "s037",
+      "cue": "v019",
+      "range": [
+        0,
+        0.50135
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px111801",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v019-1"
+      },
+      "params": {
+        "title": "Hokusai: Fuji bei klarem Morgen",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 0.3
+    },
+    {
+      "id": "s038",
+      "cue": "v019",
+      "range": [
+        0.50135,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px129122",
+      "clipFrom": 21.41
+    },
+    {
+      "id": "s039",
+      "cue": "v020",
+      "range": [
+        0,
+        0.23784
+      ],
+      "kind": "clip",
+      "asset": "v-px130680",
+      "clipFrom": 0.3,
+      "rate": 0.725
+    },
+    {
+      "id": "s040",
+      "cue": "v020",
+      "range": [
+        0.23784,
+        0.58213
+      ],
+      "kind": "clip",
+      "asset": "v-px174787",
+      "clipFrom": 0.3,
+      "rate": 0.78
+    },
+    {
+      "id": "s041",
+      "cue": "v020",
+      "range": [
+        0.58213,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px30142",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "beben"
+      ],
+      "params": {
+        "value": "18,5 %",
+        "label": "Anteil weltweit ab Magnitude 6 · 2004–2013",
+        "side": "left"
+      },
+      "clipFrom": 21.28
+    },
+    {
+      "id": "s042",
+      "cue": "v021",
+      "range": [
+        0,
+        0.47218
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-japan",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          142.37,
+          38.3
+        ],
+        "name": "Tōhoku-Küste",
+        "pitch": 40
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s043",
+      "cue": "v021",
+      "range": [
+        0.47218,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px110743",
+      "clipFrom": 25.48
+    },
+    {
+      "id": "s044",
+      "cue": "v022",
+      "range": [
+        0,
+        0.41564
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px214942",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v022-1"
+      },
+      "params": {
+        "title": "Tsunami-Stein in Aneyoshi",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 17.0,
+      "rate": 0.737
+    },
+    {
+      "id": "s045",
+      "cue": "v022",
+      "range": [
+        0.41564,
+        0.63786
+      ],
+      "kind": "clip",
+      "asset": "v-px111801",
+      "clipFrom": 12.85
+    },
+    {
+      "id": "s046",
+      "cue": "v022",
+      "range": [
+        0.63786,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px110743",
+      "clipFrom": 34.65
+    },
+    {
+      "id": "s047",
+      "cue": "v023",
+      "range": [
+        0,
+        0.54449
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px189286",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v023-1"
+      },
+      "params": {
+        "title": "Küstenschutz in Miyagi",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 12.95,
+      "rate": 0.767
+    },
+    {
+      "id": "s048",
+      "cue": "v023",
+      "range": [
+        0.54449,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px243075",
+      "clipFrom": 0.3,
+      "rate": 0.765
+    },
+    {
+      "id": "s049",
+      "cue": "v024",
+      "range": [
+        0,
+        0.39968
+      ],
+      "kind": "clip",
+      "asset": "v-px143366",
+      "clipFrom": 0.3,
+      "rate": 0.722
+    },
+    {
+      "id": "s050",
+      "cue": "v024",
+      "range": [
+        0.39968,
+        1
+      ],
+      "sourceIds": [
+        "bauen"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "1981",
+          "label": "Neuer Standard für alle Neubauten"
+        },
+        {
+          "date": "1995",
+          "label": "Kobe-Beben trifft vor allem ältere Bauten"
+        },
+        {
+          "date": "2000",
+          "label": "Strengere Regeln für Holzhäuser"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Japans Erdbebenregeln"
+        }
+      ]
+    },
+    {
+      "id": "s051",
+      "cue": "v025",
+      "range": [
+        0,
+        0.54767
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px163655",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v025-1"
+      },
+      "params": {
+        "title": "Kobe nach dem Beben von 1995",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 7.02,
+      "rate": 0.742
+    },
+    {
+      "id": "s052",
+      "cue": "v025",
+      "range": [
+        0.54767,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px236768",
+      "clipFrom": 0.3,
+      "rate": 0.925
+    },
+    {
+      "id": "s053",
+      "cue": "v026",
+      "range": [
+        0,
+        0.24339
+      ],
+      "kind": "clip",
+      "asset": "v-px243075",
+      "clipFrom": 6.45,
+      "rate": 0.765
+    },
+    {
+      "id": "s054",
+      "cue": "v026",
+      "range": [
+        0.24339,
+        0.5591
+      ],
+      "kind": "clip",
+      "asset": "v-px213815",
+      "clipFrom": 6.75,
+      "rate": 0.758
+    },
+    {
+      "id": "s055",
+      "cue": "v026",
+      "range": [
+        0.5591,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px143366",
+      "clipFrom": 5.14,
+      "rate": 0.722
+    },
+    {
+      "id": "s056",
+      "cue": "v027",
+      "range": [
+        0,
+        0.54233
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px256109",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "skytree"
+      ],
+      "params": {
+        "value": "634 m",
+        "label": "Höhe des Tokyo Skytree",
+        "side": "right"
+      },
+      "clipFrom": 0.3,
+      "rate": 0.72
+    },
+    {
+      "id": "s057",
+      "cue": "v027",
+      "range": [
+        0.54233,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px153086",
+      "clipFrom": 6.99,
+      "rate": 0.98
+    },
+    {
+      "id": "s058",
+      "cue": "v028",
+      "range": [
+        0,
+        0.55216
+      ],
+      "kind": "clip",
+      "asset": "v-px189286",
+      "clipFrom": 19.97,
+      "rate": 0.767
+    },
+    {
+      "id": "s059",
+      "cue": "v028",
+      "range": [
+        0.55216,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-japan",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          139.86,
+          35.68
+        ],
+        "name": "Ost-Tokio",
+        "pitch": 40
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s060",
+      "cue": "v029",
+      "range": [
+        0,
+        0.48373
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-japan",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          139.75,
+          35.98
+        ],
+        "name": "Kasukabe",
+        "pitch": 40
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s061",
+      "cue": "v029",
+      "range": [
+        0.48373,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px257186",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v029-2"
+      },
+      "params": {
+        "title": "Schacht des G-Cans-Systems",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 21.83
+    },
+    {
+      "id": "s062",
+      "cue": "v030",
+      "range": [
+        0,
+        0.22905
+      ],
+      "kind": "clip",
+      "asset": "v-px214942",
+      "clipFrom": 22.68,
+      "rate": 0.737
+    },
+    {
+      "id": "s063",
+      "cue": "v030",
+      "range": [
+        0.22905,
+        0.58109
+      ],
+      "kind": "clip",
+      "asset": "v-px111801",
+      "clipFrom": 21.2
+    },
+    {
+      "id": "s064",
+      "cue": "v030",
+      "range": [
+        0.58109,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px380567",
+      "clipFrom": 0.3,
+      "rate": 0.738
+    },
+    {
+      "id": "s065",
+      "cue": "v031",
+      "range": [
+        0,
+        0.47197
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px257186",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v031-1"
+      },
+      "params": {
+        "title": "Druckausgleichstank von G-Cans",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 34.0
+    },
+    {
+      "id": "s066",
+      "cue": "v031",
+      "range": [
+        0.47197,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px111801",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "gcans"
+      ],
+      "params": {
+        "value": "59",
+        "label": "Pfeiler à rund 500 Tonnen · MLIT",
+        "side": "right"
+      },
+      "clipFrom": 30.89
+    },
+    {
+      "id": "s067",
+      "cue": "v032",
+      "range": [
+        0,
+        0.34636
+      ],
+      "kind": "clip",
+      "asset": "v-px110743",
+      "clipFrom": 41.32
+    },
+    {
+      "id": "s068",
+      "cue": "v032",
+      "range": [
+        0.34636,
+        0.65499
+      ],
+      "kind": "clip",
+      "asset": "v-px214942",
+      "clipFrom": 26.1,
+      "rate": 0.737
+    },
+    {
+      "id": "s069",
+      "cue": "v032",
+      "range": [
+        0.65499,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px304115",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "gcans"
+      ],
+      "params": {
+        "value": "200 m³/s",
+        "label": "Pumpleistung von G-Cans · MLIT",
+        "side": "left"
+      },
+      "clipFrom": 9.69
+    },
+    {
+      "id": "s070",
+      "cue": "v033",
+      "range": [
+        0,
+        0.44818
+      ],
+      "kind": "clip",
+      "asset": "v-px303073",
+      "clipFrom": 12.45,
+      "rate": 0.741
+    },
+    {
+      "id": "s071",
+      "cue": "v033",
+      "range": [
+        0.44818,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px163655",
+      "clipFrom": 13.57,
+      "rate": 0.742
+    },
+    {
+      "id": "s072",
+      "cue": "v034",
+      "range": [
+        0,
+        0.60015
+      ],
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bg": "v-px174787",
+      "bgDim": 0.3,
+      "chapterMark": "Kapitel 2: Präzision auf Schiene und in der Megacity",
+      "params": {
+        "kicker": "KAPITEL 2",
+        "title": "Tokio und der Shinkansen",
+        "subtitle": "Takt, Gleise und der Großraum Tokio",
+        "place": "WELTKOMPASS / JAPAN"
+      },
+      "clipFrom": 5.63,
+      "rate": 0.78
+    },
+    {
+      "id": "s073",
+      "cue": "v034",
+      "range": [
+        0.60015,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px31889",
+      "clipFrom": 0.3,
+      "rate": 0.98
+    },
+    {
+      "id": "s074",
+      "cue": "v035",
+      "range": [
+        0,
+        0.6428
+      ],
+      "kind": "document",
+      "asset": "d-v035-1",
+      "sourceIds": [
+        "tokaido"
+      ],
+      "showCredit": true,
+      "region": [
+        0.08,
+        0.14,
+        0.84,
+        0.3
+      ],
+      "highlight": "scan",
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Hiroshige: Die 53 Stationen des Tōkaidō"
+        }
+      ]
+    },
+    {
+      "id": "s075",
+      "cue": "v035",
+      "range": [
+        0.6428,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px84908",
+      "clipFrom": 0.3,
+      "rate": 0.829
+    },
+    {
+      "id": "s076",
+      "cue": "v036",
+      "range": [
+        0,
+        0.4854
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px129122",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v036-1"
+      },
+      "params": {
+        "title": "Shinkansen der Serie 0",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 32.26
+    },
+    {
+      "id": "s077",
+      "cue": "v036",
+      "range": [
+        0.4854,
+        1
+      ],
+      "sourceIds": [
+        "tokaido"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "1964",
+          "label": "4 Stunden"
+        },
+        {
+          "date": "1965",
+          "label": "3 Stunden 10 Minuten"
+        },
+        {
+          "date": "Heute",
+          "label": "2 Stunden 21 Minuten"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Tokio–Osaka mit dem Shinkansen"
+        }
+      ]
+    },
+    {
+      "id": "s078",
+      "cue": "v037",
+      "range": [
+        0,
+        0.61533
+      ],
+      "kind": "clip",
+      "asset": "v-px66410",
+      "clipFrom": 0.3,
+      "rate": 0.823
+    },
+    {
+      "id": "s079",
+      "cue": "v037",
+      "range": [
+        0.61533,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px370500",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "jreast"
+      ],
+      "params": {
+        "value": "320 km/h",
+        "label": "Höchstgeschwindigkeit · Tōhoku-Shinkansen",
+        "side": "left"
+      },
+      "clipFrom": 18.46
+    },
+    {
+      "id": "s080",
+      "cue": "v038",
+      "range": [
+        0,
+        0.50397
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-japan",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          130.56,
+          31.58
+        ],
+        "name": "Kagoshima",
+        "pitch": 40
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s081",
+      "cue": "v038",
+      "range": [
+        0.50397,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px31889",
+      "clipFrom": 6.78,
+      "rate": 0.98
+    },
+    {
+      "id": "s082",
+      "cue": "v039",
+      "range": [
+        0,
+        0.55251
+      ],
+      "kind": "clip",
+      "asset": "v-px48589",
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Geschäftsjahr 2025 · 1,0 Min. pro Zug"
+        }
+      ],
+      "sourceIds": [
+        "jrsicher"
+      ],
+      "clipFrom": 7.18,
+      "rate": 0.804
+    },
+    {
+      "id": "s083",
+      "cue": "v039",
+      "range": [
+        0.55251,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px257186",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "jrsicher"
+      ],
+      "params": {
+        "value": "0",
+        "label": "Tōkaidō-Shinkansen · Todesfälle von Fahrgästen durch Entgleisung oder Zusammenstoß seit 1964",
+        "side": "left"
+      },
+      "clipFrom": 45.17
+    },
+    {
+      "id": "s084",
+      "cue": "v040",
+      "range": [
+        0,
+        0.58029
+      ],
+      "kind": "clip",
+      "asset": "v-px84908",
+      "clipFrom": 5.32,
+      "rate": 0.829
+    },
+    {
+      "id": "s085",
+      "cue": "v040",
+      "range": [
+        0.58029,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-japan",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          137.4,
+          34.7
+        ],
+        "name": "Tōkaidō-Küste",
+        "pitch": 40
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s086",
+      "cue": "v041",
+      "range": [
+        0,
+        0.54786
+      ],
+      "kind": "clip",
+      "asset": "v-px66410",
+      "clipFrom": 9.08,
+      "rate": 0.823
+    },
+    {
+      "id": "s087",
+      "cue": "v041",
+      "range": [
+        0.54786,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px266006",
+      "clipFrom": 11.87,
+      "rate": 0.724
+    },
+    {
+      "id": "s088",
+      "cue": "v042",
+      "range": [
+        0,
+        0.52473
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px304115",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v042-1"
+      },
+      "params": {
+        "title": "Zeigen und Rufen am Bahnsteig",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 17.14
+    },
+    {
+      "id": "s089",
+      "cue": "v042",
+      "range": [
+        0.52473,
+        0.74872
+      ],
+      "kind": "clip",
+      "asset": "v-px174787",
+      "clipFrom": 13.06,
+      "rate": 0.78
+    },
+    {
+      "id": "s090",
+      "cue": "v042",
+      "range": [
+        0.74872,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px31889",
+      "clipFrom": 12.36,
+      "rate": 0.98
+    },
+    {
+      "id": "s091",
+      "cue": "v043",
+      "range": [
+        0,
+        0.29218
+      ],
+      "kind": "clip",
+      "asset": "v-px84908",
+      "clipFrom": 13.16,
+      "rate": 0.829
+    },
+    {
+      "id": "s092",
+      "cue": "v043",
+      "range": [
+        0.29218,
+        0.54595
+      ],
+      "kind": "clip",
+      "asset": "v-px111801",
+      "clipFrom": 43.64
+    },
+    {
+      "id": "s093",
+      "cue": "v043",
+      "range": [
+        0.54595,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px303073",
+      "clipFrom": 17.61,
+      "rate": 0.741
+    },
+    {
+      "id": "s094",
+      "cue": "v044",
+      "range": [
+        0,
+        0.49509
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-japan",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          136.9,
+          35.17
+        ],
+        "name": "Nagoya",
+        "pitch": 40
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s095",
+      "cue": "v044",
+      "range": [
+        0.49509,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px129122",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "maglev"
+      ],
+      "params": {
+        "value": "603 km/h",
+        "label": "Weltrekord der Magnetschwebebahn · 2015",
+        "side": "left"
+      },
+      "clipFrom": 43.19
+    },
+    {
+      "id": "s096",
+      "cue": "v045",
+      "range": [
+        0,
+        0.56596
+      ],
+      "kind": "clip",
+      "asset": "v-px370500",
+      "clipFrom": 25.96
+    },
+    {
+      "id": "s097",
+      "cue": "v045",
+      "range": [
+        0.56596,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-japan",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          139.69,
+          35.68
+        ],
+        "name": "Großraum Tokio",
+        "pitch": 40
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s098",
+      "cue": "v046",
+      "range": [
+        0,
+        0.47515
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px243075",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "tokio"
+      ],
+      "params": {
+        "value": "≈ 37 Mio.",
+        "label": "Einwohner von Tokio, Kanagawa, Saitama und Chiba · Zensus 2020",
+        "side": "right"
+      },
+      "clipFrom": 10.08,
+      "rate": 0.765
+    },
+    {
+      "id": "s099",
+      "cue": "v046",
+      "range": [
+        0.47515,
+        0.69455
+      ],
+      "kind": "clip",
+      "asset": "v-px236768",
+      "clipFrom": 7.07,
+      "rate": 0.925
+    },
+    {
+      "id": "s100",
+      "cue": "v046",
+      "range": [
+        0.69455,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px256109",
+      "clipFrom": 6.64,
+      "rate": 0.72
+    },
+    {
+      "id": "s101",
+      "cue": "v047",
+      "range": [
+        0,
+        0.44848
+      ],
+      "kind": "clip",
+      "asset": "v-px174787",
+      "clipFrom": 17.37,
+      "rate": 0.78
+    },
+    {
+      "id": "s102",
+      "cue": "v047",
+      "range": [
+        0.44848,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px213815",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "shinjuku"
+      ],
+      "params": {
+        "value": "≈ 3,5 Mio.",
+        "label": "Fahrgäste pro Tag am Bahnhof Shinjuku · Guinness World Records",
+        "side": "right"
+      },
+      "clipFrom": 11.06,
+      "rate": 0.758
+    },
+    {
+      "id": "s103",
+      "cue": "v048",
+      "range": [
+        0,
+        0.34254
+      ],
+      "kind": "clip",
+      "asset": "v-px180386",
+      "clipFrom": 0.3,
+      "rate": 0.89
+    },
+    {
+      "id": "s104",
+      "cue": "v048",
+      "range": [
+        0.34254,
+        0.58134
+      ],
+      "kind": "clip",
+      "asset": "v-px31889",
+      "clipFrom": 17.99,
+      "rate": 0.98
+    },
+    {
+      "id": "s105",
+      "cue": "v048",
+      "range": [
+        0.58134,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px66410",
+      "clipFrom": 16.13,
+      "rate": 0.823
+    },
+    {
+      "id": "s106",
+      "cue": "v049",
+      "range": [
+        0,
+        0.57756
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px48589",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v049-1"
+      },
+      "params": {
+        "title": "Hauptverkehrszeit in der Tokioter U-Bahn",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 15.23,
+      "rate": 0.804
+    },
+    {
+      "id": "s107",
+      "cue": "v049",
+      "range": [
+        0.57756,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px236768",
+      "clipFrom": 11.7,
+      "rate": 0.925
+    },
+    {
+      "id": "s108",
+      "cue": "v050",
+      "range": [
+        0,
+        0.49707
+      ],
+      "kind": "clip",
+      "asset": "v-px380567",
+      "clipFrom": 5.54,
+      "rate": 0.738
+    },
+    {
+      "id": "s109",
+      "cue": "v050",
+      "range": [
+        0.49707,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px163655",
+      "clipFrom": 19.73,
+      "rate": 0.742
+    },
+    {
+      "id": "s110",
+      "cue": "v051",
+      "range": [
+        0,
+        0.44288
+      ],
+      "kind": "clip",
+      "asset": "v-px236768",
+      "clipFrom": 18.17,
+      "rate": 0.925
+    },
+    {
+      "id": "s111",
+      "cue": "v051",
+      "range": [
+        0.44288,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px256109",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v051-2"
+      },
+      "params": {
+        "title": "Sammelstelle für Mülltrennung",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 11.49,
+      "rate": 0.72
+    },
+    {
+      "id": "s112",
+      "cue": "v052",
+      "range": [
+        0,
+        0.53673
+      ],
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bg": "v-px180386",
+      "bgDim": 0.3,
+      "chapterMark": "Kapitel 3: Das Paradoxon aus Zukunft und Vergangenheit",
+      "params": {
+        "kicker": "KAPITEL 3",
+        "title": "Hightech und Tradition",
+        "subtitle": "Faxgeräte, Stempel und Leuchtreklamen",
+        "place": "WELTKOMPASS / JAPAN"
+      },
+      "clipFrom": 5.65,
+      "rate": 0.89
+    },
+    {
+      "id": "s113",
+      "cue": "v052",
+      "range": [
+        0.53673,
+        0.75592
+      ],
+      "kind": "clip",
+      "asset": "v-px325563",
+      "clipFrom": 0.3,
+      "rate": 0.915
+    },
+    {
+      "id": "s114",
+      "cue": "v052",
+      "range": [
+        0.75592,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px213815",
+      "clipFrom": 18.51,
+      "rate": 0.758
+    },
+    {
+      "id": "s115",
+      "cue": "v053",
+      "range": [
+        0,
+        0.64953
+      ],
+      "kind": "clip",
+      "asset": "v-px130680",
+      "clipFrom": 4.14,
+      "rate": 0.725
+    },
+    {
+      "id": "s116",
+      "cue": "v053",
+      "range": [
+        0.64953,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px163655",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v053-2"
+      },
+      "params": {
+        "title": "Getränkeautomaten in Tokio",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 26.05,
+      "rate": 0.742
+    },
+    {
+      "id": "s117",
+      "cue": "v054",
+      "range": [
+        0,
+        0.50151
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px380567",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "automaten"
+      ],
+      "params": {
+        "value": "≈ 4 Mio.",
+        "label": "Verkaufs- und Serviceautomaten in Japan · 2023",
+        "side": "left"
+      },
+      "clipFrom": 11.78,
+      "rate": 0.738
+    },
+    {
+      "id": "s118",
+      "cue": "v054",
+      "range": [
+        0.50151,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px84908",
+      "clipFrom": 17.94,
+      "rate": 0.829
+    },
+    {
+      "id": "s119",
+      "cue": "v055",
+      "range": [
+        0,
+        0.61893
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px174787",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v055-1"
+      },
+      "params": {
+        "title": "Ticketautomat in einem Ramen-Lokal",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 23.81,
+      "rate": 0.78
+    },
+    {
+      "id": "s120",
+      "cue": "v055",
+      "range": [
+        0.61893,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px235285",
+      "clipFrom": 6.36,
+      "rate": 0.903
+    },
+    {
+      "id": "s121",
+      "cue": "v056",
+      "range": [
+        0,
+        0.43282
+      ],
+      "kind": "clip",
+      "asset": "v-px163655",
+      "clipFrom": 29.49,
+      "rate": 0.742
+    },
+    {
+      "id": "s122",
+      "cue": "v056",
+      "range": [
+        0.43282,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px256109",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v056-2"
+      },
+      "params": {
+        "title": "Öffentliches Fax in Osaka",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 17.57,
+      "rate": 0.72
+    },
+    {
+      "id": "s123",
+      "cue": "v057",
+      "range": [
+        0,
+        0.25574
+      ],
+      "kind": "clip",
+      "asset": "v-px325563",
+      "clipFrom": 4.96,
+      "rate": 0.915
+    },
+    {
+      "id": "s124",
+      "cue": "v057",
+      "range": [
+        0.25574,
+        0.51754
+      ],
+      "kind": "clip",
+      "asset": "v-px243075",
+      "clipFrom": 17.31,
+      "rate": 0.765
+    },
+    {
+      "id": "s125",
+      "cue": "v057",
+      "range": [
+        0.51754,
+        1
+      ],
+      "sourceIds": [
+        "digital"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "2020",
+          "label": "Online-Meldungen über HER-SYS starten"
+        },
+        {
+          "date": "2021",
+          "label": "Gründung der Digitalbehörde"
+        },
+        {
+          "date": "2024",
+          "label": "Vorschriften für Disketten abgeschafft"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Japans digitaler Umbau"
+        }
+      ]
+    },
+    {
+      "id": "s126",
+      "cue": "v058",
+      "range": [
+        0,
+        0.57478
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px356866",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "disketten"
+      ],
+      "params": {
+        "value": "> 1.000",
+        "label": "Vorschriften für Disketten & Co. geändert · 2024",
+        "side": "right"
+      },
+      "clipFrom": 6.99,
+      "rate": 0.851
+    },
+    {
+      "id": "s127",
+      "cue": "v058",
+      "range": [
+        0.57478,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px143366",
+      "clipFrom": 10.45,
+      "rate": 0.722
+    },
+    {
+      "id": "s128",
+      "cue": "v059",
+      "range": [
+        0,
+        0.53828
+      ],
+      "kind": "document",
+      "asset": "d-v059-1",
+      "sourceIds": [
+        "hanko"
+      ],
+      "showCredit": true,
+      "region": [
+        0.08,
+        0.14,
+        0.84,
+        0.3
+      ],
+      "highlight": "scan",
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Dokument mit Siegelabdrücken"
+        }
+      ]
+    },
+    {
+      "id": "s129",
+      "cue": "v059",
+      "range": [
+        0.53828,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px325563",
+      "clipFrom": 9.71,
+      "rate": 0.915
+    },
+    {
+      "id": "s130",
+      "cue": "v060",
+      "range": [
+        0,
+        0.40217
+      ],
+      "kind": "clip",
+      "asset": "v-px180386",
+      "clipFrom": 14.98,
+      "rate": 0.89
+    },
+    {
+      "id": "s131",
+      "cue": "v060",
+      "range": [
+        0.40217,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px370500",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v060-2"
+      },
+      "params": {
+        "title": "Ein Stempelgeschäft",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 34.99
+    },
+    {
+      "id": "s132",
+      "cue": "v061",
+      "range": [
+        0,
+        0.52317
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px143366",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v061-1"
+      },
+      "params": {
+        "title": "Japanische Yen-Münzen",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 16.25,
+      "rate": 0.722
+    },
+    {
+      "id": "s133",
+      "cue": "v061",
+      "range": [
+        0.52317,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px256109",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "bargeld"
+      ],
+      "params": {
+        "value": "42,8 %",
+        "label": "Anteil bargeldloser Zahlungen · 2024",
+        "side": "left"
+      },
+      "clipFrom": 24.14,
+      "rate": 0.72
+    },
+    {
+      "id": "s134",
+      "cue": "v062",
+      "range": [
+        0,
+        0.5012
+      ],
+      "kind": "clip",
+      "asset": "v-px153086",
+      "clipFrom": 14.16,
+      "rate": 0.98
+    },
+    {
+      "id": "s135",
+      "cue": "v062",
+      "range": [
+        0.5012,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px130680",
+      "clipFrom": 9.39,
+      "rate": 0.725
+    },
+    {
+      "id": "s136",
+      "cue": "v063",
+      "range": [
+        0,
+        0.48495
+      ],
+      "kind": "clip",
+      "asset": "v-px180386",
+      "clipFrom": 20.53,
+      "rate": 0.89
+    },
+    {
+      "id": "s137",
+      "cue": "v063",
+      "range": [
+        0.48495,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px48589",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v063-2"
+      },
+      "params": {
+        "title": "Eine Pendlerbahn in Tokio",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 22.64,
+      "rate": 0.804
+    },
+    {
+      "id": "s138",
+      "cue": "v064",
+      "range": [
+        0,
+        0.23702
+      ],
+      "kind": "clip",
+      "asset": "v-px356866",
+      "clipFrom": 15.54,
+      "rate": 0.851
+    },
+    {
+      "id": "s139",
+      "cue": "v064",
+      "range": [
+        0.23702,
+        0.50068
+      ],
+      "kind": "clip",
+      "asset": "v-px243075",
+      "clipFrom": 21.51,
+      "rate": 0.765
+    },
+    {
+      "id": "s140",
+      "cue": "v064",
+      "range": [
+        0.50068,
+        0.73566
+      ],
+      "kind": "clip",
+      "asset": "v-px163655",
+      "clipFrom": 34.92,
+      "rate": 0.742
+    },
+    {
+      "id": "s141",
+      "cue": "v064",
+      "range": [
+        0.73566,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px235285",
+      "clipFrom": 11.81,
+      "rate": 0.903
+    },
+    {
+      "id": "s142",
+      "cue": "v065",
+      "range": [
+        0,
+        0.45934
+      ],
+      "kind": "clip",
+      "asset": "v-px153086",
+      "clipFrom": 21.62,
+      "rate": 0.98
+    },
+    {
+      "id": "s143",
+      "cue": "v065",
+      "range": [
+        0.45934,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px42087",
+      "clipFrom": 8.17
+    },
+    {
+      "id": "s144",
+      "cue": "v066",
+      "range": [
+        0,
+        0.49674
+      ],
+      "kind": "clip",
+      "asset": "v-px147520",
+      "clipFrom": 0.3
+    },
+    {
+      "id": "s145",
+      "cue": "v066",
+      "range": [
+        0.49674,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px304115",
+      "clipFrom": 28.71
+    },
+    {
+      "id": "s146",
+      "cue": "v067",
+      "range": [
+        0,
+        0.46492
+      ],
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bg": "v-px84908",
+      "bgDim": 0.3,
+      "chapterMark": "Kapitel 4: Weniger Kinder, leere Häuser",
+      "params": {
+        "kicker": "KAPITEL 4",
+        "title": "Weniger Kinder",
+        "subtitle": "Alternde Dörfer und leere Häuser",
+        "place": "WELTKOMPASS / JAPAN"
+      },
+      "clipFrom": 24.66,
+      "rate": 0.829
+    },
+    {
+      "id": "s147",
+      "cue": "v067",
+      "range": [
+        0.46492,
+        1
+      ],
+      "sourceIds": [
+        "bevoelkerung"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "2008",
+          "label": "Höchststand: rund 128 Millionen"
+        },
+        {
+          "date": "2024",
+          "label": "Rund 123,8 Millionen"
+        },
+        {
+          "date": "2070",
+          "label": "Prognose: rund 87 Millionen"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Japans Bevölkerung"
+        }
+      ]
+    },
+    {
+      "id": "s148",
+      "cue": "v068",
+      "range": [
+        0,
+        0.59105
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px30538",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "geburten"
+      ],
+      "params": {
+        "value": "≈ 686.000",
+        "label": "Geburten in Japan · 2024",
+        "side": "right"
+      },
+      "clipFrom": 0.3
+    },
+    {
+      "id": "s149",
+      "cue": "v068",
+      "range": [
+        0.59105,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px111801",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v068-2"
+      },
+      "params": {
+        "title": "Ältere Menschen im Alltag",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 52.45
+    },
+    {
+      "id": "s150",
+      "cue": "v069",
+      "range": [
+        0,
+        0.5033
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px147520",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "alter"
+      ],
+      "params": {
+        "value": "29,3 %",
+        "label": "Anteil der Menschen ab 65 Jahren · 2024",
+        "side": "right"
+      },
+      "clipFrom": 11.56
+    },
+    {
+      "id": "s151",
+      "cue": "v069",
+      "range": [
+        0.5033,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px304115",
+      "texts": [
+        {
+          "style": "lower",
+          "text": "September 2025 · 99.763 Menschen ab 100 Jahren"
+        }
+      ],
+      "sourceIds": [
+        "hundert"
+      ],
+      "clipFrom": 37.91
+    },
+    {
+      "id": "s152",
+      "cue": "v070",
+      "range": [
+        0,
+        0.41991
+      ],
+      "kind": "clip",
+      "asset": "v-px66410",
+      "clipFrom": 22.0,
+      "rate": 0.823
+    },
+    {
+      "id": "s153",
+      "cue": "v070",
+      "range": [
+        0.41991,
+        0.6563
+      ],
+      "kind": "clip",
+      "asset": "v-px31889",
+      "clipFrom": 22.42,
+      "rate": 0.98
+    },
+    {
+      "id": "s154",
+      "cue": "v070",
+      "range": [
+        0.6563,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px266006",
+      "clipFrom": 17.3,
+      "rate": 0.724
+    },
+    {
+      "id": "s155",
+      "cue": "v071",
+      "range": [
+        0,
+        0.48865
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px30538",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v071-1"
+      },
+      "params": {
+        "title": "Personalbedarf in der Pflege",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ],
+        "kicker": "2040 · +570.000 GEGENÜBER 2022"
+      },
+      "sourceIds": [
+        "pflege"
+      ],
+      "clipFrom": 19.99
+    },
+    {
+      "id": "s156",
+      "cue": "v071",
+      "range": [
+        0.48865,
+        0.72757
+      ],
+      "kind": "clip",
+      "asset": "v-px236768",
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Ende 2024 · 3,77 Mio. registrierte ausländische Einwohner"
+        }
+      ],
+      "sourceIds": [
+        "auslaender"
+      ],
+      "clipFrom": 24.33,
+      "rate": 0.925
+    },
+    {
+      "id": "s157",
+      "cue": "v071",
+      "range": [
+        0.72757,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px130680",
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Ende 2024 · 3,77 Mio. registrierte ausländische Einwohner"
+        }
+      ],
+      "sourceIds": [
+        "auslaender"
+      ],
+      "clipFrom": 15.15,
+      "rate": 0.725
+    },
+    {
+      "id": "s158",
+      "cue": "v072",
+      "range": [
+        0,
+        0.5563
+      ],
+      "kind": "clip",
+      "asset": "v-px356866",
+      "clipFrom": 19.75,
+      "rate": 0.851
+    },
+    {
+      "id": "s159",
+      "cue": "v072",
+      "range": [
+        0.5563,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px260384",
+      "clipFrom": 7.28,
+      "rate": 0.963
+    },
+    {
+      "id": "s160",
+      "cue": "v073",
+      "range": [
+        0,
+        0.52112
+      ],
+      "sourceIds": [
+        "akiya"
+      ],
+      "kind": "timeline",
+      "items": [
+        {
+          "date": "2018",
+          "label": "Rund 8,49 Millionen leere Wohnungen"
+        },
+        {
+          "date": "2023",
+          "label": "Rund 9,00 Millionen, 13,8 % des Bestands"
+        }
+      ],
+      "texts": [
+        {
+          "style": "kicker",
+          "text": "Leerstand in Japan"
+        }
+      ]
+    },
+    {
+      "id": "s161",
+      "cue": "v073",
+      "range": [
+        0.52112,
+        0.71345
+      ],
+      "kind": "clip",
+      "asset": "v-px130680",
+      "clipFrom": 20.02,
+      "rate": 0.725
+    },
+    {
+      "id": "s162",
+      "cue": "v073",
+      "range": [
+        0.71345,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px143366",
+      "clipFrom": 23.33,
+      "rate": 0.722
+    },
+    {
+      "id": "s163",
+      "cue": "v074",
+      "range": [
+        0,
+        0.52474
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px266006",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "akiya"
+      ],
+      "params": {
+        "value": "≈ 3,9 Mio.",
+        "label": "Leer ohne jede Nutzung · 2023",
+        "side": "left"
+      },
+      "clipFrom": 21.72,
+      "rate": 0.724
+    },
+    {
+      "id": "s164",
+      "cue": "v074",
+      "range": [
+        0.52474,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px84908",
+      "clipFrom": 31.79,
+      "rate": 0.829
+    },
+    {
+      "id": "s165",
+      "cue": "v075",
+      "range": [
+        0,
+        0.48276
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px303073",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v075-1"
+      },
+      "params": {
+        "title": "Ein verlassenes Akiya",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 23.74,
+      "rate": 0.741
+    },
+    {
+      "id": "s166",
+      "cue": "v075",
+      "range": [
+        0.48276,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px260384",
+      "clipFrom": 13.9,
+      "rate": 0.963
+    },
+    {
+      "id": "s167",
+      "cue": "v076",
+      "range": [
+        0,
+        0.46656
+      ],
+      "kind": "clip",
+      "asset": "v-px370500",
+      "clipFrom": 43.92
+    },
+    {
+      "id": "s168",
+      "cue": "v076",
+      "range": [
+        0.46656,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px147520",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v076-2"
+      },
+      "params": {
+        "title": "Ein eingestürztes Akiya",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 20.74
+    },
+    {
+      "id": "s169",
+      "cue": "v077",
+      "range": [
+        0,
+        0.49533
+      ],
+      "kind": "clip",
+      "asset": "v-px303073",
+      "clipFrom": 30.36,
+      "rate": 0.741
+    },
+    {
+      "id": "s170",
+      "cue": "v077",
+      "range": [
+        0.49533,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px266006",
+      "clipFrom": 28.39,
+      "rate": 0.724
+    },
+    {
+      "id": "s171",
+      "cue": "v078",
+      "range": [
+        0,
+        0.47841
+      ],
+      "kind": "clip",
+      "asset": "v-px30538",
+      "clipFrom": 38.95
+    },
+    {
+      "id": "s172",
+      "cue": "v078",
+      "range": [
+        0.47841,
+        0.72214
+      ],
+      "kind": "clip",
+      "asset": "v-px213815",
+      "clipFrom": 22.86,
+      "rate": 0.758
+    },
+    {
+      "id": "s173",
+      "cue": "v078",
+      "range": [
+        0.72214,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px130680",
+      "clipFrom": 23.38,
+      "rate": 0.725
+    },
+    {
+      "id": "s174",
+      "cue": "v079",
+      "range": [
+        0,
+        0.43789
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px174787",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v079-1"
+      },
+      "params": {
+        "title": "Ein Schweißroboter von FANUC",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 30.91,
+      "rate": 0.78
+    },
+    {
+      "id": "s175",
+      "cue": "v079",
+      "range": [
+        0.43789,
+        0.71964
+      ],
+      "kind": "clip",
+      "asset": "v-px180386",
+      "clipFrom": 26.82,
+      "rate": 0.89
+    },
+    {
+      "id": "s176",
+      "cue": "v079",
+      "range": [
+        0.71964,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px30538",
+      "clipFrom": 55.74
+    },
+    {
+      "id": "s177",
+      "cue": "v080",
+      "range": [
+        0,
+        0.45778
+      ],
+      "kind": "clip",
+      "asset": "v-px130680",
+      "clipFrom": 27.49,
+      "rate": 0.725
+    },
+    {
+      "id": "s178",
+      "cue": "v080",
+      "range": [
+        0.45778,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px111801",
+      "clipFrom": 64.32
+    },
+    {
+      "id": "s179",
+      "cue": "v081",
+      "range": [
+        0,
+        0.52421
+      ],
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bg": "v-px356866",
+      "bgDim": 0.3,
+      "chapterMark": "Kapitel 5: Konbini, Schrift und Alltagskultur",
+      "params": {
+        "kicker": "KAPITEL 5",
+        "title": "Konbini und Alltagskultur",
+        "subtitle": "Der Laden an der Ecke, der nie schließt",
+        "place": "WELTKOMPASS / JAPAN"
+      },
+      "clipFrom": 26.78,
+      "rate": 0.851
+    },
+    {
+      "id": "s180",
+      "cue": "v081",
+      "range": [
+        0.52421,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px147520",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "konbini"
+      ],
+      "params": {
+        "value": "> 55.000",
+        "label": "Konbini-Filialen in Japan · JFA",
+        "side": "right"
+      },
+      "clipFrom": 32.2
+    },
+    {
+      "id": "s181",
+      "cue": "v082",
+      "range": [
+        0,
+        0.23004
+      ],
+      "kind": "clip",
+      "asset": "v-px380567",
+      "clipFrom": 17.9,
+      "rate": 0.738
+    },
+    {
+      "id": "s182",
+      "cue": "v082",
+      "range": [
+        0.23004,
+        0.52612
+      ],
+      "kind": "clip",
+      "asset": "v-px356866",
+      "clipFrom": 33.84,
+      "rate": 0.851
+    },
+    {
+      "id": "s183",
+      "cue": "v082",
+      "range": [
+        0.52612,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px325563",
+      "clipFrom": 16.45,
+      "rate": 0.915
+    },
+    {
+      "id": "s184",
+      "cue": "v083",
+      "range": [
+        0,
+        0.47449
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px370500",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v083-1"
+      },
+      "params": {
+        "title": "Onigiri im Kühlregal",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 51.69
+    },
+    {
+      "id": "s185",
+      "cue": "v083",
+      "range": [
+        0.47449,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px356866",
+      "clipFrom": 38.57,
+      "rate": 0.851
+    },
+    {
+      "id": "s186",
+      "cue": "v084",
+      "range": [
+        0,
+        0.58055
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px147520",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v084-1"
+      },
+      "params": {
+        "title": "Multifunktionsgerät im Konbini",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 42.99
+    },
+    {
+      "id": "s187",
+      "cue": "v084",
+      "range": [
+        0.58055,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px235285",
+      "clipFrom": 16.58,
+      "rate": 0.903
+    },
+    {
+      "id": "s188",
+      "cue": "v085",
+      "range": [
+        0,
+        0.34526
+      ],
+      "kind": "clip",
+      "asset": "v-px189286",
+      "clipFrom": 27.87,
+      "rate": 0.767
+    },
+    {
+      "id": "s189",
+      "cue": "v085",
+      "range": [
+        0.34526,
+        1
+      ],
+      "sourceIds": [
+        "konbini-notfall"
+      ],
+      "kind": "graphic",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Der Konbini im Katastrophenfall",
+        "items": [
+          [
+            "2017",
+            "Große Ketten werden Teil des Katastrophenschutzes"
+          ],
+          [
+            "Nach einem Beben",
+            "Wasser, Essen und Informationen"
+          ]
+        ],
+        "variant": 2
+      }
+    },
+    {
+      "id": "s190",
+      "cue": "v086",
+      "range": [
+        0,
+        0.50851
+      ],
+      "kind": "clip",
+      "asset": "v-px235285",
+      "clipFrom": 22.84,
+      "rate": 0.903
+    },
+    {
+      "id": "s191",
+      "cue": "v086",
+      "range": [
+        0.50851,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px213815",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v086-2"
+      },
+      "params": {
+        "title": "Schilder in Kanji, Hiragana und Katakana",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 26.75,
+      "rate": 0.758
+    },
+    {
+      "id": "s192",
+      "cue": "v087",
+      "range": [
+        0,
+        0.51841
+      ],
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bg": "v-px153086",
+      "bgDim": 0.3,
+      "sourceIds": [
+        "kanji"
+      ],
+      "params": {
+        "value": "2.136",
+        "label": "Jōyō-Kanji für den Alltag · Bunkachō",
+        "side": "right"
+      },
+      "clipFrom": 29.06,
+      "rate": 0.98
+    },
+    {
+      "id": "s193",
+      "cue": "v087",
+      "range": [
+        0.51841,
+        1
+      ],
+      "kind": "document",
+      "asset": "d-v087-2",
+      "sourceIds": [
+        "schrift"
+      ],
+      "showCredit": true,
+      "region": [
+        0.08,
+        0.14,
+        0.84,
+        0.3
+      ],
+      "highlight": "scan",
+      "texts": [
+        {
+          "style": "lower",
+          "text": "Iroha auf einer Steintafel"
+        }
+      ]
+    },
+    {
+      "id": "s194",
+      "cue": "v088",
+      "range": [
+        0,
+        0.45364
+      ],
+      "kind": "clip",
+      "asset": "v-px380567",
+      "clipFrom": 21.46,
+      "rate": 0.738
+    },
+    {
+      "id": "s195",
+      "cue": "v088",
+      "range": [
+        0.45364,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px174787",
+      "clipFrom": 37.07,
+      "rate": 0.78
+    },
+    {
+      "id": "s196",
+      "cue": "v089",
+      "range": [
+        0,
+        0.52065
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-japan",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          136.72,
+          34.45
+        ],
+        "name": "Ise",
+        "pitch": 40
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s197",
+      "cue": "v089",
+      "range": [
+        0.52065,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px304115",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v089-2"
+      },
+      "params": {
+        "title": "Der Innere Schrein von Ise",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 44.77
+    },
+    {
+      "id": "s198",
+      "cue": "v090",
+      "range": [
+        0,
+        0.5662
+      ],
+      "kind": "clip",
+      "asset": "v-px153086",
+      "clipFrom": 39.33,
+      "rate": 0.98
+    },
+    {
+      "id": "s199",
+      "cue": "v090",
+      "range": [
+        0.5662,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px147520",
+      "clipFrom": 55.24
+    },
+    {
+      "id": "s200",
+      "cue": "v091",
+      "range": [
+        0,
+        0.57758
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px129122",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v091-1"
+      },
+      "params": {
+        "title": "Der Tempel Shitennō-ji in Osaka",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 54.35
+    },
+    {
+      "id": "s201",
+      "cue": "v091",
+      "range": [
+        0.57758,
+        0.74519
+      ],
+      "kind": "clip",
+      "asset": "v-px42087",
+      "clipFrom": 17.15
+    },
+    {
+      "id": "s202",
+      "cue": "v091",
+      "range": [
+        0.74519,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px153086",
+      "clipFrom": 46.99,
+      "rate": 0.98
+    },
+    {
+      "id": "s203",
+      "cue": "v092",
+      "range": [
+        0,
+        0.61169
+      ],
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bg": "v-px257186",
+      "bgDim": 0.45,
+      "media": {
+        "photo": "p-v092-1"
+      },
+      "params": {
+        "title": "Eine Kintsugi-Schale",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.5
+        ]
+      },
+      "clipFrom": 56.37
+    },
+    {
+      "id": "s204",
+      "cue": "v092",
+      "range": [
+        0.61169,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px304115",
+      "clipFrom": 54.18
+    },
+    {
+      "id": "s205",
+      "cue": "v093",
+      "range": [
+        0,
+        0.67023
+      ],
+      "kind": "clip",
+      "asset": "v-px110743",
+      "clipFrom": 47.85
+    },
+    {
+      "id": "s206",
+      "cue": "v093",
+      "range": [
+        0.67023,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px147520",
+      "clipFrom": 64.82
+    },
+    {
+      "id": "s207",
+      "cue": "v094",
+      "range": [
+        0,
+        0.56821
+      ],
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bg": "v-px189286",
+      "bgDim": 0.3,
+      "chapterMark": "Fazit und Ausblick",
+      "params": {
+        "kicker": "FAZIT",
+        "title": "Fazit und Ausblick",
+        "subtitle": "Was von der Reise bleibt",
+        "place": "WELTKOMPASS / JAPAN"
+      },
+      "clipFrom": 32.51,
+      "rate": 0.767
+    },
+    {
+      "id": "s208",
+      "cue": "v094",
+      "range": [
+        0.56821,
+        1
+      ],
+      "kind": "graphic",
+      "graphic": "wk-terrain-japan",
+      "transition": "atlas-dissolve",
+      "params": {
+        "to": [
+          138.25,
+          36.2
+        ],
+        "name": "Japan",
+        "pitch": 40,
+        "wide": true,
+        "title": "Japan"
+      },
+      "sourceIds": [
+        "noaa"
+      ]
+    },
+    {
+      "id": "s209",
+      "cue": "v095",
+      "range": [
+        0,
+        0.59037
+      ],
+      "kind": "clip",
+      "asset": "v-px257186",
+      "clipFrom": 68.88
+    },
+    {
+      "id": "s210",
+      "cue": "v095",
+      "range": [
+        0.59037,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px143366",
+      "clipFrom": 27.74,
+      "rate": 0.722
+    },
+    {
+      "id": "s211",
+      "cue": "v096",
+      "range": [
+        0,
+        0.61741
+      ],
+      "kind": "clip",
+      "asset": "v-px189286",
+      "clipFrom": 40.71,
+      "rate": 0.767
+    },
+    {
+      "id": "s212",
+      "cue": "v096",
+      "range": [
+        0.61741,
+        1
+      ],
+      "kind": "clip",
+      "asset": "v-px129122",
+      "clipFrom": 67.99
+    }
+  ],
+  "music": {
+    "status": "none"
+  },
+  "captions": {
+    "mode": "none"
+  }
+}

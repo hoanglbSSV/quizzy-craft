@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Der Schuhschnabel – Lebender Dino?</title>
+  <link rel="stylesheet" href="../../graphics/short-cover.css">
+  <style>
+    body {
+      --line-one: 154px;
+      --line-two: 242px;
+      background: #101916;
+    }
+    .photo {
+      transform: translateY(252px) scale(1.09);
+      transform-origin: center 58%;
+      filter: brightness(1.24) contrast(1.08) saturate(1.14);
+    }
+    .shade {
+      background:
+        linear-gradient(180deg, #101916 0%, #101916e8 13%, #10191646 30%, transparent 44%, transparent 74%, #08120eda 100%),
+        radial-gradient(ellipse at 51% 56%, transparent 25%, #08110e55 100%);
+    }
+    .headline { inset: 136px 28px auto; line-height: .96; }
+    .headline span { -webkit-text-stroke: 18px #050907; }
+    .headline span + span { margin-top: 22px; }
+    .badge {
+      top: 1496px;
+      left: 58px;
+      gap: 22px;
+      padding: 13px 32px 13px 13px;
+      background: #101916f3;
+      border: 3px solid #ffd60070;
+      color: #ffd600;
+      font-size: 62px;
+      letter-spacing: .015em;
+    }
+    .croc {
+      width: 148px;
+      height: 148px;
+      border-radius: 50%;
+      border: 6px solid #ffd600;
+      object-fit: cover;
+      object-position: 58% 46%;
+    }
+  </style>
+</head>
+<body>
+  <img class="photo" src="../../../../images/documentary/schuhschnabel/commons/forward.jpg" alt="Schuhschnabel mit frontalem Blick">
+  <div class="shade"></div>
+  <h1 class="headline"><span>LEBENDER</span><span>DINO?</span></h1>
+  <div class="badge">
+    <img class="croc" src="../../../../images/documentary/schuhschnabel/commons/croc.jpg" alt="">
+    <span>KROKO-JÄGER?</span>
+  </div>
+</body>
+</html>

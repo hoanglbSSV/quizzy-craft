@@ -1,0 +1,802 @@
+[
+  {
+    "text": "Ein",
+    "start": 0,
+    "end": 0.174
+  },
+  {
+    "text": "Zug",
+    "start": 0.221,
+    "end": 0.395
+  },
+  {
+    "text": "mit",
+    "start": 0.441,
+    "end": 0.534
+  },
+  {
+    "text": "bis",
+    "start": 0.58,
+    "end": 0.697
+  },
+  {
+    "text": "zu",
+    "start": 0.731,
+    "end": 0.801
+  },
+  {
+    "text": "dreihundertzwanzig",
+    "start": 0.848,
+    "end": 1.591
+  },
+  {
+    "text": "Stundenkilometern.",
+    "start": 1.614,
+    "end": 2.531
+  },
+  {
+    "text": "Und",
+    "start": 2.566,
+    "end": 2.682
+  },
+  {
+    "text": "im",
+    "start": 2.728,
+    "end": 2.786
+  },
+  {
+    "text": "Büro",
+    "start": 2.821,
+    "end": 3.042
+  },
+  {
+    "text": "surrt",
+    "start": 3.1,
+    "end": 3.274
+  },
+  {
+    "text": "noch",
+    "start": 3.32,
+    "end": 3.437
+  },
+  {
+    "text": "das",
+    "start": 3.471,
+    "end": 3.587
+  },
+  {
+    "text": "Fax.",
+    "start": 3.657,
+    "end": 4.063
+  },
+  {
+    "text": "Willkommen",
+    "start": 4.098,
+    "end": 4.528
+  },
+  {
+    "text": "in",
+    "start": 4.574,
+    "end": 4.621
+  },
+  {
+    "text": "Japan.",
+    "start": 4.69,
+    "end": 5.143
+  },
+  {
+    "text": "Das",
+    "start": 5.213,
+    "end": 5.387
+  },
+  {
+    "text": "Tempo",
+    "start": 5.445,
+    "end": 5.689
+  },
+  {
+    "text": "erreicht",
+    "start": 5.712,
+    "end": 5.979
+  },
+  {
+    "text": "der",
+    "start": 6.002,
+    "end": 6.072
+  },
+  {
+    "text": "Hayabusa",
+    "start": 6.107,
+    "end": 6.629
+  },
+  {
+    "text": "auf",
+    "start": 6.664,
+    "end": 6.745
+  },
+  {
+    "text": "dem",
+    "start": 6.792,
+    "end": 6.896
+  },
+  {
+    "text": "Tohoku-Shinkansen.",
+    "start": 6.978,
+    "end": 8.115
+  },
+  {
+    "text": "Auf",
+    "start": 8.162,
+    "end": 8.278
+  },
+  {
+    "text": "der",
+    "start": 8.324,
+    "end": 8.394
+  },
+  {
+    "text": "Strecke",
+    "start": 8.429,
+    "end": 8.707
+  },
+  {
+    "text": "von",
+    "start": 8.754,
+    "end": 8.87
+  },
+  {
+    "text": "Tokio",
+    "start": 8.928,
+    "end": 9.265
+  },
+  {
+    "text": "nach",
+    "start": 9.311,
+    "end": 9.439
+  },
+  {
+    "text": "Shin-Osaka,",
+    "start": 9.474,
+    "end": 10.263
+  },
+  {
+    "text": "dem",
+    "start": 10.449,
+    "end": 10.716
+  },
+  {
+    "text": "Tokaido-Shinkansen,",
+    "start": 10.844,
+    "end": 11.958
+  },
+  {
+    "text": "waren",
+    "start": 12.028,
+    "end": 12.237
+  },
+  {
+    "text": "es",
+    "start": 12.26,
+    "end": 12.307
+  },
+  {
+    "text": "im",
+    "start": 12.353,
+    "end": 12.411
+  },
+  {
+    "text": "Geschäftsjahr",
+    "start": 12.458,
+    "end": 12.98
+  },
+  {
+    "text": "zweitausenddreiundzwanzig",
+    "start": 13.05,
+    "end": 14.222
+  },
+  {
+    "text": "im",
+    "start": 14.269,
+    "end": 14.327
+  },
+  {
+    "text": "Schnitt",
+    "start": 14.385,
+    "end": 14.629
+  },
+  {
+    "text": "nur",
+    "start": 14.687,
+    "end": 14.803
+  },
+  {
+    "text": "eins",
+    "start": 14.849,
+    "end": 15.151
+  },
+  {
+    "text": "Komma",
+    "start": 15.209,
+    "end": 15.453
+  },
+  {
+    "text": "sechs",
+    "start": 15.511,
+    "end": 15.697
+  },
+  {
+    "text": "Minuten",
+    "start": 15.743,
+    "end": 16.045
+  },
+  {
+    "text": "Verspätung",
+    "start": 16.092,
+    "end": 16.568
+  },
+  {
+    "text": "pro",
+    "start": 16.614,
+    "end": 16.718
+  },
+  {
+    "text": "Zug.",
+    "start": 16.8,
+    "end": 17.067
+  },
+  {
+    "text": "Darin",
+    "start": 17.09,
+    "end": 17.322
+  },
+  {
+    "text": "stecken",
+    "start": 17.357,
+    "end": 17.624
+  },
+  {
+    "text": "auch",
+    "start": 17.659,
+    "end": 17.763
+  },
+  {
+    "text": "Verspätungen",
+    "start": 17.81,
+    "end": 18.367
+  },
+  {
+    "text": "durch",
+    "start": 18.402,
+    "end": 18.541
+  },
+  {
+    "text": "Stürme",
+    "start": 18.576,
+    "end": 18.878
+  },
+  {
+    "text": "und",
+    "start": 18.924,
+    "end": 19.017
+  },
+  {
+    "text": "andere",
+    "start": 19.087,
+    "end": 19.331
+  },
+  {
+    "text": "Naturereignisse.",
+    "start": 19.377,
+    "end": 20.259
+  },
+  {
+    "text": "Beim",
+    "start": 20.294,
+    "end": 20.422
+  },
+  {
+    "text": "Fax",
+    "start": 20.492,
+    "end": 20.724
+  },
+  {
+    "text": "sieht",
+    "start": 20.747,
+    "end": 20.886
+  },
+  {
+    "text": "es",
+    "start": 20.933,
+    "end": 20.991
+  },
+  {
+    "text": "anders",
+    "start": 21.049,
+    "end": 21.281
+  },
+  {
+    "text": "aus.",
+    "start": 21.351,
+    "end": 21.641
+  },
+  {
+    "text": "Knapp",
+    "start": 21.711,
+    "end": 21.943
+  },
+  {
+    "text": "vier",
+    "start": 22.001,
+    "end": 22.152
+  },
+  {
+    "text": "von",
+    "start": 22.198,
+    "end": 22.338
+  },
+  {
+    "text": "zehn",
+    "start": 22.407,
+    "end": 22.593
+  },
+  {
+    "text": "Erwerbstätigen",
+    "start": 22.64,
+    "end": 23.336
+  },
+  {
+    "text": "in",
+    "start": 23.394,
+    "end": 23.452
+  },
+  {
+    "text": "einer",
+    "start": 23.51,
+    "end": 23.696
+  },
+  {
+    "text": "japanischen",
+    "start": 23.743,
+    "end": 24.23
+  },
+  {
+    "text": "Umfrage",
+    "start": 24.277,
+    "end": 24.66
+  },
+  {
+    "text": "nutzten",
+    "start": 24.695,
+    "end": 24.973
+  },
+  {
+    "text": "es",
+    "start": 25.008,
+    "end": 25.066
+  },
+  {
+    "text": "noch",
+    "start": 25.136,
+    "end": 25.252
+  },
+  {
+    "text": "bei",
+    "start": 25.287,
+    "end": 25.368
+  },
+  {
+    "text": "der",
+    "start": 25.391,
+    "end": 25.472
+  },
+  {
+    "text": "Arbeit.",
+    "start": 25.519,
+    "end": 25.995
+  },
+  {
+    "text": "Der",
+    "start": 26.39,
+    "end": 26.529
+  },
+  {
+    "text": "Anteil",
+    "start": 26.552,
+    "end": 26.831
+  },
+  {
+    "text": "sinkt",
+    "start": 26.877,
+    "end": 27.063
+  },
+  {
+    "text": "seit",
+    "start": 27.086,
+    "end": 27.226
+  },
+  {
+    "text": "Jahren.",
+    "start": 27.295,
+    "end": 27.69
+  },
+  {
+    "text": "Auf",
+    "start": 27.736,
+    "end": 27.864
+  },
+  {
+    "text": "manchen",
+    "start": 27.934,
+    "end": 28.189
+  },
+  {
+    "text": "Dokumenten",
+    "start": 28.224,
+    "end": 28.688
+  },
+  {
+    "text": "landet",
+    "start": 28.735,
+    "end": 28.979
+  },
+  {
+    "text": "ein",
+    "start": 29.037,
+    "end": 29.106
+  },
+  {
+    "text": "roter",
+    "start": 29.164,
+    "end": 29.431
+  },
+  {
+    "text": "Namensstempel,",
+    "start": 29.478,
+    "end": 30.186
+  },
+  {
+    "text": "der",
+    "start": 30.209,
+    "end": 30.314
+  },
+  {
+    "text": "Hanko.",
+    "start": 30.372,
+    "end": 30.871
+  },
+  {
+    "text": "Elektronische",
+    "start": 30.918,
+    "end": 31.533
+  },
+  {
+    "text": "Signaturen",
+    "start": 31.579,
+    "end": 32.264
+  },
+  {
+    "text": "sind",
+    "start": 32.311,
+    "end": 32.427
+  },
+  {
+    "text": "ebenfalls",
+    "start": 32.485,
+    "end": 32.88
+  },
+  {
+    "text": "anerkannt.",
+    "start": 32.926,
+    "end": 33.332
+  },
+  {
+    "text": "Gleichzeitig",
+    "start": 33.356,
+    "end": 33.866
+  },
+  {
+    "text": "wurden",
+    "start": 33.901,
+    "end": 34.11
+  },
+  {
+    "text": "zweitausendfünfundzwanzig",
+    "start": 34.133,
+    "end": 35.26
+  },
+  {
+    "text": "achtundfünfzig",
+    "start": 35.318,
+    "end": 35.875
+  },
+  {
+    "text": "Prozent",
+    "start": 35.898,
+    "end": 36.223
+  },
+  {
+    "text": "der",
+    "start": 36.246,
+    "end": 36.316
+  },
+  {
+    "text": "Konsumausgaben",
+    "start": 36.351,
+    "end": 37.059
+  },
+  {
+    "text": "bargeldlos",
+    "start": 37.106,
+    "end": 37.605
+  },
+  {
+    "text": "bezahlt.",
+    "start": 37.663,
+    "end": 38.069
+  },
+  {
+    "text": "Wie",
+    "start": 38.092,
+    "end": 38.185
+  },
+  {
+    "text": "passt",
+    "start": 38.232,
+    "end": 38.429
+  },
+  {
+    "text": "das",
+    "start": 38.452,
+    "end": 38.568
+  },
+  {
+    "text": "zusammen?",
+    "start": 38.603,
+    "end": 39.091
+  },
+  {
+    "text": "Fast",
+    "start": 39.137,
+    "end": 39.381
+  },
+  {
+    "text": "drei",
+    "start": 39.416,
+    "end": 39.602
+  },
+  {
+    "text": "von",
+    "start": 39.66,
+    "end": 39.811
+  },
+  {
+    "text": "zehn",
+    "start": 39.88,
+    "end": 40.055
+  },
+  {
+    "text": "Menschen",
+    "start": 40.113,
+    "end": 40.414
+  },
+  {
+    "text": "in",
+    "start": 40.473,
+    "end": 40.519
+  },
+  {
+    "text": "Japan",
+    "start": 40.589,
+    "end": 40.949
+  },
+  {
+    "text": "sind",
+    "start": 40.995,
+    "end": 41.111
+  },
+  {
+    "text": "mindestens",
+    "start": 41.158,
+    "end": 41.564
+  },
+  {
+    "text": "fünfundsechzig.",
+    "start": 41.622,
+    "end": 42.376
+  },
+  {
+    "text": "Und",
+    "start": 42.411,
+    "end": 42.504
+  },
+  {
+    "text": "wo",
+    "start": 42.55,
+    "end": 42.632
+  },
+  {
+    "text": "Anträge",
+    "start": 42.69,
+    "end": 43.061
+  },
+  {
+    "text": "und",
+    "start": 43.096,
+    "end": 43.166
+  },
+  {
+    "text": "Belege",
+    "start": 43.212,
+    "end": 43.526
+  },
+  {
+    "text": "auf",
+    "start": 43.56,
+    "end": 43.642
+  },
+  {
+    "text": "Papier",
+    "start": 43.7,
+    "end": 44.025
+  },
+  {
+    "text": "eingehen,",
+    "start": 44.083,
+    "end": 44.524
+  },
+  {
+    "text": "bleibt",
+    "start": 44.64,
+    "end": 44.872
+  },
+  {
+    "text": "das",
+    "start": 44.896,
+    "end": 45.023
+  },
+  {
+    "text": "Fax",
+    "start": 45.093,
+    "end": 45.29
+  },
+  {
+    "text": "laut",
+    "start": 45.36,
+    "end": 45.511
+  },
+  {
+    "text": "der",
+    "start": 45.534,
+    "end": 45.604
+  },
+  {
+    "text": "Umfrage",
+    "start": 45.639,
+    "end": 46.045
+  },
+  {
+    "text": "häufiger",
+    "start": 46.103,
+    "end": 46.509
+  },
+  {
+    "text": "im",
+    "start": 46.533,
+    "end": 46.602
+  },
+  {
+    "text": "Einsatz.",
+    "start": 46.672,
+    "end": 47.171
+  },
+  {
+    "text": "Währenddessen",
+    "start": 47.206,
+    "end": 47.717
+  },
+  {
+    "text": "überprüft",
+    "start": 47.775,
+    "end": 48.193
+  },
+  {
+    "text": "Japans",
+    "start": 48.239,
+    "end": 48.588
+  },
+  {
+    "text": "Digitalbehörde",
+    "start": 48.622,
+    "end": 49.307
+  },
+  {
+    "text": "Vorschriften,",
+    "start": 49.377,
+    "end": 50.097
+  },
+  {
+    "text": "die",
+    "start": 50.259,
+    "end": 50.364
+  },
+  {
+    "text": "noch",
+    "start": 50.41,
+    "end": 50.55
+  },
+  {
+    "text": "analoge",
+    "start": 50.596,
+    "end": 50.991
+  },
+  {
+    "text": "Verfahren",
+    "start": 51.037,
+    "end": 51.444
+  },
+  {
+    "text": "verlangen.",
+    "start": 51.502,
+    "end": 51.908
+  },
+  {
+    "text": "Wie",
+    "start": 51.943,
+    "end": 52.059
+  },
+  {
+    "text": "dieser",
+    "start": 52.082,
+    "end": 52.303
+  },
+  {
+    "text": "Wandel",
+    "start": 52.349,
+    "end": 52.581
+  },
+  {
+    "text": "im",
+    "start": 52.616,
+    "end": 52.674
+  },
+  {
+    "text": "Alltag",
+    "start": 52.744,
+    "end": 52.999
+  },
+  {
+    "text": "aussieht,",
+    "start": 53.046,
+    "end": 53.359
+  },
+  {
+    "text": "siehst",
+    "start": 53.382,
+    "end": 53.591
+  },
+  {
+    "text": "du",
+    "start": 53.615,
+    "end": 53.661
+  },
+  {
+    "text": "in",
+    "start": 53.696,
+    "end": 53.742
+  },
+  {
+    "text": "der",
+    "start": 53.789,
+    "end": 53.87
+  },
+  {
+    "text": "verlinkten",
+    "start": 53.917,
+    "end": 54.334
+  },
+  {
+    "text": "Japan-Doku.",
+    "start": 54.393,
+    "end": 55.542
+  }
+]

@@ -1,7 +1,8 @@
 # Thư viện đồ hoạ động (shot `kind: "graphic"`)
 
 Mỗi module là một file JS đăng ký `DOC_GFX['<tên>'] = { build, update }`. Shot gọi bằng `"graphic": "<tên>"` + `"params": {...}`.
-Compile tìm module ở `<thư mục tập>/graphics/<tên>.js` trước (đồ hoạ riêng của tập), rồi tới `documentary/graphics/<tên>.js` (dùng chung).
+Compile tìm module theo thứ tự: `<thư mục tập>/graphics/<tên>.js|.mjs` (riêng của tập) → `documentary/profiles/<channelId>/graphics/` (thư viện riêng của kênh, ví dụ WeltKompass v2 – xem `.claude/skills/make-weltkompass/reference.md`) → `documentary/graphics/` (dùng chung).
+Module `.mjs` cũng có thể khai báo `window.DOC_GFX[<tên>]` và import thư viện hay dữ liệu local. `doc.mjs compile` gom các module dạng này thành một bundle dùng offline, có hash nội dung trong tên để thay đổi shader hoặc dữ liệu cũng đổi dấu vân tay render.
 Xem tất cả chạy thật: `node documentary/tools/doc.mjs compile scripts/impossible-hour/_gfx-gallery/episode.json` rồi chụp theo lệnh in ra (catalog + kiểm tra hồi quy, không cần VO).
 
 ## Module dùng chung
@@ -39,6 +40,9 @@ Ngoài module, mọi shot (kể cả ảnh) đều có sẵn: `texts` (tiêu đ�
 API `A`: `W, H, P` (profile), `pal` (màu: bg, ink, muted, accent, warn…), `titleFont`, `bodyFont`, `monoFont`, `lang`,
 `clamp, lerp, ease(name,t)` (`linear|inOutSine|out|inOut`), `back(t)` (nảy), `seg(t,t0,d,ease)`, `fmtNum(n,dec)` (định dạng số theo ngôn ngữ tập),
 `rng(seed)` (ngẫu nhiên có seed), `svgEl(tag,attrs,parent)`, `el(cls,parent,text)`, `drawOn(path,q)`, `pop(el,q,{from,dy})`, `fade(el,q)`, `grid(root,{step,op})`.
+`shots` (danh sách mọi shot của tập `{id,kind,start,end,graphic,params}` – để module nối tiếp trạng thái giữa các shot, ví dụ camera 3D), `media(shot,key)` (ảnh gốc đã tải của `shot.media[key]`, hoặc `null`).
+
+Shot đồ hoạ có thể khai báo thêm: `"bg": "<asset>"` – nền ảnh **hoặc clip video** (clip được seek theo khung như shot `clip`; `bgDim` làm tối), và `"media": { "<khoá>": "<asset ảnh>" }` – ảnh phụ cho module (compile kiểm file, preview thiếu thì cảnh báo).
 
 Quy tắc (vi phạm = video giật hoặc chụp thử sai):
 - `update` chỉ đọc `t` + state dựng sẵn; không `Date`, không `Math.random` (dùng `A.rng(seed)` trong build), không timer, không CSS animation/transition.

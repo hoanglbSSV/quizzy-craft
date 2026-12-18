@@ -1,6 +1,6 @@
 ---
 name: make-quiz
-description: Làm video quiz cho kênh trẻ em (nội dung tiếng Anh, Shorts 9:16 và/hoặc ngang 16:9) từ kịch bản/ý tưởng người dùng. Ba dạng có sẵn trong quiz/ - (1) emoji: 3 emoji gợi ý → lật thẻ đáp án; (2) zoom: ảnh phóng to thu dần → chọn A/B/C; (3) mixed: nhiều thể loại xen kẽ (nhân vật che lưới, tìm ô khác, trí nhớ). Dùng khi người dùng đưa kịch bản/ý tưởng quiz đoán nhân vật, pet, vật phẩm, block...
+description: 'Làm video quiz cho kênh trẻ em (nội dung tiếng Anh, Shorts 9:16 và/hoặc ngang 16:9) từ kịch bản/ý tưởng người dùng. Ba dạng có sẵn trong quiz/ - (1) emoji: 3 emoji gợi ý → lật thẻ đáp án; (2) zoom: ảnh phóng to thu dần → chọn A/B/C; (3) mixed: nhiều thể loại xen kẽ (nhân vật che lưới, tìm ô khác, trí nhớ). Dùng khi người dùng đưa kịch bản/ý tưởng quiz đoán nhân vật, pet, vật phẩm, block...'
 argument-hint: <dán kịch bản quiz, hoặc chủ đề + dạng (emoji | zoom | mixed) + số câu>
 ---
 

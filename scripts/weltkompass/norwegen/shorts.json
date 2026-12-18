@@ -1,0 +1,66 @@
+[
+  {
+    "id": "shorts-01",
+    "cues": ["v012", "v015"],
+    "title": "Norwegens Tunnel: 24,5 km durch den Berg",
+    "kicker": "LÆRDALSTUNNEL",
+    "headline": ["24,5 km", "im Berg?"],
+    "opening": [{ "shot": "s024", "offset": 0.5, "seconds": 2.4 }],
+    "photo": { "shot": "s026", "label": "Lichthalle im Lærdalstunnel" },
+    "thumbnail": ["24,5 KM", "IM BERG"],
+    "timeline": { "s028": "Unter dem Fjord" }
+  },
+  {
+    "id": "shorts-02",
+    "cues": ["v017", "v020"],
+    "title": "Rjukan holt die Wintersonne mit drei Spiegeln",
+    "kicker": "RJUKAN · NORWEGEN",
+    "headline": ["Sonne per", "Spiegel?"],
+    "opening": [{ "shot": "s034", "offset": 0, "seconds": 2.4 }],
+    "photo": { "shot": "s034", "label": "Rjukan im Winter" },
+    "thumbnail": ["SONNE", "PER SPIEGEL?"],
+    "thumbnailPosition": "50% 62%",
+    "timeline": { "s037": "Licht für den Marktplatz" }
+  },
+  {
+    "id": "shorts-03",
+    "cues": ["v036", "v039"],
+    "title": "Wie Norwegen Strom aus Wasser gewinnt",
+    "kicker": "NORWEGEN · STROM 2024",
+    "headline": ["Rund 98 %", "aus Wasser und Wind?"],
+    "opening": [
+      { "shot": "s074", "offset": 0.4, "seconds": 1.2 },
+      { "shot": "s077", "offset": 0.6, "seconds": 1.2 }
+    ],
+    "label": "Symbolbild",
+    "thumbnail": ["WASSER", "WIRD STROM"],
+    "timeline": {
+      "s073": "Wasser und Wind",
+      "s078": "Neue Pkw im Jahr 2024"
+    }
+  },
+  {
+    "id": "shorts-04",
+    "cues": ["v077", "v080"],
+    "title": "Svalbard: Was im Saatguttresor bei −18 °C liegt",
+    "kicker": "SPITZBERGEN",
+    "headline": ["Ein Tresor", "bei −18 °C?"],
+    "opening": [{ "shot": "s153", "offset": 0, "seconds": 2.4 }],
+    "photo": { "shot": "s153", "label": "Global Seed Vault" },
+    "thumbnail": ["SAATGUT", "IM BERG"],
+    "thumbnailPosition": "50% 39%",
+    "timeline": { "s155": "Die Reserve im Berg" }
+  },
+  {
+    "id": "shorts-05",
+    "cues": ["v097", "v100"],
+    "title": "Norwegen: Vom Nobelpreis zum Pinguin-General",
+    "kicker": "NORWEGEN · EDINBURGH",
+    "headline": ["Ein Pinguin", "als General?"],
+    "opening": [{ "shot": "s196", "offset": 0, "seconds": 2.4 }],
+    "photo": { "shot": "s196", "label": "Nils Olav · Archivfoto" },
+    "thumbnail": ["PINGUIN", "MIT RANG"],
+    "thumbnailPosition": "50% 31%",
+    "timeline": { "s197": "Sir Nils Olav III" }
+  }
+]

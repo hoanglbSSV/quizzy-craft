@@ -17,7 +17,7 @@ npm install
 | `quiz/` | Quiz trẻ em: `index.html` (3 emoji → lật thẻ), `zoom.html` (ảnh zoom A/B/C), `mixed/` (nhiều thể loại) |
 | `videos/` | Dữ liệu từng video quiz (`quiz-data.js` là mẫu chuẩn) |
 | `promo/` | Quảng cáo / TVC motion graphic: `xlink/`, `mobiwifi/` |
-| `documentary/` | Engine dựng tập dài cho kênh The Impossible Hour (tập ở `scripts/impossible-hour/`) |
+| `documentary/` | Engine dựng tập dài cho kênh The Impossible Hour (tập ở `scripts/impossible-hour/`) và kênh WeltKompass (tập ở `scripts/weltkompass/`, hướng dẫn trong skill `make-weltkompass`) |
 | `labs/` | Dạng thử nghiệm, chưa hoàn thiện (xem `labs/README.md`) |
 | `scripts/` | Kịch bản, danh sách thoại, brief từng video |
 | `source/`, `images/`, `audio/`, `fonts/`, `brand/` | Nguồn thô, ảnh, thoại + nhạc, font, logo |

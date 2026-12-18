@@ -1,0 +1,481 @@
+[
+ {
+  "id": "geo-krafla",
+  "titles": [
+   "Lava fields in Krafla - Iceland - panoramio.jpg",
+   "Krafla usgs.jpg"
+  ],
+  "label": "Lavafeld · Krafla",
+  "brief": "Lava và nền núi lửa đúng hệ Krafla; không gán cho vụ Reykjanes."
+ },
+ {
+  "id": "ice-lagoon",
+  "titles": [
+   "Icebergs in Jökulsárlón, Iceland.jpg",
+   "Iceberg Jökulsárlón.jpg"
+  ],
+  "label": "Jökulsárlón · Gletscherlagune",
+  "brief": "Băng vỡ tại Jökulsárlón, minh họa cảnh quan băng vùng Vatnajökull."
+ },
+ {
+  "id": "heat-station",
+  "titles": [
+   "Hellisheiði Geothermal Plant.jpg"
+  ],
+  "label": "Geothermiekraftwerk Hellisheiði",
+  "brief": "Hạ tầng địa nhiệt Hellisheiði, dùng ở phần lưới và truyền nhiệt."
+ },
+ {
+  "id": "wind-vigur",
+  "titles": [
+   "Vigur 03.JPG",
+   "Vigur 04.JPG"
+  ],
+  "label": "Vigur · Küstenlandschaft",
+  "brief": "Toàn cảnh bờ biển Vigur, ảnh bối cảnh. Cối xay rõ trong windmill-detail."
+ },
+ {
+  "id": "green-rows",
+  "titles": [
+   "Fridheimar Greenhouse Rows.jpg",
+   "Raflýst gróðurhús í Reykholti.jpg"
+  ],
+  "label": "Friðheimar · Gewächshaus",
+  "brief": "Góc bên trong nhà kính Friðheimar, giữ các hàng trồng cây."
+ },
+ {
+  "id": "east-forest",
+  "titles": [
+   "1-5-15 Hallórmstadurskógur.jpg",
+   "Hallormsstaður.jpg"
+  ],
+  "label": "Hallormsstaðaskógur · Ostisland",
+  "brief": "Rừng miền đông; dùng bối cảnh lâm nghiệp, không gán mọi cây trong ảnh là bạch dương."
+ },
+ {
+  "id": "basalt-wall",
+  "titles": [
+   "Columnar basalts at Reynisfjara, Iceland.jpg",
+   "Reynisfjara-64-Basalt-2018-gje.jpg"
+  ],
+  "label": "Basaltsäulen · Reynisfjara",
+  "brief": "Ảnh riêng cột bazan tại Reynisfjara."
+ },
+ {
+  "id": "rettir-pens",
+  "titles": [
+   "Icelandic sheep Roundup- Réttir.jpg"
+  ],
+  "label": "Réttir · Schafabtrieb",
+  "brief": "Lễ lùa và phân loại cừu, tư liệu theo địa điểm trang gốc."
+ },
+ {
+  "id": "surtsey-aerial",
+  "titles": [
+   "Surtsey 051007.jpg",
+   "Surtsey in 1966.jpg",
+   "Surtsey, Iceland- a 63 years-old volcanic island (Copernicus 2026-11-15).webp"
+  ],
+  "label": "Surtsey · Luftbild",
+  "brief": "Toàn cảnh địa mạo Surtsey, tách khỏi ảnh phun trào năm 1963."
+ },
+ {
+  "id": "skyr-table",
+  "titles": [
+   "Icelandic Skyr.jpg",
+   "Skyr.is með vanillu.jpg",
+   "De Duitse journaliste Anita Joachim geniet van een portie skyr, Bestanddeelnr 190-0483.jpg"
+  ],
+  "label": "Skyr · Archivaufnahme",
+  "brief": "Ảnh lưu trữ cho thấy Anita Joachim ăn một phần Skyr, theo hồ sơ Nationaal Archief."
+ },
+ {
+  "id": "winter-falls",
+  "titles": [
+   "Iceland - 2017-02-22 - Gullfoss - 3684.jpg",
+   "Gullfoss, Iceland, 20230501 0949 3809.jpg"
+  ],
+  "label": "Gullfoss · Landschaftsaufnahme",
+  "brief": "Góc riêng thác Gullfoss; minh họa địa hình, không gán cho hiện tượng nước bay ngược."
+ },
+ {
+  "id": "language-sign",
+  "titles": [
+   "Icelandic text on a hiking trail information sign near Hveragerði.jpg"
+  ],
+  "label": "Hveragerði · Isländische Beschriftung",
+  "brief": "Biển chữ Iceland, chỉ làm bối cảnh trực quan cho tập quán ngôn ngữ."
+ },
+ {
+  "id": "library-reyk",
+  "titles": [
+   "Landsbokasafn.JPG"
+  ],
+  "label": "Nationalbibliothek · Reykjavík",
+  "brief": "Thư viện quốc gia làm bối cảnh văn hóa sách, không gán ảnh là chợ sách Giáng sinh."
+ },
+ {
+  "id": "yule-akureyri",
+  "titles": [
+   "Yule lads in Akureyri.jpg"
+  ],
+  "label": "Jólasveinar · Akureyri",
+  "brief": "Ảnh mô hình nhân vật Giáng sinh tại Akureyri."
+ },
+ {
+  "id": "coast-watch",
+  "titles": [
+   "Iceland Coast Guard vessel Thor during Operation Tugaalik on June 24, 2024.jpg",
+   "Coast Guard vessel Thor in Reykjavík Harbour.jpg"
+  ],
+  "label": "Isländische Küstenwache · Þór",
+  "brief": "Tàu tuần duyên Þór hiện đại, bối cảnh an ninh biển; không gán cho Cod Wars."
+ },
+ {
+  "id": "mcd-iceland",
+  "titles": [
+   "McDonalds Sudurlandsbraut North.jpg"
+  ],
+  "label": "Ehemaliger McDonald’s-Standort · Reykjavík",
+  "brief": "Địa điểm cũ của McDonald’s, không gán ảnh là hiện vật chiếc burger cuối."
+ },
+ {
+  "id": "straeto-bus",
+  "titles": [
+   "Strætó TZ J47 (28006016841).jpg",
+   "Strætó.JPG"
+  ],
+  "label": "Strætó · Reykjavík",
+  "brief": "Xe buýt đúng hệ Strætó, dùng khi giải thích phương tiện đi lại."
+ },
+ {
+  "id": "ring-road",
+  "titles": [
+   "Route 1 (Iceland) 1.jpg",
+   "Route 1, Iceland.JPG"
+  ],
+  "label": "Hringvegur · Route 1",
+  "brief": "Ảnh đường vành đai số 1, dùng cùng xe buýt và tuyến di chuyển."
+ },
+ {
+  "id": "assembly-plaque",
+  "titles": [
+   "World Heritage plaque at Þingvellir National Park.jpg"
+  ],
+  "label": "Þingvellir · UNESCO-Tafel",
+  "brief": "Biển di sản đúng địa điểm lịch sử Þingvellir, không gian hội họp gốc được giải thích trong VO."
+ },
+ {
+  "id": "beer-gull",
+  "titles": [
+   "Gull beer bottle (2797943732).jpg"
+  ],
+  "label": "Gull · Isländisches Bier",
+  "brief": "Bia Iceland minh họa hiện đại, không đưa như ảnh của năm 1989."
+ },
+ {
+  "id": "city-winter",
+  "titles": [
+   "Snow in Reykjavik, Harpa concert hall (6905136669).jpg",
+   "Snow-Snjór in Reykjavik (6756402353).jpg"
+  ],
+  "label": "Reykjavík · Winteraufnahme",
+  "brief": "Phố Reykjavík có tuyết, không gán ngày giờ đông chí cho ảnh."
+ },
+ {
+  "id": "summer-sunset",
+  "titles": [
+   "Icelandic sunset.jpg"
+  ],
+  "label": "Island · Abendlicht",
+  "brief": "Ánh sáng hoàng hôn Iceland, minh họa mùa sáng dài; giờ cụ thể chỉ đặt trên đồ họa."
+ },
+ {
+  "id": "grocery-selfoss",
+  "titles": [
+   "Selfoss Kronan.JPG",
+   "Grouseries (1885044171).jpg"
+  ],
+  "label": "Krónan · Selfoss",
+  "brief": "Ảnh siêu thị Krónan ở Selfoss, ảnh ngữ cảnh. Dùng dữ liệu Statistics Iceland riêng khi nói về mức giá."
+ },
+ {
+  "id": "cod-wars-archive",
+  "titles": [
+   "Scylla-Odinn.jpg"
+  ],
+  "label": "HMS Scylla und Óðinn · Archivaufnahme",
+  "brief": "Ảnh va chạm giữa HMS Scylla và Óðinn, đúng tư liệu Cod Wars. Không mặc định ghi năm 1973."
+ },
+ {
+  "id": "austur-protest",
+  "titles": [
+   "Cutlery protest outside Althingi, Iceland's House of Parliament (3443260400).jpg",
+   "Althingi IMF protest.jpg"
+  ],
+  "label": "Reykjavík · Proteste nach der Finanzkrise",
+  "brief": "Ảnh biểu tình gắn trực tiếp với khủng hoảng tài chính theo trang file; không gán sự kiện cho đúng ngày sập ngân hàng."
+ },
+ {
+  "id": "airport-terminal",
+  "titles": [
+   "Keflavik airport inside the terminal.JPG",
+   "Iceland keflavik exit.jpg"
+  ],
+  "label": "Keflavík · Terminal",
+  "brief": "Ảnh nhà ga Keflavík. Thống kê hành khách hiển thị tách riêng, nguồn 2025."
+ },
+ {
+  "id": "thingvellir-visitors",
+  "titles": [
+   "2008-05-25 14 33 56 Iceland-Þingvellir.jpg",
+   "Observation deck view Thingvellir Iceland 2026-02-06 06-08-21.jpg"
+  ],
+  "label": "Þingvellir · Historischer Überblick",
+  "brief": "Toàn cảnh địa hình có khách sạn Valhöll cũ, ảnh trước năm 2009. Không dùng để mô tả hiện trạng."
+ },
+ {
+  "id": "seismo-reykjanes",
+  "titles": [
+   "Seismo-volcanic activity on Reykjanes Peninsula, Iceland.jpg"
+  ],
+  "label": "Reykjanes · Seismovulkanische Aktivität",
+  "brief": "Hình quan trắc công khai, hiển thị như tư liệu theo ngày ở file, không phải cảnh báo hiện hành."
+ },
+ {
+  "id": "arctic-aurora",
+  "titles": [
+   "Jökulsárlón-Aurora.jpg",
+   "Aurora Borealis over Jökulsárlón ice beach (16283783717).jpg"
+  ],
+  "label": "Jökulsárlón · Polarlicht",
+  "brief": "Ảnh cực quang Iceland, nền riêng chương 5."
+ },
+ {
+  "id": "south-cliff",
+  "titles": [
+   "Londrangar - 35352590581.jpg",
+   "Londrangar.jpg"
+  ],
+  "label": "Lóndrangar · Steilküste",
+  "brief": "Vách biển Lóndrangar, nền riêng cho chương 2."
+ },
+ {
+  "id": "urban-pace",
+  "titles": [
+   "Laugavegur street scene.jpg",
+   "Laugavegur, Reykjavik.jpg"
+  ],
+  "label": "Laugavegur · Reykjavík",
+  "brief": "Ảnh phố có nhịp sinh hoạt; nền riêng chương 4."
+ },
+ {
+  "id": "public-stones",
+  "titles": [
+   "Reynisfjara, Suðurland, Islandia, 2014-08-17, DD 164.JPG"
+  ],
+  "label": "Island · Felslandschaft",
+  "brief": "Ảnh vách bazan làm bối cảnh cho folklore, không gán là địa điểm Huldufólk xác thực."
+ },
+ {
+  "id": "ice-sar",
+  "titles": [
+   "Björgunarsveit við Fagradalsfjall.jpg"
+  ],
+  "label": "Björgunarsveit · Fagradalsfjall",
+  "brief": "Đội cứu hộ Iceland tại Fagradalsfjall, ảnh có địa điểm, không gán cho một vụ tai nạn cụ thể."
+ },
+ {
+  "id": "bank-reyk",
+  "titles": [
+   "Landsbankinn1.jpg"
+  ],
+  "label": "Landsbankinn · Reykjavík",
+  "brief": "Tòa ngân hàng Reykjavík, đặt xen ảnh biểu tình cùng giai đoạn chứ không ghi đây là ảnh ngày sập ngân hàng."
+ },
+ {
+  "id": "snow-island",
+  "titles": [
+   "Iceland covered in snow.jpg"
+  ],
+  "label": "Island · Schneebedeckung",
+  "brief": "Ảnh vệ tinh Iceland phủ tuyết dùng bối cảnh thời tiết; giữ đúng ngày ghi trong nguồn khi cần."
+ },
+ {
+  "id": "silfra-second",
+  "titles": [
+   "Silfra Fissure.jpg"
+  ],
+  "label": "Silfra ? Fotografie",
+  "brief": "G?c ri?ng khe Silfra; ki?m ??ng b?i c?nh tr??c khi ??t sau c?nh dive."
+ },
+ {
+  "id": "thingvellir-trail",
+  "titles": [
+   "By the river (3447970726).jpg",
+   "Iceland 2008-05-29 (2743737515).jpg"
+  ],
+  "label": "Þingvellir · Besucher bei Öxará",
+  "brief": "Ảnh có người tham quan bên địa hình tại Þingvellir. Không suy ra quy mô đám đông."
+ },
+ {
+  "id": "v1-surtsey",
+  "titles": [
+   "Surtsey eruption 1963.jpg"
+  ],
+  "label": "surtsey",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-silfra",
+  "titles": [
+   "Silfra.jpg"
+  ],
+  "label": "silfra",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-rift",
+  "titles": [
+   "Almannagjá rift at Þingvellir National Park.jpg"
+  ],
+  "label": "rift",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-mosquito",
+  "titles": [
+   "Culiseta annulata 1.JPG"
+  ],
+  "label": "mosquito",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-geothermal",
+  "titles": [
+   "NesjavellirPowerPlant.jpg"
+  ],
+  "label": "geothermal",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-glacier",
+  "titles": [
+   "Front glacier du Skaftafellsjökull.jpg"
+  ],
+  "label": "glacier",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-beach",
+  "titles": [
+   "Reynisfjara and Reynisdrangar, Iceland.jpg"
+  ],
+  "label": "beach",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-horse",
+  "titles": [
+   "Icelandic horse in Iceland.jpg"
+  ],
+  "label": "horse",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-puffin",
+  "titles": [
+   "Puffin Latrabjarg Iceland.jpg"
+  ],
+  "label": "puffin",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-sheep",
+  "titles": [
+   "IcelandicSheep.jpg"
+  ],
+  "label": "sheep",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-fox",
+  "titles": [
+   "Vulpes lagopus in Iceland (cropped 3).jpg"
+  ],
+  "label": "fox",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-city",
+  "titles": [
+   "Reykjavik from Hallgrimskirkja.jpg"
+  ],
+  "label": "city",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-harbor",
+  "titles": [
+   "Detail of Reykjavík Harbour.jpg"
+  ],
+  "label": "harbor",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-shark",
+  "titles": [
+   "Hákarl (fermented shark) at Café Loki.jpg"
+  ],
+  "label": "shark",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-parliament",
+  "titles": [
+   "Alþingi, the parliment of Iceland in Reykjavík (26172196479).jpg"
+  ],
+  "label": "parliament",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-manuscript",
+  "titles": [
+   "Lbs fragm 82, 0001r - 0.jpg"
+  ],
+  "label": "manuscript",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-satellite",
+  "titles": [
+   "Iceland satellite.jpg"
+  ],
+  "label": "satellite",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-greenhouse",
+  "titles": [
+   "Iceland - 2017-02-22 - Friðheimar Greenhouse - 3661.jpg"
+  ],
+  "label": "greenhouse",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-pool",
+  "titles": [
+   "Sundhöll Reykjavíkur 1.jpg"
+  ],
+  "label": "pool",
+  "brief": "v1 asset"
+ },
+ {
+  "id": "v1-silfra-dive",
+  "titles": [
+   "SCUBA Silfra.jpg"
+  ],
+  "label": "silfra-dive",
+  "brief": "v1 asset"
+ }
+]

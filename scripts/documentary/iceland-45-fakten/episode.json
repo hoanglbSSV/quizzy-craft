@@ -1,0 +1,6774 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "iceland-45-fakten",
+  "title": "Island: 45 Fakten über das Leben zwischen Feuer und Eis",
+  "channelId": "weltkompass",
+  "styleVersion": "v1",
+  "language": "de-DE",
+  "format": "landscape",
+  "fps": 30,
+  "targetMinutes": 25,
+  "notes": "Visual v2 đã duyệt. Timeline căn theo bảy file lời bình tiếng Đức thực tế.",
+  "voiceDirection": "Một giọng nam bản ngữ Hochdeutsch, trung–trầm, kể tò mò và rõ số. Tốc độ thử 130–140 từ/phút. Bộ lọc và đoạn A/B ở [elevenlabs.md](elevenlabs.md). Dùng đúng file v001.wav…; chỉ đọc cột Lời đọc.",
+  "visualStyle": "WeltKompass · atlas 3D ETOPO 2022, navy và cam #ed7938. Địa hình điện ảnh, tư liệu theo từng Fakt và đồ họa chuyển động. [Sổ nguồn v2, DEM và giấy phép](../../../source/documentary/iceland-45-fakten/source-log.md).",
+  "assets": {
+    "banner": {
+      "file": "brand/weltkompass/banner.png",
+      "kind": "graphic",
+      "status": "ready",
+      "source": "other",
+      "brief": "Banner gốc được người dùng cung cấp. Bản 2048×1152, dùng nguyên khung ở cuối tập.",
+      "credit": "WeltKompass"
+    },
+    "logo": {
+      "file": "brand/weltkompass/logo.png",
+      "kind": "graphic",
+      "status": "ready",
+      "source": "other",
+      "brief": "Logo la bàn gốc do người dùng cung cấp. Dùng shot document để giữ đủ hình vuông.",
+      "credit": "WeltKompass"
+    },
+    "surtsey": {
+      "file": "images/documentary/iceland-45-fakten/surtsey.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "source": "photo",
+      "brief": "Ảnh tư liệu phun trào Surtsey, 1963. Giữ toàn cảnh cột phun và đường chân trời.",
+      "where": [
+        "[Surtsey eruption 1963.jpg](https://commons.wikimedia.org/wiki/File:Surtsey_eruption_1963.jpg)"
+      ],
+      "credit": "Howell Williams, NOAA · Public domain",
+      "note": "Bản local đã được đổi kích thước hoặc mã hóa JPEG. Xem phần credit ở source-log.md."
+    },
+    "rift": {
+      "file": "images/documentary/iceland-45-fakten/rift.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "source": "photo",
+      "brief": "Almannagjá trong vườn quốc gia Þingvellir. Góc dọc theo vách đá, không gán ảnh cho Silfra.",
+      "where": [
+        "[Almannagjá rift at Þingvellir National Park.jpg](https://commons.wikimedia.org/wiki/File:Almannagj%C3%A1_rift_at_%C3%9Eingvellir_National_Park.jpg)"
+      ],
+      "credit": "Olga Ernst · CC BY-SA 4.0",
+      "note": "Bản local đã được đổi kích thước hoặc mã hóa JPEG. Xem phần credit ở source-log.md."
+    },
+    "mosquito": {
+      "file": "images/documentary/iceland-45-fakten/mosquito.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "source": "photo",
+      "brief": "Ảnh minh họa cùng loài Culiseta annulata. Giữ nhãn ảnh minh họa, không gán là mẫu thu ở Kjós.",
+      "where": [
+        "[Culiseta annulata 1.JPG](https://commons.wikimedia.org/wiki/File:Culiseta_annulata_1.JPG)"
+      ],
+      "credit": "Aiwok · CC BY-SA 3.0",
+      "note": "Bản local đã được đổi kích thước hoặc mã hóa JPEG. Xem phần credit ở source-log.md."
+    },
+    "geothermal": {
+      "file": "images/documentary/iceland-45-fakten/geothermal.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "source": "photo",
+      "brief": "Nhà máy địa nhiệt Nesjavellir. Hình hạ tầng, không dùng như cảnh vỉa hè có sưởi.",
+      "where": [
+        "[NesjavellirPowerPlant.jpg](https://commons.wikimedia.org/wiki/File:NesjavellirPowerPlant.jpg)"
+      ],
+      "credit": "Gretar Ívarsson · Public domain",
+      "note": "Bản local đã được đổi kích thước hoặc mã hóa JPEG. Xem phần credit ở source-log.md."
+    },
+    "glacier": {
+      "file": "images/documentary/iceland-45-fakten/glacier.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "source": "photo",
+      "brief": "Skaftafellsjökull, một lưỡi băng thuộc Vatnajökull. Không minh họa cảnh phun trào dưới băng bằng ảnh này.",
+      "where": [
+        "[Front glacier du Skaftafellsjökull.jpg](https://commons.wikimedia.org/wiki/File:Front_glacier_du_Skaftafellsj%C3%B6kull.jpg)"
+      ],
+      "credit": "Esteban-esp · CC BY-SA 4.0",
+      "note": "Bản local đã được đổi kích thước hoặc mã hóa JPEG. Xem phần credit ở source-log.md."
+    },
+    "beach": {
+      "file": "images/documentary/iceland-45-fakten/beach.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "source": "photo",
+      "brief": "Reynisfjara và Reynisdrangar. Bố cục rộng và thấy đường sóng.",
+      "where": [
+        "[Reynisfjara and Reynisdrangar, Iceland.jpg](https://commons.wikimedia.org/wiki/File:Reynisfjara_and_Reynisdrangar%2C_Iceland.jpg)"
+      ],
+      "credit": "Martin Falbisoner · CC BY-SA 4.0",
+      "note": "Bản local đã được đổi kích thước hoặc mã hóa JPEG. Xem phần credit ở source-log.md."
+    },
+    "horse": {
+      "file": "images/documentary/iceland-45-fakten/horse.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "source": "photo",
+      "brief": "Ảnh ngựa Iceland đúng giống. Đồ họa giải thích tölt, không khẳng định tư thế trong ảnh là tölt.",
+      "where": [
+        "[Icelandic horse in Iceland.jpg](https://commons.wikimedia.org/wiki/File:Icelandic_horse_in_Iceland.jpg)"
+      ],
+      "credit": "Eric Kilby · CC BY-SA 2.0",
+      "note": "Bản local đã được đổi kích thước hoặc mã hóa JPEG. Xem phần credit ở source-log.md."
+    },
+    "puffin": {
+      "file": "images/documentary/iceland-45-fakten/puffin.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "source": "photo",
+      "brief": "Papageitaucher ở Látrabjarg. Dùng ở chương 2.",
+      "where": [
+        "[Puffin Latrabjarg Iceland.jpg](https://commons.wikimedia.org/wiki/File:Puffin_Latrabjarg_Iceland.jpg)"
+      ],
+      "credit": "Boaworm · CC BY 3.0",
+      "note": "Bản local đã được đổi kích thước hoặc mã hóa JPEG. Xem phần credit ở source-log.md."
+    },
+    "sheep": {
+      "file": "images/documentary/iceland-45-fakten/sheep.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "source": "photo",
+      "brief": "Ảnh cừu Iceland trên đồng. Tách khỏi sơ đồ giải thích lễ lùa cừu Réttir.",
+      "where": [
+        "[IcelandicSheep.jpg](https://commons.wikimedia.org/wiki/File:IcelandicSheep.jpg)"
+      ],
+      "credit": "Wendy Quadling · CC BY-SA 3.0",
+      "note": "Bản local đã được đổi kích thước hoặc mã hóa JPEG. Xem phần credit ở source-log.md."
+    },
+    "fox": {
+      "file": "images/documentary/iceland-45-fakten/fox.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "source": "photo",
+      "brief": "Polarfuchs ở Iceland. Bản ảnh được đặt tên là crop ngay ở nguồn.",
+      "where": [
+        "[Vulpes lagopus in Iceland (cropped 3).jpg](https://commons.wikimedia.org/wiki/File:Vulpes_lagopus_in_Iceland_%28cropped_3%29.jpg)"
+      ],
+      "credit": "Jonatan Pie (unsplash.com/@r3dmax) · CC0",
+      "note": "Bản local đã được đổi kích thước hoặc mã hóa JPEG. Xem phần credit ở source-log.md."
+    },
+    "shark": {
+      "file": "images/documentary/iceland-45-fakten/shark.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "source": "photo",
+      "brief": "Hákarl phục vụ tại Café Loki. Chỉ minh họa món ăn, không minh họa Skyr hay quy trình chế biến.",
+      "where": [
+        "[Hákarl (fermented shark) at Café Loki.jpg](https://commons.wikimedia.org/wiki/File:H%C3%A1karl_%28fermented_shark%29_at_Caf%C3%A9_Loki.jpg)"
+      ],
+      "credit": "bnhsu · CC BY-SA 2.0",
+      "note": "Bản local đã được đổi kích thước hoặc mã hóa JPEG. Xem phần credit ở source-log.md."
+    },
+    "parliament": {
+      "file": "images/documentary/iceland-45-fakten/parliament.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "source": "photo",
+      "brief": "Tòa Alþingi tại Reykjavík. Phân biệt với nơi hội họp lịch sử ở Þingvellir.",
+      "where": [
+        "[Alþingi, the parliment of Iceland in Reykjavík (26172196479).jpg](https://commons.wikimedia.org/wiki/File:Al%C3%BEingi%2C_the_parliment_of_Iceland_in_Reykjav%C3%ADk_%2826172196479%29.jpg)"
+      ],
+      "credit": "sikeri from Silver Spring, MD, USA · CC BY 2.0",
+      "note": "Bản local đã được đổi kích thước hoặc mã hóa JPEG. Xem phần credit ở source-log.md."
+    },
+    "manuscript": {
+      "file": "images/documentary/iceland-45-fakten/manuscript.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "source": "photo",
+      "brief": "Lá bản thảo của thư viện Iceland. Hiện nhãn bản thảo minh họa, không gán nội dung cho một saga cụ thể.",
+      "where": [
+        "[Lbs fragm 82, 0001r - 0.jpg](https://commons.wikimedia.org/wiki/File:Lbs_fragm_82%2C_0001r_-_0.jpg)"
+      ],
+      "credit": "National and University Library of Iceland · Public domain",
+      "note": "Bản local đã được đổi kích thước hoặc mã hóa JPEG. Xem phần credit ở source-log.md."
+    },
+    "lava": {
+      "file": "images/documentary/iceland-45-fakten/lava.mp4",
+      "kind": "footage",
+      "status": "ready",
+      "source": "video",
+      "brief": "Trích đoạn Fagradalsfjall, ngày 24/03/2021. Cắt từ đầu, xử lý bỏ tiếng gốc và chèn nhãn năm khi dùng.",
+      "where": [
+        "[Eruption of Fagradalsfjall volcano, 2021-03-24, 2.webm](https://commons.wikimedia.org/wiki/File:Eruption_of_Fagradalsfjall_volcano%2C_2021-03-24%2C_2.webm)"
+      ],
+      "credit": "Mladen Stojanovic · CC BY 3.0",
+      "note": "Bản local đã bỏ tiếng gốc, xem phạm vi trích và giấy phép ở source-log.md."
+    },
+    "waterfall": {
+      "file": "images/documentary/iceland-45-fakten/waterfall.mp4",
+      "kind": "footage",
+      "status": "ready",
+      "source": "video",
+      "brief": "Trích đoạn Gullfoss. Cảnh nền dòng nước; sơ đồ động minh họa riêng tác động của gió.",
+      "where": [
+        "[Gullfoss waterfall in Iceland.webm](https://commons.wikimedia.org/wiki/File:Gullfoss_waterfall_in_Iceland.webm)"
+      ],
+      "credit": "Alexander Grebenkov · CC BY 3.0",
+      "note": "Bản local đã bỏ tiếng gốc, xem phạm vi trích và giấy phép ở source-log.md."
+    },
+    "greenhouse": {
+      "file": "images/documentary/iceland-45-fakten/greenhouse.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "source": "photo",
+      "brief": "Ảnh nhà kính Friðheimar ở nam Iceland, dùng ở dữ kiện về địa nhiệt và canh tác.",
+      "where": [
+        "[Iceland - 2017-02-22 - Friðheimar Greenhouse - 3661.jpg](https://commons.wikimedia.org/wiki/File:Iceland_-_2017-02-22_-_Fri%C3%B0heimar_Greenhouse_-_3661.jpg)"
+      ],
+      "credit": "Pierre-Selim Huard · CC BY 4.0",
+      "note": "Bản local đã được đổi kích thước hoặc mã hóa JPEG. Xem phần credit ở source-log.md."
+    },
+    "pool": {
+      "file": "images/documentary/iceland-45-fakten/pool.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "source": "photo",
+      "brief": "Ngoại cảnh Sundhöll Reykjavíkur. Hình minh họa hạ tầng hồ bơi công cộng của Reykjavík.",
+      "where": [
+        "[Sundhöll Reykjavíkur 1.jpg](https://commons.wikimedia.org/wiki/File:Sundh%C3%B6ll_Reykjav%C3%ADkur_1.jpg)"
+      ],
+      "credit": "Akigka · CC BY-SA 4.0",
+      "note": "Bản local đã được đổi kích thước hoặc mã hóa JPEG. Xem phần credit ở source-log.md."
+    },
+    "silfra-dive": {
+      "file": "images/documentary/iceland-45-fakten/silfra-dive.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "source": "photo",
+      "brief": "Ảnh tư liệu người lặn dưới nước tại Silfra, dùng cho đoạn đầu F02.",
+      "where": [
+        "[SCUBA Silfra.jpg](https://commons.wikimedia.org/wiki/File:SCUBA_Silfra.jpg)"
+      ],
+      "credit": "Thomei08 (de.wikipedia) · Public domain",
+      "note": "Bản local mã hóa JPEG. Xem sổ nguồn trước khi đăng."
+    },
+    "strokkur": {
+      "file": "images/documentary/iceland-45-fakten/strokkur.mp4",
+      "kind": "footage",
+      "status": "ready",
+      "source": "video",
+      "brief": "Cảnh địa nhiệt thực tại Strokkur, minh họa bối cảnh nguồn nhiệt tự nhiên ở chương 1.",
+      "where": [
+        "[Strokkur Geyser Eruption.ogv](https://commons.wikimedia.org/wiki/File:Strokkur_Geyser_Eruption.ogv)"
+      ],
+      "credit": "Ormstont (theo trang nguồn Commons) · CC BY-SA 3.0",
+      "note": "Bản local trích đoạn từ đầu và bỏ tiếng, xem credit và thời lượng tại source-log.md."
+    },
+    "puffin-clip": {
+      "file": "images/documentary/iceland-45-fakten/puffin-clip.mp4",
+      "kind": "footage",
+      "status": "ready",
+      "source": "video",
+      "brief": "Cảnh puffin đúng địa điểm Látrabjarg. Nguồn đã ổn định, cắt ngắn và bỏ tiếng; bản local cắt thêm.",
+      "where": [
+        "[Atlantic puffins (Fratercula arctica) in Iceland.webm](https://commons.wikimedia.org/wiki/File:Atlantic_puffins_%28Fratercula_arctica%29_in_Iceland.webm)"
+      ],
+      "credit": "buffy goodman · CC BY 3.0",
+      "note": "Bản local trích đoạn từ đầu và bỏ tiếng, xem credit và thời lượng tại source-log.md."
+    },
+    "thingvellir-clip": {
+      "file": "images/documentary/iceland-45-fakten/thingvellir-clip.mp4",
+      "kind": "footage",
+      "status": "ready",
+      "source": "video",
+      "brief": "Toàn cảnh tại Þingvellir. Dùng làm định hướng không gian trước khi minh họa luồng khách.",
+      "where": [
+        "[Panoramic view of Þingvellir (Thingvellir).webm](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_%C3%9Eingvellir_%28Thingvellir%29.webm)"
+      ],
+      "credit": "CaptainOates · CC BY 2.0",
+      "note": "Bản local trích đoạn từ đầu và bỏ tiếng, xem credit và thời lượng tại source-log.md."
+    },
+    "geo-krafla": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/geo-krafla.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Lava và nền núi lửa đúng hệ Krafla; không gán cho vụ Reykjanes.",
+      "where": [
+        "[Lava fields in Krafla - Iceland - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Lava_fields_in_Krafla_-_Iceland_-_panoramio.jpg)"
+      ],
+      "credit": "diego_cue · CC BY-SA 3.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "ice-lagoon": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/ice-lagoon.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Băng vỡ tại Jökulsárlón, minh họa cảnh quan băng vùng Vatnajökull.",
+      "where": [
+        "[Icebergs in Jökulsárlón, Iceland.jpg](https://commons.wikimedia.org/wiki/File:Icebergs_in_J%C3%B6kuls%C3%A1rl%C3%B3n%2C_Iceland.jpg)"
+      ],
+      "credit": "Emma Francis · CC0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "heat-station": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/heat-station.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Hạ tầng địa nhiệt Hellisheiði, dùng ở phần lưới và truyền nhiệt.",
+      "where": [
+        "[Hellisheiði Geothermal Plant.jpg](https://commons.wikimedia.org/wiki/File:Hellishei%C3%B0i_Geothermal_Plant.jpg)"
+      ],
+      "credit": "Hlynur Baldursson from Reykjavík, Iceland · CC BY 2.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "green-rows": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/green-rows.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Góc bên trong nhà kính Friðheimar, giữ các hàng trồng cây.",
+      "where": [
+        "[Fridheimar Greenhouse Rows.jpg](https://commons.wikimedia.org/wiki/File:Fridheimar_Greenhouse_Rows.jpg)"
+      ],
+      "credit": "Eric Kilby · CC BY-SA 2.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "east-forest": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/east-forest.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Rừng miền đông; dùng bối cảnh lâm nghiệp, không gán mọi cây trong ảnh là bạch dương.",
+      "where": [
+        "[1-5-15 Hallórmstadurskógur.jpg](https://commons.wikimedia.org/wiki/File:1-5-15_Hall%C3%B3rmstadursk%C3%B3gur.jpg)"
+      ],
+      "credit": "Reykholt · CC BY-SA 4.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "basalt-wall": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/basalt-wall.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Ảnh riêng cột bazan tại Reynisfjara.",
+      "where": [
+        "[Columnar basalts at Reynisfjara, Iceland.jpg](https://commons.wikimedia.org/wiki/File:Columnar_basalts_at_Reynisfjara%2C_Iceland.jpg)"
+      ],
+      "credit": "Olga Ernst · CC BY-SA 4.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "rettir-pens": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/rettir-pens.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Lễ lùa và phân loại cừu, tư liệu theo địa điểm trang gốc.",
+      "where": [
+        "[Icelandic sheep Roundup- Réttir.jpg](https://commons.wikimedia.org/wiki/File:Icelandic_sheep_Roundup-_R%C3%A9ttir.jpg)"
+      ],
+      "credit": "Ethan Kan · CC BY-SA 2.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "skyr-table": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/skyr-table.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Ảnh lưu trữ cho thấy Anita Joachim ăn một phần Skyr, theo hồ sơ Nationaal Archief.",
+      "where": [
+        "[De Duitse journaliste Anita Joachim geniet van een portie skyr, Bestanddeelnr 190-0483.jpg](https://commons.wikimedia.org/wiki/File:De_Duitse_journaliste_Anita_Joachim_geniet_van_een_portie_skyr%2C_Bestanddeelnr_190-0483.jpg)"
+      ],
+      "credit": "Willem van de Poll · CC0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "winter-falls": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/winter-falls.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Góc riêng thác Gullfoss; minh họa địa hình, không gán cho hiện tượng nước bay ngược.",
+      "where": [
+        "[Iceland - 2017-02-22 - Gullfoss - 3684.jpg](https://commons.wikimedia.org/wiki/File:Iceland_-_2017-02-22_-_Gullfoss_-_3684.jpg)"
+      ],
+      "credit": "Pierre-Selim Huard · CC BY 4.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "language-sign": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/language-sign.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Biển chữ Iceland, chỉ làm bối cảnh trực quan cho tập quán ngôn ngữ.",
+      "where": [
+        "[Icelandic text on a hiking trail information sign near Hveragerði.jpg](https://commons.wikimedia.org/wiki/File:Icelandic_text_on_a_hiking_trail_information_sign_near_Hverager%C3%B0i.jpg)"
+      ],
+      "credit": "JIP · CC BY-SA 3.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "library-reyk": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/library-reyk.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Thư viện quốc gia làm bối cảnh văn hóa sách, không gán ảnh là chợ sách Giáng sinh.",
+      "where": [
+        "[Landsbokasafn.JPG](https://commons.wikimedia.org/wiki/File:Landsbokasafn.JPG)"
+      ],
+      "credit": "TommyBee · Public domain",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "yule-akureyri": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/yule-akureyri.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Ảnh mô hình nhân vật Giáng sinh tại Akureyri.",
+      "where": [
+        "[Yule lads in Akureyri.jpg](https://commons.wikimedia.org/wiki/File:Yule_lads_in_Akureyri.jpg)"
+      ],
+      "credit": "Lusinemarg · CC BY-SA 4.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "coast-watch": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/coast-watch.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Tàu tuần duyên Þór hiện đại, bối cảnh an ninh biển; không gán cho Cod Wars.",
+      "where": [
+        "[Iceland Coast Guard vessel Thor during Operation Tugaalik on June 24, 2024.jpg](https://commons.wikimedia.org/wiki/File:Iceland_Coast_Guard_vessel_Thor_during_Operation_Tugaalik_on_June_24%2C_2024.jpg)"
+      ],
+      "credit": "U.S. Coast Guard photograph by Cmdr. Krystyn Pecora · Public domain",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "mcd-iceland": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/mcd-iceland.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Địa điểm cũ của McDonald’s, không gán ảnh là hiện vật chiếc burger cuối.",
+      "where": [
+        "[McDonalds Sudurlandsbraut North.jpg](https://commons.wikimedia.org/wiki/File:McDonalds_Sudurlandsbraut_North.jpg)"
+      ],
+      "credit": "Hinrik · CC BY-SA 3.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "straeto-bus": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/straeto-bus.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Xe buýt đúng hệ Strætó, dùng khi giải thích phương tiện đi lại.",
+      "where": [
+        "[Strætó TZ J47 (28006016841).jpg](https://commons.wikimedia.org/wiki/File:Str%C3%A6t%C3%B3_TZ_J47_%2828006016841%29.jpg)"
+      ],
+      "credit": "KK70088 · CC BY-SA 2.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "ring-road": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/ring-road.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Ảnh đường vành đai số 1, dùng cùng xe buýt và tuyến di chuyển.",
+      "where": [
+        "[Route 1, Iceland.JPG](https://commons.wikimedia.org/wiki/File:Route_1%2C_Iceland.JPG)"
+      ],
+      "credit": "Leon petrosyan · CC BY-SA 3.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "assembly-plaque": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/assembly-plaque.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Biển di sản đúng địa điểm lịch sử Þingvellir, không gian hội họp gốc được giải thích trong VO.",
+      "where": [
+        "[World Heritage plaque at Þingvellir National Park.jpg](https://commons.wikimedia.org/wiki/File:World_Heritage_plaque_at_%C3%9Eingvellir_National_Park.jpg)"
+      ],
+      "credit": "Olga Ernst · CC BY-SA 4.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "beer-gull": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/beer-gull.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Bia Iceland minh họa hiện đại, không đưa như ảnh của năm 1989.",
+      "where": [
+        "[Gull beer bottle (2797943732).jpg](https://commons.wikimedia.org/wiki/File:Gull_beer_bottle_%282797943732%29.jpg)"
+      ],
+      "credit": "Didier Baertschiger from Genève, Suisse · CC BY-SA 2.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "city-winter": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/city-winter.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Phố Reykjavík có tuyết, không gán ngày giờ đông chí cho ảnh.",
+      "where": [
+        "[Snow in Reykjavik, Harpa concert hall (6905136669).jpg](https://commons.wikimedia.org/wiki/File:Snow_in_Reykjavik%2C_Harpa_concert_hall_%286905136669%29.jpg)"
+      ],
+      "credit": "Tristan Ferne from UK · CC BY 2.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "summer-sunset": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/summer-sunset.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Ánh sáng hoàng hôn Iceland, minh họa mùa sáng dài; giờ cụ thể chỉ đặt trên đồ họa.",
+      "where": [
+        "[Icelandic sunset.jpg](https://commons.wikimedia.org/wiki/File:Icelandic_sunset.jpg)"
+      ],
+      "credit": "Tim Sackton · CC BY-SA 2.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "austur-protest": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/austur-protest.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Ảnh biểu tình gắn trực tiếp với khủng hoảng tài chính theo trang file; không gán sự kiện cho đúng ngày sập ngân hàng.",
+      "where": [
+        "[Althingi IMF protest.jpg](https://commons.wikimedia.org/wiki/File:Althingi_IMF_protest.jpg)"
+      ],
+      "credit": "Jabbi · Public domain",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "airport-terminal": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/airport-terminal.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Ảnh nhà ga Keflavík. Thống kê hành khách hiển thị tách riêng, nguồn 2025.",
+      "where": [
+        "[Keflavik airport inside the terminal.JPG](https://commons.wikimedia.org/wiki/File:Keflavik_airport_inside_the_terminal.JPG)"
+      ],
+      "credit": "Ypsilon from Finland · CC0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "arctic-aurora": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/arctic-aurora.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Ảnh cực quang Iceland, nền riêng chương 5.",
+      "where": [
+        "[Jökulsárlón-Aurora.jpg](https://commons.wikimedia.org/wiki/File:J%C3%B6kuls%C3%A1rl%C3%B3n-Aurora.jpg)"
+      ],
+      "credit": "JavierOlivares · CC BY-SA 4.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "south-cliff": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/south-cliff.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Vách biển Lóndrangar, nền riêng cho chương 2.",
+      "where": [
+        "[Londrangar - 35352590581.jpg](https://commons.wikimedia.org/wiki/File:Londrangar_-_35352590581.jpg)"
+      ],
+      "credit": "salomon10 · CC BY 2.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "urban-pace": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/urban-pace.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Ảnh phố có nhịp sinh hoạt; nền riêng chương 4.",
+      "where": [
+        "[Laugavegur street scene.jpg](https://commons.wikimedia.org/wiki/File:Laugavegur_street_scene.jpg)"
+      ],
+      "credit": "APK · CC BY-SA 4.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "public-stones": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/public-stones.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Ảnh vách bazan làm bối cảnh cho folklore, không gán là địa điểm Huldufólk xác thực.",
+      "where": [
+        "[Reynisfjara, Suðurland, Islandia, 2014-08-17, DD 164.JPG](https://commons.wikimedia.org/wiki/File:Reynisfjara%2C_Su%C3%B0urland%2C_Islandia%2C_2014-08-17%2C_DD_164.JPG)"
+      ],
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "ice-sar": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/ice-sar.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Đội cứu hộ Iceland tại Fagradalsfjall, ảnh có địa điểm, không gán cho một vụ tai nạn cụ thể.",
+      "where": [
+        "[Björgunarsveit við Fagradalsfjall.jpg](https://commons.wikimedia.org/wiki/File:Bj%C3%B6rgunarsveit_vi%C3%B0_Fagradalsfjall.jpg)"
+      ],
+      "credit": "Steinninn · CC BY 4.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "bank-reyk": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/bank-reyk.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Tòa ngân hàng Reykjavík, đặt xen ảnh biểu tình cùng giai đoạn chứ không ghi đây là ảnh ngày sập ngân hàng.",
+      "where": [
+        "[Landsbankinn1.jpg](https://commons.wikimedia.org/wiki/File:Landsbankinn1.jpg)"
+      ],
+      "credit": "Christian Bickel · CC BY-SA 2.0 de",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "snow-island": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/snow-island.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Ảnh vệ tinh Iceland phủ tuyết dùng bối cảnh thời tiết; giữ đúng ngày ghi trong nguồn khi cần.",
+      "where": [
+        "[Iceland covered in snow.jpg](https://commons.wikimedia.org/wiki/File:Iceland_covered_in_snow.jpg)"
+      ],
+      "credit": "Envisat satellite · CC BY-SA 3.0 igo",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "silfra-second": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/silfra-second.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "G?c ri?ng khe Silfra; ki?m ??ng b?i c?nh tr??c khi ??t sau c?nh dive.",
+      "where": [
+        "[Silfra Fissure.jpg](https://commons.wikimedia.org/wiki/File:Silfra_Fissure.jpg)"
+      ],
+      "credit": "Josephyoon4 · CC BY-SA 4.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "grocery-selfoss": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/grocery-selfoss.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Ảnh siêu thị Krónan ở Selfoss, ảnh ngữ cảnh. Dùng dữ liệu Statistics Iceland riêng khi nói về mức giá.",
+      "where": [
+        "[Selfoss Kronan.JPG](https://commons.wikimedia.org/wiki/File:Selfoss_Kronan.JPG)"
+      ],
+      "credit": "Roman Zacharij · Public domain",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "thingvellir-trail": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/thingvellir-trail.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Ảnh có người tham quan bên địa hình tại Þingvellir. Không suy ra quy mô đám đông.",
+      "where": [
+        "[By the river (3447970726).jpg](https://commons.wikimedia.org/wiki/File:By_the_river_%283447970726%29.jpg)"
+      ],
+      "credit": "Helgi Halldórsson from Reykjavík, Iceland · CC BY-SA 2.0",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "windmill-detail": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/windmill-detail.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Tư liệu cối xay gió lịch sử trong nhóm Windmills in Iceland; kiểm lại ảnh bằng mắt trước khi dùng.",
+      "where": [
+        "[Vigur 03.JPG](https://commons.wikimedia.org/wiki/File:Vigur_03.JPG)"
+      ],
+      "credit": "Christian Bickel fingalo · CC BY-SA 2.0 de",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    },
+    "cod-wars-archive": {
+      "file": "images/documentary/iceland-45-fakten/commons-v2/cod-wars-archive.jpg",
+      "kind": "photo",
+      "source": "photo",
+      "status": "ready",
+      "brief": "Ảnh va chạm giữa HMS Scylla và Óðinn, đúng tư liệu Cod Wars. Không mặc định ghi năm 1973.",
+      "where": [
+        "[Scylla-Odinn.jpg](https://commons.wikimedia.org/wiki/File:Scylla-Odinn.jpg)"
+      ],
+      "credit": "Issac Newton · CC BY-SA 2.5",
+      "note": "Ảnh tư liệu Commons đã kiểm điều khoản và mô tả. Xem sổ nguồn v2."
+    }
+  },
+  "sources": {
+    "naturalearth": {
+      "title": "Natural Earth",
+      "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+    },
+    "f01": {
+      "title": "Þingvellir",
+      "url": "https://www.thingvellir.is/en/education/nature/tectonic-movements/"
+    },
+    "f01b": {
+      "title": "Catalogue of Icelandic Volcanoes",
+      "url": "https://icelandicvolcanos.is/"
+    },
+    "f02": {
+      "title": "Þingvellir",
+      "url": "https://www.thingvellir.is/fraedsla/ornefni/s/silfra/"
+    },
+    "f02b": {
+      "title": "Guide to Iceland",
+      "url": "https://guidetoiceland.is/travel-iceland/drive/silfra"
+    },
+    "f03": {
+      "title": "Catalogue of Icelandic Volcanoes",
+      "url": "https://icelandicvolcanos.is/"
+    },
+    "f04": {
+      "title": "UNESCO",
+      "url": "https://whc.unesco.org/en/list/1604"
+    },
+    "f05": {
+      "title": "Orkustofnun",
+      "url": "https://orkustofnun.is/en/natural_resources/district_heating"
+    },
+    "f06": {
+      "title": "Visit South Iceland",
+      "url": "https://www.south.is/en/moya/extras/64/geothermal-greenhouses-and-sustainable-food-production"
+    },
+    "f07": {
+      "title": "Icelandic Forest Service",
+      "url": "https://www.skogur.is/static/files/2017/Forestry_in_treeless_land_BKL_210x260mm.pdf#page=6"
+    },
+    "f07b": {
+      "title": "Land and Forest",
+      "url": "https://island.is/en/news/birki-breidist-ut-i-sandvatnshlid"
+    },
+    "f08": {
+      "title": "SafeTravel",
+      "url": "https://safetravel.is/travel-conditions/blackbeach-safety/"
+    },
+    "f08b": {
+      "title": "Visit Iceland",
+      "url": "https://www.visiticeland.com/article/reynisfjara-black-sand-beach-is-dangerous/"
+    },
+    "f09": {
+      "title": "Veitur",
+      "url": "https://www.veitur.is/en/hollrad-um-heitt-vatn/vandamal-heitt-vatn"
+    },
+    "f10": {
+      "title": "Náttúrufræðistofnun",
+      "url": "https://www.natt.is/is/frettir/2025/10/moskitofluga-greind-islandi-i-fyrsta-sinn"
+    },
+    "f10b": {
+      "title": "Náttúrufræðistofnun",
+      "url": "https://www.natt.is/is/frettir/2026/08/engar-moskitoflugur-fundust-vid-sidustu-synatoku-i-olfusi"
+    },
+    "f11": {
+      "title": "Náttúrufræðistofnun",
+      "url": "https://www.natt.is/en/fauna/mammals"
+    },
+    "f11b": {
+      "title": "Náttúrufræðistofnun",
+      "url": "https://www.natt.is/en/research/monitoring-and-research/voktun-refastofnsins"
+    },
+    "f12": {
+      "title": "FEIF",
+      "url": "https://www.feif.org/feif/icelandic-horse/"
+    },
+    "f12b": {
+      "title": "MAST",
+      "url": "https://www.mast.is/is/dyraeigendur/hrossahald/innflutningur"
+    },
+    "f13": {
+      "title": "Visit Iceland",
+      "url": "https://www.visiticeland.com/article/meet-the-peculiar-puffins-in-iceland/"
+    },
+    "f14": {
+      "title": "Visit Iceland",
+      "url": "https://www.visiticeland.com/article/sheep-and-horse-roundups-in-iceland/"
+    },
+    "f15": {
+      "title": "UNESCO",
+      "url": "https://whc.unesco.org/en/list/1267"
+    },
+    "f16": {
+      "title": "Visit Iceland",
+      "url": "https://www.visiticeland.com/article/traditional-icelandic-food-guide/"
+    },
+    "f17": {
+      "title": "University of Vienna",
+      "url": "https://histarch.univie.ac.at/fileadmin/user_upload/a_histarch/publikationen/mehler/Mehler_Ruralia_2011.pdf"
+    },
+    "f17b": {
+      "title": "Journal of American Folklore",
+      "url": "https://opinvisindi.is/bitstream/handle/20.500.11815/5342/Stirring%20up%20Skyr%20-%20publishers%20version%20-%20JAF%202022.pdf?sequence=1"
+    },
+    "f18": {
+      "title": "Iceland Magazine",
+      "url": "https://icelandmag.is/node/79990"
+    },
+    "f19": {
+      "title": "Reykjavík City of Literature",
+      "url": "https://reykjavik.is/sites/default/files/ymis_skjol/skjol_utgefid_efni/reykjavik_unesco_city_of_literature.pdf#page=24"
+    },
+    "f20": {
+      "title": "Reykjavík City of Literature",
+      "url": "https://reykjavik.is/sites/default/files/ymis_skjol/skjol_utgefid_efni/reykjavik_unesco_city_of_literature.pdf#page=24"
+    },
+    "f21": {
+      "title": "Ísland.is",
+      "url": "https://island.is/en/name-giving"
+    },
+    "f21b": {
+      "title": "Ísland.is",
+      "url": "https://island.is/en/search-in-icelandic-names"
+    },
+    "f22": {
+      "title": "deCODE",
+      "url": "https://www.islendingaapp.is/category/app/"
+    },
+    "f22b": {
+      "title": "Iceland Review",
+      "url": "https://www.icelandreview.com/news/book-icelanders-app-garners-international-attention/"
+    },
+    "f23": {
+      "title": "Folklore",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/0015587X.2024.2359778"
+    },
+    "f24": {
+      "title": "Árnastofnun",
+      "url": "https://www.arnastofnun.is/sites/default/files/2018-12/enska.pdf"
+    },
+    "f24b": {
+      "title": "CLARIN-IS",
+      "url": "https://clarin.is/en/resources/sagacorpus/"
+    },
+    "f25": {
+      "title": "Universität Island",
+      "url": "https://www.visindavefur.is/svar.php?id=4873"
+    },
+    "f25b": {
+      "title": "Árnastofnun",
+      "url": "https://ait.arnastofnun.is/ordaborgarar.php"
+    },
+    "f26": {
+      "title": "Reykjavík City of Literature",
+      "url": "https://reykjavik.is/en/city-of-literature"
+    },
+    "f26b": {
+      "title": "Reykjavík",
+      "url": "https://reykjavik.is/sites/default/files/ymis_skjol/skjol_utgefid_efni/reykjavik_unesco_city_of_literature.pdf#page=76"
+    },
+    "f27": {
+      "title": "Visit Iceland",
+      "url": "https://www.visiticeland.com/article/meet-the-icelandic-yule-troll-family/"
+    },
+    "f28": {
+      "title": "NATO",
+      "url": "https://nato.int/en/about-us/nato-history/history-by-theme/my-country-and-nato/iceland-and-nato"
+    },
+    "f29": {
+      "title": "ICE-SAR",
+      "url": "https://www.landsbjorg.is/"
+    },
+    "f29b": {
+      "title": "Landsbjörg",
+      "url": "https://eusafety2023.landsbjorg.is/asset/6645/23.10.12-landsbjorg-eu-safety-abstract-book_allar-sidur.pdf#page=99"
+    },
+    "f30": {
+      "title": "Reykjavík",
+      "url": "https://reykjavik.is/en/news/2025/icelandic-swimming-pool-culture-inscribed-unescos-list-intangible-cultural-heritage-humanity"
+    },
+    "f30b": {
+      "title": "Visit Iceland",
+      "url": "https://www.visiticeland.com/article/swimming-pool-culture-in-iceland/"
+    },
+    "f31": {
+      "title": "The Guardian",
+      "url": "https://www.theguardian.com/world/2009/oct/27/mcdonalds-to-quit-iceland"
+    },
+    "f32": {
+      "title": "ITV",
+      "url": "https://www.itv.com/news/2015-02-02/icelands-last-mcdonalds-burger-on-display"
+    },
+    "f33": {
+      "title": "Vegagerðin",
+      "url": "https://www.vegagerdin.is/en/home/exploring-iceland/public-transportation-options"
+    },
+    "f33b": {
+      "title": "Visit Iceland",
+      "url": "https://www.visiticeland.com/article/public-transport/"
+    },
+    "f34": {
+      "title": "Alþingi",
+      "url": "https://www.althingi.is/pdf/Althingi2010_english.pdf#page=6"
+    },
+    "f35": {
+      "title": "Iceland Review",
+      "url": "https://www.icelandreview.com/news/society/oh-hoppy-day/"
+    },
+    "f36": {
+      "title": "WEF",
+      "url": "https://www.weforum.org/publications/global-gender-gap-report-2026/benchmarking-gender-gaps-2026"
+    },
+    "f36b": {
+      "title": "Directorate of Equality",
+      "url": "https://island.is/en/o/directorate-of-equality/news/new-requirements-for-reporting-on-the-gender-pay-gap"
+    },
+    "f37": {
+      "title": "Time and Date",
+      "url": "https://www.timeanddate.com/sun/iceland/reykjavik?month=12&year=2026"
+    },
+    "f38": {
+      "title": "Time and Date",
+      "url": "https://www.timeanddate.com/sun/iceland/reykjavik?month=6&year=2026"
+    },
+    "f39": {
+      "title": "Statistics Iceland",
+      "url": "https://www.statice.is/publications/news-archive/prices/european-price-comparison-2025/"
+    },
+    "f40": {
+      "title": "Icelandic Meteorological Office",
+      "url": "https://en.vedur.is/weather/forecasts/areas/"
+    },
+    "f41": {
+      "title": "UK Parliamentary and Health Service Ombudsman",
+      "url": "https://assets.publishing.service.gov.uk/media/5a79ece9ed915d6b1deb4585/12-703-ombudsman-report-icelandic-trawlermen-compensation-scheme.pdf#page=23"
+    },
+    "f42": {
+      "title": "IMF",
+      "url": "https://www.imf.org/en/countries/isl/iceland-lending-case-study"
+    },
+    "f42b": {
+      "title": "EGMR",
+      "url": "https://hudoc.echr.coe.int/app/conversion/docx/pdf?filename=CASE+OF+SIGR%C3%8D%C3%90UR+EL%C3%8DN+SIG%C3%9ARSSON+v.+ICELAND.pdf&id=001-201329&library=ECHR&logEvent=False"
+    },
+    "f43": {
+      "title": "Icelandic Tourist Board",
+      "url": "https://www.ferdamalastofa.is/static/files/ferdamalastofa/talnaefni/ferdatjonusta-i-tolum/2026/jan/januar_2026.pdf#page=3"
+    },
+    "f43b": {
+      "title": "Statistics Iceland",
+      "url": "https://statice.is/publications/news-archive/inhabitants/population-in-the-end-of-fourth-quarter-of-2025/"
+    },
+    "f44": {
+      "title": "Þingvellir",
+      "url": "https://www.thingvellir.is/en/things-to-do/hiking-trails/"
+    },
+    "f44b": {
+      "title": "Þingvellir",
+      "url": "https://www.thingvellir.is/en/service/parking-service"
+    },
+    "f45": {
+      "title": "Icelandic Meteorological Office",
+      "url": "https://en.vedur.is/volcanoes/fagradalsfjall-eruption/hazard-map"
+    },
+    "etopo": {
+      "title": "NOAA NCEI",
+      "locator": "ETOPO 2022",
+      "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+    },
+    "usgs-reykjanes": {
+      "title": "USGS ComCat",
+      "locator": "06.–17.11.2023, M ≥ 3",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/"
+    },
+    "credit-south-cliff": {
+      "title": "salomon10 · CC BY 2.0"
+    },
+    "credit-manuscript": {
+      "title": "National and University Library of Iceland · Public domain"
+    },
+    "credit-urban-pace": {
+      "title": "APK · CC BY-SA 4.0"
+    },
+    "credit-arctic-aurora": {
+      "title": "JavierOlivares · CC BY-SA 4.0"
+    }
+  },
+  "voice": [
+    {
+      "id": "v001",
+      "file": "audio/documentary/iceland-45-fakten/v001.wav",
+      "status": "ready",
+      "text": "Vor Islands Küste wächst eine neue Insel aus dem Meer. Forschende beobachten, wie das Leben sie besiedelt. Heißes Wasser aus der Tiefe wärmt Wohnungen. Geschwister können einen anderen Nachnamen tragen als ihre Eltern.",
+      "direction": "Neugierig, präzise, ohne Begrüßung.",
+      "estimatedSeconds": 15,
+      "gapAfter": 0,
+      "volume": 1.0233
+    },
+    {
+      "id": "v002",
+      "file": "audio/documentary/iceland-45-fakten/v002.wav",
+      "status": "ready",
+      "text": "Und im Herbst zweitausendfünfundzwanzig wurden in Island Mücken nachgewiesen. Was hat diese Landschaft mit dem Leben der Menschen zu tun?",
+      "direction": "Neugierig, präzise, ohne Begrüßung.",
+      "estimatedSeconds": 9.091,
+      "gapAfter": 0,
+      "volume": 1.0233
+    },
+    {
+      "id": "v003",
+      "file": "audio/documentary/iceland-45-fakten/v003.wav",
+      "status": "ready",
+      "text": "In fünfundvierzig Fakten reisen wir vom Meeresboden bis mitten in den isländischen Alltag.",
+      "direction": "Neugierig, präzise, ohne Begrüßung.",
+      "estimatedSeconds": 5.909,
+      "gapAfter": 1.35,
+      "volume": 1.0233
+    },
+    {
+      "id": "v004",
+      "file": "audio/documentary/iceland-45-fakten/v004.wav",
+      "status": "ready",
+      "text": "Wir beginnen unter Wasser. Mitten durch den Atlantik zieht sich ein Gebirgszug. Entlang dieses Rückens driften Erdplatten auseinander. In Island können wir Teile dieses Systems an Land sehen. Unter der Insel liefert zusätzlich ein besonders heißer Bereich im Erdmantel Material für den Vulkanismus.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 19.545,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v005",
+      "file": "audio/documentary/iceland-45-fakten/v005.wav",
+      "status": "ready",
+      "text": "So entsteht an manchen Orten frischer Boden aus Lava. Anderswo tragen Meer, Eis und Flüsse Gestein ab. Sie ist eine Landschaft, an der mehrere Kräfte zugleich arbeiten.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 12.273,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v006",
+      "file": "audio/documentary/iceland-45-fakten/v006.wav",
+      "status": "ready",
+      "text": "In Þingvellir öffnet sich eine ganze Zone aus Spalten und Verwerfungen. Eine davon ist Silfra. Unter der Wasseroberfläche fallen zerklüftete Felswände ab. Die Spalte liegt in einer Region, in der sich die Erdkruste über eine größere Breite dehnt.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 17.273,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v007",
+      "file": "audio/documentary/iceland-45-fakten/v007.wav",
+      "status": "ready",
+      "text": "Die beiden Wände direkt neben dir sind keine zwei scharf getrennten Kontinentalränder. Silfra ist eine von vielen sichtbaren Strukturen.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 8.636,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v008",
+      "file": "audio/documentary/iceland-45-fakten/v008.wav",
+      "status": "ready",
+      "text": "Auf einem Foto erkennst du einen Vulkankegel sofort. Für Island erzählt dieser einzelne Berg aber nur einen Teil der Geschichte. Vulkanologinnen und Vulkanologen ordnen viele Erscheinungen größeren Systemen zu. Zu einem System können Spalten, Krater und ein Zentralvulkan gehören.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 17.727,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v009",
+      "file": "audio/documentary/iceland-45-fakten/v009.wav",
+      "status": "ready",
+      "text": "Das erklärt auch, warum Lava aus einer Linie am Boden austreten kann, weit entfernt von der klassischen Bergspitze. Auf der Halbinsel Reykjanes hilft ein Blick auf die Ausbruchsspalten mehr als die Suche nach einem einzelnen Kegel.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 16.364,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v010",
+      "file": "audio/documentary/iceland-45-fakten/v010.wav",
+      "status": "ready",
+      "text": "Jetzt springen wir nach Südosten. Über Teilen des Vatnajökull liegt eine scheinbar ruhige Eisfläche. Unter diesem Eisschild befinden sich vulkanisch aktive Gebiete. Wärme aus dem Untergrund kann dort Eis schmelzen, während die Oberfläche tief verschneit bleibt.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 16.364,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v011",
+      "file": "audio/documentary/iceland-45-fakten/v011.wav",
+      "status": "ready",
+      "text": "Sammelt sich Wasser und findet später einen Abfluss, kann es sich als plötzlicher Gletscherlauf ins Tiefland ergießen. Eine Karte der Abflusswege zeigt die zweite Hälfte der Geschichte. Auch ein weit entfernter Fluss kann mit dem Geschehen unter dem Gletscher verbunden sein.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 18.636,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v012",
+      "file": "audio/documentary/iceland-45-fakten/v012.wav",
+      "status": "ready",
+      "text": "Die Wärme unter Island landet auch im Alltag. Laut der isländischen Energiebehörde stammten im Jahr zweitausendzwanzig rund neunzig Prozent der Energie für die häusliche Raumheizung aus Geothermie.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 12.273,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v013",
+      "file": "audio/documentary/iceland-45-fakten/v013.wav",
+      "status": "ready",
+      "text": "In einem Fernwärmenetz versorgt eine Quelle viele Gebäude. Auf der Karte folgen wir dem warmen Wasser vom Untergrund über eine Leitung bis zu einem Heizkörper. Ein Teil der Geschichte des Vulkanismus steckt also in einer ganz gewöhnlichen Rechnung für die Wohnung.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 18.636,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v014",
+      "file": "audio/documentary/iceland-45-fakten/v014.wav",
+      "status": "ready",
+      "text": "Die Wärme lässt sich auch für Gewächshäuser nutzen. In Südisland wachsen zum Beispiel Tomaten unter Glas. Eine Leitung liefert Wärme, während draußen Wind und Kälte bestimmen, was auf einem offenen Feld möglich wäre.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 15,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v015",
+      "file": "audio/documentary/iceland-45-fakten/v015.wav",
+      "status": "ready",
+      "text": "Das Gewächshaus braucht trotzdem Licht, Wasser und Arbeit. Wärme allein macht also keinen tropischen Garten. Der Winter bleibt draußen, doch im Inneren läuft der Anbau weiter.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 11.818,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v016",
+      "file": "audio/documentary/iceland-45-fakten/v016.wav",
+      "status": "ready",
+      "text": "Auf Bildern vom Hochland siehst du weite Flächen mit wenig Gehölz. Isländische Birkenbestände zeigen, dass auch Wald zur Geschichte der Insel gehört. Rodung und Beweidung haben diese Landschaft über Jahrhunderte mitgeprägt. Hinzu kommen Witterung und Erosion, die je nach Standort unterschiedlich wirken.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 19.091,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v017",
+      "file": "audio/documentary/iceland-45-fakten/v017.wav",
+      "status": "ready",
+      "text": "In manchen Gebieten werden Birkenbestände heute beobachtet, geschützt oder wieder aufgebaut. Die Frage lautet bei jeder Fläche: Was wächst hier von selbst nach und wo braucht es Unterstützung?",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 12.727,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v018",
+      "file": "audio/documentary/iceland-45-fakten/v018.wav",
+      "status": "ready",
+      "text": "Bei Reynisfjara liegen dunkler Sand, Basalt und helle Brandung direkt nebeneinander. Das Material geht auf vulkanisches Gestein zurück. Verwitterung und Wellen zerlegen und bewegen es. So kommen die Farben des Untergrunds bis an die Küste.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 15.909,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v019",
+      "file": "audio/documentary/iceland-45-fakten/v019.wav",
+      "status": "ready",
+      "text": "Die Wellen sind dort auch eine Gefahr. Eine Welle kann weiter auf den Strand laufen als die vorhergehenden. Die wichtigste Beobachtung steckt schon im Wechsel der weißen Gischt und der dunklen Fläche darunter.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 15,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v020",
+      "file": "audio/documentary/iceland-45-fakten/v020.wav",
+      "status": "ready",
+      "text": "Mancherorts fällt am warmen Wasser ein Geruch nach Schwefel auf. Verantwortlich kann gelöster Schwefelwasserstoff sein. Region und Versorgung spielen dabei eine Rolle. Der Geruch erzählt also etwas über die Herkunft und Zusammensetzung des Wassers.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 15.455,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v021",
+      "file": "audio/documentary/iceland-45-fakten/v021.wav",
+      "status": "ready",
+      "text": "Jetzt landet dieselbe Frage bei dir im Bad: Was bringt das Wasser aus dem Untergrund mit? In der Natur stellt sich gleich eine verwandte Frage. Wie gelangt Leben überhaupt auf eine so abgelegene Insel?",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 15.455,
+      "gapAfter": 1.35,
+      "volume": 3.3884
+    },
+    {
+      "id": "v022",
+      "file": "audio/documentary/iceland-45-fakten/v022.wav",
+      "status": "ready",
+      "text": "Island galt lange als Ausnahme, wenn es um Mücken ging. Im Oktober zweitausendfünfundzwanzig bestätigte das isländische Naturwissenschaftsinstitut drei Tiere der Art Culiseta annulata aus Kjós. Sie waren an einem Köder aufgefallen, der eigentlich für Schmetterlinge gedacht war.",
+      "direction": "Zwei klare Pausen: erst Fund, dann offene Frage. Artname langsam.",
+      "estimatedSeconds": 16.818,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v023",
+      "file": "audio/documentary/iceland-45-fakten/v023.wav",
+      "status": "ready",
+      "text": "Der Fund beantwortet zunächst eine kleine, präzise Frage: Waren die Tiere dort? Ja. Ob sich eine Population am Fundort dauerhaft vermehrt, ist eine andere Frage. Eine alte Inselgeschichte hat damit einen neuen, vorläufigen Schlusssatz bekommen.",
+      "direction": "Zwei klare Pausen: erst Fund, dann offene Frage. Artname langsam.",
+      "estimatedSeconds": 15.909,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v024",
+      "file": "audio/documentary/iceland-45-fakten/v024.wav",
+      "status": "ready",
+      "text": "Der Polarfuchs gilt als das einzige ursprünglich heimische Landsäugetier Islands. Diese Aussage betrifft Tiere an Land. Wale und Robben gehören zu einer anderen Geschichte, und viele weitere Landsäuger gelangten mit Menschen auf die Insel.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 15.455,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v025",
+      "file": "audio/documentary/iceland-45-fakten/v025.wav",
+      "status": "ready",
+      "text": "Für den Fuchs bieten Küsten, Klippen und das Hinterland sehr verschiedene Lebensräume. Mit einer Karte seiner Umgebung wird das Bild verständlicher: Diese Insel besteht aus vielen kleineren Lebensräumen, verbunden durch Wege, an die sich die Tiere anpassen.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 16.818,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v026",
+      "file": "audio/documentary/iceland-45-fakten/v026.wav",
+      "status": "ready",
+      "text": "Bei einem Islandpferd lohnt sich ein Blick auf die Hufe. Der Tölt ist eine Gangart mit vier Takten. Im Video kann man verfolgen, wie die Füße nacheinander aufsetzen.",
+      "direction": "Tölt deutlich, natürlich zwischen den Sätzen atmen.",
+      "estimatedSeconds": 12.727,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v027",
+      "file": "audio/documentary/iceland-45-fakten/v027.wav",
+      "status": "ready",
+      "text": "Gesundheitsregeln sind Teil dieser Geschichte. Island schränkt die Einfuhr lebender Pferde ein, auch die Rückkehr ausgeführter Tiere. Das reduziert den Kontakt mit Krankheiten von außen. Ein Turnier im Ausland und die Heimkehr auf die Insel sind für das Tier deshalb zwei sehr verschiedene Dinge.",
+      "direction": "Tölt deutlich, natürlich zwischen den Sätzen atmen.",
+      "estimatedSeconds": 20,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v028",
+      "file": "audio/documentary/iceland-45-fakten/v028.wav",
+      "status": "ready",
+      "text": "Das Bild zeigt einen Ausschnitt aus seinem Jahr. Zur Brut kommen die Vögel an Land. Viel Zeit verbringen sie draußen auf dem Meer.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 10.455,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v029",
+      "file": "audio/documentary/iceland-45-fakten/v029.wav",
+      "status": "ready",
+      "text": "Island ist ein bedeutender Brutplatz für die Art. Wer eine Jahreskarte der Vögel zeichnen würde, müsste also Luftlinie, Wasser und Fels zusammenbringen. Die Klippe auf dem Foto ist nur der Teil, den wir Menschen am leichtesten beobachten können.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 17.273,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v030",
+      "file": "audio/documentary/iceland-45-fakten/v030.wav",
+      "status": "ready",
+      "text": "Im Sommer können Schafe in vielen Regionen auf gemeinschaftlich genutzten Weiden unterwegs sein. Im Herbst werden die Tiere zusammengetrieben. Beim Réttir teilen Menschen sie in Pferchen den jeweiligen Betrieben zu.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 13.636,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v031",
+      "file": "audio/documentary/iceland-45-fakten/v031.wav",
+      "status": "ready",
+      "text": "Die Form dieser Pferche sieht aus der Luft fast wie ein Rad aus. Aus der Mitte führen kleine Abteile nach außen. Die Geometrie hilft bei einer sehr konkreten Aufgabe: Eine große Herde lässt sich wieder in einzelne Gruppen aufteilen.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 17.727,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v032",
+      "file": "audio/documentary/iceland-45-fakten/v032.wav",
+      "status": "ready",
+      "text": "Surtsey entstand durch eine Serie von Ausbrüchen zwischen neunzehnhundertdreiundsechzig und neunzehnhundertsiebenundsechzig. Aus dem Meer ragte plötzlich Land, das vorher nicht da war. Fachleute konnten von Anfang an verfolgen, welche Organismen ankamen und welche sich hielten.",
+      "direction": "Surtsey und beide Jahreszahlen mit derselben Betonung wie im Test.",
+      "estimatedSeconds": 15.909,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v033",
+      "file": "audio/documentary/iceland-45-fakten/v033.wav",
+      "status": "ready",
+      "text": "Wasser, Wind und Vögel können Samen oder andere Organismen transportieren. Der Schutz der Insel hilft, menschliche Einflüsse klein zu halten.",
+      "direction": "Surtsey und beide Jahreszahlen mit derselben Betonung wie im Test.",
+      "estimatedSeconds": 9.091,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v034",
+      "file": "audio/documentary/iceland-45-fakten/v034.wav",
+      "status": "ready",
+      "text": "Bei Hákarl führt uns ein Lebensmittel zu einer Technik. Das Fleisch des Grönlandhais wird für dieses traditionelle Gericht verarbeitet und getrocknet.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 9.545,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v035",
+      "file": "audio/documentary/iceland-45-fakten/v035.wav",
+      "status": "ready",
+      "text": "Eine gute Aufnahme zeigt den Zwischenschritt, zum Beispiel Stücke, die zum Trocknen hängen. Für uns ist der entscheidende Punkt, wie die Behandlung über Zeit aus einem Rohstoff eine Speise macht.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 13.636,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v036",
+      "file": "audio/documentary/iceland-45-fakten/v036.wav",
+      "status": "ready",
+      "text": "Bei Skyr führt die Geschichte an einen anderen Ort: in die Verarbeitung von Milch. Beim Abtrennen der Flüssigkeit bleibt die feste Masse zurück. Die Molke, auf Isländisch Mysa, lässt sich ebenfalls nutzen. In der traditionellen Küche wurde saure Molke unter anderem zum Konservieren verwendet.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 20,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v037",
+      "file": "audio/documentary/iceland-45-fakten/v037.wav",
+      "status": "ready",
+      "text": "Aus einer Verarbeitung entstanden mehrere Produkte mit eigenen Aufgaben. Die Frage, wie man mit dem Vorhandenen durch das Jahr kommt, steckt hier in einem ganz einfachen Handgriff.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 12.273,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v038",
+      "file": "audio/documentary/iceland-45-fakten/v038.wav",
+      "status": "ready",
+      "text": "An einem windigen Wasserfall kann ein Teil der Gischt nach oben oder zur Seite geweht werden. Der Fall verschwindet dabei nicht plötzlich aus der Schwerkraft. Im Bild überlagern sich die Bewegung des fallenden Wassers und die Richtung, in die der Wind feine Tropfen trägt.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 20,
+      "gapAfter": 0,
+      "volume": 1.1092
+    },
+    {
+      "id": "v039",
+      "file": "audio/documentary/iceland-45-fakten/v039.wav",
+      "status": "ready",
+      "text": "Das kann aussehen, als laufe der Wasserfall rückwärts. Bei Namen, Literatur und Legenden wartet gleich dieselbe Aufgabe auf uns: Was sehen wir, und welche Geschichte erzählen wir daraus?",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 12.727,
+      "gapAfter": 1.35,
+      "volume": 1.1092
+    },
+    {
+      "id": "v040",
+      "file": "audio/documentary/iceland-45-fakten/v040.wav",
+      "status": "ready",
+      "text": "Ein Elternteil heißt Jón. Sein Sohn kann Jónsson und seine Tochter Jónsdóttir heißen. Das Namenselement verweist in diesem Beispiel auf den Vornamen des Elternteils. Es kann auch vom Vornamen der Mutter abgeleitet werden.",
+      "direction": "Jón / Jónsson / Jónsdóttir als drei gut unterscheidbare Formen.",
+      "estimatedSeconds": 15,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v041",
+      "file": "audio/documentary/iceland-45-fakten/v041.wav",
+      "status": "ready",
+      "text": "Das erklärt, warum der zweite Teil eines Namens sich von Generation zu Generation ändern kann. Familiennamen gibt es ebenfalls, etwa in bestimmten Familien mit einem entsprechenden Namensrecht. Für viele Menschen ist der Name darum ein kleiner Verweis auf eine Beziehung.",
+      "direction": "Jón / Jónsson / Jónsdóttir als drei gut unterscheidbare Formen.",
+      "estimatedSeconds": 18.182,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v042",
+      "file": "audio/documentary/iceland-45-fakten/v042.wav",
+      "status": "ready",
+      "text": "Die Namen verändern auch, wie man im Alltag jemanden anspricht. Vornamen spielen in Island eine große Rolle, selbst in Situationen, in denen deutschsprachige Menschen eher den Nachnamen erwarten würden.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 13.182,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v043",
+      "file": "audio/documentary/iceland-45-fakten/v043.wav",
+      "status": "ready",
+      "text": "Die Übersetzung solcher Gewohnheiten braucht ein bisschen Fingerspitzengefühl. Ein Vorname kann einfach die übliche Art der Ansprache sein. Er erzählt deshalb nicht automatisch, wie eng sich zwei Personen kennen. Diese kleine Sprachregel fällt besonders schnell auf, wenn man nach Island kommt.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 18.636,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v044",
+      "file": "audio/documentary/iceland-45-fakten/v044.wav",
+      "status": "ready",
+      "text": "Wer einen Namen für ein Kind auswählt, kann im isländischen Namensregister nachsehen. Für einen Vornamen, der noch nicht zugelassen ist, gibt es ein Verfahren zur Prüfung. Eine Namensliste wird so zu einem Fenster in die öffentliche Verwaltung.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 16.818,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v045",
+      "file": "audio/documentary/iceland-45-fakten/v045.wav",
+      "status": "ready",
+      "text": "Auf dem Bildschirm sieht man zunächst eine Suchmaske. Dahinter steckt eine größere Frage. Welchen Platz bekommen neue Namen in einem bestehenden System?",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 10,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v046",
+      "file": "audio/documentary/iceland-45-fakten/v046.wav",
+      "status": "ready",
+      "text": "Im Jahr zweitausenddreizehn gab es einen Wettbewerb rund um die isländische Genealogiedatenbank Íslendingabók. Ein Team entwickelte eine App, mit der sich Verwandtschaftsbeziehungen ermitteln ließen. Eine spielerische Funktion verglich beim Kontakt zweier Telefone, wie eng deren Nutzer verwandt waren.",
+      "direction": "Íslendingabók wie in der Hörprobe, zügig und sachlich.",
+      "estimatedSeconds": 17.273,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v047",
+      "file": "audio/documentary/iceland-45-fakten/v047.wav",
+      "status": "ready",
+      "text": "Diese Funktion wurde im Ausland schnell zur Schlagzeile über Dating. Die Geschichte des Projekts ist breiter. Dahinter stand eine Datenbank zur Familiengeschichte und ein Wettbewerb, der sie auf Mobilgeräte bringen sollte.",
+      "direction": "Íslendingabók wie in der Hörprobe, zügig und sachlich.",
+      "estimatedSeconds": 14.091,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v048",
+      "file": "audio/documentary/iceland-45-fakten/v048.wav",
+      "status": "ready",
+      "text": "Huldufólk bedeutet in etwa verborgenes Volk. Geschichten darüber sind Teil der isländischen Überlieferung. Sie können an konkrete Felsen, Hügel und Orte gebunden sein. Auf einer Karte bekommt eine erzählte Geschichte so einen Platz in der Landschaft.",
+      "direction": "Huldufólk betonen, ruhig und ohne Gruselton.",
+      "estimatedSeconds": 16.364,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v049",
+      "file": "audio/documentary/iceland-45-fakten/v049.wav",
+      "status": "ready",
+      "text": "Wie jemand mit der Geschichte umgeht, lässt sich daraus allein nicht ablesen. Eine Person mag sie als Folklore erzählen, eine andere verbindet mit dem Ort eine stärkere Bedeutung. Eine Straße daneben erklärt sich erst aus ihren eigenen Planungsunterlagen.",
+      "direction": "Huldufólk betonen, ruhig und ohne Gruselton.",
+      "estimatedSeconds": 17.273,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v050",
+      "file": "audio/documentary/iceland-45-fakten/v050.wav",
+      "status": "ready",
+      "text": "Wer isländische Sagas aufschlägt, begegnet Texten aus dem Mittelalter, die bis heute gelesen und erforscht werden. Zwischen älteren Texten und der modernen Sprache gibt es erkennbare Verbindungen.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 12.273,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v051",
+      "file": "audio/documentary/iceland-45-fakten/v051.wav",
+      "status": "ready",
+      "text": "Eine Handschrift muss man erst entziffern. Orthografie, Wörter und Kontext können zusätzliche Arbeit machen. Genau diese Strecke ist interessant: Ein Text reist über Jahrhunderte, während sich die Formen ändern, in denen Menschen ihn lesen.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 15.455,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v052",
+      "file": "audio/documentary/iceland-45-fakten/v052.wav",
+      "status": "ready",
+      "text": "Das isländische Wort für Computer lautet tölva. Es verbindet Bezüge zu Zahl und Seherin. Das passt erstaunlich gut zu einer Maschine, die aus Berechnungen Informationen erzeugt, die man im nächsten Moment auf dem Bildschirm sieht.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 15.909,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v053",
+      "file": "audio/documentary/iceland-45-fakten/v053.wav",
+      "status": "ready",
+      "text": "Zwei kurze Begriffe rücken zusammen und werden zu einem neuen. Technischer Wandel hinterlässt damit auch im Wortschatz eine Spur. Und eine Sprache, die mit alten Texten verbunden ist, bekommt neue Wörter für den Alltag.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 15.455,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v054",
+      "file": "audio/documentary/iceland-45-fakten/v054.wav",
+      "status": "ready",
+      "text": "Jólabókaflóð wird oft als Weihnachtsbücherflut übersetzt. Gemeint ist die Saison, in der viele Bücher für das Weihnachtsgeschäft erscheinen. Ein Geschenk unterm Baum ist dann das Ende einer Kette, die bei Autorinnen, Verlagen und Buchhandlungen begonnen hat.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 16.364,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v055",
+      "file": "audio/documentary/iceland-45-fakten/v055.wav",
+      "status": "ready",
+      "text": "Der Schnitt zeigt aber zwei Seiten des Brauchs: das gemeinsame Erscheinen vieler Titel und den persönlichen Moment, in dem jemand zu lesen anfängt.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 10.455,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v056",
+      "file": "audio/documentary/iceland-45-fakten/v056.wav",
+      "status": "ready",
+      "text": "In der isländischen Weihnachtstradition kommen die Jólasveinar, dreizehn Gestalten, nacheinander. Ihre Namen und Marotten sind ein Teil des Reizes. Einer wird mit Türen und ihrem Knallen verbunden. Ein anderer hat es in der Überlieferung auf Würste abgesehen.",
+      "direction": "Jólasveinar deutlich, danach leicht spielerisch.",
+      "estimatedSeconds": 16.818,
+      "gapAfter": 0,
+      "volume": 0.9661
+    },
+    {
+      "id": "v057",
+      "file": "audio/documentary/iceland-45-fakten/v057.wav",
+      "status": "ready",
+      "text": "Die Figuren gehören zur Folklore. Gerade ihre kleinen Eigenheiten machen die Geschichten einprägsam. Und nach all diesen Namen wechseln wir zu einer anderen Frage: Welche Gewohnheiten und Einrichtungen prägen den öffentlichen Alltag der Insel?",
+      "direction": "Jólasveinar deutlich, danach leicht spielerisch.",
+      "estimatedSeconds": 15.455,
+      "gapAfter": 1.35,
+      "volume": 0.9661
+    },
+    {
+      "id": "v058",
+      "file": "audio/documentary/iceland-45-fakten/v058.wav",
+      "status": "ready",
+      "text": "Island ist Gründungsmitglied der NATO und hat keine stehenden Streitkräfte. Sie erfüllen unterschiedliche Aufgaben.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 6.364,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v059",
+      "file": "audio/documentary/iceland-45-fakten/v059.wav",
+      "status": "ready",
+      "text": "Auch die Platzierung Islands ist wichtig. Die Insel liegt zwischen Nordamerika und Europa. Wer die Karte des Nordatlantiks betrachtet, sieht, warum diese Lage in einem Bündnis eine Rolle spielt. Eine kleine Bevölkerung sagt allein wenig darüber aus, welche Bedeutung eine Insel für andere Länder haben kann.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 20.909,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v060",
+      "file": "audio/documentary/iceland-45-fakten/v060.wav",
+      "status": "ready",
+      "text": "Eine weitere Form von Sicherheit sieht man bei der isländischen Such- und Rettungsorganisation ICE-SAR. Dort arbeiten freiwillige Rettungsteams. Ausrüstung und Geländekenntnis helfen, wenn Wege im Hochland, verschneite Straßen oder die Küste zum Einsatzort werden.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 15.455,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v061",
+      "file": "audio/documentary/iceland-45-fakten/v061.wav",
+      "status": "ready",
+      "text": "Auf der Karte kann ein Punkt nah aussehen. In der Praxis entscheiden Gelände, Wetter und Zugang, wie man ihn erreicht. Das erklärt, warum lokale Teams und Verbindungen zwischen ihnen wichtig sind.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 14.091,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v062",
+      "file": "audio/documentary/iceland-45-fakten/v062.wav",
+      "status": "ready",
+      "text": "In Reykjavík gehören öffentliche Schwimmbäder und warme Becken zum Stadtleben. An kalten Tagen ist das warme Wasser ein besonders sichtbarer Teil dieser Infrastruktur. Es schafft einen Ort zum Schwimmen, zum Entspannen und zum Gespräch.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 15.455,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v063",
+      "file": "audio/documentary/iceland-45-fakten/v063.wav",
+      "status": "ready",
+      "text": "Darin steckt noch einmal die Geothermie aus dem ersten Kapitel. Wo begegnen sich Menschen, wenn es draußen kühl und windig ist? Ein städtisches Becken zeigt, wie technische Versorgung und ein alltäglicher Treffpunkt zusammenkommen.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 15,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v064",
+      "file": "audio/documentary/iceland-45-fakten/v064.wav",
+      "status": "ready",
+      "text": "Im Jahr zweitausendneun endete der Betrieb der damaligen McDonald’s-Restaurants in Island. Die Entscheidung kam in einer Zeit, in der Wechselkurs und importierte Zutaten für den Betrieb ins Gewicht fielen. Dadurch erzählt eine bekannte Marke hier von einer sehr lokalen Kostenrechnung.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 18.182,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v065",
+      "file": "audio/documentary/iceland-45-fakten/v065.wav",
+      "status": "ready",
+      "text": "Die Frage ist, welche Preise sich unterwegs verändern. Genau darin liegt der Grund, warum diese Geschichte mehr ist als ein Kuriosum über einen Burger.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 10.909,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v066",
+      "file": "audio/documentary/iceland-45-fakten/v066.wav",
+      "status": "ready",
+      "text": "Ein Isländer kaufte damals vor der Schließung einen Burger und Pommes. Jahre später wurden die Lebensmittel öffentlich ausgestellt. Aus einem Wegwerfprodukt wurde so ein Objekt, über das internationale Medien berichteten.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 13.636,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v067",
+      "file": "audio/documentary/iceland-45-fakten/v067.wav",
+      "status": "ready",
+      "text": "Für unsere Geschichte ist der dokumentierte Weg des Gegenstands entscheidend: gekauft, aufbewahrt, später ausgestellt. Sie zeigt aber, wie ein alltäglicher Kauf zum Erinnerungsstück werden kann. Das Datum des Kaufs macht den Burger hier zum Marker für einen Moment der Wirtschaftsgeschichte.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 18.182,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v068",
+      "file": "audio/documentary/iceland-45-fakten/v068.wav",
+      "status": "ready",
+      "text": "Wenn du durch Island reist, suchst du für die Strecke zwischen den Städten einen Bus, ein Auto, einen Flug oder auf bestimmten Routen eine Fähre. Einen öffentlichen Personenverkehr per Eisenbahn gibt es heute nicht.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 15.455,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v069",
+      "file": "audio/documentary/iceland-45-fakten/v069.wav",
+      "status": "ready",
+      "text": "Mit der Karte wird klar, was die Wege stattdessen tragen. Straßen verbinden Siedlungen an der Küste. Über das Gebirge verlaufen weniger direkte Verbindungen. Für die Fahrt zählt deshalb, was auf einer Route überhaupt fährt.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 15.455,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v070",
+      "file": "audio/documentary/iceland-45-fakten/v070.wav",
+      "status": "ready",
+      "text": "Das Alþingi führt seine Geschichte auf das Jahr neunhundertdreißig zurück. Der historische Versammlungsort lag in Þingvellir. Mit einer Karte des Orts lässt sich erklären, wo das Treffen verankert war.",
+      "direction": "Alþingi und Þingvellir wie in der Hörprobe, Jahreszahl langsam.",
+      "estimatedSeconds": 13.182,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v071",
+      "file": "audio/documentary/iceland-45-fakten/v071.wav",
+      "status": "ready",
+      "text": "Die Institution veränderte sich über die Jahrhunderte und war zeitweise unterbrochen. Das moderne Parlament tagt in Reykjavík. Beide Orte im selben Bild zu verbinden ist nützlicher als eine schlichte Rekordbehauptung. Der eine Ort erzählt vom Anfang, der andere von der heutigen Arbeit.",
+      "direction": "Alþingi und Þingvellir wie in der Hörprobe, Jahreszahl langsam.",
+      "estimatedSeconds": 19.091,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v072",
+      "file": "audio/documentary/iceland-45-fakten/v072.wav",
+      "status": "ready",
+      "text": "Am ersten März neunzehnhundertneunundachtzig wurde stärkeres Bier in Island wieder legal verkauft. Die Vorgeschichte gehört zur Prohibition des zwanzigsten Jahrhunderts. Die Regeln für einzelne Getränke entwickelten sich dabei unterschiedlich.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 13.182,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v073",
+      "file": "audio/documentary/iceland-45-fakten/v073.wav",
+      "status": "ready",
+      "text": "Ein Teil der Verbote war längst verändert, als das Bier an der Reihe war. Das Datum blieb als Bjórdagurinn, der Tag des Biers, in Erinnerung. Die Pointe steckt in der Reihenfolge: Dass ein Getränk erlaubt war, sagte noch nichts über ein anderes.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 19.091,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v074",
+      "file": "audio/documentary/iceland-45-fakten/v074.wav",
+      "status": "ready",
+      "text": "Im Gleichstellungsindex des Weltwirtschaftsforums lag Island auch zweitausendsechsundzwanzig an der Spitze. Der Index vergleicht Bereiche wie wirtschaftliche Teilhabe, Bildung und politische Mitwirkung. Eine einzelne Rangzahl fasst also mehrere unterschiedliche Messungen zusammen.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 14.091,
+      "gapAfter": 0,
+      "volume": 0.9772
+    },
+    {
+      "id": "v075",
+      "file": "audio/documentary/iceland-45-fakten/v075.wav",
+      "status": "ready",
+      "text": "Island hat zudem Regeln für den Umgang mit Lohngleichheit. Welche Pflichten greifen, hängt von der jeweiligen Regelung und Organisation ab. Zusammen führen sie zu der interessanteren Frage, woran sich Fortschritt im Alltag beobachten lässt.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 15.455,
+      "gapAfter": 1.35,
+      "volume": 0.9772
+    },
+    {
+      "id": "v076",
+      "file": "audio/documentary/iceland-45-fakten/v076.wav",
+      "status": "ready",
+      "text": "In Reykjavík liegt der Dezembertag rund um die Wintersonnenwende bei gut vier Stunden zwischen Sonnenaufgang und Sonnenuntergang. Die Dämmerung davor und danach ist in dieser Zahl nicht enthalten.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 12.727,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v077",
+      "file": "audio/documentary/iceland-45-fakten/v077.wav",
+      "status": "ready",
+      "text": "Für jemanden mit einem normalen Arbeitstag kann das nutzbare Fenster für helles Tageslicht trotzdem kurz sein. Im Bild wandert ein kleiner heller Abschnitt über die Uhr. So merkt man, warum sich der Jahreslauf in Island auch ganz ohne Schneesturm bemerkbar macht.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 18.636,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v078",
+      "file": "audio/documentary/iceland-45-fakten/v078.wav",
+      "status": "ready",
+      "text": "Zur Sommersonnenwende wird dieselbe Uhr fast in die Gegenrichtung gezogen. In Reykjavík geht die Sonne sehr spät unter und sehr früh wieder auf. Weiter nördlich ändern sich die Zeiten. Ob die Sonne über dem Horizont steht oder die Dämmerung den Himmel hell hält, sind zwei verschiedene Dinge.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 21.364,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v079",
+      "file": "audio/documentary/iceland-45-fakten/v079.wav",
+      "status": "ready",
+      "text": "Der Unterschied steckt nicht in der Helligkeit eines einzelnen Fotos, sondern in der Zeit, die das Licht über einen Tag hinweg bekommt.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 10,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v080",
+      "file": "audio/documentary/iceland-45-fakten/v080.wav",
+      "status": "ready",
+      "text": "Statistics Iceland veröffentlichte für zweitausendfünfundzwanzig einen europäischen Vergleich des Preisniveaus. Island lag bei den gemessenen Verbrauchsausgaben deutlich über dem Durchschnitt der Europäischen Union. Dahinter steckt ein vergleichbarer Waren- und Dienstleistungskorb, keine Garantie für den Preis eines einzelnen Einkaufs.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 17.273,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v081",
+      "file": "audio/documentary/iceland-45-fakten/v081.wav",
+      "status": "ready",
+      "text": "Eine Mahlzeit, ein Hotelzimmer und ein Supermarkteinkauf müssen sich nicht gleich verhalten. Der Durchschnitt erklärt die Größenordnung. Für das eigene Budget braucht man trotzdem den konkreten Preis.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 12.273,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v082",
+      "file": "audio/documentary/iceland-45-fakten/v082.wav",
+      "status": "ready",
+      "text": "Wind, Niederschlag und Sicht können sich von einer Region zur nächsten stark unterscheiden. Die Wetterkarten des isländischen Wetterdiensts zeigen deshalb Gebiete, Zeitfenster und Warnstufen. Ein Blick auf nur einen Temperaturwert würde viele dieser Unterschiede übersehen.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 15.909,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v083",
+      "file": "audio/documentary/iceland-45-fakten/v083.wav",
+      "status": "ready",
+      "text": "Auf einer Seite liegt die Küste, auf der anderen höheres Gelände. Je nachdem, was sich auf der Strecke ändert, interessiert dich eine andere Information. Auf einer dünn besiedelten Insel kann das den Plan für den ganzen Tag beeinflussen.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 17.273,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v084",
+      "file": "audio/documentary/iceland-45-fakten/v084.wav",
+      "status": "ready",
+      "text": "In der zweiten Hälfte des zwanzigsten Jahrhunderts stritten Island und Großbritannien in mehreren Konflikten um Fischereigrenzen. Bei den sogenannten Kabeljaukriegen ging es darum, wer in welchen Gewässern fischen durfte. Boote der Küstenwache und britische Schiffe gerieten dabei auf See aneinander.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 18.182,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v085",
+      "file": "audio/documentary/iceland-45-fakten/v085.wav",
+      "status": "ready",
+      "text": "Für die isländische Fischerei bedeutete das, wer Zugriff auf die Bestände vor ihrer Haustür bekam. Eine Linie auf dem Meer hatte direkte Folgen an Land.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 11.364,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v086",
+      "file": "audio/documentary/iceland-45-fakten/v086.wav",
+      "status": "ready",
+      "text": "Im Jahr zweitausendacht brachen Islands drei große Geschäftsbanken zusammen. Neue Banken übernahmen Teile des Inlandsgeschäfts. Island erhielt Unterstützung im Rahmen eines Programms des Internationalen Währungsfonds. Die Krise betraf damit nicht nur Bankbilanzen, sondern auch Währung und Wirtschaft.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 16.818,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v087",
+      "file": "audio/documentary/iceland-45-fakten/v087.wav",
+      "status": "ready",
+      "text": "Später kam es in einzelnen Fällen zu Strafverfahren und Verurteilungen. Das sind konkrete Verfahren mit konkreten Vorwürfen. Sie erklären nicht allein, wie das Finanzsystem umgebaut wurde.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 11.818,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v088",
+      "file": "audio/documentary/iceland-45-fakten/v088.wav",
+      "status": "ready",
+      "text": "Die Tourismusbehörde zählte zweitausendfünfundzwanzig rund zwei Komma siebenundzwanzig Millionen Abreisen ausländischer Passagiere über Keflavík. Ende desselben Jahres lebten laut Statistik knapp vierhunderttausend Menschen in Island.",
+      "direction": "Zwei verschiedene Größen, kurze Pause dazwischen.",
+      "estimatedSeconds": 11.364,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v089",
+      "file": "audio/documentary/iceland-45-fakten/v089.wav",
+      "status": "ready",
+      "text": "Die Zahlen messen Verschiedenes. Zusammen geben sie dennoch ein Gefühl dafür, wie viele Reisen eine Infrastruktur an der Schnittstelle zwischen Flughafen, Hauptstadt und Naturgebieten bewältigt. Die Belastung vor Ort hängt davon ab, wann und wohin die Menschen reisen.",
+      "direction": "Zwei verschiedene Größen, kurze Pause dazwischen.",
+      "estimatedSeconds": 17.273,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v090",
+      "file": "audio/documentary/iceland-45-fakten/v090.wav",
+      "status": "ready",
+      "text": "Wie organisiert man den Zugang zu einem Ort, wenn dort gleichzeitig empfindliche Natur und viele Besucher zusammenkommen? In Þingvellir werden Aussichtspunkte, Wege und Parkbereiche ausgewiesen. Die Route zeigt, von welcher Seite du dich einer Stelle näherst und wohin du weitergehen kannst.",
+      "direction": "Neue Beobachtung, klarer Einstieg.",
+      "estimatedSeconds": 18.636,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v091",
+      "file": "audio/documentary/iceland-45-fakten/v091.wav",
+      "status": "ready",
+      "text": "Der Trick liegt in der räumlichen Planung. Viele Menschen können einen Ort erleben, wenn klar ist, wie sie sich dort bewegen. Auf unserem Luftbild folgen wir deshalb dem Weg statt nur dem Panorama.",
+      "direction": "Folgerung ruhig und direkt erzählen.",
+      "estimatedSeconds": 15,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v092",
+      "file": "audio/documentary/iceland-45-fakten/v092.wav",
+      "status": "ready",
+      "text": "Auf Reykjanes veröffentlicht der isländische Wetterdienst Gefahrenkarten für vulkanische Aktivität. Sie begleiten Beobachtungen, etwa zu Erdbeben oder zur Verformung des Bodens. Eine Karte gilt für den Stand der Auswertung, an dem sie veröffentlicht wurde.",
+      "direction": "Etwas langsamer, als Rückkehr zur Karte am Anfang.",
+      "estimatedSeconds": 15.455,
+      "gapAfter": 0,
+      "volume": 3.3884
+    },
+    {
+      "id": "v093",
+      "file": "audio/documentary/iceland-45-fakten/v093.wav",
+      "status": "ready",
+      "text": "Damit kehren wir zur ersten Karte des Videos zurück. Dort haben sich Erdplatten auseinanderbewegt. Hier geht es um Wege, Siedlungen und Entscheidungen über dieselbe aktive Landschaft. Die Verbindung zwischen Bewegung im Untergrund und Entscheidungen an der Oberfläche entsteht erst durch Beobachtung.",
+      "direction": "Etwas langsamer, als Rückkehr zur Karte am Anfang.",
+      "estimatedSeconds": 18.636,
+      "gapAfter": 1.35,
+      "volume": 3.3884
+    },
+    {
+      "id": "v094",
+      "file": "audio/documentary/iceland-45-fakten/v094.wav",
+      "status": "ready",
+      "text": "Von Surtsey bis Reykjavík führt eine Spur von der Landschaft mitten in den Alltag. Die Kräfte unter Island formen neue Felsen. Menschen beobachten diese Kräfte, nutzen ihre Wärme und richten Wege und Häuser darauf ein.",
+      "direction": "Warm, natürliche Pause vor der Frage.",
+      "estimatedSeconds": 15.909,
+      "gapAfter": 0,
+      "volume": 2.6002
+    },
+    {
+      "id": "v095",
+      "file": "audio/documentary/iceland-45-fakten/v095.wav",
+      "status": "ready",
+      "text": "Welcher Zusammenhang hat dich am meisten überrascht? Schreib ihn in die Kommentare. Und wenn du beim nächsten Mal mit uns wieder genauer auf eine Karte schauen willst, begleite WeltKompass weiter.",
+      "direction": "Warm, natürliche Pause vor der Frage.",
+      "estimatedSeconds": 13.636,
+      "gapAfter": 0.52,
+      "volume": 2.6002
+    }
+  ],
+  "shots": [
+    {
+      "id": "s001",
+      "cue": "v001",
+      "range": [
+        0,
+        "@Heißes"
+      ],
+      "kind": "still",
+      "asset": "surtsey",
+      "motion": "depth-shore",
+      "showCredit": true,
+      "label": "Surtsey · 1963"
+    },
+    {
+      "id": "s002",
+      "cue": "v001",
+      "range": [
+        "@Heißes",
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Was die Insel in Bewegung hält",
+        "mode": "cards",
+        "items": [
+          [
+            "Erdwärme",
+            "Heißes Wasser für Wohnungen"
+          ],
+          [
+            "Jón",
+            "Der Elternname kann im Nachnamen stehen"
+          ]
+        ],
+        "variant": 2,
+        "hook": true
+      }
+    },
+    {
+      "id": "s003",
+      "cue": "v002",
+      "range": [
+        0,
+        "@Was"
+      ],
+      "kind": "still",
+      "asset": "mosquito",
+      "motion": "dolly-out",
+      "showCredit": true,
+      "label": "Artbeispiel · Culiseta annulata"
+    },
+    {
+      "id": "s004",
+      "cue": "v002",
+      "range": [
+        "@Was",
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "wide": true,
+        "bearing": -0.18
+      }
+    },
+    {
+      "id": "s005",
+      "cue": "v003",
+      "range": [
+        0,
+        0.5
+      ],
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "wide": true,
+        "bearing": 0.15,
+        "title": "ISLAND",
+        "subtitle": "45 Fakten zwischen Feuer und Eis",
+        "kicker": "WELTKOMPASS / NORDATLANTIK"
+      }
+    },
+    {
+      "id": "s006",
+      "cue": "v003",
+      "range": [
+        0.5,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "wide": true,
+        "bearing": -0.18
+      }
+    },
+    {
+      "id": "s007",
+      "cue": "v004",
+      "range": [
+        0,
+        0.22
+      ],
+      "transition": "dip-black",
+      "sfx": "soft-whoosh",
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "strata-3d",
+      "params": {
+        "mode": "chapter",
+        "heading": "Feuer und Eis",
+        "subtitle": "Wie die Insel entsteht"
+      }
+    },
+    {
+      "id": "s008",
+      "cue": "v004",
+      "range": [
+        0.22,
+        0.6
+      ],
+      "texts": [
+        {
+          "text": "Wo der Meeresboden auseinanderweicht",
+          "sub": "Fakt 01",
+          "style": "lower",
+          "at": 0.296
+        }
+      ],
+      "kind": "still",
+      "asset": "rift",
+      "motion": "dolly-out",
+      "showCredit": true
+    },
+    {
+      "id": "s009",
+      "cue": "v004",
+      "range": [
+        0.6,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "strata-3d",
+      "params": {
+        "mode": "section",
+        "heading": "Ein Rücken mitten im Atlantik"
+      },
+      "sourceIds": [
+        "f01"
+      ]
+    },
+    {
+      "id": "s010",
+      "cue": "v005",
+      "range": [
+        0,
+        0.63
+      ],
+      "kind": "still",
+      "asset": "rift",
+      "motion": "dolly-in",
+      "showCredit": true
+    },
+    {
+      "id": "s011",
+      "cue": "v005",
+      "range": [
+        0.63,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "wide": true
+      }
+    },
+    {
+      "id": "s012",
+      "cue": "v006",
+      "range": [
+        0,
+        0.579
+      ],
+      "texts": [
+        {
+          "text": "Was Silfra wirklich zeigt",
+          "sub": "Fakt 02",
+          "style": "lower",
+          "at": 0.116
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "from": [
+          -21.9426,
+          64.1466
+        ],
+        "to": [
+          -21.1158,
+          64.2542
+        ],
+        "name": "Þingvellir / Silfra",
+        "bearing": 0
+      }
+    },
+    {
+      "id": "s013",
+      "cue": "v006",
+      "range": [
+        0.579,
+        1
+      ],
+      "kind": "still",
+      "asset": "silfra-dive",
+      "motion": "depth-underwater",
+      "showCredit": true,
+      "label": "Silfra · Unterwasseraufnahme"
+    },
+    {
+      "id": "s014",
+      "cue": "v007",
+      "range": [
+        0,
+        0.632
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "strata-3d",
+      "params": {
+        "mode": "dive",
+        "heading": "Hinab in die Riftzone"
+      },
+      "sourceIds": [
+        "f02"
+      ]
+    },
+    {
+      "id": "s015",
+      "cue": "v007",
+      "range": [
+        0.632,
+        1
+      ],
+      "kind": "still",
+      "asset": "silfra-second",
+      "motion": "depth-underwater",
+      "showCredit": true,
+      "label": "Silfra · Unterwasseraufnahme",
+      "transition": "match-water",
+      "focalPoint": [
+        0.52,
+        0.53
+      ]
+    },
+    {
+      "id": "s016",
+      "cue": "v008",
+      "range": [
+        0,
+        0.513
+      ],
+      "texts": [
+        {
+          "text": "Ein Vulkan ist manchmal ein ganzes System",
+          "sub": "Fakt 03",
+          "style": "lower",
+          "at": 0.103
+        }
+      ],
+      "kind": "still",
+      "asset": "geo-krafla",
+      "motion": "drift-west",
+      "showCredit": true,
+      "label": "Lavafeld · Krafla"
+    },
+    {
+      "id": "s017",
+      "cue": "v008",
+      "range": [
+        0.513,
+        1
+      ],
+      "kind": "clip",
+      "asset": "lava",
+      "motion": "hold",
+      "showCredit": true,
+      "clipFrom": 1.5,
+      "label": "Fagradalsfjall · März 2021"
+    },
+    {
+      "id": "s018",
+      "cue": "v009",
+      "range": [
+        0,
+        0.5
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "from": [
+          -21.1158,
+          64.2542
+        ],
+        "to": [
+          -22.43,
+          63.84
+        ],
+        "name": "Reykjanes / Grindavík",
+        "bearing": 0
+      }
+    },
+    {
+      "id": "s019",
+      "cue": "v009",
+      "range": [
+        0.5,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein Vulkan ist manchmal ein ganzes System",
+        "mode": "cards",
+        "items": [
+          [
+            "Spalte",
+            "Lava tritt entlang einer Linie aus"
+          ],
+          [
+            "System",
+            "Mehrere vulkanische Strukturen"
+          ]
+        ],
+        "index": "FAKT 03",
+        "variant": 2
+      },
+      "sourceIds": [
+        "f03"
+      ]
+    },
+    {
+      "id": "s020",
+      "cue": "v010",
+      "range": [
+        0,
+        0.389
+      ],
+      "texts": [
+        {
+          "text": "Vulkan unter dem Eis",
+          "sub": "Fakt 04",
+          "style": "lower",
+          "at": 0.078
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "from": [
+          -21.1158,
+          64.2542
+        ],
+        "to": [
+          -16.7999,
+          64.5
+        ],
+        "name": "Vatnajökull",
+        "bearing": -0.23
+      }
+    },
+    {
+      "id": "s021",
+      "cue": "v010",
+      "range": [
+        0.389,
+        1
+      ],
+      "kind": "still",
+      "asset": "ice-lagoon",
+      "motion": "depth-shore",
+      "showCredit": true,
+      "label": "Jökulsárlón · Gletscherlagune"
+    },
+    {
+      "id": "s022",
+      "cue": "v011",
+      "range": [
+        0,
+        0.415
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Vulkan unter dem Eis",
+        "mode": "path",
+        "items": [
+          [
+            "Eis",
+            "Vatnajökull"
+          ],
+          [
+            "Wärme",
+            "Wasser bildet sich"
+          ],
+          [
+            "Abfluss",
+            "Ein Gletscherlauf ist möglich"
+          ]
+        ],
+        "index": "FAKT 04",
+        "variant": 2
+      },
+      "sourceIds": [
+        "f04"
+      ]
+    },
+    {
+      "id": "s023",
+      "cue": "v011",
+      "range": [
+        0.415,
+        1
+      ],
+      "kind": "still",
+      "asset": "glacier",
+      "motion": "depth-shore",
+      "showCredit": true
+    },
+    {
+      "id": "s024",
+      "cue": "v012",
+      "range": [
+        0,
+        0.35
+      ],
+      "texts": [
+        {
+          "text": "Geothermie in der Wohnung",
+          "sub": "Fakt 05",
+          "style": "lower",
+          "at": 0.07
+        }
+      ],
+      "kind": "still",
+      "asset": "heat-station",
+      "motion": "drift-east",
+      "showCredit": true,
+      "label": "Geothermiekraftwerk Hellisheiði"
+    },
+    {
+      "id": "s025",
+      "cue": "v012",
+      "range": [
+        0.35,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Wärme aus der Tiefe",
+        "index": "FAKT 05",
+        "items": [
+          [
+            "90 %",
+            "Anteil an der häuslichen Raumheizung"
+          ],
+          [
+            "2020",
+            "Geothermie, Anteil an der eingesetzten Energie"
+          ]
+        ],
+        "variant": 0
+      },
+      "sourceIds": [
+        "f05"
+      ]
+    },
+    {
+      "id": "s026",
+      "cue": "v013",
+      "range": [
+        0,
+        0.61
+      ],
+      "kind": "still",
+      "asset": "geothermal",
+      "motion": "drift-west",
+      "showCredit": true
+    },
+    {
+      "id": "s027",
+      "cue": "v013",
+      "range": [
+        0.61,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Geothermie in der Wohnung",
+        "mode": "path",
+        "items": [
+          [
+            "Quelle",
+            "Wasser aus der Tiefe"
+          ],
+          [
+            "Netz",
+            "Wärme wird verteilt"
+          ],
+          [
+            "Wohnung",
+            "Raumheizung"
+          ]
+        ],
+        "index": "FAKT 05",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f05"
+      ]
+    },
+    {
+      "id": "s028",
+      "cue": "v014",
+      "range": [
+        0,
+        0.485
+      ],
+      "texts": [
+        {
+          "text": "Sommer unter Glas",
+          "sub": "Fakt 06",
+          "style": "lower",
+          "at": 0.097
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "from": [
+          -16.7999,
+          64.5
+        ],
+        "to": [
+          -20.444,
+          64.175
+        ],
+        "name": "Friðheimar / Reykholt",
+        "bearing": 0
+      }
+    },
+    {
+      "id": "s029",
+      "cue": "v014",
+      "range": [
+        0.485,
+        1
+      ],
+      "kind": "still",
+      "asset": "greenhouse",
+      "motion": "drift-east",
+      "showCredit": true
+    },
+    {
+      "id": "s030",
+      "cue": "v015",
+      "range": [
+        0,
+        0.577
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Sommer unter Glas",
+        "mode": "path",
+        "items": [
+          [
+            "Wärme",
+            "Geothermische Leitung"
+          ],
+          [
+            "Licht",
+            "Anbau unter Glas"
+          ],
+          [
+            "Ernte",
+            "Tomaten aus Südisland"
+          ]
+        ],
+        "index": "FAKT 06",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f06"
+      ]
+    },
+    {
+      "id": "s031",
+      "cue": "v015",
+      "range": [
+        0.577,
+        1
+      ],
+      "kind": "still",
+      "asset": "green-rows",
+      "motion": "drift-west",
+      "showCredit": true,
+      "label": "Friðheimar · Gewächshaus"
+    },
+    {
+      "id": "s032",
+      "cue": "v016",
+      "range": [
+        0,
+        0.524
+      ],
+      "texts": [
+        {
+          "text": "Was mit den Birken geschah",
+          "sub": "Fakt 07",
+          "style": "lower",
+          "at": 0.105
+        }
+      ],
+      "kind": "still",
+      "asset": "east-forest",
+      "motion": "depth-wall",
+      "showCredit": true,
+      "label": "Hallormsstaðaskógur · Ostisland"
+    },
+    {
+      "id": "s033",
+      "cue": "v016",
+      "range": [
+        0.524,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Was mit den Birken geschah",
+        "mode": "path",
+        "items": [
+          [
+            "Birke",
+            "Heimische Bestände"
+          ],
+          [
+            "Nutzung",
+            "Rodung und Beweidung"
+          ],
+          [
+            "Erholung",
+            "Schutz und Wiederaufbau"
+          ]
+        ],
+        "index": "FAKT 07",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f07"
+      ]
+    },
+    {
+      "id": "s034",
+      "cue": "v017",
+      "range": [
+        0,
+        0.393
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Was mit den Birken geschah",
+        "mode": "path",
+        "items": [
+          [
+            "Nutzung",
+            "Rodung und Beweidung"
+          ],
+          [
+            "Erholung",
+            "Schutz und Wiederaufbau"
+          ]
+        ],
+        "index": "FAKT 07",
+        "variant": 1
+      }
+    },
+    {
+      "id": "s035",
+      "cue": "v017",
+      "range": [
+        0.393,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Was mit den Birken geschah",
+        "mode": "path",
+        "items": [
+          [
+            "Birke",
+            "Heimische Bestände"
+          ],
+          [
+            "Nutzung",
+            "Rodung und Beweidung"
+          ],
+          [
+            "Erholung",
+            "Schutz und Wiederaufbau"
+          ]
+        ],
+        "index": "FAKT 07",
+        "variant": 2
+      },
+      "sourceIds": [
+        "naturalearth"
+      ]
+    },
+    {
+      "id": "s036",
+      "cue": "v018",
+      "range": [
+        0,
+        0.514
+      ],
+      "texts": [
+        {
+          "text": "Warum der Strand schwarz aussieht",
+          "sub": "Fakt 08",
+          "style": "lower",
+          "at": 0.103
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "from": [
+          -20.444,
+          64.175
+        ],
+        "to": [
+          -19.0251,
+          63.404
+        ],
+        "name": "Reynisfjara",
+        "bearing": 0
+      }
+    },
+    {
+      "id": "s037",
+      "cue": "v018",
+      "range": [
+        0.514,
+        1
+      ],
+      "kind": "still",
+      "asset": "beach",
+      "motion": "depth-shore",
+      "showCredit": true
+    },
+    {
+      "id": "s038",
+      "cue": "v019",
+      "range": [
+        0,
+        0.545
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Warum der Strand schwarz aussieht",
+        "mode": "path",
+        "items": [
+          [
+            "Basalt",
+            "Vulkanisches Gestein"
+          ],
+          [
+            "Sand",
+            "Verwitterung und Transport"
+          ],
+          [
+            "Brandung",
+            "Bewegung an der Küste"
+          ]
+        ],
+        "index": "FAKT 08",
+        "variant": 2
+      },
+      "sourceIds": [
+        "f08"
+      ]
+    },
+    {
+      "id": "s039",
+      "cue": "v019",
+      "range": [
+        0.545,
+        1
+      ],
+      "kind": "still",
+      "asset": "basalt-wall",
+      "motion": "depth-wall",
+      "showCredit": true,
+      "label": "Basaltsäulen · Reynisfjara"
+    },
+    {
+      "id": "s040",
+      "cue": "v020",
+      "range": [
+        0,
+        0.441
+      ],
+      "kind": "clip",
+      "asset": "strokkur",
+      "motion": "hold",
+      "showCredit": true,
+      "texts": [
+        {
+          "text": "Der Geruch aus der Leitung",
+          "sub": "Fakt 09",
+          "style": "lower",
+          "at": 0.088
+        }
+      ],
+      "label": "Strokkur · geothermisches Gebiet",
+      "clipFrom": 0
+    },
+    {
+      "id": "s041",
+      "cue": "v020",
+      "range": [
+        0.441,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Der Geruch aus der Leitung",
+        "mode": "cards",
+        "items": [
+          [
+            "Untergrund",
+            "Geothermisches Wasser"
+          ],
+          [
+            "H₂S",
+            "Geruch im Warmwasser"
+          ]
+        ],
+        "index": "FAKT 09",
+        "variant": 2
+      },
+      "sourceIds": [
+        "f09"
+      ]
+    },
+    {
+      "id": "s042",
+      "cue": "v021",
+      "range": [
+        0,
+        0.471
+      ],
+      "kind": "still",
+      "asset": "heat-station",
+      "motion": "rise",
+      "showCredit": true,
+      "label": "Geothermiekraftwerk Hellisheiði"
+    },
+    {
+      "id": "s043",
+      "cue": "v021",
+      "range": [
+        0.471,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Der Geruch aus der Leitung",
+        "mode": "path",
+        "items": [
+          [
+            "Untergrund",
+            "Geothermisches Wasser"
+          ],
+          [
+            "H₂S",
+            "Geruch im Warmwasser"
+          ]
+        ],
+        "index": "FAKT 09",
+        "variant": 0
+      }
+    },
+    {
+      "id": "s044",
+      "cue": "v022",
+      "range": [
+        0,
+        0.22
+      ],
+      "transition": "dip-black",
+      "sfx": "soft-whoosh",
+      "kind": "graphic",
+      "motion": "depth-shore",
+      "graphic": "chapter-editorial",
+      "params": {
+        "treatment": "coast",
+        "title": "Leben am Rand",
+        "kicker": "KAPITEL 2",
+        "subtitle": "Wie Tiere und Pflanzen ankommen"
+      },
+      "bg": "south-cliff",
+      "bgDim": 0,
+      "sourceIds": [
+        "credit-south-cliff"
+      ]
+    },
+    {
+      "id": "s045",
+      "cue": "v022",
+      "range": [
+        0.22,
+        0.6
+      ],
+      "texts": [
+        {
+          "text": "Drei Mücken und eine offene Frage",
+          "sub": "Fakt 10",
+          "style": "lower",
+          "at": 0.296
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "from": [
+          -19.0251,
+          63.404
+        ],
+        "to": [
+          -21.57,
+          64.31
+        ],
+        "name": "Kjós",
+        "bearing": 0
+      }
+    },
+    {
+      "id": "s046",
+      "cue": "v022",
+      "range": [
+        0.6,
+        1
+      ],
+      "kind": "still",
+      "asset": "mosquito",
+      "motion": "drift-west",
+      "showCredit": true,
+      "label": "Artbeispiel · Culiseta annulata"
+    },
+    {
+      "id": "s047",
+      "cue": "v023",
+      "range": [
+        0,
+        0.371
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Drei Mücken und eine offene Frage",
+        "mode": "cards",
+        "items": [
+          [
+            "10 / 2025",
+            "Drei bestätigte Exemplare"
+          ],
+          [
+            "Monitoring",
+            "Nachweis und weitere Beobachtung"
+          ]
+        ],
+        "index": "FAKT 10",
+        "variant": 1
+      },
+      "sourceIds": [
+        "f10"
+      ]
+    },
+    {
+      "id": "s048",
+      "cue": "v023",
+      "range": [
+        0.371,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Drei Mücken und eine offene Frage",
+        "mode": "cards",
+        "items": [
+          [
+            "10 / 2025",
+            "Drei bestätigte Exemplare"
+          ],
+          [
+            "Monitoring",
+            "Nachweis und weitere Beobachtung"
+          ]
+        ],
+        "index": "FAKT 10",
+        "variant": 2
+      },
+      "sourceIds": [
+        "naturalearth"
+      ]
+    },
+    {
+      "id": "s049",
+      "cue": "v024",
+      "range": [
+        0,
+        0.471
+      ],
+      "texts": [
+        {
+          "text": "Der Fuchs vor der Besiedlung",
+          "sub": "Fakt 11",
+          "style": "lower",
+          "at": 0.094
+        }
+      ],
+      "kind": "still",
+      "asset": "fox",
+      "motion": "drift-east",
+      "showCredit": true
+    },
+    {
+      "id": "s050",
+      "cue": "v024",
+      "range": [
+        0.471,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "from": [
+          -21.9426,
+          64.1466
+        ],
+        "to": [
+          -22.82,
+          66.4
+        ],
+        "name": "Hornstrandir"
+      }
+    },
+    {
+      "id": "s051",
+      "cue": "v025",
+      "range": [
+        0,
+        0.35
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Der Fuchs vor der Besiedlung",
+        "mode": "cards",
+        "items": [
+          [
+            "Polarfuchs",
+            "Ursprünglich heimisch an Land"
+          ],
+          [
+            "Küste",
+            "Baue, Felsen und Nahrung"
+          ]
+        ],
+        "index": "FAKT 11",
+        "variant": 2
+      },
+      "sourceIds": [
+        "f11"
+      ]
+    },
+    {
+      "id": "s052",
+      "cue": "v025",
+      "range": [
+        0.35,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Der Fuchs vor der Besiedlung",
+        "mode": "cards",
+        "items": [
+          [
+            "Polarfuchs",
+            "Ursprünglich heimisch an Land"
+          ],
+          [
+            "Küste",
+            "Baue, Felsen und Nahrung"
+          ]
+        ],
+        "index": "FAKT 11",
+        "variant": 3
+      },
+      "sourceIds": [
+        "f11"
+      ]
+    },
+    {
+      "id": "s053",
+      "cue": "v026",
+      "range": [
+        0,
+        0.357
+      ],
+      "texts": [
+        {
+          "text": "Ein Pferd und sein Tölt",
+          "sub": "Fakt 12",
+          "style": "lower",
+          "at": 0.071
+        }
+      ],
+      "kind": "still",
+      "asset": "horse",
+      "motion": "dolly-out",
+      "showCredit": true
+    },
+    {
+      "id": "s054",
+      "cue": "v026",
+      "range": [
+        0.357,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein Pferd und sein Tölt",
+        "mode": "cards",
+        "items": [
+          [
+            "Tölt",
+            "Vier Takte"
+          ],
+          [
+            "Ausfuhr",
+            "Einfuhrregeln gelten auch für die Rückkehr"
+          ]
+        ],
+        "index": "FAKT 12",
+        "variant": 2
+      },
+      "sourceIds": [
+        "f12"
+      ]
+    },
+    {
+      "id": "s055",
+      "cue": "v027",
+      "range": [
+        0,
+        0.568
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein Pferd und sein Tölt",
+        "mode": "cards",
+        "items": [
+          [
+            "Tölt",
+            "Vier Takte"
+          ],
+          [
+            "Ausfuhr",
+            "Einfuhrregeln gelten auch für die Rückkehr"
+          ]
+        ],
+        "index": "FAKT 12",
+        "variant": 3
+      },
+      "sourceIds": [
+        "f12"
+      ]
+    },
+    {
+      "id": "s056",
+      "cue": "v027",
+      "range": [
+        0.568,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein Pferd und sein Tölt",
+        "mode": "path",
+        "items": [
+          [
+            "Tölt",
+            "Vier Takte"
+          ],
+          [
+            "Ausfuhr",
+            "Einfuhrregeln gelten auch für die Rückkehr"
+          ]
+        ],
+        "index": "FAKT 12",
+        "variant": 0
+      }
+    },
+    {
+      "id": "s057",
+      "cue": "v028",
+      "range": [
+        0,
+        0.35
+      ],
+      "kind": "clip",
+      "asset": "puffin-clip",
+      "motion": "hold",
+      "showCredit": true,
+      "texts": [
+        {
+          "text": "Papageitaucher im Jahreslauf",
+          "sub": "Fakt 13",
+          "style": "lower",
+          "at": 0.07
+        }
+      ],
+      "label": "Papageitaucher · Látrabjarg",
+      "clipFrom": 0
+    },
+    {
+      "id": "s058",
+      "cue": "v028",
+      "range": [
+        0.35,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "from": [
+          -21.57,
+          64.31
+        ],
+        "to": [
+          -24.53,
+          65.5
+        ],
+        "name": "Látrabjarg",
+        "bearing": 0
+      }
+    },
+    {
+      "id": "s059",
+      "cue": "v029",
+      "range": [
+        0,
+        0.579
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Papageitaucher im Jahreslauf",
+        "mode": "cards",
+        "items": [
+          [
+            "Meer",
+            "Ein großer Teil des Jahres"
+          ],
+          [
+            "Klippe",
+            "Brut und Aufzucht"
+          ]
+        ],
+        "index": "FAKT 13",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f13"
+      ]
+    },
+    {
+      "id": "s060",
+      "cue": "v029",
+      "range": [
+        0.579,
+        1
+      ],
+      "kind": "still",
+      "asset": "puffin",
+      "motion": "depth-shore",
+      "showCredit": true
+    },
+    {
+      "id": "s061",
+      "cue": "v030",
+      "range": [
+        0,
+        0.433
+      ],
+      "texts": [
+        {
+          "text": "Wenn die Schafe zurückkommen",
+          "sub": "Fakt 14",
+          "style": "lower",
+          "at": 0.087
+        }
+      ],
+      "kind": "still",
+      "asset": "sheep",
+      "motion": "drift-west",
+      "showCredit": true
+    },
+    {
+      "id": "s062",
+      "cue": "v030",
+      "range": [
+        0.433,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Wenn die Schafe zurückkommen",
+        "mode": "path",
+        "items": [
+          [
+            "Sommer",
+            "Weide"
+          ],
+          [
+            "Herbst",
+            "Zusammentreiben"
+          ],
+          [
+            "Réttir",
+            "Sortieren der Herde"
+          ]
+        ],
+        "index": "FAKT 14",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f14"
+      ]
+    },
+    {
+      "id": "s063",
+      "cue": "v031",
+      "range": [
+        0,
+        0.538
+      ],
+      "kind": "still",
+      "asset": "rettir-pens",
+      "motion": "dolly-out",
+      "showCredit": true,
+      "label": "Réttir · Schafabtrieb"
+    },
+    {
+      "id": "s064",
+      "cue": "v031",
+      "range": [
+        0.538,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Wenn die Schafe zurückkommen",
+        "mode": "path",
+        "items": [
+          [
+            "Herbst",
+            "Zusammentreiben"
+          ],
+          [
+            "Réttir",
+            "Sortieren der Herde"
+          ]
+        ],
+        "index": "FAKT 14",
+        "variant": 2
+      }
+    },
+    {
+      "id": "s065",
+      "cue": "v032",
+      "range": [
+        0,
+        0.629
+      ],
+      "texts": [
+        {
+          "text": "Ein Labor im Meer",
+          "sub": "Fakt 15",
+          "style": "lower",
+          "at": 0.126
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "from": [
+          -24.53,
+          65.5
+        ],
+        "to": [
+          -20.302,
+          63.303
+        ],
+        "name": "Surtsey",
+        "bearing": 0
+      }
+    },
+    {
+      "id": "s066",
+      "cue": "v032",
+      "range": [
+        0.629,
+        1
+      ],
+      "kind": "still",
+      "asset": "surtsey",
+      "motion": "drift-west",
+      "showCredit": true,
+      "label": "Surtsey · 1963"
+    },
+    {
+      "id": "s067",
+      "cue": "v033",
+      "range": [
+        0,
+        0.5
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein Labor im Meer",
+        "mode": "path",
+        "items": [
+          [
+            "1963–1967",
+            "Vulkanische Entstehung"
+          ],
+          [
+            "Ankunft",
+            "Organismen erreichen Surtsey"
+          ],
+          [
+            "Forschung",
+            "Besiedlung über lange Zeit"
+          ]
+        ],
+        "index": "FAKT 15",
+        "variant": 2
+      },
+      "sourceIds": [
+        "f15"
+      ]
+    },
+    {
+      "id": "s068",
+      "cue": "v033",
+      "range": [
+        0.5,
+        1
+      ],
+      "kind": "still",
+      "asset": "surtsey",
+      "motion": "dolly-out",
+      "showCredit": true
+    },
+    {
+      "id": "s069",
+      "cue": "v034",
+      "range": [
+        0,
+        0.429
+      ],
+      "texts": [
+        {
+          "text": "Hákarl und die Zeit",
+          "sub": "Fakt 16",
+          "style": "lower",
+          "at": 0.086
+        }
+      ],
+      "kind": "still",
+      "asset": "shark",
+      "motion": "drift-east",
+      "showCredit": true
+    },
+    {
+      "id": "s070",
+      "cue": "v034",
+      "range": [
+        0.429,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Hákarl und die Zeit",
+        "mode": "cards",
+        "items": [
+          [
+            "Grönlandhai",
+            "Rohstoff"
+          ],
+          [
+            "Hákarl",
+            "Verarbeitet und getrocknet"
+          ]
+        ],
+        "index": "FAKT 16",
+        "variant": 2
+      },
+      "sourceIds": [
+        "f16"
+      ]
+    },
+    {
+      "id": "s071",
+      "cue": "v035",
+      "range": [
+        0,
+        0.433
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Hákarl und die Zeit",
+        "mode": "cards",
+        "items": [
+          [
+            "Grönlandhai",
+            "Rohstoff"
+          ],
+          [
+            "Hákarl",
+            "Verarbeitet und getrocknet"
+          ]
+        ],
+        "index": "FAKT 16",
+        "variant": 3
+      },
+      "sourceIds": [
+        "f16"
+      ]
+    },
+    {
+      "id": "s072",
+      "cue": "v035",
+      "range": [
+        0.433,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Hákarl und die Zeit",
+        "mode": "path",
+        "items": [
+          [
+            "Grönlandhai",
+            "Rohstoff"
+          ],
+          [
+            "Hákarl",
+            "Verarbeitet und getrocknet"
+          ]
+        ],
+        "index": "FAKT 16",
+        "variant": 0
+      }
+    },
+    {
+      "id": "s073",
+      "cue": "v036",
+      "range": [
+        0,
+        0.523
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Zwei Produkte aus einem Verfahren",
+        "mode": "cards",
+        "items": [
+          [
+            "Skyr",
+            "Feste Masse"
+          ],
+          [
+            "Mysa",
+            "Molke, auch zum Konservieren"
+          ]
+        ],
+        "index": "FAKT 17",
+        "variant": 2
+      },
+      "sourceIds": [
+        "f17"
+      ]
+    },
+    {
+      "id": "s074",
+      "cue": "v036",
+      "range": [
+        0.523,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Zwei Produkte aus einem Verfahren",
+        "mode": "path",
+        "items": [
+          [
+            "Skyr",
+            "Feste Masse"
+          ],
+          [
+            "Mysa",
+            "Molke, auch zum Konservieren"
+          ]
+        ],
+        "index": "FAKT 17",
+        "variant": 3
+      }
+    },
+    {
+      "id": "s075",
+      "cue": "v037",
+      "range": [
+        0,
+        0.35
+      ],
+      "texts": [
+        {
+          "text": "Zwei Produkte aus einem Verfahren",
+          "sub": "Fakt 17",
+          "style": "lower",
+          "at": 0.07
+        }
+      ],
+      "kind": "still",
+      "asset": "skyr-table",
+      "motion": "dolly-in",
+      "showCredit": true,
+      "label": "Skyr · Archivaufnahme"
+    },
+    {
+      "id": "s076",
+      "cue": "v037",
+      "range": [
+        0.35,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Zwei Produkte aus einem Verfahren",
+        "mode": "cards",
+        "items": [
+          [
+            "Skyr",
+            "Feste Masse"
+          ],
+          [
+            "Mysa",
+            "Molke, auch zum Konservieren"
+          ]
+        ],
+        "index": "FAKT 17",
+        "variant": 1
+      },
+      "sourceIds": [
+        "naturalearth"
+      ]
+    },
+    {
+      "id": "s077",
+      "cue": "v038",
+      "range": [
+        0,
+        0.568
+      ],
+      "kind": "clip",
+      "asset": "waterfall",
+      "motion": "hold",
+      "showCredit": true,
+      "clipFrom": 0,
+      "label": "Gullfoss · Landschaftsaufnahme",
+      "texts": [
+        {
+          "text": "Wenn Wind auf Wasser trifft",
+          "sub": "Fakt 18",
+          "style": "lower",
+          "at": 0.114
+        }
+      ]
+    },
+    {
+      "id": "s078",
+      "cue": "v038",
+      "range": [
+        0.568,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Wenn Wind auf Wasser trifft",
+        "mode": "cards",
+        "items": [
+          [
+            "Fallrichtung",
+            "Wasser strömt abwärts"
+          ],
+          [
+            "Windrichtung",
+            "Feine Gischt wird verweht"
+          ]
+        ],
+        "index": "FAKT 18",
+        "note": "Schema · Wind kann Gischt seitlich oder nach oben tragen",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f18"
+      ]
+    },
+    {
+      "id": "s079",
+      "cue": "v039",
+      "range": [
+        0,
+        0.35
+      ],
+      "kind": "still",
+      "asset": "winter-falls",
+      "motion": "drift-east",
+      "showCredit": true,
+      "label": "Gullfoss · Landschaftsaufnahme"
+    },
+    {
+      "id": "s080",
+      "cue": "v039",
+      "range": [
+        0.35,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Wenn Wind auf Wasser trifft",
+        "mode": "path",
+        "items": [
+          [
+            "Fallrichtung",
+            "Wasser strömt abwärts"
+          ],
+          [
+            "Windrichtung",
+            "Feine Gischt wird verweht"
+          ]
+        ],
+        "index": "FAKT 18",
+        "note": "Schema · Wind kann Gischt seitlich oder nach oben tragen",
+        "variant": 2
+      }
+    },
+    {
+      "id": "s081",
+      "cue": "v040",
+      "range": [
+        0,
+        0.22
+      ],
+      "transition": "dip-black",
+      "sfx": "soft-whoosh",
+      "kind": "graphic",
+      "motion": "drift-west",
+      "graphic": "chapter-editorial",
+      "params": {
+        "treatment": "archive",
+        "title": "Namen und Geschichten",
+        "kicker": "KAPITEL 3",
+        "subtitle": "Wie Kultur weitergegeben wird"
+      },
+      "bg": "manuscript",
+      "bgDim": 0,
+      "sourceIds": [
+        "credit-manuscript"
+      ]
+    },
+    {
+      "id": "s082",
+      "cue": "v040",
+      "range": [
+        0.22,
+        0.6
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Warum Namen in der Familie wechseln",
+        "mode": "path",
+        "items": [
+          [
+            "Jón",
+            "Beispiel für einen Elternnamen"
+          ],
+          [
+            "Jónsson",
+            "Bezug zum Vornamen"
+          ],
+          [
+            "Jónsdóttir",
+            "Bezug zum selben Vornamen"
+          ]
+        ],
+        "index": "FAKT 19",
+        "variant": 1
+      },
+      "sourceIds": [
+        "f19"
+      ]
+    },
+    {
+      "id": "s083",
+      "cue": "v040",
+      "range": [
+        0.6,
+        1
+      ],
+      "texts": [
+        {
+          "text": "Warum Namen in der Familie wechseln",
+          "sub": "Fakt 19",
+          "style": "lower",
+          "at": 0.68
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Warum Namen in der Familie wechseln",
+        "mode": "path",
+        "items": [
+          [
+            "Jón",
+            "Beispiel für einen Elternnamen"
+          ],
+          [
+            "Jónsson",
+            "Bezug zum Vornamen"
+          ],
+          [
+            "Jónsdóttir",
+            "Bezug zum selben Vornamen"
+          ]
+        ],
+        "index": "FAKT 19",
+        "variant": 2
+      },
+      "sourceIds": [
+        "f19"
+      ]
+    },
+    {
+      "id": "s084",
+      "cue": "v041",
+      "range": [
+        0,
+        0.375
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Warum Namen in der Familie wechseln",
+        "mode": "path",
+        "items": [
+          [
+            "Jónsson",
+            "Bezug zum Vornamen"
+          ],
+          [
+            "Jónsdóttir",
+            "Bezug zum selben Vornamen"
+          ]
+        ],
+        "index": "FAKT 19",
+        "variant": 3
+      }
+    },
+    {
+      "id": "s085",
+      "cue": "v041",
+      "range": [
+        0.375,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Warum Namen in der Familie wechseln",
+        "mode": "path",
+        "items": [
+          [
+            "Jón",
+            "Beispiel für einen Elternnamen"
+          ],
+          [
+            "Jónsson",
+            "Bezug zum Vornamen"
+          ],
+          [
+            "Jónsdóttir",
+            "Bezug zum selben Vornamen"
+          ]
+        ],
+        "index": "FAKT 19",
+        "variant": 0
+      },
+      "sourceIds": [
+        "naturalearth"
+      ]
+    },
+    {
+      "id": "s086",
+      "cue": "v042",
+      "range": [
+        0,
+        0.35
+      ],
+      "texts": [
+        {
+          "text": "Der Vorname kommt zuerst",
+          "sub": "Fakt 20",
+          "style": "lower",
+          "at": 0.07
+        }
+      ],
+      "kind": "still",
+      "asset": "language-sign",
+      "motion": "drift-west",
+      "showCredit": true,
+      "label": "Hveragerði · Isländische Beschriftung"
+    },
+    {
+      "id": "s087",
+      "cue": "v042",
+      "range": [
+        0.35,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Der Vorname kommt zuerst",
+        "mode": "cards",
+        "items": [
+          [
+            "Vorname",
+            "Übliche Anrede"
+          ],
+          [
+            "Nähe",
+            "Nicht aus der Anrede ablesbar"
+          ]
+        ],
+        "index": "FAKT 20",
+        "variant": 3
+      },
+      "sourceIds": [
+        "f20"
+      ]
+    },
+    {
+      "id": "s088",
+      "cue": "v043",
+      "range": [
+        0,
+        0.439
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Der Vorname kommt zuerst",
+        "mode": "cards",
+        "items": [
+          [
+            "Vorname",
+            "Übliche Anrede"
+          ],
+          [
+            "Nähe",
+            "Nicht aus der Anrede ablesbar"
+          ]
+        ],
+        "index": "FAKT 20",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f20"
+      ]
+    },
+    {
+      "id": "s089",
+      "cue": "v043",
+      "range": [
+        0.439,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Der Vorname kommt zuerst",
+        "mode": "path",
+        "items": [
+          [
+            "Vorname",
+            "Übliche Anrede"
+          ],
+          [
+            "Nähe",
+            "Nicht aus der Anrede ablesbar"
+          ]
+        ],
+        "index": "FAKT 20",
+        "variant": 1
+      }
+    },
+    {
+      "id": "s090",
+      "cue": "v044",
+      "range": [
+        0,
+        0.35
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein neuer Vorname und eine Liste",
+        "mode": "cards",
+        "items": [
+          [
+            "Register",
+            "Zugelassene Namen"
+          ],
+          [
+            "Antrag",
+            "Prüfung eines neuen Vornamens"
+          ]
+        ],
+        "index": "FAKT 21",
+        "variant": 3
+      },
+      "sourceIds": [
+        "f21"
+      ]
+    },
+    {
+      "id": "s091",
+      "cue": "v044",
+      "range": [
+        0.35,
+        1
+      ],
+      "texts": [
+        {
+          "text": "Ein neuer Vorname und eine Liste",
+          "sub": "Fakt 21",
+          "style": "lower",
+          "at": 0.48
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein neuer Vorname und eine Liste",
+        "mode": "cards",
+        "items": [
+          [
+            "Register",
+            "Zugelassene Namen"
+          ],
+          [
+            "Antrag",
+            "Prüfung eines neuen Vornamens"
+          ]
+        ],
+        "index": "FAKT 21",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f21"
+      ]
+    },
+    {
+      "id": "s092",
+      "cue": "v045",
+      "range": [
+        0,
+        0.591
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein neuer Vorname und eine Liste",
+        "mode": "path",
+        "items": [
+          [
+            "Register",
+            "Zugelassene Namen"
+          ],
+          [
+            "Antrag",
+            "Prüfung eines neuen Vornamens"
+          ]
+        ],
+        "index": "FAKT 21",
+        "variant": 1
+      }
+    },
+    {
+      "id": "s093",
+      "cue": "v045",
+      "range": [
+        0.591,
+        1
+      ],
+      "kind": "still",
+      "asset": "parliament",
+      "motion": "dolly-out",
+      "showCredit": true
+    },
+    {
+      "id": "s094",
+      "cue": "v046",
+      "range": [
+        0,
+        0.632
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Eine App aus einem Wettbewerb",
+        "mode": "path",
+        "items": [
+          [
+            "2013",
+            "Wettbewerb für eine App"
+          ],
+          [
+            "Datenbank",
+            "Familiengeschichte"
+          ],
+          [
+            "Funktion",
+            "Verwandtschaft vergleichen"
+          ]
+        ],
+        "index": "FAKT 22",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f22"
+      ]
+    },
+    {
+      "id": "s095",
+      "cue": "v046",
+      "range": [
+        0.632,
+        1
+      ],
+      "texts": [
+        {
+          "text": "Eine App aus einem Wettbewerb",
+          "sub": "Fakt 22",
+          "style": "lower",
+          "at": 0.706
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Eine App aus einem Wettbewerb",
+        "mode": "path",
+        "items": [
+          [
+            "2013",
+            "Wettbewerb für eine App"
+          ],
+          [
+            "Datenbank",
+            "Familiengeschichte"
+          ],
+          [
+            "Funktion",
+            "Verwandtschaft vergleichen"
+          ]
+        ],
+        "index": "FAKT 22",
+        "variant": 1
+      },
+      "sourceIds": [
+        "f22"
+      ]
+    },
+    {
+      "id": "s096",
+      "cue": "v047",
+      "range": [
+        0,
+        0.516
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Eine App aus einem Wettbewerb",
+        "mode": "path",
+        "items": [
+          [
+            "Datenbank",
+            "Familiengeschichte"
+          ],
+          [
+            "Funktion",
+            "Verwandtschaft vergleichen"
+          ]
+        ],
+        "index": "FAKT 22",
+        "variant": 2
+      }
+    },
+    {
+      "id": "s097",
+      "cue": "v047",
+      "range": [
+        0.516,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Eine App aus einem Wettbewerb",
+        "mode": "path",
+        "items": [
+          [
+            "2013",
+            "Wettbewerb für eine App"
+          ],
+          [
+            "Datenbank",
+            "Familiengeschichte"
+          ],
+          [
+            "Funktion",
+            "Verwandtschaft vergleichen"
+          ]
+        ],
+        "index": "FAKT 22",
+        "variant": 3
+      },
+      "sourceIds": [
+        "naturalearth"
+      ]
+    },
+    {
+      "id": "s098",
+      "cue": "v048",
+      "range": [
+        0,
+        0.639
+      ],
+      "texts": [
+        {
+          "text": "Geschichten von unsichtbaren Nachbarn",
+          "sub": "Fakt 23",
+          "style": "lower",
+          "at": 0.128
+        }
+      ],
+      "kind": "still",
+      "asset": "public-stones",
+      "motion": "dolly-out",
+      "showCredit": true,
+      "label": "Island · Felslandschaft"
+    },
+    {
+      "id": "s099",
+      "cue": "v048",
+      "range": [
+        0.639,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Geschichten von unsichtbaren Nachbarn",
+        "mode": "cards",
+        "items": [
+          [
+            "Ort",
+            "Hügel oder Felsen"
+          ],
+          [
+            "Überlieferung",
+            "Geschichten vom Huldufólk"
+          ]
+        ],
+        "index": "FAKT 23",
+        "variant": 2
+      },
+      "sourceIds": [
+        "f23"
+      ]
+    },
+    {
+      "id": "s100",
+      "cue": "v049",
+      "range": [
+        0,
+        0.35
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Geschichten von unsichtbaren Nachbarn",
+        "mode": "cards",
+        "items": [
+          [
+            "Ort",
+            "Hügel oder Felsen"
+          ],
+          [
+            "Überlieferung",
+            "Geschichten vom Huldufólk"
+          ]
+        ],
+        "index": "FAKT 23",
+        "variant": 3
+      },
+      "sourceIds": [
+        "naturalearth"
+      ]
+    },
+    {
+      "id": "s101",
+      "cue": "v049",
+      "range": [
+        0.35,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Geschichten von unsichtbaren Nachbarn",
+        "mode": "path",
+        "items": [
+          [
+            "Ort",
+            "Hügel oder Felsen"
+          ],
+          [
+            "Überlieferung",
+            "Geschichten vom Huldufólk"
+          ]
+        ],
+        "index": "FAKT 23",
+        "variant": 0
+      }
+    },
+    {
+      "id": "s102",
+      "cue": "v050",
+      "range": [
+        0,
+        0.593
+      ],
+      "kind": "document",
+      "asset": "manuscript",
+      "motion": "hold",
+      "showCredit": true,
+      "label": "Isländische Handschrift · Beispiel"
+    },
+    {
+      "id": "s103",
+      "cue": "v050",
+      "range": [
+        0.593,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Wie alt klingt eine Saga?",
+        "mode": "cards",
+        "items": [
+          [
+            "Manuskript",
+            "Ältere Schrift und Orthografie"
+          ],
+          [
+            "Ausgabe",
+            "Text mit Erläuterungen"
+          ]
+        ],
+        "index": "FAKT 24",
+        "variant": 3
+      },
+      "sourceIds": [
+        "f24"
+      ]
+    },
+    {
+      "id": "s104",
+      "cue": "v051",
+      "range": [
+        0,
+        0.412
+      ],
+      "kind": "document",
+      "asset": "manuscript",
+      "motion": "hold",
+      "showCredit": true,
+      "label": "Isländische Handschrift · Beispiel"
+    },
+    {
+      "id": "s105",
+      "cue": "v051",
+      "range": [
+        0.412,
+        1
+      ],
+      "texts": [
+        {
+          "text": "Wie alt klingt eine Saga?",
+          "sub": "Fakt 24",
+          "style": "lower",
+          "at": 0.53
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Wie alt klingt eine Saga?",
+        "mode": "cards",
+        "items": [
+          [
+            "Manuskript",
+            "Ältere Schrift und Orthografie"
+          ],
+          [
+            "Ausgabe",
+            "Text mit Erläuterungen"
+          ]
+        ],
+        "index": "FAKT 24",
+        "variant": 1
+      },
+      "sourceIds": [
+        "f24"
+      ]
+    },
+    {
+      "id": "s106",
+      "cue": "v052",
+      "range": [
+        0,
+        0.4
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein Computer mit einer Seherin im Namen",
+        "mode": "path",
+        "items": [
+          [
+            "tala",
+            "Zahl"
+          ],
+          [
+            "völva",
+            "Seherin"
+          ],
+          [
+            "tölva",
+            "Computer"
+          ]
+        ],
+        "index": "FAKT 25",
+        "variant": 3
+      },
+      "sourceIds": [
+        "f25"
+      ]
+    },
+    {
+      "id": "s107",
+      "cue": "v052",
+      "range": [
+        0.4,
+        1
+      ],
+      "texts": [
+        {
+          "text": "Ein Computer mit einer Seherin im Namen",
+          "sub": "Fakt 25",
+          "style": "lower",
+          "at": 0.52
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein Computer mit einer Seherin im Namen",
+        "mode": "path",
+        "items": [
+          [
+            "tala",
+            "Zahl"
+          ],
+          [
+            "völva",
+            "Seherin"
+          ],
+          [
+            "tölva",
+            "Computer"
+          ]
+        ],
+        "index": "FAKT 25",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f25"
+      ]
+    },
+    {
+      "id": "s108",
+      "cue": "v053",
+      "range": [
+        0,
+        0.559
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein Computer mit einer Seherin im Namen",
+        "mode": "path",
+        "items": [
+          [
+            "völva",
+            "Seherin"
+          ],
+          [
+            "tölva",
+            "Computer"
+          ]
+        ],
+        "index": "FAKT 25",
+        "variant": 1
+      }
+    },
+    {
+      "id": "s109",
+      "cue": "v053",
+      "range": [
+        0.559,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein Computer mit einer Seherin im Namen",
+        "mode": "path",
+        "items": [
+          [
+            "tala",
+            "Zahl"
+          ],
+          [
+            "völva",
+            "Seherin"
+          ],
+          [
+            "tölva",
+            "Computer"
+          ]
+        ],
+        "index": "FAKT 25",
+        "variant": 2
+      },
+      "sourceIds": [
+        "naturalearth"
+      ]
+    },
+    {
+      "id": "s110",
+      "cue": "v054",
+      "range": [
+        0,
+        0.5
+      ],
+      "texts": [
+        {
+          "text": "Bücher im Weihnachtsgeschäft",
+          "sub": "Fakt 26",
+          "style": "lower",
+          "at": 0.1
+        }
+      ],
+      "kind": "still",
+      "asset": "library-reyk",
+      "motion": "dolly-in",
+      "showCredit": true,
+      "label": "Nationalbibliothek · Reykjavík"
+    },
+    {
+      "id": "s111",
+      "cue": "v054",
+      "range": [
+        0.5,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Bücher im Weihnachtsgeschäft",
+        "mode": "cards",
+        "items": [
+          [
+            "Verlage",
+            "Neue Titel im Herbst"
+          ],
+          [
+            "Bücherflut",
+            "Weihnachtsgeschäft"
+          ]
+        ],
+        "index": "FAKT 26",
+        "variant": 1
+      },
+      "sourceIds": [
+        "f26"
+      ]
+    },
+    {
+      "id": "s112",
+      "cue": "v055",
+      "range": [
+        0,
+        0.5
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Bücher im Weihnachtsgeschäft",
+        "mode": "path",
+        "items": [
+          [
+            "Verlage",
+            "Neue Titel im Herbst"
+          ],
+          [
+            "Bücherflut",
+            "Weihnachtsgeschäft"
+          ]
+        ],
+        "index": "FAKT 26",
+        "variant": 2
+      }
+    },
+    {
+      "id": "s113",
+      "cue": "v055",
+      "range": [
+        0.5,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Bücher im Weihnachtsgeschäft",
+        "mode": "cards",
+        "items": [
+          [
+            "Verlage",
+            "Neue Titel im Herbst"
+          ],
+          [
+            "Bücherflut",
+            "Weihnachtsgeschäft"
+          ]
+        ],
+        "index": "FAKT 26",
+        "variant": 3
+      },
+      "sourceIds": [
+        "naturalearth"
+      ]
+    },
+    {
+      "id": "s114",
+      "cue": "v056",
+      "range": [
+        0,
+        0.514
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Dreizehn Besucher im Advent",
+        "mode": "path",
+        "items": [
+          [
+            "13",
+            "Jólasveinar"
+          ],
+          [
+            "Türen",
+            "Eine Figur knallt die Türen"
+          ],
+          [
+            "Würste",
+            "Eine andere stiehlt Würste"
+          ]
+        ],
+        "index": "FAKT 27",
+        "variant": 1
+      },
+      "sourceIds": [
+        "f27"
+      ]
+    },
+    {
+      "id": "s115",
+      "cue": "v056",
+      "range": [
+        0.514,
+        1
+      ],
+      "texts": [
+        {
+          "text": "Dreizehn Besucher im Advent",
+          "sub": "Fakt 27",
+          "style": "lower",
+          "at": 0.611
+        }
+      ],
+      "kind": "still",
+      "asset": "yule-akureyri",
+      "motion": "dolly-in",
+      "showCredit": true,
+      "label": "Jólasveinar · Akureyri"
+    },
+    {
+      "id": "s116",
+      "cue": "v057",
+      "range": [
+        0,
+        0.382
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Dreizehn Besucher im Advent",
+        "mode": "path",
+        "items": [
+          [
+            "Türen",
+            "Eine Figur knallt die Türen"
+          ],
+          [
+            "Würste",
+            "Eine andere stiehlt Würste"
+          ]
+        ],
+        "index": "FAKT 27",
+        "variant": 3
+      }
+    },
+    {
+      "id": "s117",
+      "cue": "v057",
+      "range": [
+        0.382,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Dreizehn Besucher im Advent",
+        "mode": "path",
+        "items": [
+          [
+            "13",
+            "Jólasveinar"
+          ],
+          [
+            "Türen",
+            "Eine Figur knallt die Türen"
+          ],
+          [
+            "Würste",
+            "Eine andere stiehlt Würste"
+          ]
+        ],
+        "index": "FAKT 27",
+        "variant": 0
+      },
+      "sourceIds": [
+        "naturalearth"
+      ]
+    },
+    {
+      "id": "s118",
+      "cue": "v058",
+      "range": [
+        0,
+        0.45
+      ],
+      "transition": "dip-black",
+      "sfx": "soft-whoosh",
+      "kind": "graphic",
+      "motion": "depth-city",
+      "graphic": "chapter-editorial",
+      "params": {
+        "treatment": "city",
+        "title": "Der Alltag auf der Insel",
+        "kicker": "KAPITEL 4",
+        "subtitle": "Wie sich Island organisiert"
+      },
+      "bg": "urban-pace",
+      "bgDim": 0,
+      "sourceIds": [
+        "credit-urban-pace"
+      ]
+    },
+    {
+      "id": "s119",
+      "cue": "v058",
+      "range": [
+        0.45,
+        0.72
+      ],
+      "texts": [
+        {
+          "text": "Sicherheitsbündnis ohne stehendes Heer",
+          "sub": "Fakt 28",
+          "style": "lower",
+          "at": 0.504
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Sicherheitsbündnis ohne stehendes Heer",
+        "mode": "cards",
+        "items": [
+          [
+            "NATO",
+            "Gründungsmitglied"
+          ],
+          [
+            "Küstenwache",
+            "Eigene maritime Aufgaben"
+          ]
+        ],
+        "index": "FAKT 28",
+        "variant": 3
+      },
+      "sourceIds": [
+        "naturalearth"
+      ]
+    },
+    {
+      "id": "s120",
+      "cue": "v058",
+      "range": [
+        0.72,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Sicherheitsbündnis ohne stehendes Heer",
+        "mode": "cards",
+        "items": [
+          [
+            "NATO",
+            "Gründungsmitglied"
+          ],
+          [
+            "Küstenwache",
+            "Eigene maritime Aufgaben"
+          ]
+        ],
+        "index": "FAKT 28",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f28"
+      ]
+    },
+    {
+      "id": "s121",
+      "cue": "v059",
+      "range": [
+        0,
+        0.63
+      ],
+      "kind": "still",
+      "asset": "coast-watch",
+      "motion": "drift-west",
+      "showCredit": true,
+      "label": "Isländische Küstenwache · Þór"
+    },
+    {
+      "id": "s122",
+      "cue": "v059",
+      "range": [
+        0.63,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Sicherheitsbündnis ohne stehendes Heer",
+        "mode": "path",
+        "items": [
+          [
+            "NATO",
+            "Gründungsmitglied"
+          ],
+          [
+            "Küstenwache",
+            "Eigene maritime Aufgaben"
+          ]
+        ],
+        "index": "FAKT 28",
+        "variant": 2
+      }
+    },
+    {
+      "id": "s123",
+      "cue": "v060",
+      "range": [
+        0,
+        0.529
+      ],
+      "texts": [
+        {
+          "text": "Freiwillige im Einsatz",
+          "sub": "Fakt 29",
+          "style": "lower",
+          "at": 0.106
+        }
+      ],
+      "kind": "still",
+      "asset": "ice-sar",
+      "motion": "dolly-out",
+      "showCredit": true,
+      "label": "Björgunarsveit · Fagradalsfjall"
+    },
+    {
+      "id": "s124",
+      "cue": "v060",
+      "range": [
+        0.529,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Freiwillige im Einsatz",
+        "mode": "cards",
+        "items": [
+          [
+            "ICE-SAR",
+            "Freiwillige Teams"
+          ],
+          [
+            "Gelände",
+            "Zugang und Wetter bestimmen die Route"
+          ]
+        ],
+        "index": "FAKT 29",
+        "variant": 1
+      },
+      "sourceIds": [
+        "naturalearth"
+      ]
+    },
+    {
+      "id": "s125",
+      "cue": "v061",
+      "range": [
+        0,
+        0.64
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Freiwillige im Einsatz",
+        "mode": "cards",
+        "items": [
+          [
+            "ICE-SAR",
+            "Freiwillige Teams"
+          ],
+          [
+            "Gelände",
+            "Zugang und Wetter bestimmen die Route"
+          ]
+        ],
+        "index": "FAKT 29",
+        "variant": 2
+      },
+      "sourceIds": [
+        "f29"
+      ]
+    },
+    {
+      "id": "s126",
+      "cue": "v061",
+      "range": [
+        0.64,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Freiwillige im Einsatz",
+        "mode": "path",
+        "items": [
+          [
+            "ICE-SAR",
+            "Freiwillige Teams"
+          ],
+          [
+            "Gelände",
+            "Zugang und Wetter bestimmen die Route"
+          ]
+        ],
+        "index": "FAKT 29",
+        "variant": 3
+      }
+    },
+    {
+      "id": "s127",
+      "cue": "v062",
+      "range": [
+        0,
+        0.64
+      ],
+      "texts": [
+        {
+          "text": "Der Treffpunkt im warmen Wasser",
+          "sub": "Fakt 30",
+          "style": "lower",
+          "at": 0.128
+        }
+      ],
+      "kind": "still",
+      "asset": "pool",
+      "motion": "rise",
+      "showCredit": true
+    },
+    {
+      "id": "s128",
+      "cue": "v062",
+      "range": [
+        0.64,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Der Treffpunkt im warmen Wasser",
+        "mode": "cards",
+        "items": [
+          [
+            "Stadtbad",
+            "Öffentliche Infrastruktur"
+          ],
+          [
+            "Warmes Becken",
+            "Ort zum Schwimmen und Reden"
+          ]
+        ],
+        "index": "FAKT 30",
+        "variant": 2
+      },
+      "sourceIds": [
+        "f30"
+      ]
+    },
+    {
+      "id": "s129",
+      "cue": "v063",
+      "range": [
+        0,
+        0.636
+      ],
+      "kind": "still",
+      "asset": "geothermal",
+      "motion": "drift-east",
+      "showCredit": true
+    },
+    {
+      "id": "s130",
+      "cue": "v063",
+      "range": [
+        0.636,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Der Treffpunkt im warmen Wasser",
+        "mode": "cards",
+        "items": [
+          [
+            "Stadtbad",
+            "Öffentliche Infrastruktur"
+          ],
+          [
+            "Warmes Becken",
+            "Ort zum Schwimmen und Reden"
+          ]
+        ],
+        "index": "FAKT 30",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f30"
+      ]
+    },
+    {
+      "id": "s131",
+      "cue": "v064",
+      "range": [
+        0,
+        0.35
+      ],
+      "texts": [
+        {
+          "text": "Als eine Fastfoodkette ging",
+          "sub": "Fakt 31",
+          "style": "lower",
+          "at": 0.07
+        }
+      ],
+      "kind": "still",
+      "asset": "mcd-iceland",
+      "motion": "depth-city",
+      "showCredit": true,
+      "label": "Ehemaliger McDonald’s-Standort · Reykjavík"
+    },
+    {
+      "id": "s132",
+      "cue": "v064",
+      "range": [
+        0.35,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Als eine Fastfoodkette ging",
+        "mode": "cards",
+        "items": [
+          [
+            "2009",
+            "Schließung der damaligen Filialen"
+          ],
+          [
+            "Import",
+            "Zutaten und Wechselkurs"
+          ]
+        ],
+        "index": "FAKT 31",
+        "variant": 3
+      },
+      "sourceIds": [
+        "f31"
+      ]
+    },
+    {
+      "id": "s133",
+      "cue": "v065",
+      "range": [
+        0,
+        0.35
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Als eine Fastfoodkette ging",
+        "mode": "cards",
+        "items": [
+          [
+            "2009",
+            "Schließung der damaligen Filialen"
+          ],
+          [
+            "Import",
+            "Zutaten und Wechselkurs"
+          ]
+        ],
+        "index": "FAKT 31",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f31"
+      ]
+    },
+    {
+      "id": "s134",
+      "cue": "v065",
+      "range": [
+        0.35,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Als eine Fastfoodkette ging",
+        "mode": "path",
+        "items": [
+          [
+            "2009",
+            "Schließung der damaligen Filialen"
+          ],
+          [
+            "Import",
+            "Zutaten und Wechselkurs"
+          ]
+        ],
+        "index": "FAKT 31",
+        "variant": 1
+      }
+    },
+    {
+      "id": "s135",
+      "cue": "v066",
+      "range": [
+        0,
+        0.6
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein Burger als Zeitzeugnis",
+        "mode": "cards",
+        "items": [
+          [
+            "2009",
+            "Burger und Pommes gekauft"
+          ],
+          [
+            "2015",
+            "Ausstellung dokumentiert"
+          ]
+        ],
+        "index": "FAKT 32",
+        "variant": 3
+      },
+      "sourceIds": [
+        "f32"
+      ]
+    },
+    {
+      "id": "s136",
+      "cue": "v066",
+      "range": [
+        0.6,
+        1
+      ],
+      "texts": [
+        {
+          "text": "Ein Burger als Zeitzeugnis",
+          "sub": "Fakt 32",
+          "style": "lower",
+          "at": 0.68
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein Burger als Zeitzeugnis",
+        "mode": "cards",
+        "items": [
+          [
+            "2009",
+            "Burger und Pommes gekauft"
+          ],
+          [
+            "2015",
+            "Ausstellung dokumentiert"
+          ]
+        ],
+        "index": "FAKT 32",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f32"
+      ]
+    },
+    {
+      "id": "s137",
+      "cue": "v067",
+      "range": [
+        0,
+        0.625
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein Burger als Zeitzeugnis",
+        "mode": "path",
+        "items": [
+          [
+            "2009",
+            "Burger und Pommes gekauft"
+          ],
+          [
+            "2015",
+            "Ausstellung dokumentiert"
+          ]
+        ],
+        "index": "FAKT 32",
+        "variant": 1
+      }
+    },
+    {
+      "id": "s138",
+      "cue": "v067",
+      "range": [
+        0.625,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein Burger als Zeitzeugnis",
+        "mode": "cards",
+        "items": [
+          [
+            "2009",
+            "Burger und Pommes gekauft"
+          ],
+          [
+            "2015",
+            "Ausstellung dokumentiert"
+          ]
+        ],
+        "index": "FAKT 32",
+        "variant": 2
+      },
+      "sourceIds": [
+        "naturalearth"
+      ]
+    },
+    {
+      "id": "s139",
+      "cue": "v068",
+      "range": [
+        0,
+        0.64
+      ],
+      "texts": [
+        {
+          "text": "Mobilität auf einer Insel ohne Personenzüge",
+          "sub": "Fakt 33",
+          "style": "lower",
+          "at": 0.128
+        }
+      ],
+      "kind": "still",
+      "asset": "ring-road",
+      "motion": "drift-east",
+      "showCredit": true,
+      "label": "Hringvegur · Route 1"
+    },
+    {
+      "id": "s140",
+      "cue": "v068",
+      "range": [
+        0.64,
+        1
+      ],
+      "kind": "still",
+      "asset": "straeto-bus",
+      "motion": "dolly-in",
+      "showCredit": true,
+      "label": "Strætó · Reykjavík"
+    },
+    {
+      "id": "s141",
+      "cue": "v069",
+      "range": [
+        0,
+        0.471
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Mobilität auf einer Insel ohne Personenzüge",
+        "mode": "path",
+        "items": [
+          [
+            "Straße",
+            "Bus und Auto"
+          ],
+          [
+            "Wasser",
+            "Fähren"
+          ],
+          [
+            "Luft",
+            "Inlandsflüge"
+          ]
+        ],
+        "index": "FAKT 33",
+        "variant": 2
+      },
+      "sourceIds": [
+        "f33"
+      ]
+    },
+    {
+      "id": "s142",
+      "cue": "v069",
+      "range": [
+        0.471,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Mobilität auf einer Insel ohne Personenzüge",
+        "mode": "path",
+        "items": [
+          [
+            "Wasser",
+            "Fähren"
+          ],
+          [
+            "Luft",
+            "Inlandsflüge"
+          ]
+        ],
+        "index": "FAKT 33",
+        "variant": 3
+      }
+    },
+    {
+      "id": "s143",
+      "cue": "v070",
+      "range": [
+        0,
+        0.552
+      ],
+      "texts": [
+        {
+          "text": "Das Alþingi und der Versammlungsplatz",
+          "sub": "Fakt 34",
+          "style": "lower",
+          "at": 0.11
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "from": [
+          -20.302,
+          63.303
+        ],
+        "to": [
+          -21.116,
+          64.254
+        ],
+        "name": "Þingvellir / Silfra",
+        "bearing": 0
+      }
+    },
+    {
+      "id": "s144",
+      "cue": "v070",
+      "range": [
+        0.552,
+        1
+      ],
+      "kind": "still",
+      "asset": "assembly-plaque",
+      "motion": "drift-east",
+      "showCredit": true,
+      "label": "Þingvellir · UNESCO-Tafel"
+    },
+    {
+      "id": "s145",
+      "cue": "v071",
+      "range": [
+        0,
+        0.405
+      ],
+      "kind": "still",
+      "asset": "parliament",
+      "motion": "dolly-in",
+      "showCredit": true
+    },
+    {
+      "id": "s146",
+      "cue": "v071",
+      "range": [
+        0.405,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Das Alþingi und der Versammlungsplatz",
+        "mode": "cards",
+        "items": [
+          [
+            "930",
+            "Versammlung in Þingvellir"
+          ],
+          [
+            "Heute",
+            "Das Alþingi tagt in Reykjavík"
+          ]
+        ],
+        "index": "FAKT 34",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f34"
+      ]
+    },
+    {
+      "id": "s147",
+      "cue": "v072",
+      "range": [
+        0,
+        0.414
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Als Bier wieder erlaubt wurde",
+        "mode": "cards",
+        "items": [
+          [
+            "Prohibition",
+            "Regeln je nach Getränk"
+          ],
+          [
+            "01.03.1989",
+            "Stärkeres Bier wieder legal"
+          ]
+        ],
+        "index": "FAKT 35",
+        "variant": 2
+      },
+      "sourceIds": [
+        "f35"
+      ]
+    },
+    {
+      "id": "s148",
+      "cue": "v072",
+      "range": [
+        0.414,
+        1
+      ],
+      "texts": [
+        {
+          "text": "Als Bier wieder erlaubt wurde",
+          "sub": "Fakt 35",
+          "style": "lower",
+          "at": 0.531
+        }
+      ],
+      "kind": "still",
+      "asset": "beer-gull",
+      "motion": "dolly-out",
+      "showCredit": true,
+      "label": "Gull · Isländisches Bier"
+    },
+    {
+      "id": "s149",
+      "cue": "v073",
+      "range": [
+        0,
+        0.595
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Als Bier wieder erlaubt wurde",
+        "mode": "path",
+        "items": [
+          [
+            "Prohibition",
+            "Regeln je nach Getränk"
+          ],
+          [
+            "01.03.1989",
+            "Stärkeres Bier wieder legal"
+          ]
+        ],
+        "index": "FAKT 35",
+        "variant": 0
+      }
+    },
+    {
+      "id": "s150",
+      "cue": "v073",
+      "range": [
+        0.595,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Als Bier wieder erlaubt wurde",
+        "mode": "cards",
+        "items": [
+          [
+            "Prohibition",
+            "Regeln je nach Getränk"
+          ],
+          [
+            "01.03.1989",
+            "Stärkeres Bier wieder legal"
+          ]
+        ],
+        "index": "FAKT 35",
+        "variant": 1
+      },
+      "sourceIds": [
+        "naturalearth"
+      ]
+    },
+    {
+      "id": "s151",
+      "cue": "v074",
+      "range": [
+        0,
+        0.355
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Gleichstellung als messbare Aufgabe",
+        "mode": "cards",
+        "items": [
+          [
+            "2026",
+            "Island auf Rang 1 im WEF-Index"
+          ],
+          [
+            "Lohngleichheit",
+            "Eigene gesetzliche Anforderungen"
+          ]
+        ],
+        "index": "FAKT 36",
+        "variant": 3
+      },
+      "sourceIds": [
+        "f36"
+      ]
+    },
+    {
+      "id": "s152",
+      "cue": "v074",
+      "range": [
+        0.355,
+        1
+      ],
+      "texts": [
+        {
+          "text": "Gleichstellung als messbare Aufgabe",
+          "sub": "Fakt 36",
+          "style": "lower",
+          "at": 0.484
+        }
+      ],
+      "kind": "still",
+      "asset": "parliament",
+      "motion": "rise",
+      "showCredit": true
+    },
+    {
+      "id": "s153",
+      "cue": "v075",
+      "range": [
+        0,
+        0.588
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Gleichstellung als messbare Aufgabe",
+        "mode": "path",
+        "items": [
+          [
+            "2026",
+            "Island auf Rang 1 im WEF-Index"
+          ],
+          [
+            "Lohngleichheit",
+            "Eigene gesetzliche Anforderungen"
+          ]
+        ],
+        "index": "FAKT 36",
+        "variant": 1
+      }
+    },
+    {
+      "id": "s154",
+      "cue": "v075",
+      "range": [
+        0.588,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Gleichstellung als messbare Aufgabe",
+        "mode": "cards",
+        "items": [
+          [
+            "2026",
+            "Island auf Rang 1 im WEF-Index"
+          ],
+          [
+            "Lohngleichheit",
+            "Eigene gesetzliche Anforderungen"
+          ]
+        ],
+        "index": "FAKT 36",
+        "variant": 2
+      },
+      "sourceIds": [
+        "f36"
+      ]
+    },
+    {
+      "id": "s155",
+      "cue": "v076",
+      "range": [
+        0,
+        0.22
+      ],
+      "transition": "dip-black",
+      "sfx": "soft-whoosh",
+      "kind": "graphic",
+      "motion": "dolly-out",
+      "graphic": "chapter-editorial",
+      "params": {
+        "treatment": "sky",
+        "title": "Licht, Wetter und Wandel",
+        "kicker": "KAPITEL 5",
+        "subtitle": "Wie Island mit seinen Bedingungen lebt"
+      },
+      "bg": "arctic-aurora",
+      "bgDim": 0,
+      "sourceIds": [
+        "credit-arctic-aurora"
+      ]
+    },
+    {
+      "id": "s156",
+      "cue": "v076",
+      "range": [
+        0.22,
+        0.6
+      ],
+      "texts": [
+        {
+          "text": "Ein kurzer Tag im Dezember",
+          "sub": "Fakt 37",
+          "style": "lower",
+          "at": 0.296
+        }
+      ],
+      "kind": "still",
+      "asset": "city-winter",
+      "motion": "drift-west",
+      "showCredit": true,
+      "label": "Reykjavík · Winteraufnahme"
+    },
+    {
+      "id": "s157",
+      "cue": "v076",
+      "range": [
+        0.6,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "solar-orbits",
+      "params": {
+        "first": 0
+      },
+      "sourceIds": [
+        "f37",
+        "f38"
+      ]
+    },
+    {
+      "id": "s158",
+      "cue": "v077",
+      "range": [
+        0,
+        0.39
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein kurzer Tag im Dezember",
+        "mode": "path",
+        "items": [
+          [
+            "Dezember",
+            "Reykjavík um die Wintersonnenwende"
+          ],
+          [
+            "Gut 4 Stunden",
+            "Sonnenaufgang bis Sonnenuntergang"
+          ]
+        ],
+        "index": "FAKT 37",
+        "variant": 3
+      },
+      "sourceIds": [
+        "naturalearth"
+      ]
+    },
+    {
+      "id": "s159",
+      "cue": "v077",
+      "range": [
+        0.39,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Ein kurzer Tag im Dezember",
+        "mode": "path",
+        "items": [
+          [
+            "Dezember",
+            "Reykjavík um die Wintersonnenwende"
+          ],
+          [
+            "Gut 4 Stunden",
+            "Sonnenaufgang bis Sonnenuntergang"
+          ]
+        ],
+        "index": "FAKT 37",
+        "variant": 0
+      }
+    },
+    {
+      "id": "s160",
+      "cue": "v078",
+      "range": [
+        0,
+        0.489
+      ],
+      "texts": [
+        {
+          "text": "Der lange Juniabend",
+          "sub": "Fakt 38",
+          "style": "lower",
+          "at": 0.098
+        }
+      ],
+      "kind": "still",
+      "asset": "summer-sunset",
+      "motion": "dolly-in",
+      "showCredit": true,
+      "label": "Island · Abendlicht"
+    },
+    {
+      "id": "s161",
+      "cue": "v078",
+      "range": [
+        0.489,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "solar-orbits",
+      "params": {
+        "first": 1
+      },
+      "sourceIds": [
+        "f37",
+        "f38"
+      ]
+    },
+    {
+      "id": "s162",
+      "cue": "v079",
+      "range": [
+        0,
+        0.5
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Der lange Juniabend",
+        "mode": "path",
+        "items": [
+          [
+            "Juni",
+            "Reykjavík um die Sommersonnenwende"
+          ],
+          [
+            "Dämmerung",
+            "Auch nach Sonnenuntergang hell"
+          ]
+        ],
+        "index": "FAKT 38",
+        "variant": 0
+      },
+      "sourceIds": [
+        "naturalearth"
+      ]
+    },
+    {
+      "id": "s163",
+      "cue": "v079",
+      "range": [
+        0.5,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Der lange Juniabend",
+        "mode": "path",
+        "items": [
+          [
+            "Juni",
+            "Reykjavík um die Sommersonnenwende"
+          ],
+          [
+            "Dämmerung",
+            "Auch nach Sonnenuntergang hell"
+          ]
+        ],
+        "index": "FAKT 38",
+        "variant": 1
+      }
+    },
+    {
+      "id": "s164",
+      "cue": "v080",
+      "range": [
+        0,
+        0.605
+      ],
+      "texts": [
+        {
+          "text": "Teuer gemessen, teuer erlebt",
+          "sub": "Fakt 39",
+          "style": "lower",
+          "at": 0.121
+        }
+      ],
+      "kind": "still",
+      "asset": "grocery-selfoss",
+      "motion": "depth-city",
+      "showCredit": true,
+      "label": "Krónan · Selfoss"
+    },
+    {
+      "id": "s165",
+      "cue": "v080",
+      "range": [
+        0.605,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Teuer gemessen, teuer erlebt",
+        "mode": "cards",
+        "items": [
+          [
+            "2025",
+            "Vergleichbares Preisniveau"
+          ],
+          [
+            "EU-Durchschnitt",
+            "Bezugspunkt, kein lokaler Kassenbon"
+          ]
+        ],
+        "index": "FAKT 39",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f39"
+      ]
+    },
+    {
+      "id": "s166",
+      "cue": "v081",
+      "range": [
+        0,
+        0.444
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Teuer gemessen, teuer erlebt",
+        "mode": "cards",
+        "items": [
+          [
+            "2025",
+            "Vergleichbares Preisniveau"
+          ],
+          [
+            "EU-Durchschnitt",
+            "Bezugspunkt, kein lokaler Kassenbon"
+          ]
+        ],
+        "index": "FAKT 39",
+        "variant": 1
+      },
+      "sourceIds": [
+        "f39"
+      ]
+    },
+    {
+      "id": "s167",
+      "cue": "v081",
+      "range": [
+        0.444,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Teuer gemessen, teuer erlebt",
+        "mode": "path",
+        "items": [
+          [
+            "2025",
+            "Vergleichbares Preisniveau"
+          ],
+          [
+            "EU-Durchschnitt",
+            "Bezugspunkt, kein lokaler Kassenbon"
+          ]
+        ],
+        "index": "FAKT 39",
+        "variant": 2
+      }
+    },
+    {
+      "id": "s168",
+      "cue": "v082",
+      "range": [
+        0,
+        0.371
+      ],
+      "texts": [
+        {
+          "text": "Prognosen für die richtige Region",
+          "sub": "Fakt 40",
+          "style": "lower",
+          "at": 0.074
+        }
+      ],
+      "kind": "still",
+      "asset": "snow-island",
+      "motion": "dolly-out",
+      "showCredit": true,
+      "label": "Island · Schneebedeckung"
+    },
+    {
+      "id": "s169",
+      "cue": "v082",
+      "range": [
+        0.371,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Prognosen für die richtige Region",
+        "mode": "cards",
+        "items": [
+          [
+            "Vorhersage",
+            "Region und Zeitfenster"
+          ],
+          [
+            "Warnung",
+            "Wetter kann sich entlang einer Route ändern"
+          ]
+        ],
+        "index": "FAKT 40",
+        "variant": 1
+      },
+      "sourceIds": [
+        "f40"
+      ]
+    },
+    {
+      "id": "s170",
+      "cue": "v083",
+      "range": [
+        0,
+        0.632
+      ],
+      "kind": "still",
+      "asset": "windmill-detail",
+      "motion": "dolly-in",
+      "showCredit": true,
+      "label": "Vigur · Windmühle"
+    },
+    {
+      "id": "s171",
+      "cue": "v083",
+      "range": [
+        0.632,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Prognosen für die richtige Region",
+        "mode": "path",
+        "items": [
+          [
+            "Vorhersage",
+            "Region und Zeitfenster"
+          ],
+          [
+            "Warnung",
+            "Wetter kann sich entlang einer Route ändern"
+          ]
+        ],
+        "index": "FAKT 40",
+        "variant": 3
+      }
+    },
+    {
+      "id": "s172",
+      "cue": "v084",
+      "range": [
+        0,
+        0.4
+      ],
+      "texts": [
+        {
+          "text": "Die Kabeljaukriege",
+          "sub": "Fakt 41",
+          "style": "lower",
+          "at": 0.08
+        }
+      ],
+      "kind": "still",
+      "asset": "cod-wars-archive",
+      "motion": "rise",
+      "showCredit": true,
+      "label": "HMS Scylla und Óðinn · Archivaufnahme"
+    },
+    {
+      "id": "s173",
+      "cue": "v084",
+      "range": [
+        0.4,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Die Kabeljaukriege",
+        "mode": "cards",
+        "items": [
+          [
+            "Fischereizone",
+            "Grenze wird ausgeweitet"
+          ],
+          [
+            "Konflikt",
+            "Island und Großbritannien"
+          ]
+        ],
+        "index": "FAKT 41",
+        "variant": 2
+      },
+      "sourceIds": [
+        "naturalearth"
+      ]
+    },
+    {
+      "id": "s174",
+      "cue": "v085",
+      "range": [
+        0,
+        0.6
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Die Kabeljaukriege",
+        "mode": "cards",
+        "items": [
+          [
+            "Fischereizone",
+            "Grenze wird ausgeweitet"
+          ],
+          [
+            "Konflikt",
+            "Island und Großbritannien"
+          ]
+        ],
+        "index": "FAKT 41",
+        "variant": 3
+      },
+      "sourceIds": [
+        "f41"
+      ]
+    },
+    {
+      "id": "s175",
+      "cue": "v085",
+      "range": [
+        0.6,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Die Kabeljaukriege",
+        "mode": "path",
+        "items": [
+          [
+            "Fischereizone",
+            "Grenze wird ausgeweitet"
+          ],
+          [
+            "Konflikt",
+            "Island und Großbritannien"
+          ]
+        ],
+        "index": "FAKT 41",
+        "variant": 0
+      }
+    },
+    {
+      "id": "s176",
+      "cue": "v086",
+      "range": [
+        0,
+        0.405
+      ],
+      "texts": [
+        {
+          "text": "Eine Bankenkrise und ihre Folgen",
+          "sub": "Fakt 42",
+          "style": "lower",
+          "at": 0.081
+        }
+      ],
+      "kind": "still",
+      "asset": "austur-protest",
+      "motion": "depth-city",
+      "showCredit": true,
+      "label": "Reykjavík · Proteste nach der Finanzkrise"
+    },
+    {
+      "id": "s177",
+      "cue": "v086",
+      "range": [
+        0.405,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Eine Bankenkrise und ihre Folgen",
+        "mode": "path",
+        "items": [
+          [
+            "2008",
+            "Drei große Geschäftsbanken brechen zusammen"
+          ],
+          [
+            "Stabilisierung",
+            "Neue Banken und IWF-Programm"
+          ],
+          [
+            "Justiz",
+            "Einzelne Verfahren"
+          ]
+        ],
+        "index": "FAKT 42",
+        "variant": 3
+      },
+      "sourceIds": [
+        "f42"
+      ]
+    },
+    {
+      "id": "s178",
+      "cue": "v087",
+      "range": [
+        0,
+        0.385
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Eine Bankenkrise und ihre Folgen",
+        "mode": "path",
+        "items": [
+          [
+            "Stabilisierung",
+            "Neue Banken und IWF-Programm"
+          ],
+          [
+            "Justiz",
+            "Einzelne Verfahren"
+          ]
+        ],
+        "index": "FAKT 42",
+        "variant": 0
+      }
+    },
+    {
+      "id": "s179",
+      "cue": "v087",
+      "range": [
+        0.385,
+        1
+      ],
+      "kind": "still",
+      "asset": "bank-reyk",
+      "motion": "depth-city",
+      "showCredit": true,
+      "label": "Landsbankinn · Reykjavík"
+    },
+    {
+      "id": "s180",
+      "cue": "v088",
+      "range": [
+        0,
+        0.56
+      ],
+      "texts": [
+        {
+          "text": "Wie viele Reisen auf eine Insel passen",
+          "sub": "Fakt 43",
+          "style": "lower",
+          "at": 0.112
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "from": [
+          -21.116,
+          64.254
+        ],
+        "to": [
+          -22.61,
+          63.98
+        ],
+        "name": "Flughafen Keflavík",
+        "bearing": 0
+      }
+    },
+    {
+      "id": "s181",
+      "cue": "v088",
+      "range": [
+        0.56,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Wie viele Reisen auf eine Insel passen",
+        "mode": "cards",
+        "items": [
+          [
+            "2,27 Mio.",
+            "Abreisen ausländischer Passagiere via Keflavík"
+          ],
+          [
+            "394.530",
+            "Einwohner Ende 2025"
+          ]
+        ],
+        "index": "FAKT 43",
+        "note": "Laufendes Jahr und Stichtag messen verschiedene Größen · 2025",
+        "variant": 0
+      },
+      "sourceIds": [
+        "f43"
+      ]
+    },
+    {
+      "id": "s182",
+      "cue": "v089",
+      "range": [
+        0,
+        0.64
+      ],
+      "kind": "still",
+      "asset": "airport-terminal",
+      "motion": "depth-city",
+      "showCredit": true,
+      "label": "Keflavík · Terminal"
+    },
+    {
+      "id": "s183",
+      "cue": "v089",
+      "range": [
+        0.64,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Wie viele Reisen auf eine Insel passen",
+        "mode": "path",
+        "items": [
+          [
+            "2,27 Mio.",
+            "Abreisen ausländischer Passagiere via Keflavík"
+          ],
+          [
+            "394.530",
+            "Einwohner Ende 2025"
+          ]
+        ],
+        "index": "FAKT 43",
+        "note": "Laufendes Jahr und Stichtag messen verschiedene Größen · 2025",
+        "variant": 2
+      }
+    },
+    {
+      "id": "s184",
+      "cue": "v090",
+      "range": [
+        0,
+        0.415
+      ],
+      "texts": [
+        {
+          "text": "Wo zwei Besucherströme zusammenlaufen",
+          "sub": "Fakt 44",
+          "style": "lower",
+          "at": 0.083
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "from": [
+          -22.61,
+          63.98
+        ],
+        "to": [
+          -21.116,
+          64.254
+        ],
+        "name": "Þingvellir / Silfra",
+        "bearing": 0
+      }
+    },
+    {
+      "id": "s185",
+      "cue": "v090",
+      "range": [
+        0.415,
+        1
+      ],
+      "kind": "clip",
+      "asset": "thingvellir-clip",
+      "motion": "hold",
+      "showCredit": true,
+      "label": "Þingvellir · Panoramablick",
+      "clipFrom": 0
+    },
+    {
+      "id": "s186",
+      "cue": "v091",
+      "range": [
+        0,
+        0.636
+      ],
+      "kind": "still",
+      "asset": "thingvellir-trail",
+      "motion": "drift-west",
+      "showCredit": true,
+      "label": "Þingvellir · Besucher bei Öxará"
+    },
+    {
+      "id": "s187",
+      "cue": "v091",
+      "range": [
+        0.636,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "kinetic-atlas",
+      "params": {
+        "heading": "Wo zwei Besucherströme zusammenlaufen",
+        "mode": "cards",
+        "items": [
+          [
+            "Wege",
+            "Besucher werden durch das Gebiet geführt"
+          ],
+          [
+            "Zugang",
+            "Parken und Startpunkte"
+          ]
+        ],
+        "index": "FAKT 44",
+        "variant": 3
+      },
+      "sourceIds": [
+        "f44"
+      ]
+    },
+    {
+      "id": "s188",
+      "cue": "v092",
+      "range": [
+        0,
+        0.618
+      ],
+      "texts": [
+        {
+          "text": "Eine Karte, die sich ändern muss",
+          "sub": "Fakt 45",
+          "style": "lower",
+          "at": 0.124
+        }
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "from": [
+          -21.116,
+          64.254
+        ],
+        "to": [
+          -22.43,
+          63.84
+        ],
+        "name": "Reykjanes / Grindavík",
+        "bearing": 0
+      }
+    },
+    {
+      "id": "s189",
+      "cue": "v092",
+      "range": [
+        0.618,
+        1
+      ],
+      "kind": "clip",
+      "asset": "lava",
+      "motion": "hold",
+      "showCredit": true,
+      "clipFrom": 1.5,
+      "label": "Fagradalsfjall · Archivaufnahme, 2021"
+    },
+    {
+      "id": "s190",
+      "cue": "v093",
+      "range": [
+        0,
+        0.634
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "from": [
+          -22.432,
+          63.842
+        ],
+        "to": [
+          -22.432,
+          63.842
+        ],
+        "name": "Reykjanes",
+        "bearing": -0.38,
+        "title": "Reykjanes",
+        "subtitle": "31 registrierte Erdbeben · November 2023",
+        "kicker": "WELTKOMPASS / SEISMOLOGIE",
+        "seismic": true
+      },
+      "sourceIds": [
+        "usgs-reykjanes"
+      ]
+    },
+    {
+      "id": "s191",
+      "cue": "v093",
+      "range": [
+        0.634,
+        1
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "wide": true
+      }
+    },
+    {
+      "id": "s192",
+      "cue": "v094",
+      "range": [
+        0,
+        0.4
+      ],
+      "kind": "graphic",
+      "motion": "hold",
+      "graphic": "terrain-3d",
+      "params": {
+        "from": [
+          -22.43,
+          63.84
+        ],
+        "to": [
+          -20.302,
+          63.303
+        ],
+        "name": "Surtsey",
+        "bearing": 0
+      }
+    },
+    {
+      "id": "s193",
+      "cue": "v094",
+      "range": [
+        0.4,
+        1
+      ],
+      "kind": "document",
+      "asset": "logo",
+      "motion": "hold"
+    },
+    {
+      "id": "s194",
+      "cue": "v095",
+      "range": [
+        0,
+        1
+      ],
+      "kind": "still",
+      "asset": "banner",
+      "motion": "hold",
+      "transition": "dissolve-soft"
+    }
+  ],
+  "music": {
+    "status": "ready",
+    "file": "audio/documentary/iceland-45-fakten/chapters/bearstockmusic-clear-thinking-587756.mp3",
+    "preset": "channel-default",
+    "volume": 0.06,
+    "rights": "Clear Thinking — bearstockmusic, Pixabay Content License",
+    "brief": "Bản nhạc không lời do người dùng cung cấp. Phát nhỏ dưới lời bình, tự hạ khi có lời.",
+    "where": [
+      "[Clear Thinking trên Pixabay](https://pixabay.com/music/lofi-clear-thinking-587756/)",
+      "[Pixabay Content License](https://pixabay.com/service/license-summary/)"
+    ]
+  },
+  "captions": {
+    "mode": "none"
+  }
+}

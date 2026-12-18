@@ -1,0 +1,28 @@
+# Kiểm chứng và tư liệu
+
+## Dữ kiện trong lời và đồ họa
+
+| Nội dung | Phạm vi và nguồn |
+| --- | --- |
+| **320 km/h** | Tốc độ khai thác tối đa của Hayabusa dòng E5 trên Tōhoku Shinkansen. Báo cáo JR East nêu đoạn Utsunomiya–Morioka khi tốc độ này được đưa vào vận hành. Bản đồ thể hiện toàn tuyến Tokyo–Shin-Aomori. [JR East · dòng E5](https://www.jreast.co.jp/train/shinkan/e5.html) · [Báo cáo JR East](https://www.jreast.co.jp/e/investor/ar/2013/pdf/ar_2013_all.pdf#page=30) · [Sơ đồ tuyến Tōhoku](https://www.jreast.co.jp/en/multi/routemaps/tohokushinkansen.html) |
+| **1,6 phút/chuyến** | Độ trễ trung bình trên Tōkaidō Shinkansen trong năm tài chính 2023, gồm chậm do thiên tai. Phạm vi là Tokyo–Shin-Osaka. Đoạn biển động minh họa điều kiện tự nhiên. [JR Central](https://global.jr-central.co.jp/en/company/about_shinkansen/) |
+| **37,9% dùng fax khi làm việc** | Khảo sát CIAJ năm tài chính 2025 trên khoảng 4.600 người có việc làm, 20–69 tuổi, trên toàn Nhật. Chỉ tiêu gồm người dùng thường xuyên và thỉnh thoảng. Mốc 2020 là 49,7%. Fax phổ biến hơn trong các lĩnh vực có nhiều hồ sơ giấy như đơn, hợp đồng và chứng từ. [CIAJ · khảo sát fax](https://www.ciaj.or.jp/pressrelease2026/12795.html) |
+| **Hanko và chữ ký điện tử** | Con dấu cá nhân vẫn xuất hiện trên một số giấy tờ. Theo giải thích chung của Chính phủ Nhật, hiệu lực hợp đồng thông thường dựa trên thỏa thuận của các bên, trừ trường hợp có yêu cầu riêng. Chữ ký điện tử đáp ứng quy định có giá trị tương đương dấu hoặc chữ ký. [Hỏi đáp về đóng dấu](https://www.moj.go.jp/content/001322410.pdf#page=1) · [Bộ Tư pháp Nhật Bản](https://www.moj.go.jp/EN/MINJI/denshishomeihou.html) |
+| **58,0% thanh toán không tiền mặt** | Theo giá trị thanh toán năm 2025 và chỉ tiêu nội địa của METI. Tử số gồm thẻ tín dụng, thẻ ghi nợ, tiền điện tử và thanh toán bằng mã. Đây là chỉ tiêu toàn Nhật, tính theo giá trị. [METI](https://www.meti.go.jp/press/2025/03/20260331006/20260331006.html) |
+| **29,4% dân số từ 65 tuổi** | Tổng điều tra dân số Nhật ngày 01/10/2025. Phần giải thích về hồ sơ giấy dựa trên khảo sát CIAJ. Cơ quan Số Nhật Bản rà soát các quy định còn đòi hỏi quy trình tương tự. [Statistics Bureau · Tổng điều tra 2025](https://www.stat.go.jp/english/info/news/20261130.html) · [Digital Agency · Rà soát quy định](https://www.digital.go.jp/en/policies/digital-extraordinary-administrative-research-committee) |
+
+## Bản đồ và hình ảnh có credit
+
+- Bản đồ dùng nền vệ tinh Blue Marble tháng 7/2004 và đường biên Natural Earth v5.1.2, cùng phép chiếu Mercator được chuẩn bị cho Short Nhật–Đức. Đường tàu được giản lược qua các điểm dừng theo JR East và JR Central. [NASA Earth Observatory](https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/) · [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) · [JR East](https://www.jreast.co.jp/en/multi/routemaps/tohokushinkansen.html) · [JR Central](https://global.jr-central.co.jp/en/info/)
+- Tàu cho thumbnail, MaedaAkihiko, CC BY-SA 4.0. Ảnh E5 Hayabusa số 2 vào ga Ōmiya, đã cắt khung và chỉnh màu. [Ảnh gốc](https://commons.wikimedia.org/wiki/File:Series-E5-U44_Hayabusa-2.jpg) · [Giấy phép](https://creativecommons.org/licenses/by-sa/4.0/)
+- Tàu trong hook và cảnh 320 km/h, 仙台撮り鉄 / Tohoku Railway Movies, CC BY 3.0. Trích từ video tư liệu tại khoảng 03:34,30 và 02:16,75, đã cắt đoạn, cắt khung và bỏ âm thanh gốc. Hình mở dựng từ đoạn đoàn tàu E6 ghép E5 chạy qua ga Kitakami. Cảnh số liệu dùng E5 ở ga Sendai làm hình nhận diện dòng tàu. [Video gốc](https://commons.wikimedia.org/wiki/File:Shinkansen_E2,_E3,_E4,_E5,_E6_and_H5.webm) · [Giấy phép](https://creativecommons.org/licenses/by/3.0/)
+- Máy fax công cộng tại Namba, Osaka, ảnh tư liệu năm 2007 của MASA, CC BY-SA 3.0, đã cắt khung và chỉnh màu cho video và thumbnail. [Ảnh gốc](https://commons.wikimedia.org/wiki/File:Kuroneko-FAX.jpg) · [Giấy phép](https://creativecommons.org/licenses/by-sa/3.0/)
+- Con dấu cá nhân, Culture Japon, CC BY-SA 4.0. Con dấu trong ảnh do một nghệ nhân ở Occitanie làm. Ảnh đã cắt khung và zoom nhẹ. [Ảnh gốc](https://commons.wikimedia.org/wiki/File:Hanko%2C_japanese_seal.jpg) · [Giấy phép](https://creativecommons.org/licenses/by-sa/4.0/)
+- Tiền xu Nhật, Mokkie, CC BY-SA 3.0. Ảnh đã cắt khung và zoom nhẹ. [Ảnh gốc](https://commons.wikimedia.org/wiki/File:Japanese_coins.jpg) · [Giấy phép](https://creativecommons.org/licenses/by-sa/3.0/)
+- B-roll Pixabay từ kho tư liệu tập Japan, cắt đoạn và dựng lại khung dọc. [Bình minh Tokyo](https://pixabay.com/videos/id-243075/) · [Shinkansen](https://pixabay.com/videos/id-66410/) · [Biển động](https://pixabay.com/videos/id-214942/) · [Ngã tư nhìn từ trên](https://pixabay.com/videos/id-325563/) · [Shibuya](https://pixabay.com/videos/id-236768/) · [Toàn cảnh Tokyo](https://pixabay.com/videos/id-163655/) · [Sensō-ji](https://pixabay.com/videos/id-42087/) · [Tokyo Skytree](https://pixabay.com/videos/id-256109/) · [Pixabay Content License](https://pixabay.com/service/license-summary/)
+
+## Âm thanh
+
+- Nhạc nền *Flow of Curiosity* của **YomaH**. Trang bản nhạc không hiển thị nhãn Content ID vào lúc tải. Tệp MP3 tải từ CDN Pixabay. Nhạc giảm nhịp xuống 94% tốc độ gốc, đặt mức nền −22 dB trước ducking và ngắt 0,4 giây trước câu hỏi. [Pixabay · bản nhạc](https://pixabay.com/music/pulses-flow-of-curiosity-115695/)
+- SFX gồm soft whoosh và tick từ profile WeltKompass, cùng tiếng fax 1.100 Hz và tiếng đóng dấu tổng hợp trong builder. Bốn hiệu ứng bám split-screen, từ *surrt*, thẻ 1,6 phút và từ *Hanko*.
+- VO dùng **Lukas – Warm, Calm and Expressive** trên ElevenLabs, với mốc từng từ từ bản tổng hợp. Builder giữ file thu gốc, chỉnh khoảng nghỉ câu và căn lại hình, phụ đề theo track đã chỉnh.

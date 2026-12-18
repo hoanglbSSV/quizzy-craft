@@ -1,0 +1,157 @@
+@font-face {
+  font-family: Anton;
+  src: url("../../fonts/kinetic-editorial/anton-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("../../fonts/kinetic-editorial/plus-jakarta-sans-latin.woff2") format("woff2");
+  font-weight: 700 800;
+  font-display: block;
+}
+
+:root {
+  --bg-cream: #FFF8F0;
+  --accent-red: #E63946;
+  --accent-yellow: #FFB703;
+  --primary-navy: #1D3557;
+  --accent-teal: #2A9D8F;
+}
+
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; margin: 0; }
+body {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  overflow: hidden;
+  background: #131f31;
+  color: var(--bg-cream);
+  font: 700 14px "Plus Jakarta Sans", sans-serif;
+}
+
+#viewport { position: relative; overflow: hidden; }
+#stage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: var(--bg-cream);
+  color: var(--primary-navy);
+  transform: translate(-50%, -50%);
+}
+
+#transport {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 16px;
+  background: var(--primary-navy);
+}
+
+#transport input { flex: 1; accent-color: var(--accent-yellow); }
+#transport output { min-width: 111px; text-align: right; font-variant-numeric: tabular-nums; }
+#transport button {
+  min-width: 64px;
+  padding: 7px 10px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.rendering #transport { display: none; }
+#error { position: fixed; inset: auto 24px 60px; margin: 0; padding: 12px; background: var(--primary-navy); }
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.scene { position: absolute; inset: 0; overflow: hidden; background: var(--bg-cream); }
+.scene h1, .scene h2, .scene p { margin: 0; }
+.display { font-family: Anton, sans-serif; font-weight: 400; line-height: 1; }
+.eyebrow { font-size: 30px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
+
+.eyebrow-text, .hook-eyebrow, .hook-caption, .fact-eyebrow, .fact-over, .fact-unit, .fact-less, .fact-min, .takeaway-eyebrow {
+  position: absolute;
+  margin: 0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  white-space: nowrap;
+}
+.hook-eyebrow span, .hook-caption span, .fact-eyebrow span { display: inline-block; }
+svg text { font-family: Anton, sans-serif; }
+
+/* 01 – 80,000,000 bằng khoai tây */
+.scene-01-hook { background: var(--primary-navy); }
+.hook-art, .word-burger, .fact-art, .takeaway-art { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.hook-eyebrow {
+  top: 470px; left: 0; right: 0;
+  color: var(--bg-cream);
+  font-size: 84px;
+  text-align: center;
+  transform-origin: center top;
+}
+.hook-caption { top: 878px; left: 0; right: 0; color: var(--bg-cream); font-size: 46px; text-align: center; }
+.hook-caption .hot { color: var(--accent-yellow); }
+.fry rect { stroke: #B8700A; stroke-width: 1.5; }
+
+/* 02 – burger ghép từ chữ */
+.scene-02-context { background: var(--bg-cream); }
+.word-burger { transform-origin: 960px 640px; }
+.bun-letter {
+  fill: var(--accent-yellow);
+  stroke: var(--primary-navy);
+  stroke-width: 10px;
+  stroke-linejoin: round;
+  paint-order: stroke fill;
+  vector-effect: non-scaling-stroke;
+}
+.sesame { fill: var(--bg-cream); stroke: var(--primary-navy); stroke-width: 2.5; }
+.lettuce { fill: var(--accent-teal); stroke: var(--primary-navy); stroke-width: 8; stroke-linejoin: round; }
+.patty-letter { fill: var(--accent-red); stroke: var(--primary-navy); stroke-width: 10px; stroke-linejoin: round; paint-order: stroke fill; }
+.grill path { stroke: #9E1E2B; stroke-width: 13; stroke-linecap: round; opacity: 0.55; }
+.speed-streaks path { stroke: var(--primary-navy); stroke-width: 9; stroke-linecap: round; }
+.blueprint path { fill: none; stroke: var(--accent-teal); stroke-width: 3; stroke-dasharray: 1; }
+.blueprint circle { fill: none; stroke: var(--accent-teal); stroke-width: 3; }
+.blueprint-letter { fill: none; stroke: var(--primary-navy); stroke-width: 3px; stroke-dasharray: 1400; }
+.burger-shadow { fill: var(--primary-navy); opacity: 0.14; }
+
+/* 03 – ly 1,200 + đồng hồ 10 */
+.scene-03-key-fact { background: var(--bg-cream); }
+.fact-eyebrow { top: 122px; left: 112px; color: rgb(29 53 87 / 62%); font-size: 40px; }
+.fact-eyebrow .ink { color: var(--primary-navy); }
+.fact-over { top: 296px; left: 116px; color: var(--accent-red); font-size: 38px; }
+.fact-unit { top: 830px; left: 116px; color: var(--primary-navy); font-size: 54px; letter-spacing: 0.3em; }
+.fact-less { top: 360px; left: 1304px; color: var(--accent-red); font-size: 38px; }
+.fact-min { top: 830px; left: 1304px; color: var(--primary-navy); font-size: 54px; letter-spacing: 0.3em; }
+.glass-fill { fill: #FFFFFF; }
+.liquid { fill: var(--accent-red); }
+.liquid-deep { fill: #B71F2E; }
+.bubble { fill: #FFB4B4; }
+.glass-shine path { fill: #FFFFFF; }
+.glass-outline { fill: none; stroke: var(--primary-navy); stroke-width: 9px; stroke-linejoin: round; stroke-dasharray: 2600; }
+.straw-body { fill: var(--bg-cream); stroke: var(--primary-navy); stroke-width: 6; }
+.straw-stripe { fill: var(--accent-red); }
+.watch-one { fill: var(--primary-navy); }
+.watch-ink { fill: var(--primary-navy); }
+.watch-button { fill: var(--accent-red); stroke: var(--primary-navy); stroke-width: 6; }
+.watch-face { fill: #FFFFFF; stroke: var(--primary-navy); stroke-width: 46; }
+.watch-wedge { fill: var(--accent-red); opacity: 0.9; }
+.watch-tick { stroke: var(--primary-navy); stroke-width: 7; stroke-linecap: round; }
+.watch-hand { stroke: var(--primary-navy); stroke-width: 11; stroke-linecap: round; }
+.watch-hub { fill: var(--accent-yellow); stroke: var(--primary-navy); stroke-width: 6; }
+
+/* 04 – đường, dầu, muối */
+.scene-04-takeaway { background: var(--bg-cream); }
+.takeaway-night { position: absolute; inset: 0; background: var(--primary-navy); }
+.anatomy-burger { position: absolute; left: 40px; top: 150px; width: 700px; height: 700px; }
+.takeaway-eyebrow { top: 96px; left: 794px; color: var(--accent-red); font-size: 40px; }
+.oil-gloss { fill: #FFF6D8; opacity: 0.5; }
+.salt { fill: var(--bg-cream); }
+.shaker-glass { fill: rgb(255 255 255 / 88%); stroke: var(--bg-cream); stroke-width: 5; }
+.shaker-cap { fill: #AEB9C7; stroke: var(--bg-cream); stroke-width: 5; stroke-linejoin: round; }
+.shaker-hole { fill: var(--primary-navy); }
+.fry-tray { fill: #14263F; stroke: #14263F; stroke-width: 16px; stroke-linejoin: round; paint-order: stroke fill; }

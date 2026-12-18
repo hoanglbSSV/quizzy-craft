@@ -99,7 +99,7 @@ Tập đầu và các tập sau đều giữ `channelId` + `styleVersion`, chỉ
 
 **Chung**
 
-- `episodeId`: chữ thường/số/gạch ngang (thành tên thư mục và tên file xuất). `format`: v1 chỉ `landscape` 1920×1080; `fps` mặc định 30.
+- `episodeId`: chữ thường/số/gạch ngang (thành tên thư mục và tên file xuất). `format` nhận `landscape` 1920×1080 hoặc `portrait` 1080×1920. Nếu bỏ `format`, mặc định dùng `landscape`. Manifest có ít nhất một thẻ `shortsBeats` mặc định dùng `portrait`. `fps` mặc định 30.
 - `status` của asset/voice: `planned` | `missing` | `ready`. Không đánh `ready` khi mới có prompt hoặc chưa có file. Công cụ so khai báo với file thật và báo lệch.
 - `kind` của asset mô tả tư liệu (`illustration`, `reconstruction`, `document`, `photo`, `map`...). Profile tự gắn nhãn "Illustration"/"Reconstruction" lên ảnh minh họa/tái dựng để không giống bằng chứng thật; shot có thể đặt `label` (chữ) hoặc `"label": false` (không nhãn).
 - `focalPoint` `[x, y]` tương đối trong ảnh (0–1); shot override asset. Dùng để pan/zoom không cắt chi tiết chính.
@@ -127,6 +127,8 @@ Tập đầu và các tập sau đều giữ `channelId` + `styleVersion`, chỉ
 | `graphic` | `graphic` (module), `params`, `bg`, `bgDim` | đồ hoạ động vẽ bằng code (`documentary/graphics/README.md`) |
 
 Mọi shot còn có `texts` (chữ nhấn), `callouts` (chú thích vẽ dần), `camera` (đẩy vào chi tiết), `shake`, `flashAt`, `sfxCues`; mốc có thể viết `"@từ"` (căn theo giọng đọc bằng `doc.mjs align`). Manifest có thể thêm `style` (ghi đè profile cho riêng tập), `visualStyle`, `voiceDirection`; asset thêm `brief`, `search`, `prompt`, `motionPrompt` để `doc.mjs lists` sinh danh sách cho người chuẩn bị. Chi tiết đầy đủ: `.claude/skills/make-impossible-hour/reference.md`.
+
+Với Short, đặt `format: "portrait"` và thêm `shortsBeats` ở cấp manifest để dùng SFX WAV theo từ và `[COMEDY_DROP]`. Nếu bỏ `format`, `doc.mjs` chọn bố cục dọc khi danh sách có thẻ. Mốc `at` dạng số ở trường này là **giây tuyệt đối**. Mốc `@từ` đi kèm `cue` và dùng kết quả `doc.mjs align`. [Schema timeline, ví dụ và tên WAV](../../.claude/skills/shorts-production.md#schema-timeline-shortsbeats)
 
 **Chữ, nguồn, phụ đề, nhạc**
 

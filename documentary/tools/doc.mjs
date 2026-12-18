@@ -9,11 +9,13 @@
 // Mốc thời gian trong shot (range, texts[].at, callouts[].at, params của graphic...) nhận:
 //   số 0..1 = phần trăm file VO của cue · "@từ" / "@cụm từ#2>+0.3" = lúc giọng đọc tới từ đó (words.json; thiếu thì ước lượng theo ký tự)
 //   "%0.4" = phần trăm VO của cue · "s+1.5" = giây tính từ đầu shot
-import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync, unlinkSync } from 'node:fs';
+import { existsSync, mkdirSync, statSync, writeFileSync, unlinkSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { dirname, extname, isAbsolute, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { assertTextPayload, readUtf8 } from './text-payload.mjs';
 import { tmpdir } from 'node:os';
+import { applyShortsBeats } from './shorts-beats.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const KINDS = ['still', 'document', 'timeline', 'chapter', 'map', 'graphic', 'clip'];
@@ -58,7 +60,11 @@ function printIssues() {
 
 /* ---------- tiện ích ---------- */
 const readJSON = (abs, what) => {
-  try { return JSON.parse(readFileSync(abs, 'utf8')); }
+  try {
+    const data = JSON.parse(readUtf8(abs));
+    assertTextPayload(data, posix(relative(ROOT, abs)));
+    return data;
+  }
   catch (e) { console.error(`✖ Không đọc được ${what} (${posix(relative(ROOT, abs))}): ${e.message}`); process.exit(1); }
 };
 const loadProfile = (channelId, styleVersion) => {
@@ -78,6 +84,11 @@ function measure(abs) {
   if (r.error) { console.error('✖ Không chạy được ffprobe (cài ffmpeg, thêm vào PATH hoặc đặt FFPROBE_PATH).'); process.exit(1); }
   const d = parseFloat(String(r.stdout).trim());
   return Number.isFinite(d) && d > 0 ? d : null;
+}
+function probeDims(abs) {                      // kích thước ảnh/video (chỉ dùng khi profile có budget)
+  const r = spawnSync(ffprobe, ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0:s=x', abs], { encoding: 'utf8' });
+  const m = String(r.stdout || '').trim().match(/^(\d+)x(\d+)/);
+  return m ? { w: +m[1], h: +m[2] } : null;
 }
 const inRange01 = (v) => typeof v === 'number' && v >= 0 && v <= 1;
 const isPoint = (p) => Array.isArray(p) && p.length === 2 && inRange01(p[0]) && inRange01(p[1]);
@@ -112,8 +123,15 @@ const manifestRel = posix(relative(ROOT, manifestAbs));
 if (!/^[a-z0-9][a-z0-9-]*$/.test(M.episodeId || '')) err('episodeId phải là chữ thường/số/gạch ngang (dùng làm tên thư mục và tên file)');
 const P = loadProfile(M.channelId, M.styleVersion);
 if (!P) err(`Không có profile channelId="${M.channelId}" styleVersion="${M.styleVersion}" (documentary/profiles/<channelId>/<styleVersion>.json)`);
-if ((M.format || 'landscape') !== 'landscape') err(`format "${M.format}" chưa hỗ trợ (v1 chỉ landscape 1920×1080)`);
+const format = M.format ?? (Array.isArray(M.shortsBeats) && M.shortsBeats.length ? 'portrait' : 'landscape');
+if (!['landscape', 'portrait'].includes(format)) err(`format "${format}" không hợp lệ (landscape | portrait)`);
 abortIfErrors();
+// Tập có thể ghi đè từng khoá của profile.budget (khoá dạng object được trộn nông, vd. "budget": {"clipSegments": {"maxSegments": 6}}).
+const budgetOverride = M.budget && P.budget ? Object.keys(M.budget) : [];
+for (const k of budgetOverride) {
+  const v = M.budget[k];
+  P.budget[k] = v && typeof v === 'object' && !Array.isArray(v) ? { ...(P.budget[k] || {}), ...v } : v;
+}
 const fps = Number(M.fps || 30);
 if (!(fps >= 12 && fps <= 60)) err(`fps không hợp lệ: ${M.fps}`);
 if (M.schemaVersion !== 'v1') warn(`schemaVersion="${M.schemaVersion}" (mong đợi "v1")`);
@@ -162,7 +180,7 @@ if (cmd === 'align') {
   console.log(`Căn ${jobs.length} cue bằng faster-whisper "${model}" (${wlang}) – CPU, có thể mất vài phút lần đầu...`);
   const r = spawnSync(py[0], [...py[1], join(ROOT, 'documentary', 'tools', 'align.py'), model, wlang, jf, of], { stdio: 'inherit', env: { ...process.env, PYTHONIOENCODING: 'utf-8', PYTHONUTF8: '1', ...(opt.noprompt ? { DOC_ALIGN_PROMPT: '0' } : {}), ...(opt.vad ? { DOC_ALIGN_VAD: '1' } : {}) } });
   if (r.status !== 0) { console.error('✖ align.py lỗi'); process.exit(1); }
-  const got = JSON.parse(readFileSync(of, 'utf8'));
+  const got = readJSON(of, 'kết quả align');
   for (const j of jobs) cache[j.id] = { key: j.key, text: j.text, words: got[j.id] || [] };
   try { unlinkSync(jf); unlinkSync(of); } catch { /* tạm */ }
   writeFileSync(WORDS_FILE, JSON.stringify(cache, null, 0).replace(/\},"/g, '},\n"'));
@@ -171,7 +189,7 @@ if (cmd === 'align') {
 }
 
 /* ---------- 1d. lists: danh sách thoại + tư liệu cho người chuẩn bị (sinh từ manifest, đừng sửa tay) ---------- */
-if (cmd === 'lists') {
+function writeLists() {
   const rel = (p) => posix(relative(ROOT, p));
   const base = (f) => (f || '').split('/').pop();
   const words = (t) => String(t || '').trim().split(/\s+/).filter(Boolean).length;
@@ -187,9 +205,9 @@ if (cmd === 'lists') {
   writeFileSync(join(EP_DIR, 'voice-list.md'), md);
 
   const as = Object.entries(M.assets || {});
-  const groups = { official: 'Tư liệu chính thức (tải/chụp từ nguồn gốc)', photo: 'Ảnh tư liệu thật (tìm)', 'ai-image': 'Ảnh tạo bằng AI', 'ai-video': 'Clip tạo bằng AI (3–6 giây)', video: 'Clip tư liệu (tìm)', other: 'Khác' };
-  const groupOf = (a) => a.source || (VIDEO_EXT.includes(extname(a.file || '').toLowerCase()) ? 'ai-video' : (a.prompt ? 'ai-image' : (a.search ? 'photo' : 'other')));
-  const usedBy = (id) => (M.shots || []).filter((s) => s.asset === id || s.bg === id).map((s) => `${s.id}(${s.cue})`).join(', ');
+  const groups = { broll: 'B-roll video (chi tiết tìm/tải: broll-shotlist.md)', official: 'Tư liệu chính thức (tải/chụp từ nguồn gốc)', photo: 'Ảnh tư liệu thật (tìm)', 'ai-image': 'Ảnh tạo bằng AI', 'ai-video': 'Clip tạo bằng AI (3–6 giây)', video: 'Clip tư liệu (tìm)', other: 'Khác' };
+  const groupOf = (a) => a.broll ? 'broll' : a.source || (VIDEO_EXT.includes(extname(a.file || '').toLowerCase()) ? 'ai-video' : (a.prompt ? 'ai-image' : (a.search ? 'photo' : 'other')));
+  const usedBy = (id) => (M.shots || []).filter((s) => s.asset === id || s.bg === id || Object.values(s.media || {}).includes(id)).map((s) => `${s.id}(${s.cue})`).join(', ');
   let am = `# Danh sách tư liệu – ${M.title || M.episodeId}\n\n> Sinh tự động từ episode.json – sửa ở đó rồi chạy lại \`lists\`.\n\n`;
   am += `${as.length} tư liệu cần chuẩn bị; đồ hoạ động (kind "graphic") do code vẽ, không nằm trong danh sách này.\n`;
   if (M.visualStyle) am += `\n**Phong cách hình chung cho tập:** ${M.visualStyle}\n`;
@@ -228,7 +246,51 @@ if (cmd === 'lists') {
   }
   writeFileSync(join(EP_DIR, 'assets.md'), am);
   console.log(`✔ ${rel(join(EP_DIR, 'voice-list.md'))} (${vo.length} file thoại)\n✔ ${rel(join(EP_DIR, 'assets.md'))} (${as.length} tư liệu)`);
-  process.exit(0);
+  const nb = writeBrollShotlist();
+  if (nb) console.log(`✔ ${rel(join(EP_DIR, 'broll-shotlist.md'))} (${nb} clip B-roll)`);
+}
+
+// broll-shotlist.md: mỗi asset có khối "broll" = một clip người dùng tự tìm trên Pexels và lưu đúng tên file.
+// Chạy sau khi tính xong timeline (cần độ dài shot và đoạn lời của shot).
+function shotWords(c, rg) {                    // đoạn lời mà shot phủ: theo words.json nếu có, không thì theo tỉ lệ ký tự
+  const W = WORDS[c.id];
+  if (W && W.words && W.words.length && c.hasFile && W.text === c.text) {
+    const a = rg[0] * c.dur, b = rg[1] * c.dur;
+    return W.words.filter((w) => w.s >= a - 0.05 && w.s < b - 0.05).map((w) => w.w).join(' ').trim();
+  }
+  const ws = String(c.text).split(/\s+/).filter(Boolean), n = ws.length;
+  return ws.slice(Math.round(rg[0] * n), Math.round(rg[1] * n)).join(' ');
+}
+function writeBrollShotlist() {
+  const list = Object.entries(M.assets || {}).filter(([, a]) => a.broll);
+  const f = join(EP_DIR, 'broll-shotlist.md');
+  if (!list.length) return 0;
+  const B = (P.budget && P.budget.minVideo) || [1920, 1080];
+  let md = `# B-roll shotlist – ${M.title || M.episodeId}\n\n> Sinh tự động bởi \`node documentary/tools/doc.mjs lists ${manifestRel}\` – sửa trong episode.json (khối \`broll\` của asset) rồi chạy lại.\n\n`;
+  md += `${list.length} clip. Tìm trên [Pexels Videos](https://www.pexels.com/videos/) bằng từ khoá tiếng Anh dưới đây, tải bản **≥ ${B[0]}×${B[1]} ngang** (chọn HD/4K), lưu **đúng tên file**.\n`;
+  md += `Yêu cầu chung: không chữ/logo/watermark cháy trong hình; không cắt cảnh trong clip; máy quay ổn định hoặc chuyển động chậm; đúng địa điểm nếu ghi rõ.\n`;
+  md += P.budget?.clipSegments
+    ? `Một clip có thể chia đoạn cho nhiều shot (các đoạn không chồng nhau, không đứng liền nhau) – thời lượng tối thiểu tính tới hết đoạn xa nhất + 1 giây đệm.\n`
+      + `Asset có \`broll.pixabay\` do AI đã chọn: \`node documentary/tools/pixabay.mjs fetch ${manifestRel}\` tự tải; chỉ cần tự tìm những clip chưa có id.\n\n`
+    : `Mỗi clip chỉ dùng cho một shot (không dùng lại). Clip có thể dài hơn – thời lượng tối thiểu tính theo shot + 1 giây đệm.\n\n`;
+  md += `Tải xong: \`node documentary/tools/broll.mjs ingest ${manifestRel}\` (kiểm độ phân giải, chuẩn hoá H.264, báo clip còn thiếu).\n`;
+  md += `Nên ghi link trang Pexels vào \`images/documentary/${M.episodeId}/broll/sources.txt\`, mỗi dòng \`<tên file đã tải> <link>\` – ingest ghi link vào broll-report.md để làm sổ nguồn.\n`;
+  const ready = list.filter(([id]) => assets[id]?.exists).length;
+  md += `\n**Đã có ${ready}/${list.length}.**\n`;
+  for (const [id, a] of list) {
+    const b = a.broll, uses = out.filter((s) => s.asset === id || s.bg === id);
+    const st = uses.length ? shots.find((S) => S.raw.id === uses[0].id) : null;
+    const minS = Math.ceil(Math.max(0, ...uses.map((s) => (s.clipFrom || 0) + (s.end - s.start) * (s.rate || 1))) + 1);   // đoạn xa nhất cần tới (clip chia đoạn)
+    md += `\n### ${uses.map((s) => s.id).join(', ') || '(chưa shot nào dùng)'} → \`${a.file}\` · ≥ ${minS} s${assets[id]?.exists ? ' ✅' : ''}\n`;
+    if (st) md += `- **Lời (DE):** „${shotWords(st.cue, st.range)}“\n`;
+    md += `- **Tìm trên Pexels:** ${[].concat(b.query || []).map((q) => `\`${q}\``).join(' · ')}\n`;
+    if (b.pixabay) md += `- **Pixabay (AI đã chọn – \`pixabay.mjs fetch\` tự tải):** [${b.pixabay}](https://pixabay.com/videos/id-${b.pixabay}/)${b.match ? ` – ${b.match}` : ''}\n`;
+    if (b.mustShow) md += `- **Phải thấy:** ${b.mustShow}\n`;
+    if (b.avoid) md += `- **Tránh:** ${b.avoid}\n`;
+    if (b.note) md += `- **Ghi chú:** ${b.note}\n`;
+  }
+  writeFileSync(f, md);
+  return list.length;
 }
 
 /* ---------- 1e. mốc thời gian theo từ (words.json) ---------- */
@@ -245,7 +307,7 @@ for (const [id, a] of Object.entries(M.assets || {})) {
   const status = a.status || 'planned';
   if (!STATUSES.includes(status)) err(`asset "${id}": status "${status}" không hợp lệ (${STATUSES.join('/')})`);
   if (a.focalPoint != null && !isPoint(a.focalPoint)) err(`asset "${id}": focalPoint phải là [x,y] trong 0..1`);
-  if (f.exists && status !== 'ready') warn(`asset "${id}": file ĐÃ có nhưng status="${status}" → cập nhật thành "ready"`);
+  if (f.exists && status !== 'ready' && !a.broll) warn(`asset "${id}": file ĐÃ có nhưng status="${status}" → cập nhật thành "ready"`);   // B-roll: trạng thái = có file hay không (broll.mjs ingest)
   const video = VIDEO_EXT.includes(extname(f.rel).toLowerCase());
   assets[id] = { id, file: f.rel, url: '../' + f.rel, exists: f.exists, status, kind: a.kind || (video ? 'ai-video' : 'illustration'), focalPoint: a.focalPoint || [0.5, 0.5], credit: a.credit ?? null, video, vdur: video && f.exists ? measure(f.abs) : null };
 }
@@ -379,6 +441,7 @@ abortIfErrors();
 const flagsAny = { assetMissing: 0, voEstimated: 0 };
 const out = [];
 const graphicScripts = new Set();
+const graphicEntries = new Set();
 shots.forEach((S, i) => {
   const s = S.raw, c = S.cue, dur = S.end - S.start;
   if (!KINDS.includes(s.kind)) { err(`shot "${s.id}": kind "${s.kind}" không có (${KINDS.join(', ')})`); return; }
@@ -428,6 +491,7 @@ shots.forEach((S, i) => {
     focalPoint: s.focalPoint || (asset ? asset.focalPoint : [0.5, 0.5]),
     flags: [],
   };
+  if (s.chapterMark != null) sh.chapterMark = String(s.chapterMark);   // mốc chương YouTube → timestamps.txt khi compile --final
   if (asset && !asset.exists) sh.flags.push('asset-missing');
   if (c.estimated) { sh.flags.push('vo-estimated'); flagsAny.voEstimated++; }
 
@@ -439,7 +503,7 @@ shots.forEach((S, i) => {
     if (s.region != null) {
       const g = s.region;
       if (!(Array.isArray(g) && g.length === 4 && g.every(inRange01) && g[2] > 0 && g[3] > 0 && g[0] + g[2] <= 1 + EPS && g[1] + g[3] <= 1 + EPS)) err(`shot "${s.id}": region phải là [x,y,w,h] tương đối trong ảnh (0..1, không vượt mép)`);
-      else { sh.region = g; sh.highlight = s.highlight !== false; }
+      else { sh.region = g; sh.highlight = s.highlight !== false; sh.highlightStyle = s.highlight === 'scan' ? 'scan' : 'box'; }
     }
   }
   if (s.kind === 'chapter') {
@@ -493,15 +557,52 @@ shots.forEach((S, i) => {
     const name = String(s.graphic || '');
     if (!/^[\w-]+$/.test(name)) err(`shot "${s.id}": graphic cần tên module (chữ/số/gạch ngang)`);
     else {
-      const cand = [join(EP_DIR, 'graphics', `${name}.js`), join(ROOT, 'documentary', 'graphics', `${name}.js`)].find(existsSync);
-      if (!cand) err(`shot "${s.id}": không thấy module đồ hoạ "${name}" (${posix(relative(ROOT, join(EP_DIR, 'graphics')))}/${name}.js hoặc documentary/graphics/${name}.js)`);
-      else { graphicScripts.add('../' + posix(relative(ROOT, cand))); sh.graphic = name; }
+      // tìm module: thư mục tập → thư viện của kênh (documentary/profiles/<kênh>/graphics) → thư viện chung
+      const dirs = [join(EP_DIR, 'graphics'), join(ROOT, 'documentary', 'profiles', String(M.channelId), 'graphics'), join(ROOT, 'documentary', 'graphics')];
+      const cand = dirs.flatMap(dir => ['.js', '.mjs'].map(ext => join(dir, name + ext))).find(existsSync);
+      if (!cand) err(`shot "${s.id}": không thấy module đồ hoạ "${name}" (.js hoặc .mjs)`);
+      else {
+        if (extname(cand) === '.mjs') graphicEntries.add(cand);
+        else graphicScripts.add('../' + posix(relative(ROOT, cand)));
+        sh.graphic = name;
+      }
       sh.params = resolveDeep(s.params || {}, c, `shot "${s.id}" params`, S.start);
     }
+    const bigStat = sh.graphic === 'wk-big-stat';
+    const requiresBackground = bigStat || Boolean(s.bgBlur);
+    if (requiresBackground && s.bg == null) err(`shot "${s.id}": "${sh.graphic}" cần "bg" là B-roll hoặc ảnh độ phân giải cao`);
+    if (s.bgBlur != null && (!Number.isFinite(s.bgBlur) || s.bgBlur < 0 || s.bgBlur > 12)) err(`shot "${s.id}": bgBlur phải từ 0 đến 12 px`);
     if (s.bg != null) {
       const b = assets[s.bg];
       if (!b) err(`shot "${s.id}": bg "${s.bg}" không có trong assets`);
-      else { assetUse.add(s.bg); sh.bg = s.bg; sh.bgDim = s.bgDim ?? 0.55; if (!b.exists) { needFinal(`shot "${s.id}": nền "${s.bg}" thiếu file ${b.file}`, ' → bỏ nền'); } }
+      else {
+        assetUse.add(s.bg); sh.bg = s.bg; sh.bgDim = bigStat ? 0 : (s.bgDim ?? 0.55);
+        if (s.bgBlur) sh.bgBlur = s.bgBlur;
+        if (!b.exists) {
+          const message = `shot "${s.id}": nền "${s.bg}" thiếu file ${b.file}`;
+          if (requiresBackground) err(message);
+          else needFinal(message, ' → bỏ nền');
+        }
+        if (bigStat && !b.video && !s.motion) {
+          sh.motionId = 'slow-push';
+          sh.motion = motionOf(sh.motionId, s.id);
+        }
+        if (b.video) {   // nền video (B-roll dưới overlay): seek theo khung như kind "clip"
+          sh.clipFrom = Number(s.clipFrom || 0); sh.rate = Number(s.rate || 1); sh.loop = !!s.loop; sh.vdur = b.vdur;
+          if (b.vdur && !sh.loop && sh.clipFrom + dur * sh.rate > b.vdur + 0.05) warn(`shot "${s.id}": nền video ${b.vdur.toFixed(1)}s ngắn hơn shot (${(dur * sh.rate).toFixed(1)}s cần) → giữ khung cuối (đặt "rate" < 1, "loop": true, hoặc clip dài hơn)`);
+        }
+      }
+    }
+    // media: ảnh/clip phụ cho module (vd. wk-photo-card) – {"photo": "<assetId>"} → module đọc bằng A.media(shot, "photo")
+    if (s.media != null) {
+      if (typeof s.media !== 'object' || Array.isArray(s.media)) err(`shot "${s.id}": media phải là {"tên": "<assetId>"}`);
+      else sh.media = Object.fromEntries(Object.entries(s.media).map(([k, id]) => {
+        const a = assets[id];
+        if (!a) { err(`shot "${s.id}": media.${k} "${id}" không có trong assets`); return [k, null]; }
+        assetUse.add(id);
+        if (!a.exists) { needFinal(`shot "${s.id}": media.${k} "${id}" thiếu file ${a.file}`, ' → placeholder'); flagsAny.assetMissing++; if (!sh.flags.includes('asset-missing')) sh.flags.push('asset-missing'); }
+        return [k, { id, url: a.url, file: a.file, exists: a.exists, video: a.video, credit: a.credit }];
+      }));
     }
   }
   // chữ nhấn trên khung (tiêu đề, pill, stamp...) – xuất hiện đúng lúc giọng đọc tới
@@ -600,7 +701,7 @@ if (capCfg.mode === 'cue') {
   if (f && !f.exists) needFinal(`captions.file thiếu: ${f.rel}`);
   else if (f) {
     captionNote = `file ${f.rel} (mốc thời gian tính trên timeline VIDEO cuối)`;
-    for (const blk of readFileSync(f.abs, 'utf8').replace(/\r/g, '').split(/\n\n+/)) {
+    for (const blk of readUtf8(f.abs).replace(/\r/g, '').split(/\n\n+/)) {
       const lines = blk.split('\n').filter(Boolean), k = lines.findIndex((l) => l.includes('-->'));
       if (k < 0) continue;
       const [a, b] = lines[k].split('-->').map((x) => tcToSec(x.split(/\s/).filter(Boolean)[0] || ''));
@@ -646,6 +747,89 @@ let musicNote = 'không nhạc';
 for (const id of Object.keys(assets)) if (!assetUse.has(id)) warn(`asset "${id}" không được shot nào dùng`);
 if (P.channelId !== M.channelId) err('profile.channelId không khớp manifest');
 
+/* ---------- 10b. ngân sách biên tập (profile.budget – chỉ profile nào khai báo mới kiểm) ----------
+   Vi phạm = cảnh báo ở preview, LỖI ở --final. Tỉ lệ tính theo giây trên timeline. */
+let budgetReport = null;
+if (P.budget) {
+  const B = P.budget, gc = B.graphicCategories || {}, kc = B.categories || {};
+  const exempt = new Set(B.reuseExempt || []);
+  const catOf = (sh) => {
+    if (sh.kind === 'graphic') return gc[sh.graphic] || 'graphic';
+    if (sh.kind === 'still' && exempt.has(sh.asset)) return 'other';
+    return kc[sh.kind] || 'other';
+  };
+  const secs = {}, total0 = out.reduce((n, sh) => n + (sh.end - sh.start), 0) || 1;
+  for (const sh of out) { const k = catOf(sh); secs[k] = (secs[k] || 0) + (sh.end - sh.start); }
+  const share = Object.fromEntries(Object.entries(secs).map(([k, v]) => [k, v / total0]));
+  for (const [k, [lo, hi]] of Object.entries(B.mix || {})) {
+    const v = share[k] || 0;
+    if (v < lo - 0.005 || v > hi + 0.005) needFinal(`budget: ${k} chiếm ${(v * 100).toFixed(1)}% thời lượng (mục tiêu ${Math.round(lo * 100)}–${Math.round(hi * 100)}%)`);
+  }
+  // giới hạn số lần một module + cấm hai shot liền nhau dùng cùng module
+  const uses = {};
+  out.forEach((sh, i) => {
+    if (sh.kind !== 'graphic') return;
+    uses[sh.graphic] = (uses[sh.graphic] || 0) + 1;
+    if ((B.noConsecutive || []).includes(sh.graphic) && i > 0 && out[i - 1].graphic === sh.graphic) needFinal(`budget: "${sh.graphic}" xuất hiện hai shot liền nhau (${out[i - 1].id} → ${sh.id})`);
+  });
+  for (const [g, max] of Object.entries(B.maxUses || {})) if ((uses[g] || 0) > max) needFinal(`budget: "${g}" dùng ${uses[g]} lần (tối đa ${max}/tập)`);
+  // mỗi tư liệu chỉ dùng tối đa maxAssetReuse shot (asset + bg + media)
+  if (B.maxAssetReuse != null) {
+    const n = {};
+    out.forEach((sh, i) => { for (const id of new Set([sh.asset, sh.bg, ...Object.values(sh.media || {}).map((m) => m && m.id)].filter(Boolean))) (n[id] = n[id] || []).push({ sh, i }); });
+    // profile.budget.clipSegments: một clip B-roll dài được chia ĐOẠN cho nhiều shot – mỗi đoạn [clipFrom, clipFrom + giây shot × rate]
+    // không chồng nhau (cách nhau ≥ minGap giây) và hai shot dùng cùng clip không đứng liền nhau. Ảnh/tư liệu khác vẫn theo maxAssetReuse.
+    const CS = B.clipSegments;
+    for (const [id, list] of Object.entries(n)) {
+      if (exempt.has(id) || list.length <= B.maxAssetReuse) continue;
+      if (CS && assets[id]?.video) {
+        const segs = list.map(({ sh, i }) => ({ id: sh.id, i, a: sh.clipFrom || 0, b: (sh.clipFrom || 0) + (sh.end - sh.start) * (sh.rate || 1) })).sort((x, y) => x.a - y.a);
+        for (let k = 1; k < segs.length; k++) if (segs[k].a < segs[k - 1].b + (CS.minGap ?? 0) - 1e-3) needFinal(`budget: clip "${id}" – đoạn của ${segs[k - 1].id} (${segs[k - 1].a.toFixed(1)}–${segs[k - 1].b.toFixed(1)}s) và ${segs[k].id} (từ ${segs[k].a.toFixed(1)}s) chồng nhau / cách < ${CS.minGap ?? 0}s – đổi clipFrom`);
+        const idx = list.map((x) => x.i).sort((x, y) => x - y);
+        for (let k = 1; k < idx.length; k++) if (idx[k] - idx[k - 1] < (CS.minShotsApart ?? 2)) needFinal(`budget: clip "${id}" dùng ở hai shot quá gần nhau (${out[idx[k - 1]].id} → ${out[idx[k]].id})`);
+        if (CS.maxSegments && list.length > CS.maxSegments) needFinal(`budget: clip "${id}" chia ${list.length} đoạn (tối đa ${CS.maxSegments})`);
+        continue;
+      }
+      needFinal(`budget: tư liệu "${id}" dùng ${list.length} lần (${list.map((x) => x.sh.id).join(', ')}) – tối đa ${B.maxAssetReuse}`);
+    }
+  }
+  // ảnh tĩnh không được chiếu toàn khung (trừ logo/banner): phải bọc trong module photo-card trên nền video
+  if (B.fullFrameStill === false) for (const sh of out) if (sh.kind === 'still' && !exempt.has(sh.asset)) needFinal(`budget: shot "${sh.id}" chiếu ảnh tĩnh "${sh.asset}" toàn khung – dùng ${Object.keys(gc).find((g) => gc[g] === 'photo') || 'photo-card'} trên nền B-roll`);
+  // module overlay bắt buộc có nền video
+  for (const sh of out) if ((B.requireVideoBg || []).includes(sh.graphic) && !(sh.bg && assets[sh.bg]?.video)) needFinal(`budget: shot "${sh.id}" (${sh.graphic}) cần "bg" là clip B-roll`);
+  // độ phân giải tối thiểu của video (B-roll) và ảnh (photo-card)
+  const used = new Set(out.flatMap((sh) => [sh.asset, sh.bg, ...Object.values(sh.media || {}).map((m) => m && m.id)]).filter(Boolean));
+  for (const id of used) {
+    const a = assets[id];
+    if (!a || !a.exists || exempt.has(id)) continue;
+    const d = probeDims(resolve(ROOT, a.file));
+    if (!d) continue;
+    if (a.video && B.minVideo && (d.w < B.minVideo[0] || d.h < B.minVideo[1])) needFinal(`budget: video "${id}" ${d.w}×${d.h} nhỏ hơn ${B.minVideo.join('×')}`);
+    if (!a.video && B.minPhoto && Math.max(d.w, d.h) < B.minPhoto) needFinal(`budget: ảnh "${id}" ${d.w}×${d.h} – cạnh dài < ${B.minPhoto}px`);
+  }
+  // nhịp micro-shot: chỉ cảnh báo (không chặn final)
+  const [s0, s1] = B.shotSeconds || [0, 1e9], lens = out.filter((sh) => !(sh.end - sh.start < 0.01)).map((sh) => sh.end - sh.start);
+  const longOnes = out.filter((sh) => sh.end - sh.start > (B.maxShotSeconds ?? s1 + 2)).map((sh) => `${sh.id}(${(sh.end - sh.start).toFixed(1)}s)`);
+  if (longOnes.length) warn(`budget: ${longOnes.length} shot dài hơn ${B.maxShotSeconds ?? s1 + 2}s: ${longOnes.slice(0, 12).join(', ')}${longOnes.length > 12 ? ', …' : ''}`);
+  const inRange = lens.filter((x) => x >= s0 && x <= s1).length;
+  budgetReport = `Ngân sách: ${Object.keys({ ...B.mix, ...secs }).map((k) => `${k} ${((share[k] || 0) * 100).toFixed(1)}%${B.mix?.[k] ? ` [${Math.round(B.mix[k][0] * 100)}–${Math.round(B.mix[k][1] * 100)}]` : ''}`).join(' · ')}`
+    + `\n            shot ${s0}–${s1}s: ${inRange}/${lens.length} · TB ${(lens.reduce((a, b) => a + b, 0) / lens.length).toFixed(2)}s`
+    + (Object.keys(B.maxUses || {}).length ? ` · ${Object.keys(B.maxUses).map((g) => `${g} ${uses[g] || 0}/${B.maxUses[g]}`).join(', ')}` : '')
+    + (budgetOverride.length ? `\n            ghi đè theo tập: ${budgetOverride.map((k) => `${k}=${JSON.stringify(M.budget[k])}`).join(' · ')}` : '');
+}
+
+/* ---------- 10c. mốc chương YouTube (shot có "chapterMark") ---------- */
+const mmssYT = (s) => { s = Math.floor(s); const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, x = String(s % 60).padStart(2, '0'); return h ? `${h}:${String(m).padStart(2, '0')}:${x}` : `${m}:${x}`; };
+const chapterMarks = out.filter((sh) => sh.chapterMark).map((sh) => ({ t: sh.start, title: sh.chapterMark }));
+if (chapterMarks.length) {
+  if (chapterMarks[0].t > 0.5) chapterMarks.unshift({ t: 0, title: M.introMark || 'Intro' });   // YouTube cần mốc đầu là 0:00
+  chapterMarks[0].t = 0;
+  if (chapterMarks.length < 3) warn(`chapterMark: chỉ có ${chapterMarks.length} mốc – YouTube cần ≥ 3 chương để hiện chapter`);
+  chapterMarks.forEach((m, i) => { const next = chapterMarks[i + 1]?.t ?? total; if (next - m.t < 10) warn(`chapterMark "${m.title}": dài ${(next - m.t).toFixed(1)}s – YouTube cần mỗi chương ≥ 10s`); });
+}
+
+if (cmd === 'lists') { printIssues(); writeLists(); process.exit(0); }
+
 /* ---------- 11. xuất ---------- */
 const outDir = resolve(ROOT, opt.out ? String(opt.out) : join('out', 'documentary', M.episodeId));
 const dataRel = posix(relative(ROOT, join(outDir, `${M.episodeId}.js`)));
@@ -653,12 +837,31 @@ const mode = FINAL ? 'final' : 'preview';
 const data = {
   episodeId: M.episodeId, title: M.title || M.episodeId, channelId: M.channelId, styleVersion: M.styleVersion, language: lang,
   mode, fps, total, estimatedTiming: cues.some((c) => c.estimated),
+  ...(format === 'portrait' ? { portrait: {} } : {}),
   profile: { palette: P.palette, type: P.type, safe: P.safe, timing: P.timing, kinds: P.kinds, labels: P.labels, captions: P.captions, look: P.look, sfx: P.sfx, fonts: P.fonts || null, overlays: P.overlays || null, texts: P.texts, callouts: P.callouts },
   assets: Object.fromEntries(Object.values(assets).map((a) => [a.id, { url: a.url, file: a.file, exists: a.exists, status: a.status, kind: a.kind, video: a.video, vdur: a.vdur }])),
   scripts: [...graphicScripts],
   cues: cues.map((c) => ({ id: c.id, start: c.start, end: c.end, gap: c.gap, hasFile: c.hasFile, estimated: c.estimated })),
   shots: out, captions, sfx: sfxEvents,
 };
+if (M.shortsBeats !== undefined) {
+  const wordsByCue = Object.fromEntries(cues.flatMap((cue) => {
+    const alignment = WORDS[cue.id];
+    if (!cue.hasFile || alignment?.text !== cue.text || !alignment?.words?.length) return [];
+    const file = statSync(resolve(ROOT, cue.file));
+    if (alignment.key && alignment.key !== `${file.size}:${Math.round(file.mtimeMs)}`) return [];
+    return [[cue.id, alignment.words.map(({ w, s, e }) => ({ text: w, start: r3(cue.start + s), end: r3(cue.start + e) }))]];
+  }));
+  try {
+    applyShortsBeats({ doc: data, audio }, M.shortsBeats, wordsByCue);
+    const files = new Set((audio.shortsSfx || []).map(({ file }) => file));
+    for (const file of files) if (!resolveFile(file, 'shortsBeats SFX')?.exists) needFinal(`Thiếu SFX ${file}`);
+  } catch (error) { err(error.message); }
+}
+
+const payload = { title: data.title, audio, doc: data };
+try { assertTextPayload(payload, manifestRel); }
+catch (error) { err(error.message); }
 
 /* ---------- 12. báo cáo ---------- */
 const mmss = (s) => `${Math.floor(s / 60)}:${(s % 60).toFixed(2).padStart(5, '0')}`;
@@ -670,8 +873,13 @@ for (const s of out) console.log(`  ${s.id.padEnd(6)} ${String(s.start).padStart
 console.log(`\nNhạc: ${musicNote}`);
 console.log(`Phụ đề: ${capCfg.mode}${capCfg.mode !== 'none' ? ` – ${captionNote}` : ''}`);
 console.log(`SFX: ${sfxEvents.length} cue (${[...new Set(sfxEvents.map((e) => e.id))].join(', ') || 'không'})`);
+if (audio.shortsSfx?.length || data.comedyDrops?.length) {
+  console.log(`Shorts: ${audio.shortsSfx?.length ?? 0} SFX WAV · ${data.comedyDrops?.length ?? 0} COMEDY_DROP`);
+}
 if (estimatedAnchors.size) console.log(`Mốc "@từ" ƯỚC LƯỢNG theo ký tự (${estimatedAnchors.size}): ${[...estimatedAnchors].slice(0, 8).join(', ')}${estimatedAnchors.size > 8 ? ', …' : ''}${Object.keys(WORDS).length ? '' : ' → chạy "align" để dùng mốc thật'}`);
-if (flagsAny.assetMissing || flagsAny.voEstimated) console.log(`Preview: ${flagsAny.assetMissing} shot thiếu ảnh (placeholder), ${flagsAny.voEstimated} shot dùng thời lượng VO ước tính`);
+if (budgetReport) console.log(budgetReport);
+if (chapterMarks.length) console.log(`Chương YouTube (${chapterMarks.length}): ${chapterMarks.map((m) => `${mmssYT(m.t)} ${m.title}`).join(' · ')}`);
+if (flagsAny.assetMissing || flagsAny.voEstimated) console.log(`Preview:${flagsAny.assetMissing} shot thiếu ảnh (placeholder), ${flagsAny.voEstimated} shot dùng thời lượng VO ước tính`);
 console.log('');
 printIssues();
 
@@ -679,8 +887,27 @@ if (errors.length) { console.log(`\n✖ ${errors.length} lỗi${FINAL ? ' (chế
 
 if (cmd === 'compile') {
   mkdirSync(outDir, { recursive: true });
-  writeFileSync(join(outDir, `${M.episodeId}.js`), `// SINH TỰ ĐỘNG bởi documentary/tools/doc.mjs từ ${manifestRel} (${mode}) – đừng sửa tay, chạy lại compile.\nwindow.QUIZ_DATA = ${JSON.stringify({ title: data.title, audio, doc: data })};\n`);
+  if (graphicEntries.size) {
+    const { build } = await import('esbuild');
+    const { createHash } = await import('node:crypto');
+    const contents = [...graphicEntries].map(file => `import ${JSON.stringify('./' + posix(relative(ROOT, file)))};`).join('\n');
+    const bundle = await build({
+      stdin: { contents, resolveDir: ROOT, sourcefile: 'documentary-graphics.mjs' },
+      platform: 'browser', bundle: true, format: 'iife', minify: true, legalComments: 'inline', write: false,
+    });
+    const bytes = bundle.outputFiles[0].contents;
+    const hash = createHash('sha256').update(bytes).digest('hex').slice(0, 12);
+    const target = join(outDir, `${M.episodeId}.gfx-${hash}.js`);
+    writeFileSync(target, bytes);
+    data.scripts.push('../' + posix(relative(ROOT, target)));
+  }
+  writeFileSync(join(outDir, `${M.episodeId}.js`), `// SINH TỰ ĐỘNG bởi documentary/tools/doc.mjs từ ${manifestRel} (${mode}) – đừng sửa tay, chạy lại compile.\nwindow.QUIZ_DATA = ${JSON.stringify(payload)};\n`, 'utf8');
   console.log(`✔ ${dataRel}`);
+  // timestamps.txt: chỉ ở --final (timeline đã đo từ VO thật = đúng độ dài video render) – dán vào mô tả YouTube
+  if (FINAL && chapterMarks.length) {
+    writeFileSync(join(outDir, 'timestamps.txt'), chapterMarks.map((m) => `${mmssYT(m.t)} ${m.title}`).join('\n') + '\n');
+    console.log(`✔ ${posix(relative(ROOT, join(outDir, 'timestamps.txt')))} (${chapterMarks.length} chương, video dài ${mmssYT(total)})`);
+  }
 }
 
 if (cmd === 'check') { console.log(`✔ không có lỗi${warnings.length ? ` (${warnings.length} cảnh báo)` : ''}. Chạy "compile" để xuất dữ liệu và xem lệnh chụp/render.`); process.exit(0); }
@@ -696,13 +923,14 @@ for (const s of out) {
   if (s.transition.type !== 'cut') pts.push(s.start + s.transition.duration / 2);
 }
 if (!want) pts.push(total - 0.15);
+for (const { t } of data.comedyDrops || []) pts.push(Math.ceil(t * fps) / fps);
 const snap = [...new Set(pts.map((x) => Math.round(x * fps) / fps).map((x) => +x.toFixed(2)))].sort((a, b) => a - b);
-const base = `--page=documentary/index.html --data=${dataRel} --formats=landscape --fps=${fps} --out=${posix(relative(ROOT, outDir))}`;
+const base = `--page=documentary/index.html --data=${dataRel} --formats=${data.portrait ? 'portrait' : 'landscape'} --fps=${fps} --out=${posix(relative(ROOT, outDir))}`;
 console.log(`\nLệnh (chạy từ gốc repo):`);
 if (snap.length <= 40) console.log(`  chụp thử : node tools/render.mjs ${base} --snap=${snap.join(',')}`);
 else console.log(`  chụp thử : ${snap.length} mốc – lọc theo shot: node documentary/tools/doc.mjs compile ${target} --shots=s03,s04`);
 console.log(`  âm thanh : node tools/render.mjs ${base} --audio-only`);
 console.log(`  nháp 8s  : node tools/render.mjs ${base} --limit=8 --fast`);
-console.log(`  render   : node tools/render.mjs ${base} --crf=18   (lâu – chỉ chạy khi cần bản đầy đủ)`);
+console.log(FINAL ? `  render   : node tools/render.mjs ${base} --crf=18   (lâu – người dùng tự chạy; tập dài: chạy prepare-render.py trước rồi dùng dữ liệu trong final/)` : `  render   : (dữ liệu PREVIEW – render.mjs chặn render đầy đủ; compile --final trước)`);
 console.log(`  xong nhớ xoá ${posix(relative(ROOT, outDir))}/snap_*.png`);
 if (!FINAL) console.log(`  trước khi xuất bản: thêm --final vào lệnh compile để chặn thiếu file/ID sai.`);

@@ -1,0 +1,258 @@
+{
+  "surtsey": {
+    "page": "https://commons.wikimedia.org/wiki/File:Surtsey_eruption_1963.jpg",
+    "title": "Surtsey eruption 1963.jpg",
+    "status": "ready",
+    "license": "Public domain",
+    "license_url": "",
+    "credit": "Howell Williams, NOAA",
+    "file": "images/documentary/iceland-45-fakten/surtsey.jpg",
+    "changes": "resize and JPEG re-encode"
+  },
+  "silfra": {
+    "page": "https://commons.wikimedia.org/wiki/File:Silfra.jpg",
+    "title": "Silfra.jpg",
+    "status": "ready",
+    "license": "Public domain",
+    "license_url": "",
+    "credit": "Fancy-cats-are-happy-cats",
+    "file": "images/documentary/iceland-45-fakten/silfra.jpg",
+    "changes": "resize and JPEG re-encode"
+  },
+  "rift": {
+    "page": "https://commons.wikimedia.org/wiki/File:Almannagj%C3%A1_rift_at_%C3%9Eingvellir_National_Park.jpg",
+    "title": "Almannagjá rift at Þingvellir National Park.jpg",
+    "status": "ready",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Olga Ernst",
+    "file": "images/documentary/iceland-45-fakten/rift.jpg",
+    "changes": "resize and JPEG re-encode"
+  },
+  "mosquito": {
+    "page": "https://commons.wikimedia.org/wiki/File:Culiseta_annulata_1.JPG",
+    "title": "Culiseta annulata 1.JPG",
+    "status": "ready",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Aiwok",
+    "file": "images/documentary/iceland-45-fakten/mosquito.jpg",
+    "changes": "resize and JPEG re-encode"
+  },
+  "geothermal": {
+    "page": "https://commons.wikimedia.org/wiki/File:NesjavellirPowerPlant.jpg",
+    "title": "NesjavellirPowerPlant.jpg",
+    "status": "ready",
+    "license": "Public domain",
+    "license_url": "",
+    "credit": "Gretar Ívarsson",
+    "file": "images/documentary/iceland-45-fakten/geothermal.jpg",
+    "changes": "resize and JPEG re-encode"
+  },
+  "glacier": {
+    "page": "https://commons.wikimedia.org/wiki/File:Front_glacier_du_Skaftafellsj%C3%B6kull.jpg",
+    "title": "Front glacier du Skaftafellsjökull.jpg",
+    "status": "ready",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Esteban-esp",
+    "changes": "resize and JPEG re-encode",
+    "file": "images/documentary/iceland-45-fakten/glacier.jpg"
+  },
+  "beach": {
+    "page": "https://commons.wikimedia.org/wiki/File:Reynisfjara_and_Reynisdrangar%2C_Iceland.jpg",
+    "title": "Reynisfjara and Reynisdrangar, Iceland.jpg",
+    "status": "ready",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "Martin Falbisoner",
+    "file": "images/documentary/iceland-45-fakten/beach.jpg",
+    "changes": "resize and JPEG re-encode"
+  },
+  "horse": {
+    "page": "https://commons.wikimedia.org/wiki/File:Icelandic_horse_in_Iceland.jpg",
+    "title": "Icelandic horse in Iceland.jpg",
+    "status": "ready",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "Eric Kilby",
+    "file": "images/documentary/iceland-45-fakten/horse.jpg",
+    "changes": "resize and JPEG re-encode"
+  },
+  "puffin": {
+    "page": "https://commons.wikimedia.org/wiki/File:Puffin_Latrabjarg_Iceland.jpg",
+    "title": "Puffin Latrabjarg Iceland.jpg",
+    "status": "ready",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Boaworm",
+    "file": "images/documentary/iceland-45-fakten/puffin.jpg",
+    "changes": "resize and JPEG re-encode"
+  },
+  "sheep": {
+    "page": "https://commons.wikimedia.org/wiki/File:IcelandicSheep.jpg",
+    "title": "IcelandicSheep.jpg",
+    "status": "ready",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Wendy Quadling",
+    "file": "images/documentary/iceland-45-fakten/sheep.jpg",
+    "changes": "resize and JPEG re-encode"
+  },
+  "fox": {
+    "page": "https://commons.wikimedia.org/wiki/File:Vulpes_lagopus_in_Iceland_%28cropped_3%29.jpg",
+    "title": "Vulpes lagopus in Iceland (cropped 3).jpg",
+    "status": "ready",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "credit": "Jonatan Pie (unsplash.com/@r3dmax)",
+    "changes": "resize and JPEG re-encode",
+    "file": "images/documentary/iceland-45-fakten/fox.jpg"
+  },
+  "city": {
+    "page": "https://commons.wikimedia.org/wiki/File:Reykjavik_from_Hallgrimskirkja.jpg",
+    "title": "Reykjavik from Hallgrimskirkja.jpg",
+    "status": "ready",
+    "license": "CC BY-SA 1.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/1.0",
+    "credit": "User: (WT-shared) Trsqr at wts wikivoyage",
+    "changes": "resize and JPEG re-encode",
+    "file": "images/documentary/iceland-45-fakten/city.jpg"
+  },
+  "harbor": {
+    "page": "https://commons.wikimedia.org/wiki/File:Detail_of_Reykjav%C3%ADk_Harbour.jpg",
+    "title": "Detail of Reykjavík Harbour.jpg",
+    "status": "ready",
+    "license": "Public domain",
+    "license_url": "",
+    "credit": "Szilas",
+    "changes": "resize and JPEG re-encode",
+    "file": "images/documentary/iceland-45-fakten/harbor.jpg"
+  },
+  "shark": {
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%A1karl_%28fermented_shark%29_at_Caf%C3%A9_Loki.jpg",
+    "title": "Hákarl (fermented shark) at Café Loki.jpg",
+    "status": "ready",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "bnhsu",
+    "changes": "resize and JPEG re-encode",
+    "file": "images/documentary/iceland-45-fakten/shark.jpg"
+  },
+  "parliament": {
+    "page": "https://commons.wikimedia.org/wiki/File:Al%C3%BEingi%2C_the_parliment_of_Iceland_in_Reykjav%C3%ADk_%2826172196479%29.jpg",
+    "title": "Alþingi, the parliment of Iceland in Reykjavík (26172196479).jpg",
+    "status": "ready",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "sikeri from Silver Spring, MD, USA",
+    "changes": "resize and JPEG re-encode",
+    "file": "images/documentary/iceland-45-fakten/parliament.jpg"
+  },
+  "manuscript": {
+    "title": "Lbs fragm 82, 0001r - 0.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lbs_fragm_82%2C_0001r_-_0.jpg",
+    "status": "ready",
+    "credit": "National and University Library of Iceland",
+    "license": "Public domain",
+    "license_url": "",
+    "changes": "resize and JPEG re-encode",
+    "file": "images/documentary/iceland-45-fakten/manuscript.jpg"
+  },
+  "satellite": {
+    "page": "https://commons.wikimedia.org/wiki/File:Iceland_satellite.jpg",
+    "title": "Iceland satellite.jpg",
+    "status": "ready",
+    "license": "Public domain",
+    "license_url": "",
+    "credit": "Jeff Schmaltz",
+    "changes": "resize and JPEG re-encode",
+    "file": "images/documentary/iceland-45-fakten/satellite.jpg"
+  },
+  "lava": {
+    "title": "Eruption of Fagradalsfjall volcano, 2021-03-24, 2.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Eruption_of_Fagradalsfjall_volcano%2C_2021-03-24%2C_2.webm",
+    "status": "ready",
+    "credit": "Mladen Stojanovic",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "excerpt from start, mute, transcode",
+    "file": "images/documentary/iceland-45-fakten/lava.mp4"
+  },
+  "waterfall": {
+    "page": "https://commons.wikimedia.org/wiki/File:Gullfoss_waterfall_in_Iceland.webm",
+    "title": "Gullfoss waterfall in Iceland.webm",
+    "status": "ready",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "Alexander Grebenkov",
+    "changes": "trim to first 18 s, mute, transcode",
+    "file": "images/documentary/iceland-45-fakten/waterfall.mp4"
+  },
+  "greenhouse": {
+    "title": "Iceland - 2017-02-22 - Friðheimar Greenhouse - 3661.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Iceland_-_2017-02-22_-_Fri%C3%B0heimar_Greenhouse_-_3661.jpg",
+    "status": "ready",
+    "credit": "Pierre-Selim Huard",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "resize and JPEG re-encode",
+    "file": "images/documentary/iceland-45-fakten/greenhouse.jpg"
+  },
+  "pool": {
+    "title": "Sundhöll Reykjavíkur 1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sundh%C3%B6ll_Reykjav%C3%ADkur_1.jpg",
+    "status": "ready",
+    "credit": "Akigka",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "resize and JPEG re-encode",
+    "file": "images/documentary/iceland-45-fakten/pool.jpg"
+  },
+  "silfra-dive": {
+    "title": "SCUBA Silfra.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SCUBA_Silfra.jpg",
+    "status": "ready",
+    "file": "images/documentary/iceland-45-fakten/silfra-dive.jpg",
+    "license": "Public domain",
+    "license_url": "",
+    "credit": "Thomei08 (de.wikipedia)",
+    "changes": "resize and JPEG re-encode"
+  },
+  "puffin-clip": {
+    "title": "Atlantic puffins (Fratercula arctica) in Iceland.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Atlantic_puffins_%28Fratercula_arctica%29_in_Iceland.webm",
+    "status": "ready",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "credit": "buffy goodman",
+    "description": "Atlantic puffins (Fratercula arctica) in Látrabjarg, Iceland. In this video, the original material has been muted, trimmed and stabilised.",
+    "file": "images/documentary/iceland-45-fakten/puffin-clip.mp4",
+    "duration": 16.016,
+    "changes": "excerpt from start, mute, transcode"
+  },
+  "strokkur": {
+    "title": "Strokkur Geyser Eruption.ogv",
+    "page": "https://commons.wikimedia.org/wiki/File:Strokkur_Geyser_Eruption.ogv",
+    "status": "ready",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "Ormstont (theo trang nguồn Commons)",
+    "description": "Відео виверження гейзера Строккюр, регіон Судурланд, Ісландія.",
+    "file": "images/documentary/iceland-45-fakten/strokkur.mp4",
+    "duration": 11.177882,
+    "changes": "excerpt from start, mute, transcode"
+  },
+  "thingvellir-clip": {
+    "title": "Panoramic view of Þingvellir (Thingvellir).webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_%C3%9Eingvellir_%28Thingvellir%29.webm",
+    "status": "ready",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "credit": "CaptainOates",
+    "description": "Panoramic view of Þingvellir (Thingvellir), Iceland",
+    "file": "images/documentary/iceland-45-fakten/thingvellir-clip.mp4",
+    "duration": 15.982633,
+    "changes": "excerpt from start, mute, transcode"
+  }
+}

@@ -1,0 +1,542 @@
+[
+  {
+    "text": "Japan",
+    "start": 0,
+    "end": 0.534
+  },
+  {
+    "text": "ist",
+    "start": 0.592,
+    "end": 0.731
+  },
+  {
+    "text": "größer",
+    "start": 0.778,
+    "end": 1.149
+  },
+  {
+    "text": "als",
+    "start": 1.184,
+    "end": 1.324
+  },
+  {
+    "text": "Deutschland.",
+    "start": 1.382,
+    "end": 2.043
+  },
+  {
+    "text": "Um",
+    "start": 2.438,
+    "end": 2.601
+  },
+  {
+    "text": "fast",
+    "start": 2.682,
+    "end": 2.972
+  },
+  {
+    "text": "sechs",
+    "start": 3.042,
+    "end": 3.274
+  },
+  {
+    "text": "Prozent.",
+    "start": 3.32,
+    "end": 3.994
+  },
+  {
+    "text": "Auf",
+    "start": 4.621,
+    "end": 4.783
+  },
+  {
+    "text": "einer",
+    "start": 4.853,
+    "end": 5.027
+  },
+  {
+    "text": "Mercator-Karte",
+    "start": 5.074,
+    "end": 5.979
+  },
+  {
+    "text": "kann",
+    "start": 6.049,
+    "end": 6.223
+  },
+  {
+    "text": "es",
+    "start": 6.258,
+    "end": 6.327
+  },
+  {
+    "text": "umgekehrt",
+    "start": 6.444,
+    "end": 6.931
+  },
+  {
+    "text": "wirken.",
+    "start": 6.978,
+    "end": 7.535
+  },
+  {
+    "text": "Denn",
+    "start": 7.93,
+    "end": 8.092
+  },
+  {
+    "text": "je",
+    "start": 8.15,
+    "end": 8.22
+  },
+  {
+    "text": "weiter",
+    "start": 8.266,
+    "end": 8.557
+  },
+  {
+    "text": "ein",
+    "start": 8.603,
+    "end": 8.696
+  },
+  {
+    "text": "Land",
+    "start": 8.754,
+    "end": 8.916
+  },
+  {
+    "text": "vom",
+    "start": 8.963,
+    "end": 9.091
+  },
+  {
+    "text": "Äquator",
+    "start": 9.149,
+    "end": 9.601
+  },
+  {
+    "text": "entfernt",
+    "start": 9.636,
+    "end": 10.043
+  },
+  {
+    "text": "liegt,",
+    "start": 10.101,
+    "end": 10.495
+  },
+  {
+    "text": "desto",
+    "start": 10.612,
+    "end": 10.879
+  },
+  {
+    "text": "stärker",
+    "start": 10.937,
+    "end": 11.343
+  },
+  {
+    "text": "vergrößert",
+    "start": 11.389,
+    "end": 11.889
+  },
+  {
+    "text": "die",
+    "start": 11.912,
+    "end": 11.993
+  },
+  {
+    "text": "Karte",
+    "start": 12.04,
+    "end": 12.341
+  },
+  {
+    "text": "seine",
+    "start": 12.376,
+    "end": 12.574
+  },
+  {
+    "text": "Fläche.",
+    "start": 12.62,
+    "end": 13.189
+  },
+  {
+    "text": "Doch",
+    "start": 13.711,
+    "end": 13.909
+  },
+  {
+    "text": "die",
+    "start": 13.944,
+    "end": 14.013
+  },
+  {
+    "text": "Größe",
+    "start": 14.06,
+    "end": 14.432
+  },
+  {
+    "text": "eines",
+    "start": 14.478,
+    "end": 14.675
+  },
+  {
+    "text": "Landes",
+    "start": 14.757,
+    "end": 15.07
+  },
+  {
+    "text": "verrät",
+    "start": 15.14,
+    "end": 15.43
+  },
+  {
+    "text": "wenig",
+    "start": 15.5,
+    "end": 15.802
+  },
+  {
+    "text": "darüber,",
+    "start": 15.848,
+    "end": 16.289
+  },
+  {
+    "text": "wo",
+    "start": 16.336,
+    "end": 16.545
+  },
+  {
+    "text": "seine",
+    "start": 16.591,
+    "end": 16.812
+  },
+  {
+    "text": "Menschen",
+    "start": 16.858,
+    "end": 17.148
+  },
+  {
+    "text": "leben.",
+    "start": 17.206,
+    "end": 17.706
+  },
+  {
+    "text": "Japan",
+    "start": 18.158,
+    "end": 18.623
+  },
+  {
+    "text": "ist",
+    "start": 18.693,
+    "end": 18.82
+  },
+  {
+    "text": "zu",
+    "start": 18.867,
+    "end": 18.948
+  },
+  {
+    "text": "rund",
+    "start": 19.006,
+    "end": 19.18
+  },
+  {
+    "text": "drei",
+    "start": 19.215,
+    "end": 19.459
+  },
+  {
+    "text": "Vierteln",
+    "start": 19.54,
+    "end": 19.819
+  },
+  {
+    "text": "gebirgig.",
+    "start": 19.865,
+    "end": 20.608
+  },
+  {
+    "text": "Viele",
+    "start": 20.829,
+    "end": 21.165
+  },
+  {
+    "text": "große",
+    "start": 21.223,
+    "end": 21.514
+  },
+  {
+    "text": "Städte",
+    "start": 21.549,
+    "end": 21.908
+  },
+  {
+    "text": "liegen",
+    "start": 21.967,
+    "end": 22.199
+  },
+  {
+    "text": "deshalb",
+    "start": 22.234,
+    "end": 22.57
+  },
+  {
+    "text": "in",
+    "start": 22.64,
+    "end": 22.686
+  },
+  {
+    "text": "den",
+    "start": 22.721,
+    "end": 22.837
+  },
+  {
+    "text": "Ebenen",
+    "start": 22.907,
+    "end": 23.29
+  },
+  {
+    "text": "an",
+    "start": 23.348,
+    "end": 23.418
+  },
+  {
+    "text": "der",
+    "start": 23.441,
+    "end": 23.522
+  },
+  {
+    "text": "Pazifikküste.",
+    "start": 23.557,
+    "end": 24.579
+  },
+  {
+    "text": "Die",
+    "start": 24.915,
+    "end": 25.043
+  },
+  {
+    "text": "größte",
+    "start": 25.09,
+    "end": 25.426
+  },
+  {
+    "text": "davon",
+    "start": 25.473,
+    "end": 25.844
+  },
+  {
+    "text": "ist",
+    "start": 25.902,
+    "end": 26.088
+  },
+  {
+    "text": "die",
+    "start": 26.111,
+    "end": 26.193
+  },
+  {
+    "text": "Kanto-Ebene.",
+    "start": 26.251,
+    "end": 27.179
+  },
+  {
+    "text": "Hier",
+    "start": 27.47,
+    "end": 27.737
+  },
+  {
+    "text": "liegt",
+    "start": 27.818,
+    "end": 28.015
+  },
+  {
+    "text": "der",
+    "start": 28.039,
+    "end": 28.108
+  },
+  {
+    "text": "Großraum",
+    "start": 28.155,
+    "end": 28.584
+  },
+  {
+    "text": "Tokio.",
+    "start": 28.665,
+    "end": 29.35
+  },
+  {
+    "text": "Starkregen",
+    "start": 29.803,
+    "end": 30.5
+  },
+  {
+    "text": "kann",
+    "start": 30.581,
+    "end": 30.744
+  },
+  {
+    "text": "in",
+    "start": 30.802,
+    "end": 30.86
+  },
+  {
+    "text": "den",
+    "start": 30.895,
+    "end": 31.034
+  },
+  {
+    "text": "dicht",
+    "start": 31.092,
+    "end": 31.301
+  },
+  {
+    "text": "bebauten",
+    "start": 31.347,
+    "end": 31.765
+  },
+  {
+    "text": "Flussniederungen",
+    "start": 31.823,
+    "end": 32.613
+  },
+  {
+    "text": "schnell",
+    "start": 32.659,
+    "end": 32.95
+  },
+  {
+    "text": "zum",
+    "start": 33.008,
+    "end": 33.112
+  },
+  {
+    "text": "Problem",
+    "start": 33.17,
+    "end": 33.507
+  },
+  {
+    "text": "werden.",
+    "start": 33.565,
+    "end": 34.053
+  },
+  {
+    "text": "Wohin",
+    "start": 34.447,
+    "end": 34.819
+  },
+  {
+    "text": "mit",
+    "start": 34.877,
+    "end": 34.993
+  },
+  {
+    "text": "all",
+    "start": 35.039,
+    "end": 35.132
+  },
+  {
+    "text": "dem",
+    "start": 35.167,
+    "end": 35.26
+  },
+  {
+    "text": "Wasser?",
+    "start": 35.306,
+    "end": 35.852
+  },
+  {
+    "text": "Nördlich",
+    "start": 36.247,
+    "end": 36.63
+  },
+  {
+    "text": "von",
+    "start": 36.665,
+    "end": 36.781
+  },
+  {
+    "text": "Tokio",
+    "start": 36.839,
+    "end": 37.292
+  },
+  {
+    "text": "führt",
+    "start": 37.361,
+    "end": 37.559
+  },
+  {
+    "text": "ein",
+    "start": 37.617,
+    "end": 37.698
+  },
+  {
+    "text": "riesiger",
+    "start": 37.814,
+    "end": 38.232
+  },
+  {
+    "text": "Tunnel",
+    "start": 38.29,
+    "end": 38.557
+  },
+  {
+    "text": "das",
+    "start": 38.604,
+    "end": 38.708
+  },
+  {
+    "text": "Hochwasser",
+    "start": 38.778,
+    "end": 39.265
+  },
+  {
+    "text": "ab.",
+    "start": 39.312,
+    "end": 39.649
+  },
+  {
+    "text": "Wie",
+    "start": 39.939,
+    "end": 40.078
+  },
+  {
+    "text": "das",
+    "start": 40.113,
+    "end": 40.229
+  },
+  {
+    "text": "funktioniert,",
+    "start": 40.275,
+    "end": 41.007
+  },
+  {
+    "text": "erfährst",
+    "start": 41.042,
+    "end": 41.402
+  },
+  {
+    "text": "du",
+    "start": 41.425,
+    "end": 41.483
+  },
+  {
+    "text": "in",
+    "start": 41.518,
+    "end": 41.576
+  },
+  {
+    "text": "der",
+    "start": 41.611,
+    "end": 41.692
+  },
+  {
+    "text": "verlinkten",
+    "start": 41.727,
+    "end": 42.168
+  },
+  {
+    "text": "Doku.",
+    "start": 42.214,
+    "end": 42.911
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "episodeId": "delfin",
+  "channelId": "wilde-typen",
+  "title": "Der Delfin – Der größte PR-Trick der Ozeane",
+  "language": "de-DE",
+  "outroSeconds": 3,
+  "assets": {
+    "jump": {"file":"images/documentary/delfin/broll/jump.mp4","broll":{"pixabay":110313}},
+    "face": {"file":"images/documentary/delfin/broll/face.mp4","broll":{"pixabay":30966}},
+    "blue": {"file":"images/documentary/delfin/broll/blue.mp4","broll":{"pixabay":30970}},
+    "underwater": {"file":"images/documentary/delfin/broll/underwater.mp4","broll":{"pixabay":149766}},
+    "pod": {"file":"images/documentary/delfin/broll/pod.mp4","broll":{"pixabay":74700}},
+    "top": {"file":"images/documentary/delfin/broll/top.mp4","broll":{"pixabay":349298}},
+    "puffer": {"file":"images/documentary/delfin/broll/puffer.mp4","broll":{"pixabay":270579}},
+    "reef": {"file":"images/documentary/delfin/broll/reef.mp4","broll":{"pixabay":28317}},
+    "shark": {"file":"images/documentary/delfin/broll/shark.mp4","broll":{"pixabay":182914}},
+    "ocean": {"file":"images/documentary/delfin/broll/ocean.mp4","broll":{"pixabay":24216}}
+  }
+}

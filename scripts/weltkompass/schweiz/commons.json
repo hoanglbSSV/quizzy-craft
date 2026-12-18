@@ -1,0 +1,152 @@
+[
+  {
+    "id": "villa-rose",
+    "titles": ["Villa Rose 5.jpg", "Villa Rose 2.jpg"],
+    "label": "Getarnter Bunker · Villa Rose (Gland)",
+    "brief": "Als Chalet getarnte Schweizer Festung an der Toblerone-Linie"
+  },
+  {
+    "id": "villa-rose-side",
+    "titles": ["Villa Rose 2.jpg", "Villa Rose 4.jpg"],
+    "label": "Aufgemalte Fenster · Tarnbunker",
+    "brief": "Tarnfassade mit aufgemalten Fenstern und Fensterläden"
+  },
+  {
+    "id": "artilleriewerk",
+    "titles": ["Artilleriewerk Naters 03.jpg", "Artilleriewerk Naters, Schweiz.jpg"],
+    "label": "Artilleriewerk Naters · Alpenfestung",
+    "brief": "Historisches Schweizer Artilleriewerk im Alpenraum"
+  },
+  {
+    "id": "simplon-fortress",
+    "titles": ["Naters VS - Simplon Fortress (28813078322).jpg"],
+    "label": "Festung Naters · Geschützstellung",
+    "brief": "Schwere Artillerie in einer Schweizer Gebirgsfestung"
+  },
+  {
+    "id": "bunker-galmwald",
+    "titles": ["Galmwald Bunker.jpg", "Galmwald Bunker 02.jpg"],
+    "label": "Getarnter Betonbunker · Galmwald",
+    "brief": "Unauffälliger Schweizer Bunker im Gelände"
+  },
+  {
+    "id": "bunker-wollishofen",
+    "titles": ["Bunker Wollishofen.JPG"],
+    "label": "Schutzanlage · Zürich-Wollishofen",
+    "brief": "Städtischer Bunker und Schutzraum in der Schweiz"
+  },
+  {
+    "id": "landwasser",
+    "titles": ["RhB Ge 4-4 II 614 Glacier Express on Landwasser Viaduct.jpg", "2022-08-22 Glacier-Express Landwasser Albulabahn CH.jpg"],
+    "label": "Glacier Express · Landwasserviadukt",
+    "brief": "Roter Zug auf dem Landwasserviadukt in Graubünden"
+  },
+  {
+    "id": "gotthard-pass",
+    "titles": ["Gotthardpass, Switzerland, 2021 1.jpg", "Gotthardpass, Switzerland, 2021 2.jpg"],
+    "label": "Gotthardpass · Herz der Alpen",
+    "brief": "Historische Passstraße über den Gotthard"
+  },
+  {
+    "id": "gotthard-tunnel",
+    "titles": ["Göschenen SBB - Gotthardtunnel (50087275233).jpg", "Goeschenen nordportal.jpg"],
+    "label": "Gotthardtunnel · Nordportal Göschenen",
+    "brief": "Tunnelportal direkt im massiven Alpenfels"
+  },
+  {
+    "id": "schoellenen",
+    "titles": ["Schöllenen Gorge (10823576175).jpg"],
+    "label": "Schöllenenschlucht · Alpenübergang",
+    "brief": "Brücken und Verkehrsachse durch eine tiefe Alpenschlucht"
+  },
+  {
+    "id": "watchmaker-jura",
+    "titles": ["Espace Horloger de la Vallée de Joux - 02.jpg", "Espace Horloger de la Vallée de Joux - 03.jpg"],
+    "label": "Uhrmacherkunst · Vallée de Joux",
+    "brief": "Präzisionsuhrmacherei im Schweizer Juragebirge"
+  },
+  {
+    "id": "geneva-jet",
+    "titles": ["Jet d eau geneve 2019.jpg", "Jet dEau with raimbow.jpg"],
+    "label": "Genf · Wiege der Schweizer Uhrenindustrie",
+    "brief": "Blick auf Genf und den Genfersee"
+  },
+  {
+    "id": "roche-basel",
+    "titles": ["Basel, de Roche Turm Bau 1+2 IMG 1617 2022-05-15 14.19.jpg"],
+    "label": "Pharmastandort Basel · Roche-Türme",
+    "brief": "Moderne Pharmaindustrie in Basel"
+  },
+  {
+    "id": "bahnhofstrasse",
+    "titles": ["Bahnhofstrasse, Zurich (Ank Kumar, Infosys) 11.jpg", "Bahnhofstrasse, Zurich (Ank Kumar, Infosys) 16.jpg"],
+    "label": "Bahnhofstrasse · Zürich",
+    "brief": "Einkaufs- und Finanzmeile im Herzen Zürichs"
+  },
+  {
+    "id": "grenze-konstanz",
+    "titles": ["Deutsch-Schweizer Grenze Konstanz - B 33n-4755.jpg", "Deutsch-Schweizer Grenze Konstanz - A 7-4760.jpg"],
+    "label": "Grenzübergang Konstanz · Einkaufstourismus",
+    "brief": "Deutsch-schweizerischer Grenzübergang bei Konstanz"
+  },
+  {
+    "id": "zollamt-grenze",
+    "titles": ["Zollamt Gailingen-Brücke in 2021.jpg"],
+    "label": "Zollgrenze · Deutschland – Schweiz",
+    "brief": "Grenzbrücke zwischen Deutschland und der Schweiz"
+  },
+  {
+    "id": "sbb-clock",
+    "titles": ["Double-sided Railway Station Clock at Brienz Railway Station SBB, Zentralbahn, Brünig line 2026.jpg"],
+    "label": "Schweizer Bahnhofsuhr · SBB-Takt",
+    "brief": "Legendäre Bahnhofsuhr mit roter Sekundenkelle"
+  },
+  {
+    "id": "sbb-train",
+    "titles": ["SBB Re 460 025 mit dem IR75 bei Tägerwilen (2019).jpg", "Bahnhof St-Saphorin mit Re 460 086 (2018).jpg"],
+    "label": "Schweizer Bundesbahnen (SBB)",
+    "brief": "SBB-Personenzug im Schweizer Taktfahrplan"
+  },
+  {
+    "id": "landsgemeinde",
+    "titles": ["Landsgemeinde Glarus, 2009.jpg", "Landsgemeinde Glarus (18956672849).jpg"],
+    "label": "Direkte Demokratie · Landsgemeinde Glarus",
+    "brief": "Bürger stimmen unter freiem Himmel über Gesetze ab"
+  },
+  {
+    "id": "stimmzettel",
+    "titles": ["Proporzabstimmung Schweiz 1918 Stimmzettel.JPG"],
+    "label": "Historischer Stimmzettel · Schweiz",
+    "brief": "Archivdokument einer Schweizer Volksabstimmung"
+  },
+  {
+    "id": "bundeshaus",
+    "titles": ["Bundeshaus in Bern 2022.jpg", "Bern Federal Palace Central Dome with Eiger 2019-10-16 18-28.jpg"],
+    "label": "Bundeshaus & Bundesplatz · Bern",
+    "brief": "Offener Bundesplatz direkt vor dem Schweizer Parlament"
+  },
+  {
+    "id": "basel-sbb",
+    "titles": ["Bahnhof Basel SBB (2025)-1.jpg", "Bahnhof Basel SBB (2025)-2.jpg"],
+    "label": "Bahnhof Basel SBB · Grenzgänger-Drehkreuz",
+    "brief": "Pendler-Knotenpunkt im Dreiländereck Basel"
+  },
+  {
+    "id": "zurich-limmat",
+    "titles": ["Grossmünster and Limmat River, Zurich, 20250330 1239 7931.jpg", "Zürich view Quaibrücke 20200702.jpg"],
+    "label": "Zürich · Wachsende Metropole",
+    "brief": "Dicht bebautes Stadtzentrum entlang der Limmat"
+  },
+  {
+    "id": "grindelwald-chalet",
+    "titles": ["Grindelwald, Switzerland - Chalets, Galcier and the Eiger - panoramio.jpg", "Zermatt Chalets.jpg"],
+    "label": "Schweizer Chalet vor der Eigernordwand",
+    "brief": "Traditionelles Schweizer Holzchalet vor den Alpen"
+  },
+  {
+    "id": "zermatt-chalets",
+    "titles": ["Zermatt Chalets.jpg"],
+    "label": "Walliser Chalets · Schweizer Alpen",
+    "brief": "Traditionelle dunkle Holzchalets in den Alpen"
+  }
+]

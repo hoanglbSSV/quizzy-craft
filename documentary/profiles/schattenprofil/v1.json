@@ -1,0 +1,238 @@
+{
+  "channelId": "schattenprofil",
+  "styleVersion": "v1",
+  "status": "Schattenprofil v1 (Editorial Film-Noir) – Phong cách báo chí/phim tài liệu Đức (ARTE/SPIEGEL): không lưới caro, không neon/glow, không bo góc SaaS. Dùng nền ảnh/B-roll thật + film grain + typography sắc cạnh.",
+  "stage": {
+    "width": 1920,
+    "height": 1080
+  },
+  "palette": {
+    "bg": "#0C0D0E",
+    "bgSoft": "#161719",
+    "ink": "#F2EFE9",
+    "muted": "#9A968E",
+    "accent": "#B91C1C",
+    "paper": "#EAE4D7",
+    "desk": "#111214",
+    "chipBg": "rgba(12,13,14,0.86)",
+    "captionBg": "rgba(12,13,14,0.78)",
+    "placeholder": "#1D1918",
+    "warn": "#B45309"
+  },
+  "type": {
+    "family": "Inter, 'Segoe UI', Arial, sans-serif",
+    "caption": {
+      "size": 42,
+      "weight": 600,
+      "line": 1.28,
+      "maxWidth": 1320
+    },
+    "chip": {
+      "size": 20,
+      "weight": 700,
+      "tracking": 0.16
+    },
+    "source": {
+      "size": 18,
+      "weight": 400
+    },
+    "kicker": {
+      "size": 24,
+      "weight": 700,
+      "tracking": 0.24
+    },
+    "title": {
+      "size": 100,
+      "weight": 800,
+      "line": 1.04
+    },
+    "subtitle": {
+      "size": 36,
+      "weight": 400
+    },
+    "tlDate": {
+      "size": 52,
+      "weight": 700,
+      "line": 1.1
+    },
+    "tlLabel": {
+      "size": 34,
+      "weight": 600
+    },
+    "tlText": {
+      "size": 26,
+      "weight": 400
+    },
+    "marker": {
+      "size": 28,
+      "weight": 700
+    }
+  },
+  "safe": {
+    "x": 96,
+    "y": 64
+  },
+  "timing": {
+    "leadIn": 0.25,
+    "outro": 1.4,
+    "fadeIn": 0.25,
+    "fadeOut": 1.0,
+    "defaultGapAfter": 0.45
+  },
+  "motions": {
+    "hold": {
+      "zoom": [1, 1],
+      "from": [0, 0],
+      "to": [0, 0],
+      "ease": "inOutSine"
+    },
+    "slow-push": {
+      "zoom": [1.0, 1.07],
+      "from": [0, 0],
+      "to": [0, 0],
+      "ease": "linear"
+    },
+    "slow-pull": {
+      "zoom": [1.07, 1.0],
+      "from": [0, 0],
+      "to": [0, 0],
+      "ease": "linear"
+    },
+    "drift-left": {
+      "zoom": [1.09, 1.11],
+      "from": [0.025, 0],
+      "to": [-0.025, 0],
+      "ease": "inOutSine"
+    },
+    "drift-right": {
+      "zoom": [1.09, 1.11],
+      "from": [-0.025, 0],
+      "to": [0.025, 0],
+      "ease": "inOutSine"
+    }
+  },
+  "transitions": {
+    "cut": {
+      "type": "cut"
+    },
+    "dissolve-soft": {
+      "type": "dissolve",
+      "duration": 0.55,
+      "ease": "inOutSine"
+    },
+    "dip-black": {
+      "type": "dip",
+      "duration": 0.85,
+      "ease": "inOutSine"
+    }
+  },
+  "kinds": {
+    "document": {
+      "margin": [150, 90],
+      "zoomStart": 0.12,
+      "zoomEnd": 0.55,
+      "maxZoom": 2.8,
+      "highlightDim": 0.42,
+      "scan": 0.2
+    },
+    "timeline": {
+      "maxItems": 6,
+      "revealSeconds": 0.5,
+      "lineRamp": 0.65
+    },
+    "chapter": {
+      "dimBackground": 0.72
+    },
+    "map": {
+      "routeWidth": 5,
+      "markerRadius": 12
+    }
+  },
+  "labels": {
+    "auto": {
+      "illustration": "Illustration",
+      "reconstruction": "Szenario"
+    },
+    "delay": 0.4,
+    "fadeIn": 0.4
+  },
+  "captions": {
+    "fade": 0.1,
+    "maxChars": 96
+  },
+  "look": {
+    "vignette": 0.34,
+    "editorial": true,
+    "sourceLabel": "Quelle"
+  },
+  "audio": {
+    "voiceVolume": 1,
+    "sfxVolume": 0.48,
+    "targetLufs": -16,
+    "musicPresets": {
+      "channel-default": {
+        "volume": 0.18,
+        "fadeIn": 1.2,
+        "fadeOut": 2.5,
+        "filter": "highpass=f=45"
+      }
+    },
+    "tracks": {},
+    "duck": {
+      "threshold": 0.04,
+      "ratio": 3.4,
+      "attack": 22,
+      "release": 650
+    },
+    "sfxMinGap": 1.2
+  },
+  "sfx": {
+    "soft-whoosh": {
+      "gain": 0.9,
+      "steps": [
+        {
+          "noise": {
+            "d": 0.65,
+            "gain": 0.14,
+            "f": 260,
+            "to": 1900,
+            "q": 0.8,
+            "rise": 0.4
+          }
+        }
+      ]
+    },
+    "ping": {
+      "gain": 0.85,
+      "steps": [
+        {
+          "tone": {
+            "f": 880,
+            "d": 0.07,
+            "gain": 0.09
+          }
+        },
+        {
+          "tone": {
+            "at": 0.06,
+            "f": 1320,
+            "d": 0.11,
+            "gain": 0.08
+          }
+        }
+      ]
+    },
+    "pulse": {
+      "gain": 0.95,
+      "steps": [
+        {
+          "tone": {
+            "f": 68,
+            "d": 0.28,
+            "gain": 0.22
+          }
+        }
+      ]
+    }
+  }
+}

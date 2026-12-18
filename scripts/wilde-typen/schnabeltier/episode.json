@@ -1,0 +1,15 @@
+{
+  "episodeId": "schnabeltier",
+  "channelId": "wilde-typen",
+  "title": "Das Schnabeltier – Der größte Glitch der Natur",
+  "language": "de-DE",
+  "assets": {
+    "duck": {"file":"images/documentary/schnabeltier/broll/duck.mp4","broll":{"pixabay":50958}},
+    "beaver": {"file":"images/documentary/schnabeltier/broll/beaver.mp4","broll":{"pixabay":65595}},
+    "otter": {"file":"images/documentary/schnabeltier/broll/otter.mp4","broll":{"pixabay":251835}},
+    "creek": {"file":"images/documentary/schnabeltier/broll/creek.mp4","broll":{"pixabay":152484}},
+    "worm": {"file":"images/documentary/schnabeltier/broll/worm.mp4","broll":{"pixabay":27622}},
+    "crayfish": {"file":"images/documentary/schnabeltier/broll/crayfish.mp4","broll":{"pixabay":180941}},
+    "neon": {"file":"images/documentary/schnabeltier/broll/neon.mp4","broll":{"pixabay":13100}}
+  }
+}

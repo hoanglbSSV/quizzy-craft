@@ -1,0 +1,98 @@
+<!doctype html>
+<!-- Wilde Typen · Der Quokka · thumbnail Shorts 1080×1920 (công thức: ../../thumbnail-formula.md)
+     Ảnh chính: Quokka smiling with leaf – K-Nyaka (Pixabay 3618442)
+     Huy hiệu: Quokka and Joey – JamesHenstridge (Wikimedia Commons, CC BY-SA 4.0)
+     Chụp: node tools/thumbnail.mjs scripts/wilde-typen/quokka/thumbnail/thumb-a.html --size=1080x1920 -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Wilde Typen · Der Quokka – Wirft sein Baby weg?!</title>
+  <link rel="stylesheet" href="../../graphics/short-cover.css">
+  <style>
+    body {
+      --position: 53% 12%;
+      --brightness: 1.12;
+      --line-one: 158px;
+      --line-two: 206px;
+      --badge-size: 84px;
+      background: #231c13;
+    }
+    .photo {
+      transform: translateY(118px) scale(1.18);
+      transform-origin: 53% 35%;
+      filter: brightness(1.12) contrast(1.11) saturate(1.18);
+    }
+    .shade {
+      background:
+        linear-gradient(180deg, rgba(14, 11, 8, .82) 0%, rgba(16, 12, 8, .36) 24%, transparent 42%, rgba(14, 11, 8, .12) 72%, rgba(12, 9, 6, .84) 100%),
+        radial-gradient(ellipse at 52% 58%, transparent 36%, rgba(14, 10, 6, .34) 100%);
+    }
+    .headline {
+      inset: 148px 32px auto;
+      line-height: 1.01;
+      letter-spacing: .03em;
+    }
+    .headline span {
+      -webkit-text-stroke: 18px black;
+      text-shadow: 0 12px #000, 0 22px 44px #000c;
+    }
+    .headline span + span {
+      margin-top: 18px;
+      color: #ffd600;
+      font-size: var(--line-two);
+    }
+    .badge {
+      top: 1418px;
+      left: 56px;
+      padding: 16px 40px 16px 16px;
+      gap: 24px;
+      background: rgba(16, 13, 10, .93);
+      border: 3px solid rgba(255, 214, 0, .32);
+    }
+    .badge-ic {
+      position: relative;
+      width: 174px;
+      height: 174px;
+      border-radius: 50%;
+      border: 7px solid #ffd600;
+      background: url('../../../../images/documentary/quokka/commons/mother_joey.jpg') 60% 42% / cover no-repeat;
+      flex: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .55);
+    }
+    .badge-ic::after {
+      content: '!';
+      position: absolute;
+      right: -10px;
+      bottom: -8px;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: #e8401c;
+      border: 5px solid #100d0a;
+      color: #fff;
+      font: 400 44px/54px Anton, Impact, sans-serif;
+      text-align: center;
+      box-sizing: border-box;
+    }
+    .badge-copy span:first-child {
+      font-size: 56px;
+      color: #ffffff;
+      letter-spacing: .015em;
+    }
+    .badge-copy span + span {
+      margin-top: 4px;
+      font-size: 86px;
+      color: #ffd600;
+    }
+  </style>
+</head>
+<body>
+  <img class="photo" src="../../../../images/documentary/quokka/commons/smile_leaf.jpg" alt="Quokka lächelt freundlich mit einem grünen Blatt in die Kamera">
+  <div class="shade"></div>
+  <h1 class="headline"><span>WIRFT SEIN</span><span>BABY WEG?!</span></h1>
+  <div class="badge">
+    <div class="badge-ic" aria-hidden="true"></div>
+    <div class="badge-copy"><span>BEI GEFAHR?</span><span>BEUTEL AUF!</span></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<!-- Wilde Typen · Honigdachs · thumbnail Shorts 1080×1920 (công thức: ../../thumbnail-formula.md)
+     Ảnh: "Ratel (Mellivora capensis)" – Bernard DUPONT, CC BY-SA 2.0 (Commons) · Rắn: Pixabay video 173139 (FestiMania)
+     Chụp: node tools/thumbnail.mjs scripts/wilde-typen/honigdachs/thumbnail/thumb-a.html --size=1080x1920 -->
+<html lang="de"><head><meta charset="utf-8"><style>
+  @font-face { font-family: Anton; src: url('../../../../fonts/kinetic-editorial/anton-latin.woff2') format('woff2'); }
+  :root { --img: url('../../../../images/documentary/honigdachs/commons/p-boss.jpg'); --hx: 62%; --hy: 52%; }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0d0b08; }
+  .ph { position: absolute; inset: 0; background: var(--img) var(--bx, 66%) var(--by, 40%) / var(--bs, auto 2250px) no-repeat; }
+  .blur { filter: blur(14px) brightness(.78) saturate(1.05); transform: scale(1.04); }
+  .sharp { -webkit-mask-image: radial-gradient(ellipse 62% 40% at var(--hx) var(--hy), #000 55%, transparent 100%); filter: contrast(1.08) saturate(1.1); }
+  .lift { filter: brightness(1.22) contrast(1.1) saturate(1.1); -webkit-mask-image: radial-gradient(ellipse 17% 9% at 70% 49%, #000 30%, transparent 100%); }
+  .shade { position: absolute; inset: 0; background:
+      linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.15) 34%, transparent 50%, transparent 72%, rgba(0,0,0,.55) 100%); }
+  .title { position: absolute; left: 50px; right: 50px; top: 300px; text-align: center; font: 400 228px/1.04 Anton, Impact, sans-serif; text-transform: uppercase; }
+  .title span { display: block; -webkit-text-stroke: 22px #000; paint-order: stroke fill; text-shadow: 0 16px 0 #000, 0 26px 50px rgba(0,0,0,.75); }
+  .y { color: #FFD600; } .w { color: #fff; font-size: .74em; margin-top: 30px; }
+  .badge { position: absolute; left: 60px; top: 1380px; display: flex; align-items: center; gap: 26px; padding: 18px 40px 18px 18px; border-radius: 150px;
+      background: rgba(10,8,6,.86); box-shadow: 0 16px 50px rgba(0,0,0,.6); }
+  .badge .ic { position: relative; width: 210px; height: 210px; border-radius: 50%; border: 8px solid #FFD600; background: url('cobra.jpg') center / cover; box-sizing: border-box; }
+  .badge .ic::after { content: '✕'; position: absolute; right: -14px; bottom: -10px; width: 74px; height: 74px; border-radius: 50%; background: #E8401C; border: 6px solid #0a0806;
+      color: #fff; font: 700 44px/62px Arial, sans-serif; text-align: center; box-sizing: border-box; }
+  .badge b { display: block; font: 400 74px/1 Anton, Impact, sans-serif; color: #fff; }
+  .badge b + b { font-size: 112px; color: #FFD600; margin-top: 4px; }
+</style></head><body>
+  <div class="ph blur"></div>
+  <div class="ph sharp"></div>
+  <div class="ph lift"></div>
+  <div class="shade"></div>
+  <div class="title"><span class="y">Endgegner</span><span class="w">der Natur!</span></div>
+  <div class="badge"><div class="ic"></div><div><b>KOBRA-GIFT?</b><b>EGAL!</b></div></div>
+</body></html>

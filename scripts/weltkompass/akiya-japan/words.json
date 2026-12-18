@@ -1,0 +1,737 @@
+[
+  {
+    "text": "In",
+    "start": 0,
+    "end": 0.139
+  },
+  {
+    "text": "deutschen",
+    "start": 0.197,
+    "end": 0.522
+  },
+  {
+    "text": "Großstädten",
+    "start": 0.569,
+    "end": 1.161
+  },
+  {
+    "text": "ist",
+    "start": 1.231,
+    "end": 1.347
+  },
+  {
+    "text": "bezahlbarer",
+    "start": 1.405,
+    "end": 2.02
+  },
+  {
+    "text": "Wohnraum",
+    "start": 2.055,
+    "end": 2.438
+  },
+  {
+    "text": "knapp.",
+    "start": 2.508,
+    "end": 3.007
+  },
+  {
+    "text": "In",
+    "start": 3.402,
+    "end": 3.529
+  },
+  {
+    "text": "Japan",
+    "start": 3.587,
+    "end": 3.982
+  },
+  {
+    "text": "standen",
+    "start": 4.029,
+    "end": 4.354
+  },
+  {
+    "text": "neun",
+    "start": 4.47,
+    "end": 4.714
+  },
+  {
+    "text": "Millionen",
+    "start": 4.772,
+    "end": 5.178
+  },
+  {
+    "text": "Wohnungen",
+    "start": 5.236,
+    "end": 5.677
+  },
+  {
+    "text": "und",
+    "start": 5.759,
+    "end": 5.863
+  },
+  {
+    "text": "Häuser",
+    "start": 5.944,
+    "end": 6.235
+  },
+  {
+    "text": "leer.",
+    "start": 6.281,
+    "end": 6.699
+  },
+  {
+    "text": "Das",
+    "start": 7.152,
+    "end": 7.326
+  },
+  {
+    "text": "ist",
+    "start": 7.396,
+    "end": 7.523
+  },
+  {
+    "text": "fast",
+    "start": 7.581,
+    "end": 7.814
+  },
+  {
+    "text": "jede",
+    "start": 7.93,
+    "end": 8.185
+  },
+  {
+    "text": "siebte",
+    "start": 8.243,
+    "end": 8.522
+  },
+  {
+    "text": "Wohneinheit.",
+    "start": 8.568,
+    "end": 9.451
+  },
+  {
+    "text": "Auf",
+    "start": 9.729,
+    "end": 9.868
+  },
+  {
+    "text": "Japanisch",
+    "start": 9.938,
+    "end": 10.414
+  },
+  {
+    "text": "nennt",
+    "start": 10.472,
+    "end": 10.623
+  },
+  {
+    "text": "man",
+    "start": 10.67,
+    "end": 10.786
+  },
+  {
+    "text": "leerstehende",
+    "start": 10.855,
+    "end": 11.378
+  },
+  {
+    "text": "Häuser",
+    "start": 11.436,
+    "end": 11.784
+  },
+  {
+    "text": "Akiya.",
+    "start": 11.958,
+    "end": 12.713
+  },
+  {
+    "text": "In",
+    "start": 13.235,
+    "end": 13.351
+  },
+  {
+    "text": "der",
+    "start": 13.386,
+    "end": 13.468
+  },
+  {
+    "text": "Statistik",
+    "start": 13.502,
+    "end": 14.048
+  },
+  {
+    "text": "zählen",
+    "start": 14.106,
+    "end": 14.35
+  },
+  {
+    "text": "auch",
+    "start": 14.408,
+    "end": 14.513
+  },
+  {
+    "text": "freie",
+    "start": 14.547,
+    "end": 14.838
+  },
+  {
+    "text": "Mietwohnungen",
+    "start": 14.896,
+    "end": 15.534
+  },
+  {
+    "text": "und",
+    "start": 15.615,
+    "end": 15.72
+  },
+  {
+    "text": "Zweitwohnsitze",
+    "start": 15.766,
+    "end": 16.451
+  },
+  {
+    "text": "mit.",
+    "start": 16.498,
+    "end": 16.881
+  },
+  {
+    "text": "Im",
+    "start": 17.218,
+    "end": 17.345
+  },
+  {
+    "text": "Großraum",
+    "start": 17.403,
+    "end": 17.81
+  },
+  {
+    "text": "Tokio",
+    "start": 17.868,
+    "end": 18.379
+  },
+  {
+    "text": "lebten",
+    "start": 18.495,
+    "end": 18.831
+  },
+  {
+    "text": "bei",
+    "start": 18.878,
+    "end": 18.959
+  },
+  {
+    "text": "der",
+    "start": 18.994,
+    "end": 19.075
+  },
+  {
+    "text": "Volkszählung",
+    "start": 19.133,
+    "end": 19.783
+  },
+  {
+    "text": "rund",
+    "start": 19.842,
+    "end": 20.004
+  },
+  {
+    "text": "siebenunddreißig",
+    "start": 20.074,
+    "end": 20.91
+  },
+  {
+    "text": "Millionen",
+    "start": 20.956,
+    "end": 21.374
+  },
+  {
+    "text": "Menschen.",
+    "start": 21.432,
+    "end": 21.989
+  },
+  {
+    "text": "Das",
+    "start": 22.198,
+    "end": 22.361
+  },
+  {
+    "text": "ist",
+    "start": 22.407,
+    "end": 22.512
+  },
+  {
+    "text": "fast",
+    "start": 22.547,
+    "end": 22.744
+  },
+  {
+    "text": "halb",
+    "start": 22.802,
+    "end": 22.988
+  },
+  {
+    "text": "Deutschland.",
+    "start": 23.057,
+    "end": 23.777
+  },
+  {
+    "text": "Viele",
+    "start": 24.021,
+    "end": 24.358
+  },
+  {
+    "text": "ländliche",
+    "start": 24.416,
+    "end": 24.799
+  },
+  {
+    "text": "Regionen",
+    "start": 24.845,
+    "end": 25.298
+  },
+  {
+    "text": "verlieren",
+    "start": 25.368,
+    "end": 25.774
+  },
+  {
+    "text": "dagegen",
+    "start": 25.809,
+    "end": 26.134
+  },
+  {
+    "text": "Einwohner.",
+    "start": 26.204,
+    "end": 26.9
+  },
+  {
+    "text": "Ein",
+    "start": 27.179,
+    "end": 27.318
+  },
+  {
+    "text": "Schnäppchen?",
+    "start": 27.353,
+    "end": 28.003
+  },
+  {
+    "text": "In",
+    "start": 28.282,
+    "end": 28.433
+  },
+  {
+    "text": "Okutama",
+    "start": 28.491,
+    "end": 29.095
+  },
+  {
+    "text": "vermittelt",
+    "start": 29.153,
+    "end": 29.559
+  },
+  {
+    "text": "die",
+    "start": 29.582,
+    "end": 29.652
+  },
+  {
+    "text": "Gemeinde",
+    "start": 29.687,
+    "end": 30.081
+  },
+  {
+    "text": "leerstehende",
+    "start": 30.151,
+    "end": 30.697
+  },
+  {
+    "text": "Häuser",
+    "start": 30.755,
+    "end": 31.068
+  },
+  {
+    "text": "sogar",
+    "start": 31.103,
+    "end": 31.393
+  },
+  {
+    "text": "für",
+    "start": 31.451,
+    "end": 31.637
+  },
+  {
+    "text": "null",
+    "start": 31.707,
+    "end": 31.974
+  },
+  {
+    "text": "Yen.",
+    "start": 32.043,
+    "end": 32.508
+  },
+  {
+    "text": "Der",
+    "start": 32.903,
+    "end": 33.054
+  },
+  {
+    "text": "Haken:",
+    "start": 33.1,
+    "end": 33.68
+  },
+  {
+    "text": "Ein",
+    "start": 33.959,
+    "end": 34.122
+  },
+  {
+    "text": "kostenloses",
+    "start": 34.215,
+    "end": 34.865
+  },
+  {
+    "text": "Haus",
+    "start": 34.923,
+    "end": 35.143
+  },
+  {
+    "text": "kann",
+    "start": 35.225,
+    "end": 35.364
+  },
+  {
+    "text": "trotzdem",
+    "start": 35.422,
+    "end": 35.875
+  },
+  {
+    "text": "teuer",
+    "start": 35.933,
+    "end": 36.188
+  },
+  {
+    "text": "werden.",
+    "start": 36.235,
+    "end": 36.687
+  },
+  {
+    "text": "Wer",
+    "start": 37.024,
+    "end": 37.198
+  },
+  {
+    "text": "ein",
+    "start": 37.245,
+    "end": 37.338
+  },
+  {
+    "text": "altes",
+    "start": 37.407,
+    "end": 37.686
+  },
+  {
+    "text": "Holzhaus",
+    "start": 37.744,
+    "end": 38.162
+  },
+  {
+    "text": "erbt,",
+    "start": 38.243,
+    "end": 38.626
+  },
+  {
+    "text": "muss",
+    "start": 38.673,
+    "end": 38.87
+  },
+  {
+    "text": "womöglich",
+    "start": 38.928,
+    "end": 39.393
+  },
+  {
+    "text": "viel",
+    "start": 39.462,
+    "end": 39.671
+  },
+  {
+    "text": "Geld",
+    "start": 39.741,
+    "end": 39.95
+  },
+  {
+    "text": "für",
+    "start": 39.985,
+    "end": 40.101
+  },
+  {
+    "text": "die",
+    "start": 40.124,
+    "end": 40.194
+  },
+  {
+    "text": "Sanierung",
+    "start": 40.229,
+    "end": 40.739
+  },
+  {
+    "text": "oder",
+    "start": 40.832,
+    "end": 41.03
+  },
+  {
+    "text": "den",
+    "start": 41.064,
+    "end": 41.169
+  },
+  {
+    "text": "Abriss",
+    "start": 41.227,
+    "end": 41.541
+  },
+  {
+    "text": "ausgeben.",
+    "start": 41.61,
+    "end": 42.214
+  },
+  {
+    "text": "Und",
+    "start": 42.551,
+    "end": 42.69
+  },
+  {
+    "text": "auf",
+    "start": 42.737,
+    "end": 42.818
+  },
+  {
+    "text": "dem",
+    "start": 42.864,
+    "end": 42.98
+  },
+  {
+    "text": "Land",
+    "start": 43.038,
+    "end": 43.247
+  },
+  {
+    "text": "fehlen",
+    "start": 43.317,
+    "end": 43.549
+  },
+  {
+    "text": "oft",
+    "start": 43.642,
+    "end": 43.898
+  },
+  {
+    "text": "Käufer.",
+    "start": 43.967,
+    "end": 44.606
+  },
+  {
+    "text": "Fast",
+    "start": 44.942,
+    "end": 45.233
+  },
+  {
+    "text": "jeder",
+    "start": 45.326,
+    "end": 45.616
+  },
+  {
+    "text": "dritte",
+    "start": 45.662,
+    "end": 45.964
+  },
+  {
+    "text": "Mensch",
+    "start": 46.011,
+    "end": 46.231
+  },
+  {
+    "text": "in",
+    "start": 46.278,
+    "end": 46.336
+  },
+  {
+    "text": "Japan",
+    "start": 46.394,
+    "end": 46.8
+  },
+  {
+    "text": "ist",
+    "start": 46.858,
+    "end": 46.997
+  },
+  {
+    "text": "mindestens",
+    "start": 47.09,
+    "end": 47.601
+  },
+  {
+    "text": "fünfundsechzig.",
+    "start": 47.659,
+    "end": 48.716
+  },
+  {
+    "text": "Wo",
+    "start": 49.052,
+    "end": 49.203
+  },
+  {
+    "text": "junge",
+    "start": 49.261,
+    "end": 49.447
+  },
+  {
+    "text": "Leute",
+    "start": 49.494,
+    "end": 49.737
+  },
+  {
+    "text": "wegziehen,",
+    "start": 49.784,
+    "end": 50.329
+  },
+  {
+    "text": "bleiben",
+    "start": 50.376,
+    "end": 50.701
+  },
+  {
+    "text": "ältere",
+    "start": 50.759,
+    "end": 51.084
+  },
+  {
+    "text": "Bewohner",
+    "start": 51.131,
+    "end": 51.583
+  },
+  {
+    "text": "und",
+    "start": 51.758,
+    "end": 51.92
+  },
+  {
+    "text": "immer",
+    "start": 52.013,
+    "end": 52.245
+  },
+  {
+    "text": "mehr",
+    "start": 52.303,
+    "end": 52.466
+  },
+  {
+    "text": "leere",
+    "start": 52.524,
+    "end": 52.779
+  },
+  {
+    "text": "Häuser",
+    "start": 52.837,
+    "end": 53.127
+  },
+  {
+    "text": "zurück.",
+    "start": 53.174,
+    "end": 53.708
+  },
+  {
+    "text": "Hightech-Metropole",
+    "start": 53.987,
+    "end": 54.95
+  },
+  {
+    "text": "hier,",
+    "start": 54.997,
+    "end": 55.403
+  },
+  {
+    "text": "leerstehende",
+    "start": 55.612,
+    "end": 56.192
+  },
+  {
+    "text": "Holzhäuser",
+    "start": 56.251,
+    "end": 56.785
+  },
+  {
+    "text": "dort.",
+    "start": 56.831,
+    "end": 57.272
+  },
+  {
+    "text": "Würdest",
+    "start": 57.667,
+    "end": 58.015
+  },
+  {
+    "text": "du",
+    "start": 58.038,
+    "end": 58.097
+  },
+  {
+    "text": "für",
+    "start": 58.166,
+    "end": 58.329
+  },
+  {
+    "text": "null",
+    "start": 58.387,
+    "end": 58.619
+  },
+  {
+    "text": "Yen",
+    "start": 58.7,
+    "end": 58.886
+  },
+  {
+    "text": "einziehen?",
+    "start": 58.967,
+    "end": 59.583
+  },
+  {
+    "text": "Die",
+    "start": 59.826,
+    "end": 59.966
+  },
+  {
+    "text": "ganze",
+    "start": 60.035,
+    "end": 60.372
+  },
+  {
+    "text": "Japan-Doku",
+    "start": 60.43,
+    "end": 61.115
+  },
+  {
+    "text": "findest",
+    "start": 61.185,
+    "end": 61.475
+  },
+  {
+    "text": "du",
+    "start": 61.498,
+    "end": 61.556
+  },
+  {
+    "text": "im",
+    "start": 61.603,
+    "end": 61.661
+  },
+  {
+    "text": "verlinkten",
+    "start": 61.719,
+    "end": 62.125
+  },
+  {
+    "text": "Video.",
+    "start": 62.172,
+    "end": 62.88
+  }
+]

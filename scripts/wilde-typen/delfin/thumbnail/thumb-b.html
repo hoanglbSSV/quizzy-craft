@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Wilde Typen · Der Delfin · Ein Pfiff, ein Name</title>
+  <link rel="stylesheet" href="../../schnabeltier/thumbnail/thumb.css">
+  <style>
+    :root {
+      --photo: url('../../../../images/documentary/delfin/commons/blue-noaa.jpg');
+      --photo-height: 2270px;
+      --crop-x: -250px;
+      --crop-y: -165px;
+      --subject-x: 63%;
+      --subject-y: 57%;
+      --eye-x: 66%;
+      --eye-y: 58%;
+      --headline-size: 151px;
+      --accent-size: 183px;
+    }
+    .badge-photo { background: url('../../../../images/documentary/delfin/commons/puffer-inflated.jpg') 70% 47% / 153%; }
+    .badge-photo::after { content: '?'; background: #1d5364; }
+    .badge span { text-transform: uppercase; }
+  </style>
+</head>
+<body>
+  <div class="photo blur"></div>
+  <div class="photo sharp"></div>
+  <div class="photo lift"></div>
+  <div class="shade"></div>
+  <h1 class="headline"><span>Ein Pfiff</span><span class="accent">ein Name</span></h1>
+  <div class="badge"><div class="badge-photo"></div><div><span>Kugelfisch?</span><span class="answer">Party?</span></div></div>
+</body>
+</html>

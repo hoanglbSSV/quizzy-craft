@@ -1,6 +1,6 @@
 ---
 name: make-promo-motion
-description: Làm video motion graphic giới thiệu/quảng cáo sản phẩm, TVC quảng cáo 15–60s và launch video (thường tiếng Việt, ngang 1920×1080 và/hoặc dọc 9:16, 30fps, 15s đến vài phút) bằng HTML + GSAP: nhiều cảnh, lời đọc VO bám timeline, nhạc dựng khớp phách, token màu theo nhận diện thương hiệu. Dùng khi người dùng có brief khách hàng/sản phẩm (logo, packshot, kịch bản VO) và muốn video quảng cáo hoặc launch video. Mẫu: XLINK HRM (4:50) và MobiWifi 5G (30s).
+description: 'Làm video motion graphic giới thiệu/quảng cáo sản phẩm, TVC quảng cáo 15–60s và launch video (thường tiếng Việt, ngang 1920×1080 và/hoặc dọc 9:16, 30fps, 15s đến vài phút) bằng HTML + GSAP: nhiều cảnh, lời đọc VO bám timeline, nhạc dựng khớp phách, token màu theo nhận diện thương hiệu. Dùng khi người dùng có brief khách hàng/sản phẩm (logo, packshot, kịch bản VO) và muốn video quảng cáo hoặc launch video. Mẫu: XLINK HRM (4:50) và MobiWifi 5G (30s).'
 argument-hint: <brief sản phẩm + kịch bản VO + logo/packshot + thời lượng>
 ---
 

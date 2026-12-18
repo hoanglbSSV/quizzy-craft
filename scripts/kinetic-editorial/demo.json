@@ -1,0 +1,57 @@
+{
+  "title": "The Hidden Cost of Fast Food",
+  "language": "en",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "illustrations": "images/kinetic-editorial/illustrations.svg",
+  "palette": {
+    "bg-cream": "#FFF8F0",
+    "accent-red": "#E63946",
+    "accent-yellow": "#FFB703",
+    "primary-navy": "#1D3557",
+    "accent-teal": "#2A9D8F"
+  },
+  "scenes": [
+    {
+      "id": "01-hook",
+      "start": 0,
+      "duration": 7,
+      "voice": {
+        "file": "audio/kinetic-editorial/vo-01.wav",
+        "delay": 0.32,
+        "text": "Every single day, over eighty million people eat fast food."
+      }
+    },
+    {
+      "id": "02-context",
+      "start": 7,
+      "duration": 7,
+      "voice": {
+        "file": "audio/kinetic-editorial/vo-02.wav",
+        "delay": 0.32,
+        "text": "It’s cheap, it’s fast, and it’s engineered to make your brain beg for more."
+      }
+    },
+    {
+      "id": "03-key-fact",
+      "start": 14,
+      "duration": 8,
+      "voice": {
+        "file": "audio/kinetic-editorial/vo-03.wav",
+        "delay": 0.32,
+        "text": "One average combo meal packs over twelve hundred calories in less than ten minutes."
+      }
+    },
+    {
+      "id": "04-takeaway",
+      "start": 22,
+      "duration": 8,
+      "voice": {
+        "file": "audio/kinetic-editorial/vo-04.wav",
+        "delay": 0.32,
+        "text": "Behind that first crispy bite lies ultra-processed sugar, trans fats, and massive doses of sodium."
+      }
+    }
+  ]
+}

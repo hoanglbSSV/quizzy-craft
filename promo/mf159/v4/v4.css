@@ -1,0 +1,204 @@
+:root {
+  --blue-light: #349fe9;
+  --blue-mid: #245bcf;
+  --blue-deep: #142b88;
+  --red: #ed1c24;
+  --red-button: linear-gradient(180deg, #f3242c, #d9101c);
+}
+
+/* Ombré sáng–đậm chung cho mọi cảnh. */
+.brandBackdrop {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 64% 69% at 3% -10%, #52c3f189, transparent 86%),
+    radial-gradient(ellipse 43% 38% at 102% 0%, #16479794, transparent 86%),
+    linear-gradient(125deg, var(--blue-light) 0%, var(--blue-mid) 44%, #254dbd 62%, var(--blue-deep) 100%);
+}
+#brandGlow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 54% 63% at 40% 34%, #6ecaff52, transparent 86%);
+  opacity: 0;
+}
+.brandTrails {
+  position: absolute;
+  inset: 855px -160px -290px -150px;
+  transform: rotate(-4deg);
+  pointer-events: none;
+  opacity: .6;
+  mask-image: linear-gradient(90deg, transparent 0%, black 21%, black 69%, transparent 100%);
+}
+.brandTrails i {
+  position: absolute;
+  inset: 0;
+  border: 1px solid transparent;
+  border-top: 2px solid #80e2ff;
+  border-radius: 50%;
+  box-shadow: 0 -6px 22px -17px #7cf2ff;
+}
+.brandTrails i:nth-child(2) { top: 26px; opacity: .48; }
+.brandTrails i:nth-child(3) { top: 58px; opacity: .31; }
+#logo, #endLogo { filter: drop-shadow(0 3px 5px #102357a8); }
+#logo { top: 46px; }
+#grain { opacity: .025; }
+.scene .h, .hq { text-shadow: 0 3px 14px #10255b80; }
+.scene .h em, .hq em { text-shadow: none; }
+#scShip .set, #scShop .set, #scStud .set { opacity: .38; }
+
+/* Hook Video 2, nhãn pin cạn Video 1. */
+.colBg { background: linear-gradient(180deg, #297fd828, #102d9a35); }
+#col1 .colBg { background: linear-gradient(180deg, #72c9ff1f, #204bb415); }
+#col1, #col2 { border-left: 2px solid #e0f2ff33; }
+.zeroMb {
+  position: absolute;
+  left: 50%;
+  top: 337px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  white-space: nowrap;
+  padding: 10px 23px 11px;
+  font-size: 33px;
+  font-weight: 800;
+  line-height: 1.1;
+  border-radius: 999px;
+  background: var(--red-button);
+  color: #fff;
+  box-shadow: 0 12px 26px #65112564;
+  visibility: hidden;
+}
+.lowBattery {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  border: 3px solid #fff;
+  border-radius: 6px;
+}
+.lowBattery::before { content: ""; position: absolute; inset: 3px auto 3px 3px; width: 6px; border-radius: 1px; background: #fff; }
+.lowBattery::after { content: ""; position: absolute; right: -8px; top: 4px; width: 4px; height: 10px; border-radius: 0 2px 2px 0; background: #fff; }
+
+/* SIM MF159, thẻ đỏ và dải thông điệp của Video 1. */
+#solLabel { left: 960px; top: 108px; }
+#sim { top: 210px; }
+#solMf {
+  top: 565px;
+  font-size: 178px;
+  padding: 16px 64px 24px;
+  background: var(--red-button);
+  color: #fff;
+  box-shadow: 0 28px 60px #11295b80, inset 0 -8px #7c101459;
+}
+.offerRibbon {
+  position: absolute;
+  left: 960px;
+  top: 846px;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 14px 34px 14px 15px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 44px;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 22px 40px #0b246d6b;
+}
+.offerRibbon i {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--red);
+  color: #fff;
+  font-size: 36px;
+  font-style: normal;
+}
+
+/* Hai vùng hình sáng / quyền lợi xanh, chia chéo và đổi phía theo footage Video 1. */
+.dataFootage, .dataFootage video { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+.dataFootage { visibility: hidden; }
+.dataFootage video { filter: saturate(.94); }
+#dataRide { clip-path: polygon(0 0, 62% 0, 54% 100%, 0 100%); }
+#dataStudy { clip-path: polygon(46% 0, 100% 0, 100% 100%, 38% 100%); }
+#dataStudy::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 330px;
+  background: radial-gradient(ellipse 42% 100% at 97% 0%, #122968e0, transparent 100%);
+}
+.miniMap { position: absolute; top: 125px; left: 685px; width: 295px; transform: rotate(-4deg); filter: drop-shadow(0 8px 15px #16396444); }
+.miniMap svg { display: block; width: 100%; }
+.miniMap b { position: absolute; right: 9px; top: 9px; border-radius: 7px; padding: 5px 11px; background: #143fad; font-size: 19px; }
+#dataPanel {
+  background:
+    radial-gradient(ellipse 35% 55% at var(--panel-light, 72%) 34%, #53adff68, transparent 83%),
+    linear-gradient(160deg, #3babea, #285fce 48%, #132e93 100%);
+}
+#dataContent { position: absolute; left: 0; top: 0; width: 760px; height: 1080px; text-align: center; }
+.dataSim { position: absolute; top: 158px; left: 245px; width: 270px; filter: drop-shadow(0 14px 20px #10275f8f); }
+#dataBig { top: 355px; left: 0; right: 0; font-size: 224px; }
+#dataBig small { font-size: 112px; }
+.dataMonth { position: absolute; top: 595px; left: 0; right: 0; font-size: 44px; font-weight: 800; letter-spacing: .11em; }
+.dataDay, .dataCaption {
+  position: absolute;
+  left: 50%;
+  top: 673px;
+  transform: translateX(-50%);
+  padding: 12px 33px 14px;
+  border-radius: 999px;
+  background: var(--red-button);
+  font-size: 62px;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 18px 30px #0b23615f;
+}
+.dataCaption { top: 805px; background: #fff; color: #153c98; font-size: 36px; padding: 12px 26px; }
+
+/* Gọi miễn phí và giá theo bố cục Video 1. */
+#confirmedShop { position: absolute; left: 3px; bottom: 0; width: 1430px; height: auto; }
+.callDemo {
+  position: absolute;
+  left: 885px;
+  top: 232px;
+  width: 310px;
+  height: 584px;
+  overflow: hidden;
+  border: 10px solid #0b1c3f;
+  border-radius: 46px;
+  background: linear-gradient(150deg, #438fe3, #083e9c);
+  box-shadow: 0 22px 55px #0c236987;
+  text-align: center;
+}
+.demoShade { position: absolute; inset: 0; background: linear-gradient(150deg, #627188, #293345); }
+.callDemo small, .callDemo b { position: relative; display: block; font-size: 30px; }
+.callDemo small { margin: 66px 0 9px; color: #e8f3ff; font-size: 22px; letter-spacing: .07em; }
+.demoAvatar { position: relative; margin: 62px auto 0; width: 112px; height: 112px; border-radius: 50%; padding: 24px; background: #ffffff3d; }
+.demoAvatar svg { width: 100%; fill: #fff; }
+.freeTag { position: absolute; top: 353px; left: 50%; transform: translateX(-50%); padding: 9px 18px; color: #bf1521; background: #fff; border-radius: 12px; font-size: 30px; font-weight: 800; white-space: nowrap; }
+.demoHang { position: absolute; bottom: 48px; left: 105px; width: 78px; height: 78px; line-height: 78px; background: var(--red); border-radius: 50%; font-style: normal; font-size: 46px; }
+.offerCard { left: 1230px; width: 616px; padding: 28px 30px; color: #122a58; }
+#feat1 { top: 222px; }
+#feat2 { top: 552px; }
+.offerCard span { display: inline-block; border-radius: 10px; background: var(--red-button); color: #fff; padding: 7px 15px; font-size: 30px; font-weight: 800; margin-bottom: 9px; }
+.offerCard b { display: block; font-size: 35px; }
+.offerCard strong { display: block; margin-top: 4px; color: #133b99; font-size: 61px; white-space: nowrap; }
+#feat2 strong { font-size: 76px; }
+.confirmed { position: absolute; left: 522px; top: 800px; padding: 9px 18px; border: 5px solid #fff; border-radius: 13px; background: var(--red-button); color: #fff; font-size: 40px; font-weight: 800; }
+#priceSim { position: absolute; width: 618px; left: 185px; top: 332px; filter: drop-shadow(0 24px 36px #0b246c80); }
+#price { left: 1332px; top: 236px; width: 926px; margin-left: -463px; text-align: center; }
+.priceTag { display: inline-block; margin-bottom: 18px; padding: 8px 22px 11px; border-radius: 12px; background: var(--red-button); font-size: 51px; }
+#price .pre { font-size: 47px; }
+#price .val { font-size: 155px; }
+#price .unit { font-size: 59px; color: #173d9c; }
+#priceNote { top: auto; left: 1332px; bottom: 126px; width: 926px; margin-left: -463px; text-align: center; white-space: nowrap; }
+
+/* Bố cục đoạn kết Video 2, nút đỏ. */
+#endLogo { top: 72px; }
+#cta { background: var(--red-button); color: #fff; box-shadow: 0 24px 50px -16px #391337bb; }
+#cta i { background: #ffffff35; }

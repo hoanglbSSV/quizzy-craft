@@ -1,0 +1,63 @@
+[
+  {
+    "id": "shorts-01",
+    "cues": ["v029", "v032"],
+    "title": "G-Cans: Die Flutkathedrale unter Kasukabe",
+    "kicker": "KASUKABE · G-CANS",
+    "headline": ["59 Säulen", "gegen die Flut?"],
+    "opening": [{ "shot": "s005", "offset": 0.8, "seconds": 2.4 }],
+    "photo": { "shot": "s005", "label": "Säulenhalle von G-Cans" },
+    "thumbnail": ["TEMPEL", "GEGEN FLUTEN"],
+    "thumbnailPosition": "60% 42%",
+    "notes": { "s065": "Innenhöhe laut MLIT: 18 m" }
+  },
+  {
+    "id": "shorts-02",
+    "cues": ["v038", "v041"],
+    "title": "Wie der Shinkansen bei einem Erdbeben bremst",
+    "kicker": "JAPAN · SHINKANSEN",
+    "headline": ["Ein Erdbeben.", "Der Zug bremst?"],
+    "opening": [{ "shot": "s086", "offset": 0.4, "seconds": 2.4 }],
+    "photo": { "shot": "s076", "label": "Shinkansen der Serie 0 · Archivfoto" },
+    "thumbnail": ["BREMST", "BEI BEBEN"],
+    "thumbnailPosition": "58% 55%",
+    "sources": { "s082": "JR Central · Ø 1,0 Min./Zug · GJ 2025" }
+  },
+  {
+    "id": "shorts-03",
+    "cues": ["v056", "v059"],
+    "title": "Warum Japans Behörden noch per Fax meldeten",
+    "kicker": "JAPAN · RÜCKBLICK AUF 2020",
+    "headline": ["Meldung", "per Fax?"],
+    "opening": [{ "shot": "s123", "offset": 0, "seconds": 2.4 }],
+    "photo": { "shot": "s122", "label": "Öffentliches Fax in Osaka" },
+    "thumbnail": ["MELDUNG", "PER FAX?"],
+    "thumbnailPosition": "50% 55%",
+    "timeline": { "s125": "Vom Fax ins Netz" },
+    "lastWord": "Unterschrift."
+  },
+  {
+    "id": "shorts-04",
+    "cues": ["v073", "v076"],
+    "title": "Akiya: Warum in Japan so viele Häuser leer stehen",
+    "kicker": "JAPAN · WOHNUNGSERHEBUNG 2023",
+    "headline": ["9 Mio. Wohnungen", "stehen leer?"],
+    "opening": [{ "shot": "s161", "offset": 0.2, "seconds": 2.4 }],
+    "photo": { "shot": "s168", "label": "Eingestürztes Akiya in Hokkaidō" },
+    "thumbnail": ["FAST JEDE", "7. WOHNUNG"],
+    "thumbnailPosition": "56% 52%",
+    "timeline": { "s160": "Leerstand in Japan" }
+  },
+  {
+    "id": "shorts-05",
+    "cues": ["v081", "v084"],
+    "title": "Japans Konbini: Meldebescheinigung im Mini-Markt?",
+    "kicker": "JAPAN · KONBINI",
+    "headline": ["Ein Amt", "im Mini-Markt?"],
+    "opening": [{ "shot": "s185", "offset": 0.5, "seconds": 2.4 }],
+    "photo": { "shot": "s186", "label": "Multifunktionsgerät im Konbini" },
+    "thumbnail": ["AMT", "IM MINIMARKT?"],
+    "thumbnailPosition": "46% 63%",
+    "plainOpeningChapter": true
+  }
+]

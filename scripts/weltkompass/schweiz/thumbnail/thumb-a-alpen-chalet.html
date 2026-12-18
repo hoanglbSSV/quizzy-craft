@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+<meta charset="UTF-8">
+<title>WeltKompass · Schweiz (Thumbnail A)</title>
+<style>
+  @font-face {
+    font-family: Anton;
+    src: url("../../../../fonts/kinetic-editorial/anton-latin.woff2") format("woff2");
+  }
+  * { box-sizing: border-box; }
+  body {
+    width: 1280px;
+    height: 720px;
+    margin: 0;
+    overflow: hidden;
+    background: #0d1a2b;
+    font-family: Anton, Impact, sans-serif;
+  }
+  main {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 34px;
+    isolation: isolate;
+  }
+  .bg {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 88%;
+    filter: contrast(1.08) saturate(1.12);
+  }
+  /* Darken sky at top and slight vignette at edges for crisp mobile readability */
+  main::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      linear-gradient(180deg, rgba(10, 21, 36, 0.84) 0%, rgba(10, 21, 36, 0.56) 34%, rgba(10, 21, 36, 0.08) 62%, rgba(10, 21, 36, 0.30) 100%),
+      radial-gradient(ellipse at 50% 62%, transparent 45%, rgba(8, 16, 28, 0.45) 100%);
+  }
+  h1 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 168px;
+    line-height: 0.92;
+    letter-spacing: 0.03em;
+    text-shadow: 0 10px 30px rgba(0, 0, 0, 0.72), 0 2px 6px rgba(0, 0, 0, 0.85);
+  }
+  .badge {
+    margin-top: 18px;
+    padding: 10px 34px 12px;
+    background: #FFD600;
+    color: #0e141c;
+    font-size: 84px;
+    line-height: 1;
+    letter-spacing: 0.025em;
+    border-radius: 6px;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+  }
+</style>
+<main>
+  <img class="bg" src="../../../../images/documentary/schweiz/commons/grindelwald-chalet.jpg" alt="Schweizer Chalet vor den Alpen">
+  <h1>SCHWEIZ</h1>
+  <div class="badge">UNBESIEGBAR?</div>
+</main>
+</html>

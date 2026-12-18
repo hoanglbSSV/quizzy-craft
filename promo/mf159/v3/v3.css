@@ -1,0 +1,207 @@
+/* MF159 v3 — xanh xuyên suốt: NỖI ĐAU = navy trầm, GIẢI PHÁP = xanh MobiFone sáng. Nền tối giản vẽ bằng code (vài mảng lớn, lùi sau).
+   Chữ trắng; nhấn = khối trắng chữ xanh MobiFone (em). Không đỏ ngoài logo. Không viền dày / bóng cứng / nảy. */
+:root{
+  --mbf:#0066B3; --mbfHi:#1E8BEA; --mbfDeep:#00509A;
+  --n0:#061833; --n1:#0A2552; --n2:#0F3166; --n3:#163E7A; --n4:#1F4C8E;
+  --ink:#0F1B2D; --ink2:#55627A; --white:#fff; --warn:#F2A31B;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#05080f;overflow:hidden;width:100%;height:100%}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;transform-origin:0 0;
+  font-family:Inter,system-ui,sans-serif;color:#fff;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+#vids{position:fixed;left:0;top:0;width:2px;height:2px;overflow:hidden;opacity:0;pointer-events:none}
+
+/* ---------- nền ---------- */
+#bgPain{position:absolute;inset:0;background:linear-gradient(180deg,var(--n1) 0%,var(--n2) 70%,var(--n1) 100%)}
+#bgPain .glow{position:absolute;left:-300px;top:-100px;width:1500px;height:1200px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(70,130,220,.28),rgba(70,130,220,0))}
+#bgSol{position:absolute;inset:0;clip-path:circle(0% at 960px 560px);
+  background:radial-gradient(ellipse 80% 90% at 50% 40%,#1E8BEA 0%,#0B74C8 45%,#0060AE 75%,#004E92 100%)}
+#bgSol .glow{position:absolute;left:460px;top:120px;width:1000px;height:700px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.22),rgba(255,255,255,0))}
+#bgSol .ring{position:absolute;left:50%;top:560px;border-radius:50%;border:2px solid rgba(255,255,255,.09);transform:translate(-50%,-50%)}
+#bgSol .r1{width:900px;height:900px}#bgSol .r2{width:1500px;height:1500px;border-color:rgba(255,255,255,.06)}#bgSol .r3{width:2200px;height:2200px;border-color:rgba(255,255,255,.04)}
+#grain{position:absolute;inset:0;width:1920px;height:1080px;pointer-events:none;opacity:.035}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+
+#world{position:absolute;inset:0;transform-origin:960px 600px}
+.scene{position:absolute;inset:0;visibility:hidden;will-change:transform,opacity}
+.set{position:absolute;inset:0}
+.ui{position:absolute;inset:0}
+
+/* ---------- set nền tối giản (nỗi đau) ---------- */
+.bld{position:absolute;background:var(--n3);border-radius:6px 6px 0 0;opacity:.55}
+.bld.b2{background:var(--n4);opacity:.4}
+.road{position:absolute;left:0;top:810px;width:1920px;height:270px;background:linear-gradient(180deg,#0B2550,#081D40)}
+.lane{position:absolute;left:0;top:930px;width:1920px;height:6px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.14) 0 80px,transparent 80px 160px)}
+.wallPanel{position:absolute;background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0));border-left:2px solid rgba(255,255,255,.05)}
+.shelf{position:absolute;height:12px;border-radius:3px;background:var(--n4)}
+.box{position:absolute;border-radius:4px;background:var(--n3)}
+.frame{position:absolute;border-radius:8px;border:10px solid var(--n3);background:var(--n2)}
+.window{position:absolute;border-radius:10px;background:linear-gradient(180deg,#24569A,#1A467F);border:12px solid var(--n3)}
+.window i{position:absolute;background:var(--n3)}
+.window i:nth-child(1){left:50%;top:0;width:10px;height:100%;margin-left:-5px}.window i:nth-child(2){left:0;top:50%;width:100%;height:10px;margin-top:-5px}
+.book{position:absolute;width:28px;border-radius:3px;background:var(--n3)}
+
+/* ---------- nhân vật ---------- */
+.char{position:absolute;left:-10px;top:-34px;width:1120px;height:1080px;transform-origin:0 1080px;scale:.92}
+.char canvas{position:absolute;left:0;top:0}
+.char.trio{top:0}
+/* Bám mép phải khung hình vì tay học sinh có lúc chạm mép clip nguồn. */
+.char.trioRight{left:auto;right:0;top:auto;bottom:0;width:calc(1120px * var(--trio-scale));
+  height:calc(1080px * var(--trio-scale));scale:1}
+.trioRight canvas{width:100%;height:100%}
+#solR{--trio-scale:.73}
+#callR{--trio-scale:.88}
+#endR{--trio-scale:.72}
+.shadow{position:absolute;left:120px;top:1010px;width:900px;height:90px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(0,8,25,.55),rgba(0,8,25,.18) 60%,rgba(0,8,25,0))}
+.shadow.sun{top:1030px;background:radial-gradient(closest-side,rgba(0,30,80,.45),rgba(0,30,80,0))}
+.trioRight .shadow.sun{left:16%;top:auto;bottom:-45px;width:84%}
+.callout{position:absolute;left:0;top:0;overflow:visible}
+.coLine{fill:none;stroke:#fff;stroke-opacity:.35;stroke-width:2;stroke-linecap:round}
+.coDot{fill:var(--mbfHi);stroke:#fff;stroke-width:3}
+
+/* ---------- hook ---------- */
+.col{position:absolute;top:0;width:640px;height:1080px;overflow:hidden}
+#col0{left:0}#col1{left:640px}#col2{left:1280px}
+.colBg{position:absolute;inset:0;background:linear-gradient(180deg,var(--n2),var(--n1))}
+#col1 .colBg{background:linear-gradient(180deg,var(--n3),var(--n2))}
+.col + .col{box-shadow:-2px 0 0 rgba(255,255,255,.08)}
+.hc{position:absolute;bottom:0;height:780px;width:auto}
+.hq{position:absolute;left:24px;right:24px;top:142px;text-align:center;font-weight:800;font-size:60px;line-height:1.22;letter-spacing:-.01em}
+.hq .mask{overflow:visible}
+
+/* ---------- chữ ---------- */
+.h{position:absolute;font-weight:800;line-height:1.16;letter-spacing:-.015em;white-space:nowrap}
+.h.center{text-align:center}
+.mask{display:block;overflow:hidden;padding:.2em .08em .08em;margin:-.2em -.08em -.08em}
+.ln{display:block;will-change:transform}
+em{font-style:normal;color:var(--mbf);background:#fff;padding:.09em .14em .07em;border-radius:.1em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+
+/* ---------- phương trình ---------- */
+.eq{position:absolute;font-weight:800;font-size:58px;line-height:1.08;letter-spacing:-.01em;white-space:nowrap}
+.eq .b{color:var(--mbf);background:#fff;padding:.19em .18em .13em;border-radius:.1em;display:inline-block}
+.eqSign{position:relative;height:56px;margin:2px 0;width:60px}
+.eqSign i{position:absolute;left:4px;width:52px;height:8px;border-radius:2px;background:#fff;transform-origin:0 50%}
+.eqSign i:nth-child(1){top:14px}.eqSign i:nth-child(2){top:32px}
+.eq.row,.eqLead{display:flex;align-items:center;gap:22px}
+.eq.row{font-size:52px}
+.eqSign{flex:none}
+.eq.row .eqSign,.eqLead .eqSign{height:40px;margin:0}
+.eq.row .eqSign i:nth-child(1),.eqLead .eqSign i:nth-child(1){top:8px}
+.eq.row .eqSign i:nth-child(2),.eqLead .eqSign i:nth-child(2){top:24px}
+#shEq{font-size:52px}
+#shEq .eqLead{margin-bottom:18px}
+#shEq .b{padding:.23em .22em .16em;line-height:1.18}
+#shopEq{font-size:48px}
+
+/* ---------- điện thoại (shipper) ---------- */
+.phone{position:absolute;width:300px;height:580px;border-radius:46px;padding:9px;background:#050E1F;
+  box-shadow:0 0 0 2px rgba(255,255,255,.12),0 40px 70px -20px rgba(0,0,0,.55)}
+.screen{position:relative;width:282px;height:562px;border-radius:37px;overflow:hidden;background:#fff;color:var(--ink)}
+.sbar{height:44px;display:flex;align-items:center;justify-content:space-between;padding:6px 26px 0}
+.sbar b{font-weight:700;font-size:15px}
+.bars{display:flex;align-items:flex-end;gap:3px;height:14px}
+.bars i{display:block;width:4px;border-radius:1px;background:var(--ink)}
+.bars i:nth-child(1){height:5px}.bars i:nth-child(2){height:8px}.bars i:nth-child(3){height:11px}.bars i:nth-child(4){height:14px}
+.map{position:relative;width:282px;height:356px;background:#F6F8FA;overflow:hidden}
+.map > svg{position:absolute;left:1px;top:0}
+#blocks rect{fill:#E6EBF0}
+#routePlan{fill:none;stroke:#C9D2DC;stroke-width:5;stroke-dasharray:2 10;stroke-linecap:round;stroke-linejoin:round}
+#route{fill:none;stroke:var(--mbf);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+#pin path{fill:var(--ink)} #pin circle{fill:#fff}
+#rider .halo{fill:var(--mbf);fill-opacity:.18} #rider .dot{fill:var(--mbf);stroke:#fff;stroke-width:3}
+#dim{position:absolute;inset:0;background:rgba(246,248,250,.62);opacity:0}
+.spin{position:absolute;left:0;top:0;width:60px;height:60px;opacity:0}
+.spin svg{width:100%;height:100%}
+.spin .trk{fill:none;stroke:#D9E0E8;stroke-width:5}
+.spin .arc{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round;stroke-dasharray:38 200;transform-origin:30px 30px}
+#toast{position:absolute;left:50%;top:16px;display:flex;align-items:center;gap:8px;padding:10px 16px 10px 13px;border-radius:14px;
+  background:var(--ink);color:#fff;font-weight:600;font-size:16px;white-space:nowrap;box-shadow:0 10px 24px -8px rgba(15,27,45,.45)}
+#toast svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round}
+.sheet{position:absolute;left:0;right:0;bottom:0;height:162px;padding:22px 24px;background:#fff;border-top:1px solid #EDF0F4}
+.oid{font-weight:700;font-size:13px;letter-spacing:.08em;color:var(--ink2)}
+.ost{position:relative;height:30px;margin-top:8px;font-weight:700;font-size:21px}
+.ost span{position:absolute;left:20px;top:0;white-space:nowrap}
+#ostB{opacity:0}
+#ostDot{position:absolute;left:0;top:9px;width:10px;height:10px;border-radius:50%;background:var(--warn)}
+.prog{margin-top:22px;height:6px;border-radius:3px;background:#EDF0F4;overflow:hidden}
+#progFill{display:block;height:100%;width:100%;border-radius:3px;background:var(--mbf);transform-origin:0 0}
+
+/* ---------- thẻ trắng ---------- */
+.card{position:absolute;background:#fff;color:var(--ink);border-radius:28px;box-shadow:0 30px 60px -24px rgba(0,0,0,.5)}
+.card.call{width:620px;padding:32px 38px;display:grid;grid-template-columns:96px 1fr;column-gap:38px;row-gap:24px;align-items:center}
+.av{position:relative;width:96px;height:96px;border-radius:50%;background:var(--mbf);display:grid;place-items:center}
+.av svg{width:50px;height:50px;fill:none;stroke:#fff;stroke-width:2;position:relative}
+.ripple{position:absolute;inset:0;border-radius:50%;border:3px solid var(--mbf)}
+.who b{display:block;font-size:30px;font-weight:800}
+.who{font-size:22px;font-weight:600;color:var(--ink2)}
+#callTime{font-variant-numeric:tabular-nums;color:var(--ink)}
+.costRow{grid-column:1 / 3;display:flex;align-items:baseline;gap:16px;border-top:1px solid #E8ECF1;padding-top:20px}
+.costRow .lbl{white-space:nowrap;font-size:22px;font-weight:700;color:var(--ink2);text-transform:uppercase;letter-spacing:.06em}
+.cost{margin-left:auto;font-size:64px;font-weight:800;color:var(--mbf);font-variant-numeric:tabular-nums;letter-spacing:-.02em;white-space:nowrap}
+.up{flex:none;width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-bottom:20px solid var(--mbf);align-self:center}
+
+.card.cls{width:600px;padding:22px;border-radius:26px}
+.clsTop{display:flex;justify-content:space-between;align-items:center;font-size:20px;font-weight:700;color:var(--ink2);margin-bottom:14px}
+.clsTop b{font-size:15px;color:#fff;background:var(--ink);padding:5px 10px;border-radius:8px;letter-spacing:.08em}
+.board{position:relative;height:250px;border-radius:16px;background:linear-gradient(180deg,#2C6E5A,#245C4B);overflow:hidden}
+.teacher{position:absolute;left:46px;bottom:0}
+.teacher .hd{position:absolute;left:28px;bottom:120px;width:64px;height:64px;border-radius:50%;background:#F2C9A0}
+.teacher .bd{position:absolute;left:0;bottom:0;width:120px;height:120px;border-radius:60px 60px 0 0;background:#E8EEF5}
+.lines{position:absolute;left:220px;top:56px;width:300px}
+.lines i{display:block;height:10px;border-radius:5px;background:rgba(255,255,255,.75);margin-bottom:26px}
+.lines i:nth-child(2){width:80%}.lines i:nth-child(3){width:60%}
+.clsLost{position:absolute;left:22px;right:22px;top:66px;height:250px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
+  font-size:21px;font-weight:700;color:var(--ink);background:rgba(246,248,250,.72);opacity:0}
+.spin.sm{position:relative;width:64px;height:64px;opacity:1}
+.seek{margin-top:16px;height:6px;border-radius:3px;background:#EDF0F4;overflow:hidden}
+#seekFill{display:block;height:100%;background:var(--mbf);transform-origin:0 0}
+
+/* ---------- giải pháp ---------- */
+.pill{position:absolute;transform:translateX(-50%);padding:14px 34px;border-radius:999px;background:rgba(0,30,80,.45);
+  font-weight:800;font-size:40px;letter-spacing:.02em;white-space:nowrap;box-shadow:inset 0 0 0 2px rgba(255,255,255,.18)}
+#sim{position:absolute;left:960px;top:230px;width:520px;margin-left:-260px;filter:drop-shadow(0 30px 40px rgba(0,20,60,.5))}
+.mfCard{position:absolute;background:#fff;color:var(--mbf);font-weight:800;border-radius:28px;letter-spacing:-.02em;white-space:nowrap;
+  box-shadow:0 30px 60px -20px rgba(0,25,70,.55)}
+#solMf{left:960px;top:560px;transform:translateX(-50%);font-size:168px;line-height:1;padding:14px 56px 22px}
+.mfCard.sm{font-size:86px;line-height:1;padding:16px 36px 22px;border-radius:22px}
+.mfCard.xs{position:relative;display:inline-block;font-size:92px;line-height:1;padding:10px 30px 16px;border-radius:20px}
+.ribbon{position:absolute;left:960px;top:820px;transform:translateX(-50%);font-weight:800;font-size:48px;letter-spacing:.01em;white-space:nowrap}
+.ribbon:after{content:"";position:absolute;left:0;right:0;bottom:-16px;height:6px;border-radius:3px;background:#fff;transform:scaleX(var(--u,0));transform-origin:50% 50%}
+.speed{position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 160px,transparent 160px 420px);
+  -webkit-mask-image:linear-gradient(180deg,transparent 30%,#000 55%,#000 75%,transparent 95%);mask-image:linear-gradient(180deg,transparent 30%,#000 55%,#000 75%,transparent 95%)}
+.big{position:absolute;font-weight:800;font-size:300px;line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.big small{font-size:130px;margin-left:16px;letter-spacing:-.02em}
+.sub{position:absolute;font-weight:800;font-size:52px;letter-spacing:.04em;white-space:nowrap}
+.card.feat{left:128px;width:800px;padding:34px 44px 38px}
+.feat .tag{display:inline-block;background:var(--mbf);color:#fff;font-weight:800;font-size:30px;padding:6px 16px;border-radius:10px;margin-bottom:14px}
+.feat b{display:block;font-size:40px;font-weight:800;letter-spacing:.01em}
+.feat strong{display:block;font-size:96px;line-height:1.05;font-weight:800;color:var(--mbf);letter-spacing:-.02em}
+#price{position:absolute;left:128px;top:250px;white-space:nowrap;font-weight:800}
+#price .pre{font-size:56px;letter-spacing:.06em}
+#price .val{font-size:160px;line-height:1;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+#price .val small{font-size:100px;margin-left:8px}
+#price .unit{display:inline-block;margin-top:14px;font-size:64px;background:#fff;color:var(--mbf);padding:4px 22px 8px;border-radius:16px}
+.note{position:absolute;font-size:26px;font-weight:600;color:rgba(255,255,255,.85)}
+#priceNote{left:128px;top:690px}
+
+/* ---------- end ---------- */
+#endLogo{position:absolute;left:960px;top:96px;width:440px;margin-left:-220px}
+#endH{left:960px;top:230px;font-size:76px;transform:translateX(-50%)}
+#endRow{position:absolute;left:960px;top:470px;transform:translateX(-50%);display:flex;align-items:center;gap:34px}
+#endRow img{width:300px;filter:drop-shadow(0 20px 30px rgba(0,20,60,.45))}
+.endPrice{margin-top:14px;font-size:40px;font-weight:800;text-align:center}
+#cta{position:absolute;left:960px;top:720px;transform:translateX(-50%);display:flex;align-items:center;gap:22px;padding:22px 30px 22px 48px;border-radius:999px;
+  background:#fff;color:var(--mbf);font-weight:800;font-size:50px;white-space:nowrap;box-shadow:0 24px 50px -16px rgba(0,25,70,.6)}
+#cta i{font-style:normal;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--mbf);color:#fff;font-size:36px}
+#url{position:absolute;left:960px;top:860px;transform:translateX(-50%);display:flex;align-items:center;gap:14px;font-size:38px;font-weight:700;white-space:nowrap}
+#url svg{width:34px;height:34px;fill:none;stroke:#fff;stroke-width:2}
+#endNote{left:960px;top:990px;transform:translateX(-50%);font-size:22px;white-space:nowrap}
+
+#logo{position:absolute;right:72px;top:62px;width:214px}
+
+#review{position:fixed;left:0;right:0;bottom:0;height:48px;display:flex;align-items:center;gap:12px;padding:0 16px;background:#111;color:#ddd;font:13px system-ui}
+#review input{flex:1}
+body.render #review{display:none}
