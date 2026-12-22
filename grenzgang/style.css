@@ -1,0 +1,353 @@
+@font-face {
+  font-family: 'Montserrat';
+  src: url('../fonts/montserrat/Montserrat-VF.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'Barlow Condensed';
+  src: url('../fonts/impossible-hour/barlow-condensed-latin-700-normal.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: #06080a;
+  overflow: hidden;
+  font-family: 'Montserrat', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.stage {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: #06080a;
+}
+
+.video-layer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #06080a;
+}
+
+.shot-slot {
+  position: absolute;
+  inset: 0;
+  display: none;
+  overflow: hidden;
+}
+
+.shot-video {
+  position: absolute;
+  inset: 0;
+  width: 1080px;
+  height: 1920px;
+  object-fit: cover;
+  filter: contrast(1.06) saturate(1.05);
+  will-change: transform;
+}
+
+/* Subtle cinematic edge vignette để tách chữ & tăng chiều sâu tài liệu */
+.vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(5, 8, 12, 0.56) 0%, rgba(5, 8, 12, 0.08) 18%, rgba(5, 8, 12, 0) 42%, rgba(5, 8, 12, 0.14) 68%, rgba(5, 8, 12, 0.62) 100%),
+    radial-gradient(ellipse at 50% 45%, rgba(0, 0, 0, 0) 56%, rgba(0, 0, 0, 0.34) 100%);
+}
+
+/* Heartbeat / tension vignette pulse cho cảnh tĩnh (Shot 07) */
+.pulse-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(ellipse at 50% 48%, rgba(0, 0, 0, 0) 36%, rgba(0, 0, 0, 0.68) 100%);
+}
+
+/* Optional bottom vignette (0% tại y=65% -> 75% tại đáy) cho tập có nhãn kênh phía dưới */
+.bottom-vignette {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 36%;
+  z-index: 10;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(6, 10, 14, 0) 0%, rgba(6, 10, 14, 0.42) 48%, rgba(6, 10, 14, 0.78) 100%);
+}
+
+/* Brand Safety BKT: góc trên trái, nhỏ, mảnh, mờ 70% xuyên suốt video */
+.brand-safety {
+  position: absolute;
+  top: 112px;
+  left: 42px;
+  z-index: 20;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 21px;
+  letter-spacing: 0.045em;
+  color: rgba(255, 255, 255, 0.70);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.78);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Documentary tag / watermark cover badge */
+.doku-badge {
+  position: absolute;
+  z-index: 25;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  padding: 0 32px 0 26px;
+  background: rgba(9, 12, 17, 0.96);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border-left: 5px solid #FFD600;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+}
+
+.doku-badge-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.doku-badge.card-mode {
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 26px 38px 26px 34px;
+  background: rgba(11, 15, 21, 0.97);
+  border-left: 6px solid #FFD600;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.62);
+}
+
+.doku-badge.card-mode .doku-badge-text {
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+}
+
+.doku-badge.card-mode.compact {
+  padding: 16px 30px 16px 26px;
+  gap: 8px;
+  border-left: 5px solid #FFD600;
+  border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+}
+
+.doku-badge.card-mode.compact .doku-badge-text {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+}
+
+.doku-badge.card-mode.compact .doku-badge-sub {
+  padding-top: 8px;
+  font-size: 17px;
+  letter-spacing: 0.11em;
+}
+
+.doku-badge-sub {
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.13);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 21px;
+  letter-spacing: 0.10em;
+  color: rgba(214, 224, 236, 0.88);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.doku-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #FF3B30;
+  box-shadow: 0 0 12px rgba(255, 59, 48, 0.85);
+  flex-shrink: 0;
+}
+
+.doku-badge-text {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 26px;
+  letter-spacing: 0.13em;
+  color: #F4F7FA;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Subtitle tiếng Đức: Montserrat ExtraBold, trắng viền đen mỏng, cao hơn đáy 35% */
+.subtitle-wrap {
+  position: absolute;
+  left: 64px;
+  right: 64px;
+  bottom: 35%;
+  z-index: 30;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  pointer-events: none;
+}
+
+.subtitle-line {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 10px 18px;
+  max-width: 940px;
+  line-height: 1.12;
+  opacity: 0;
+  transform-origin: center center;
+}
+
+.sub-word {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 66px;
+  letter-spacing: 0.015em;
+  color: #FFFFFF;
+  -webkit-text-stroke: 3.5px #000000;
+  paint-order: stroke fill;
+  text-shadow:
+    0 4px 0 rgba(0, 0, 0, 0.92),
+    0 8px 22px rgba(0, 0, 0, 0.85);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.sub-word.hl {
+  color: #FFD600;
+  font-size: 72px;
+  -webkit-text-stroke: 4px #000000;
+  text-shadow:
+    0 4px 0 rgba(0, 0, 0, 0.95),
+    0 0 24px rgba(255, 214, 0, 0.35),
+    0 10px 24px rgba(0, 0, 0, 0.9);
+}
+
+.sub-word.active {
+  transform: translateY(-2px);
+}
+
+/* Inline emoji accent (giữ màu sắc tự nhiên, không bị viền đen làm nhòe) */
+.sub-emoji {
+  font-family: 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
+  font-size: 64px;
+  line-height: 1;
+  -webkit-text-stroke: 0;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.85));
+  margin-left: 4px;
+}
+
+/* Optional tactical callout chip cho bản EN/US trending Shorts */
+.callout-wrap {
+  position: absolute;
+  top: 230px;
+  left: 42px;
+  z-index: 26;
+  pointer-events: none;
+}
+
+.callout-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 22px;
+  background: rgba(10, 13, 19, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-left: 5px solid #FFD600;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+  border-right: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 4px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48);
+  font-family: 'Montserrat', 'Segoe UI Emoji', sans-serif;
+  font-weight: 800;
+  font-size: 25px;
+  letter-spacing: 0.08em;
+  color: #F6F8FA;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(-10px);
+  transform-origin: left center;
+}
+
+.callout-pill.accent-warn {
+  border-left-color: #FF9500;
+}
+
+.callout-pill.accent-danger {
+  border-left-color: #FF3B30;
+  background: rgba(24, 9, 12, 0.90);
+}
+
+.callout-pill.accent-gold {
+  border-left-color: #FFD600;
+}
+
+/* Preview controls (ẩn khi render headless) */
+.preview-bar {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: rgba(12, 16, 22, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 10px;
+  color: #fff;
+  font: 600 14px monospace;
+}
+
+.preview-bar.hidden {
+  display: none;
+}
+
+.preview-bar button {
+  padding: 6px 12px;
+  background: #FFD600;
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.preview-bar input[type='range'] {
+  flex: 1;
+}

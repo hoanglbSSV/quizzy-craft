@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grenzgang Doku · Shorts Renderer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="stage" class="stage">
+    <div id="video-layer" class="video-layer"></div>
+    <div class="vignette"></div>
+    <div id="bottom-vignette" class="bottom-vignette" style="display:none"></div>
+    <div id="pulse-vignette" class="pulse-vignette"></div>
+
+    <!-- Brand Safety label: góc trên trái, nhỏ, mảnh, mờ 70% xuyên suốt video -->
+    <div id="brand-safety" class="brand-safety"></div>
+
+    <!-- Documentary tag / watermark cover badge -->
+    <div id="doku-badge" class="doku-badge" style="display:none">
+      <div class="doku-badge-row">
+        <span class="doku-dot"></span>
+        <span id="doku-badge-text" class="doku-badge-text"></span>
+      </div>
+      <div id="doku-badge-sub" class="doku-badge-sub" style="display:none"></div>
+    </div>
+
+    <!-- Optional tactical callout chip (US/EN trending Shorts graphic overlay) -->
+    <div id="callout-wrap" class="callout-wrap">
+      <div id="callout-pill" class="callout-pill"></div>
+    </div>
+
+    <!-- Subtitle safe zone: giữa màn hình, cao hơn đáy 35% -->
+    <div id="subtitle-wrap" class="subtitle-wrap">
+      <div id="subtitle-line" class="subtitle-line"></div>
+    </div>
+  </div>
+
+  <!-- Thanh xem thử khi mở trực tiếp trên trình duyệt (tự ẩn khi __RENDER = true) -->
+  <div id="preview-bar" class="preview-bar">
+    <button id="btn-play" type="button">▶</button>
+    <input id="scrub" type="range" min="0" max="100" step="0.01" value="0" />
+    <span id="time-readout">00:00.0 / 00:00.0</span>
+  </div>
+
+  <script>
+    (() => {
+      const p = new URLSearchParams(location.search);
+      const dataPath = p.get('data') || 'out/grenzgang-doku/ep01-wilde-orchidee/ep01-wilde-orchidee.js';
+      const s = document.createElement('script');
+      s.src = /^([a-z]+:|\/)/i.test(dataPath) ? dataPath : '../' + dataPath;
+      s.onload = () => {
+        const app = document.createElement('script');
+        app.src = 'app.js';
+        document.body.appendChild(app);
+      };
+      s.onerror = () => {
+        document.body.innerHTML = `<pre style="color:#fff;padding:24px;font:18px monospace">Không tải được file dữ liệu: ${dataPath}</pre>`;
+      };
+      document.head.appendChild(s);
+    })();
+  </script>
+</body>
+</html>

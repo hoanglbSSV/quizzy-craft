@@ -1,0 +1,31 @@
+{
+  "_note": "Cấu hình giọng mặc định kênh Grenzgang Doku (thị trường DACH, de-DE). Giọng chính: Joerg (giọng tài liệu trầm, dứt khoát). Fallback tự động sang George premade khi hết gói ElevenLabs trả phí (402).",
+  "name": "Joerg – Expressive German Narrator",
+  "voiceId": "4LGl9vcIlBA26XGSPOpo",
+  "modelId": "eleven_turbo_v2_5",
+  "fallbackModelId": "eleven_flash_v2_5",
+  "languageCode": "de",
+  "voiceSettings": {
+    "stability": 0.40,
+    "similarity_boost": 0.75,
+    "style": 0.20,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "loudness": -14,
+  "fallback": {
+    "name": "George – Warm, Captivating Storyteller (premade fallback)",
+    "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+    "modelId": "eleven_turbo_v2_5",
+    "fallbackModelId": "eleven_flash_v2_5",
+    "languageCode": "de",
+    "voiceSettings": {
+      "stability": 0.40,
+      "similarity_boost": 0.75,
+      "style": 0.20,
+      "use_speaker_boost": true,
+      "speed": 1.05
+    },
+    "loudness": -14
+  }
+}

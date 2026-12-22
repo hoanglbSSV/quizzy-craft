@@ -16,6 +16,7 @@ Người dùng nói tiếng Việt. Ngôn ngữ trong video theo brief (kênh qu
 | Tập dài của kênh The Impossible Hour (bí ẩn, âm mưu, what-if; từ kịch bản → danh sách thoại/tư liệu → video có đồ hoạ động) | `make-impossible-hour` | `documentary/`, `scripts/impossible-hour/` |
 | Tập dài hoặc Short WeltKompass về địa lý, thiên nhiên và xã hội bằng tiếng Đức | `make-weltkompass` | `documentary/profiles/weltkompass/`, `scripts/weltkompass/` |
 | Short động vật tiếng Đức của kênh Wilde Typen | `make-wilde-typen` | `scripts/wilde-typen/` |
+| Short 9:16 (60fps) nghề nguy hiểm / sinh tồn / độ cao tiếng Đức của kênh Grenzgang Doku (`@GrenzgangDoku`) | `make-grenzgang-doku` | `grenzgang/`, `scripts/grenzgang-doku/` |
 | Khớp một dạng thử nghiệm trong `labs/` (kể chuyện từ clip AI, music visualizer, MV, căn hộ, thiệp cưới, kinetic typography, bản đồ 3D, sổ tay PDF) | đọc `labs/README.md` rồi skill lưu trữ tương ứng trong `labs/_skills/` | `labs/<ten>/` |
 | Không khớp cái nào | Bước 1 bên dưới | — |
 

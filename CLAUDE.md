@@ -15,12 +15,13 @@ Không sửa video/dữ liệu mẫu: mỗi video mới là một file/thư mụ
 | `make-impossible-hour` | kênh The Impossible Hour (bí ẩn / âm mưu / what-if): từ kịch bản → AI biên tập + kế hoạch hình + danh sách thoại/tư liệu → người dùng tạo VO/ảnh/clip → dựng bằng engine `documentary/` (đồ hoạ động code, chữ nhấn/chú thích căn theo từng từ bằng whisper) | engine `documentary/` (thư viện đồ hoạ `documentary/graphics/`), tập `scripts/impossible-hour/<tập>/` (mẫu `fosa-demo/`, catalog `_gfx-gallery/`, brief kênh `channel-brief.md`), nguồn `source/impossible-hour/`, ảnh/thoại `images|audio/documentary/<tập>/`, logo `brand/options/` |
 | `make-weltkompass` | kênh WeltKompass (phim tài liệu địa lý tiếng Đức), từ tập 2: kịch bản + nguồn → micro-shot 4–6 s theo ngân sách hình v2 (B-roll 55–65 % / đồ hoạ + 3D 20–25 % / ảnh Commons trong khung 15–20 %, compile `--final` chặn nếu sai) → AI tìm/xem/tải B-roll Pixabay (`pixabay.mjs`, key trong `.env`) → `broll.mjs ingest` → dựng bằng engine `documentary/` | profile + thư viện đồ hoạ `documentary/profiles/weltkompass/` (`v2.json`, `graphics/`), công cụ `documentary/tools/` (`pixabay.mjs`, `broll.mjs`, `fetch-commons.py`, `fetch-dem.py`, `prepare-render.py`), tập `scripts/weltkompass/<tập>/` (catalog `_v2-gallery/`; tập 1 v1 đã phát hành `scripts/documentary/iceland-45-fakten/`, bản dựng lại v2 `scripts/weltkompass/iceland-45-fakten-v2/`), B-roll/ảnh `images/documentary/<tập>/broll|commons/`, logo `brand/weltkompass/` |
 | `make-wilde-typen` | Shorts động vật tiếng Đức của kênh Wilde Typen, dựng dọc bằng engine `documentary/` | `scripts/wilde-typen/<tập>/`, builder và đồ họa trong `scripts/wilde-typen/tools/` và `scripts/wilde-typen/graphics/` |
+| `make-grenzgang-doku` | Shorts 9:16 (60fps) tiếng Đức của kênh Grenzgang Doku (`@GrenzgangDoku` — nghề nguy hiểm, sinh tồn, độ cao thị trường DACH): cắt EDL `-an`, che watermark bằng thẻ tài liệu, VO ElevenLabs 2 đoạn chừa lặng 2,5s, nhạc Dark Tension + Foley SFX, phụ đề Montserrat highlight 3 cụm vàng `#FFD600`, Zero Outro `0,15s` và thumbnail dọc | trang `grenzgang/`, công cụ & giọng `scripts/grenzgang-doku/tools/` + `voice.json`, tập `scripts/grenzgang-doku/<tập>/` (mẫu `ep01-wilde-orchidee/`), nguồn `source/Grenzgang Doku/`, clip/âm thanh `images|audio/grenzgang-doku/<tập>/` |
 
 Thử nghiệm (demo, chưa hoàn thiện): `labs/` — mục lục và lệnh chụp thử ở `labs/README.md`, skill lưu trữ ở `labs/_skills/` (không tự gọi).
 
 ## Cấu trúc
 ```
-quiz/  promo/  documentary/     code các mảng chính (documentary/ dùng chung cho Impossible Hour + WeltKompass)
+quiz/  promo/  documentary/  grenzgang/   code các mảng chính (documentary/ dùng chung cho Impossible Hour + WeltKompass + Wilde Typen; grenzgang/ cho Grenzgang Doku Shorts 60fps)
 labs/                           dạng thử nghiệm (+ labs/_skills/)
 videos/                         dữ liệu từng video quiz
 scripts/<ten>/                  kịch bản, danh sách thoại, brief (mục lục: scripts/README.md)
