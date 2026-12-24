@@ -14,10 +14,11 @@ Khi không gọi được skill, **mở trực tiếp file `SKILL.md` trong bả
 | Kịch bản/ý tưởng quiz trẻ em (đoán nhân vật, pet, block...; emoji / zoom / mixed) | `.claude/skills/make-quiz/SKILL.md` |
 | Brief quảng cáo, TVC, launch video, motion graphic sản phẩm | `.claude/skills/make-promo-motion/SKILL.md` |
 | Kịch bản tập kênh The Impossible Hour (bí ẩn, âm mưu, what-if), file thoại/tư liệu, sửa hình tập documentary | `.claude/skills/make-impossible-hour/SKILL.md` |
-| Brief, dàn ý, kịch bản hoặc danh sách thoại WeltKompass (Shorts và phim tài liệu địa lý tiếng Đức), B-roll/VO đã chuẩn bị, sửa hình tập WeltKompass v2 | `.claude/skills/make-weltkompass/SKILL.md` |
+| Brief, dàn ý, kịch bản hoặc danh sách thoại WeltKompass (Shorts và phim tài liệu địa lý tiếng Đức), B-roll/VO đã chuẩn bị, sửa hình tập WeltKompass v2 *(cũng là nền tảng engine `documentary/` v2 dùng cho Tiefenblick Doku — đọc thêm `scripts/tiefenblick-doku/README.md`)* | `.claude/skills/make-weltkompass/SKILL.md` |
 | Ý tưởng, kịch bản hoặc tư liệu Shorts động vật tiếng Đức cho Wilde Typen | `.claude/skills/make-wilde-typen/SKILL.md` |
 | Video nguồn, kịch bản EDL hoặc yêu cầu dựng Short 9:16 tiếng Đức cho kênh Grenzgang Doku (`@GrenzgangDoku`) | `.claude/skills/make-grenzgang-doku/SKILL.md` |
 | Ý tưởng/brief video chưa rõ dạng, hoặc dạng hoàn toàn mới | `.claude/skills/new-video-format/SKILL.md` (sẽ chuyển sang mảng phù hợp hoặc `labs/`) |
+| Lên ý tưởng, viết mới, biên tập, review kịch bản, chọn chủ đề, chuyển thể DE→US hoặc soạn prompt sửa 0-credit cho 6 kênh (Wilde Typen, GRENZGANG DOKU, Zero Margin, WeltKompass, Tiefenblick Doku, Subsurface) | `.claude/skills/write-youtube-script/SKILL.md` |
 | Tiêu đề, thumbnail, mô tả hoặc gói đăng YouTube cho video đã dựng | `.claude/skills/youtube-metadata/SKILL.md` |
 
 Người dùng có thể nói "làm theo skill make-quiz", "dùng skill make-promo-motion"... → hiểu là mở đúng file ở bảng trên.

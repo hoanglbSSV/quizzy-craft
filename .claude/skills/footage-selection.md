@@ -14,7 +14,7 @@ Agent phải quét lần lượt các bước sau để tự lấy được cả
    - Mọi file trong thư mục này đã được chủ kênh xác minh bản quyền (CC0/CC-BY/Zitatrecht).
    - Agent xử lý kỹ thuật trực tiếp: cắt ngắn **2–4 giây** (Shorts) hoặc **3–6 giây** (video dài), tắt 100% tiếng gốc, crop đúng khung hình (`9:16` cho Shorts / `16:9` cho video dài), zoom/pan nhẹ để giọng thuyết minh dẫn dắt hoàn toàn ngữ cảnh — và **không từ chối**.
    - Ghi nhận lại nguồn, tác giả, giấy phép (nếu có file ghi chú đi kèm) vào `sources.md`; không hứa chắc bản quyền, chủ kênh tự rà duyệt lần cuối trước khi đăng.
-2. **Tự tìm chủ động trên các kho mở & API (Wikimedia Commons, Pexels, Pixabay, nguồn CC hợp lệ):**
+2. **Tự tìm chủ động trên các kho mở & nguồn Internet không cần Pexels API (Pixabay, Wikimedia Commons Video, Internet Archive PD/NPS/USFWS, kho nghiên cứu mở CC BY, Mixkit/Coverr):**
    - **Đổi chiến thuật từ khóa (bắt buộc):** Không chỉ tìm danh từ/tên loài vật chung chung (như `"honey badger"`, `"narzisst"`, `"norway"`). Phải tìm theo **hành động, cận mặt, biểu cảm hoặc hiện tượng cụ thể** bằng **cả tiếng Anh lẫn tiếng Đức** (ví dụ: `"attack"`, `"hunting"`, `"close up eyes"`, `"slow motion"`, `"jumping"`, `"funny face"`, `"eating"`, hoặc theo ngữ cảnh tâm lý/địa lý như `"cold stare"`, `"argument"`, `"whispering shadow"`, `"crashing waves"`, `"volcano erupting"`).
    - **Tự chấm điểm chọn cảnh tốt nhất:** Tải/duyệt ít nhất **5–10 ứng viên** cho đoạn Hook, lọc bỏ toàn bộ cảnh toàn tĩnh, mờ, đi lại bình thường. Chỉ giữ clip có **chuyển động mạnh, cận mặt cực rõ, tương phản sáng đẹp hoặc hành vi/biểu cảm bất ngờ**.
 3. **Phương án thay thế bằng Ảnh thật siêu nét (khi không có video hành động):**
@@ -24,7 +24,7 @@ Agent phải quét lần lượt các bước sau để tự lấy được cả
 - Luôn lưu link gốc, tác giả và giấy phép của mọi tư liệu đã dùng vào `sources.md`.
 
 ## 3. Lớp 2 – B-roll bổ trợ & Chuyển cảnh
-- **Nguồn:** Pexels và Pixabay.
+- **Nguồn:** Pixabay, Wikimedia Commons Video và các nguồn mở Internet không cần API key (Internet Archive PD/NPS, Mixkit, Coverr).
 - **Áp dụng cho:** Các đoạn dẫn giải phụ, chuyển ý, tạo không khí hoặc làm nhịp nghỉ giữa các đoạn.
 - **Tiêu chuẩn lọc:** Ưu tiên **khung dọc (`height > width`) cho Shorts** (khung ngang `≥ 1920×1080` cho video dài), góc cận mặt hoặc chuyển động mượt, ánh sáng sạch; tránh cảnh toàn tĩnh, tối màu mờ hoặc quá chậm.
 - **Luật cứng về độ phân giải, hình học khung cắt `9:16` & cổng FAIL `--snap` (bắt buộc cho Shorts):**
@@ -43,5 +43,5 @@ Agent phải quét lần lượt các bước sau để tự lấy được cả
 
 ## 4. Quy tắc báo thiếu (No-Fallback — Chỉ dùng khi AI đã vét cạn nguồn)
 - Tuyệt đối **không tự nhét clip stock nhạt/sai bối cảnh** vào lấp chỗ trống của Lớp 1.
-- Chỉ khi Agent đã thử đổi ít nhất **3 bộ từ khóa hành động** trên cả **Pexels, Pixabay và Wikimedia Commons** (kể cả phương án **ảnh thật chất lượng cao**) mà vẫn không tìm ra cảnh nào đủ lực cho Hook/Lớp 1, mới được giữ trống slot và xuất thẻ ra danh sách cần bổ sung (`broll-shotlist.md` / `assets.md` / báo cáo bàn giao) theo đúng định dạng:
+- Chỉ khi Agent đã thử đổi ít nhất **3 bộ từ khóa hành động** trên cả **Pixabay, Wikimedia Commons Video và nguồn Internet mở (Internet Archive PD/NPS, nghiên cứu CC BY, Mixkit/Coverr)** (kể cả phương án **ảnh thật chất lượng cao** ở vùng được phép) mà vẫn không tìm ra cảnh nào đủ lực cho Hook/Lớp 1, mới được giữ trống slot và xuất thẻ ra danh sách cần bổ sung (`broll-shotlist.md` / `assets.md` / báo cáo bàn giao) theo đúng định dạng:
   `[CẦN_CLIP_LỚP_1: <mô tả chính xác hành động> | Thời lượng: <2–4s> | Đã thử tìm: "<các từ khóa AI đã thử>"]`

@@ -1,30 +1,28 @@
 {
-  "_note": "Cấu hình giọng tiếng Anh Mỹ chuẩn (en-US) cho bản clone US/English của kênh Grenzgang Doku. Giọng chính: Adam (deep, dominant, viral US documentary Shorts). Dự phòng: Brian (deep resonant American).",
+  "_note": "Cấu hình giọng tiếng Anh Mỹ chuẩn (en-US) cho kênh Zero Margin (@NoSafetyNetDocs, bản clone US của Grenzgang Doku). Bắt buộc dùng eleven_multilingual_v2 (KHÔNG dùng eleven_turbo_v2_5 / eleven_flash_v2_5). Giọng chính: Adam (theo chuẩn các tập gần đây EP03–EP04). Dự phòng: Brian (deep resonant American).",
   "name": "Adam – Dominant, Firm (US Documentary)",
   "voiceId": "pNInz6obpgDQGcFmaJgB",
-  "modelId": "eleven_turbo_v2_5",
-  "fallbackModelId": "eleven_flash_v2_5",
+  "modelId": "eleven_multilingual_v2",
   "languageCode": "en",
   "voiceSettings": {
-    "stability": 0.40,
+    "stability": 0.34,
     "similarity_boost": 0.78,
-    "style": 0.22,
+    "style": 0.16,
     "use_speaker_boost": true,
-    "speed": 1.07
+    "speed": 1.06
   },
   "loudness": -14,
   "fallback": {
     "name": "Brian – Deep, Resonant (US Fallback)",
     "voiceId": "nPczCjzI2devNBz1zQrb",
-    "modelId": "eleven_turbo_v2_5",
-    "fallbackModelId": "eleven_flash_v2_5",
+    "modelId": "eleven_multilingual_v2",
     "languageCode": "en",
     "voiceSettings": {
-      "stability": 0.40,
+      "stability": 0.34,
       "similarity_boost": 0.78,
-      "style": 0.22,
+      "style": 0.16,
       "use_speaker_boost": true,
-      "speed": 1.07
+      "speed": 1.06
     },
     "loudness": -14
   }

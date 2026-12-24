@@ -16,6 +16,7 @@ import { fileURLToPath } from 'node:url';
 import { assertTextPayload, readUtf8 } from './text-payload.mjs';
 import { tmpdir } from 'node:os';
 import { applyShortsBeats } from './shorts-beats.mjs';
+import { lintPaths } from './gfx-lint.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const KINDS = ['still', 'document', 'timeline', 'chapter', 'map', 'graphic', 'clip'];
@@ -862,6 +863,20 @@ if (M.shortsBeats !== undefined) {
 const payload = { title: data.title, audio, doc: data };
 try { assertTextPayload(payload, manifestRel); }
 catch (error) { err(error.message); }
+
+// Tự động chạy cổng kiểm gfx-lint trên manifest và các module đồ họa mà tập này sử dụng (ERROR chặn build, WARN cảnh báo rõ)
+if (cmd === 'check' || cmd === 'compile') {
+  const usedGraphicFiles = [
+    manifestAbs,
+    ...graphicEntries,
+    ...[...graphicScripts].map((relPath) => resolve(ROOT, relPath.replace(/^\.\.\//, ''))),
+  ];
+  for (const f of lintPaths(usedGraphicFiles, { checkAiSmell: true })) {
+    const line = `[gfx-lint:${f.rule}] ${f.file}:L${f.line} — ${f.message}`;
+    if (f.severity === 'ERROR') err(line);
+    else warn(line);
+  }
+}
 
 /* ---------- 12. báo cáo ---------- */
 const mmss = (s) => `${Math.floor(s / 60)}:${(s % 60).toFixed(2).padStart(5, '0')}`;

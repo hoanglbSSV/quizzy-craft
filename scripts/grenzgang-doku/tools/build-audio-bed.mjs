@@ -151,6 +151,165 @@ function makeNoise(sec) {
 }
 
 // ============================================================================
+// NHÁNH "curated-raw": RAW AUDIO SẠCH TỪNG CẢNH + NỀN GIÓ THẬT + EQ HISS + LOOP MƯỢT (0% VN, 0% SFX GIẢ)
+// ============================================================================
+if (TL.soundProfile === 'curated-raw') {
+  const cfg = TL.curatedAudioConfig || {};
+  const musL = new Float32Array(N);
+  const musR = new Float32Array(N);
+
+  const v01 = TL.voices[0];
+  const introEnd = v01?.start ?? (TL.voiceIntroOffset ?? 0.55);
+  const sbStart = TL.silenceBreak?.start ?? 18.0;
+  const sbEnd = TL.silenceBreak?.end ?? 19.85;
+  const tailMute = cfg.tailMusicMuteSeconds ?? 0.65;
+  const tailStart = Math.max(sbEnd + 0.5, TOTAL - tailMute);
+
+  // 1. Dark Tension Drone nhẹ (tắt ở mở đầu, tắt hẳn ở Khoảng lặng vàng #2, tắt hẳn tailMute cuối để nối loop s12→s01)
+  let p1 = 0, p2 = 0, p3 = 0, p4 = 0;
+  for (let i = 0; i < N; i++) {
+    const t = i / SR;
+    let gate = 1.0;
+    if (t < introEnd) gate = 0.0;
+    else if (t < introEnd + 0.22) gate = (t - introEnd) / 0.22;
+    else if (t >= sbStart - 0.06 && t <= sbEnd + 0.20) {
+      if (t < sbStart) gate = (sbStart - t) / 0.06;
+      else if (t <= sbEnd) gate = 0.0;
+      else gate = (t - sbEnd) / 0.20;
+    }
+    if (t >= tailStart - 0.14) {
+      if (t >= tailStart) gate = 0.0;
+      else gate *= (tailStart - t) / 0.14;
+    }
+    const lfo = 0.88 + 0.12 * Math.sin(2 * Math.PI * 0.17 * t);
+    p1 += (2 * Math.PI * 36.71) / SR;
+    p2 += (2 * Math.PI * 73.42) / SR;
+    p3 += (2 * Math.PI * 110.0) / SR;
+    p4 += (2 * Math.PI * 73.76) / SR;
+    const sub = Math.sin(p1) * 0.38;
+    const bodyL = (Math.sin(p2) * 0.28 + Math.sin(p3) * 0.14) * lfo;
+    const bodyR = (Math.sin(p4) * 0.28 + Math.sin(p3 + 0.5) * 0.14) * lfo;
+    musL[i] = (sub + bodyL) * gate;
+    musR[i] = (sub + bodyR) * gate;
+  }
+  let mMax = 0.001;
+  for (let i = 0; i < N; i++) mMax = Math.max(mMax, Math.abs(musL[i]), Math.abs(musR[i]));
+  const mScale = 0.70 / mMax;
+  for (let i = 0; i < N; i++) { musL[i] *= mScale; musR[i] *= mScale; }
+  writeStereoWav(join(outDir, 'music_bed.wav'), musL, musR);
+  console.log(`✔ ${join(outDir, 'music_bed.wav')} [curated-raw] (${TOTAL.toFixed(2)}s · mute #1 0–${introEnd.toFixed(2)}s · mute #2 ${sbStart.toFixed(2)}–${sbEnd.toFixed(2)}s · loop mute ${tailStart.toFixed(2)}–${TOTAL.toFixed(2)}s)`);
+
+  const rawBedPath = join(outDir, 'raw_audio_bed.wav');
+  const foleyOld = join(outDir, 'foley_sfx.wav');
+  if (existsSync(foleyOld)) unlinkSync(foleyOld);
+
+  function readWavStereoCur(filePath) {
+    if (!filePath || !existsSync(filePath)) return null;
+    const b = readFileSync(filePath);
+    const ch = b.readUInt16LE(22);
+    let pos = 12;
+    while (pos < b.length - 8) {
+      const id = b.toString('ascii', pos, pos + 4);
+      const sz = b.readUInt32LE(pos + 4);
+      if (id === 'data') {
+        const frames = Math.floor(sz / (ch * 2));
+        const L = new Float32Array(frames);
+        const R = new Float32Array(frames);
+        let p = pos + 8;
+        for (let i = 0; i < frames; i++) {
+          const v0 = b.readInt16LE(p) / 32768;
+          const v1 = ch >= 2 ? b.readInt16LE(p + 2) / 32768 : v0;
+          L[i] = v0; R[i] = v1;
+          p += ch * 2;
+        }
+        return { L, R };
+      }
+      pos += 8 + sz + (sz % 2);
+    }
+    return null;
+  }
+
+  // Lớp nền gió rừng thật (lấy từ shot sạch ambientShotId, tile mượt xuyên suốt để không bị lỗ câm khi mute thoại VN)
+  const rawL = new Float32Array(N);
+  const rawR = new Float32Array(N);
+  const ambShot = cfg.ambientShotId || 's06b';
+  const ambWav = readWavStereoCur(join(outDir, `raw_${ambShot}.wav`));
+  if (ambWav && ambWav.L.length > 4000) {
+    // Lọc hiss + giữ thân ấm cho lớp gió nền
+    const aL = biquadFilter(biquadFilter(ambWav.L, 'highpass', 85, 0.707), 'lowpass', 3600, 0.707);
+    const aR = biquadFilter(biquadFilter(ambWav.R, 'highpass', 85, 0.707), 'lowpass', 3600, 0.707);
+    let sq = 0;
+    for (let i = 0; i < aL.length; i++) sq += aL[i] * aL[i] + aR[i] * aR[i];
+    const rms = Math.sqrt(sq / (2 * aL.length)) || 1;
+    const gAmb = (0.14 / rms) * dbToGain(cfg.ambientDb ?? -21);
+    const xf = Math.min(Math.round(0.25 * SR), Math.floor(aL.length / 4));
+    const step = aL.length - xf;
+    let pos = 0;
+    while (pos < N) {
+      for (let k = 0; k < aL.length && pos + k < N; k++) {
+        let w = 1.0;
+        if (pos > 0 && k < xf) w = k / xf;
+        else if (k >= step) w = (aL.length - k) / xf;
+        rawL[pos + k] += aL[k] * w * gAmb;
+        rawR[pos + k] += aR[k] * w * gAmb;
+      }
+      pos += step;
+    }
+  }
+
+  // Phủ từng đoạn raw audio sạch theo cửa sổ shotRawWindows (chặn 100% thoại VN + lọc EQ hiss HP 85Hz / LP 4.6kHz)
+  const windows = cfg.shotRawWindows || {};
+  const rampSamples = Math.round(0.06 * SR);
+  for (const s of TL.shots) {
+    const win = windows[s.id];
+    if (!win) continue;
+    const wav = readWavStereoCur(join(outDir, `raw_${s.id}.wav`));
+    if (!wav) continue;
+    const fL = biquadFilter(biquadFilter(wav.L, 'highpass', 85, 0.707), 'lowpass', 4600, 0.707);
+    const fR = biquadFilter(biquadFilter(wav.R, 'highpass', 85, 0.707), 'lowpass', 4600, 0.707);
+
+    // Chuẩn hóa đỉnh từng đoạn sạch trước khi áp gain mục tiêu win.db
+    const kFrom = Math.max(0, Math.round((win.start ?? 0) * SR));
+    const kTo = Math.min(fL.length, Math.round(Math.min(s.duration, win.end ?? s.duration) * SR));
+    if (kTo <= kFrom + 200) continue;
+    let pk = 0.001;
+    for (let k = kFrom; k < kTo; k++) pk = Math.max(pk, Math.abs(fL[k]), Math.abs(fR[k]));
+    const norm = 0.78 / pk;
+    const baseGain = dbToGain(win.db ?? -14);
+    const iShotStart = Math.round(s.start * SR);
+
+    for (let k = kFrom; k < kTo; k++) {
+      const idx = iShotStart + k;
+      if (idx < 0 || idx >= N) continue;
+      let env = 1.0;
+      if (k - kFrom < rampSamples) env = (k - kFrom) / rampSamples;
+      else if (kTo - k < rampSamples) env = (kTo - k) / rampSamples;
+      // Riêng s01: khi voice v01 bắt đầu ở introEnd, hạ mượt tiếng raw xuống -12dB để không đè lên giọng Đức
+      let duck = 1.0;
+      if (s.id === 's01') {
+        const t = idx / SR;
+        if (t > introEnd && t < introEnd + 0.18) {
+          const u = (t - introEnd) / 0.18;
+          duck = 1.0 * (1 - u) + dbToGain(-9) * u;
+        } else if (t >= introEnd + 0.18) {
+          duck = dbToGain(-9);
+        }
+      }
+      rawL[idx] += fL[k] * norm * baseGain * env * duck;
+      rawR[idx] += fR[k] * norm * baseGain * env * duck;
+    }
+  }
+
+  let rMax = 0.001;
+  for (let i = 0; i < N; i++) rMax = Math.max(rMax, Math.abs(rawL[i]), Math.abs(rawR[i]));
+  const rScale = rMax > 0.88 ? 0.88 / rMax : 1.0;
+  for (let i = 0; i < N; i++) { rawL[i] *= rScale; rawR[i] *= rScale; }
+  writeStereoWav(rawBedPath, rawL, rawR);
+  console.log(`✔ ${rawBedPath} [curated-raw] (${TOTAL.toFixed(2)}s · EQ HP 85Hz / LP 4.6kHz · 0% thoại VN · 0% SFX giả)`);
+  process.exit(0);
+}
+
+// ============================================================================
 // NHÁNH "clean-ambient": 0% GIỌNG VIỆT GỐC, 0% SFX GIẢ — CHỈ DÙNG DARK DRONE + GIÓ/ONG THẬT TỪ CLIP GỐC
 // ============================================================================
 if (TL.soundProfile === 'clean-ambient') {

@@ -1,0 +1,27 @@
+{
+  "_note": "Cấu hình giọng tiếng Anh Mỹ chuẩn Long-form Documentary (en-US, Subsurface — phong cách LEMMiNO / Fern / Real Engineering). Bắt buộc dùng eleven_multilingual_v2.",
+  "name": "Adam – Deep Documentary Narrator (en-US)",
+  "voice_id": "pNInz6obpgDQGcFmaJgB",
+  "model_id": "eleven_multilingual_v2",
+  "language_code": "en",
+  "voice_settings": {
+    "stability": 0.46,
+    "similarity_boost": 0.78,
+    "style": 0.08,
+    "use_speaker_boost": true,
+    "speed": 0.99
+  },
+  "fallback": {
+    "name": "Brian – Deep, Resonant American (Fallback)",
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "model_id": "eleven_multilingual_v2",
+    "language_code": "en",
+    "voice_settings": {
+      "stability": 0.46,
+      "similarity_boost": 0.78,
+      "style": 0.08,
+      "use_speaker_boost": true,
+      "speed": 0.99
+    }
+  }
+}

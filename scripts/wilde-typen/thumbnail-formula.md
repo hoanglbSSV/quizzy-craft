@@ -21,10 +21,10 @@ Công thức do chủ kênh đưa ngày 2026-12-14. **Mỗi tập Wilde Typen đ
 
 | Vùng | Nội dung |
 |---|---|
-| **Trên cùng 15 %** | Logo kênh WILDE TYPEN (cún cười, viền tròn sáng) ở góc trên trái, cỡ vừa. Giữ mép trên thoáng vì thanh trạng thái che vùng này. *Tập Honigdachs: người dùng yêu cầu không gắn logo.* |
-| **Trên-giữa 20 %** | Tiêu đề 2–4 từ, viết hoa toàn bộ, font không chân siêu đậm (Anton, `fonts/kinetic-editorial/anton-latin.woff2`). Từ khoá chính màu **vàng #FFD600**, từ phụ màu **trắng #FFFFFF**. **Bắt buộc** có viền đen dày và bóng đổ đậm. |
+| **Mép trên `0–170 px` (VÙNG CẮT 2:3)** | **ĐỂ TRỐNG HOÀN TOÀN** (không gắn pill tên kênh `.channel` hay `.top-pill` ở mép trên): trên lưới thẻ Shorts của YouTube (tỷ lệ hiển thị ~`2:3`), YouTube xén ~`150–165 px` trên và dưới của ảnh `1080×1920`, khiến mọi thẻ chữ đặt ở `top: 128–150 px` bị cắt đứt nửa đầu. Tên kênh đã hiển thị sẵn ngoài thẻ video. |
+| **Trên-giữa (`top: 196–204 px`)** | Tiêu đề 2–4 từ, viết hoa toàn bộ, font không chân siêu đậm (Anton, `fonts/kinetic-editorial/anton-latin.woff2`). Từ khoá chính màu **vàng #FFD600**, từ phụ màu **trắng #FFFFFF**. **Bắt buộc** có viền đen dày và bóng đổ đậm. |
 | **Giữa 55 %** | **Một** chủ thể duy nhất, chiếm 45–55 % khung. Chọn biểu cảm rõ ở cỡ thu nhỏ, từ ánh nhìn lạnh lùng đến khoảnh khắc ngơ ngác. Ưu tiên góc thấp hoặc ngang tầm mắt con vật. Hậu cảnh mờ nhẹ (bokeh). |
-| **Dưới 10 %** | Huy hiệu phụ: ảnh tròn con vật "đối thủ" + chữ ngắn 2–3 từ (vd. rắn hổ mang + "KOBRA-GIFT?" "EGAL!"). Đặt ở **dưới giữa hoặc dưới trái**. **Tránh góc dưới phải**: YouTube đè icon thời lượng và các nút Shorts lên đó. |
+| **Dưới (`top: ~1420–1435 px`, kết thúc `< 1620 px`)** | Huy hiệu phụ: ảnh tròn con vật "đối thủ" + chữ ngắn 2–3 từ (vd. rắn hổ mang + "KOBRA-GIFT?" "EGAL!"). Đặt ở **dưới giữa hoặc dưới trái**, nằm gọn trên vạch `1750 px` để không bị cắt ở lưới `2:3`. **Tránh góc dưới phải**: YouTube đè icon thời lượng và các nút Shorts lên đó. |
 
 ## 3. Tạo nhịp giữa các tập
 

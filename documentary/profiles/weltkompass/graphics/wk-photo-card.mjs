@@ -33,7 +33,8 @@ window.DOC_GFX['wk-photo-card'] = {
     const rule = makeRule(root, cx, y + 52, 96, pal.accent);
     const title = revealWords(root, p.title || '', cx, y + 82, `${col};font:680 58px/1.06 var(--family);letter-spacing:-.03em;color:${pal.ink}`, { stagger: 0.014 });
     const credit = p.credit ?? (shot.media && shot.media.photo && shot.media.photo.credit);
-    const cred = credit ? addText(root, `Foto: ${credit}`, photoLeft ? x : x, y + h + 18, `width:${w}px;font:500 19px var(--family);color:rgba(244,237,218,.72);text-align:${photoLeft ? 'left' : 'right'};white-space:nowrap;overflow:hidden;text-overflow:ellipsis`) : null;
+    const prefix = p.creditPrefix || 'Foto';
+    const cred = credit ? addText(root, `${prefix}: ${credit}`, photoLeft ? x : x, y + h + 18, `width:${w}px;font:500 19px var(--family);color:rgba(244,237,218,.72);text-align:${photoLeft ? 'left' : 'right'};white-space:nowrap;overflow:hidden;text-overflow:ellipsis`) : null;
     return { sc, card, img, kicker, rule, title, cred, t0: at(p.at, shot, 0.25) };
   },
   update(S, t, A, shot) {

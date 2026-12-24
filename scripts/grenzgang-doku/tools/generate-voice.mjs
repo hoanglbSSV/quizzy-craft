@@ -1,9 +1,9 @@
 // Tạo VO ElevenLabs cho 1 tập Grenzgang Doku từ voice-list.md (khối "### vNN" + ```).
 //   node --env-file=.env scripts/grenzgang-doku/tools/generate-voice.mjs <slug> [v01 ...] [--force] [--fallback]
-// Giọng + thông số: scripts/grenzgang-doku/voice.json
-// - Model: eleven_turbo_v2_5 / eleven_flash_v2_5 (~0.5 credit/ký tự)
-// - Preset: stability 0.40 | style 0.20 | speed 1.05
-// - Tự chuyển sang giọng dự phòng (George premade) nếu 402 paid_plan_required.
+// Giọng + thông số: scripts/grenzgang-doku/voice.json (DE) / voice-en.json (EN)
+// - Model bắt buộc: eleven_multilingual_v2 (KHÔNG dùng eleven_turbo_v2_5 / eleven_flash_v2_5 vì giọng giả)
+// - Preset chuẩn (EP03–EP04): stability 0.34 | similarity_boost 0.78 | style 0.16 | speed 1.05 (DE) / 1.06 (EN)
+// - Tự chuyển sang giọng dự phòng premade (George DE / Brian EN) nếu 402 paid_plan_required.
 import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -92,15 +92,7 @@ for (const c of todo) {
       raw = `${cache}/${c.id}-${hash}.mp3`;
       r = existsSync(raw) && !force ? { ok: true, cached: true } : await call(V.voiceId, body);
     }
-    // Nếu model turbo không hỗ trợ style hoặc lỗi model -> thử fallbackModelId (eleven_flash_v2_5)
-    if (!r.ok && r.status === 400 && V.fallbackModelId && modelId !== V.fallbackModelId) {
-      console.warn(`⚠ ${modelId} trả 400 (${r.err}) → thử ${V.fallbackModelId}`);
-      modelId = V.fallbackModelId;
-      body = makeBody(V, modelId);
-      hash = createHash('sha256').update(JSON.stringify([V.voiceId, body])).digest('hex').slice(0, 10);
-      raw = `${cache}/${c.id}-${hash}.mp3`;
-      r = await call(V.voiceId, body);
-    }
+    // Cấm hạ cấp âm thầm sang eleven_turbo_v2_5 / eleven_flash_v2_5 vì giọng giả — báo lỗi thẳng nếu model 400.
     if (!r.ok) {
       console.error(`✖ ${c.id}: ${r.status} ${r.err}`);
       process.exitCode = 1;
@@ -120,7 +112,7 @@ for (const c of todo) {
 }
 
 if (!only.length) {
-  console.log(`Tổng VO: ${total.toFixed(2)}s (${cues.length} đoạn, ${totalChars} ký tự ≈ ~${Math.round(totalChars * 0.5)} credits) · giọng ${V.name} · ${V.modelId}`);
+  console.log(`Tổng VO: ${total.toFixed(2)}s (${cues.length} đoạn, ${totalChars} ký tự ≈ ~${totalChars} credits) · giọng ${V.name} · ${V.modelId}`);
 }
 
 async function call(voiceId, body) {

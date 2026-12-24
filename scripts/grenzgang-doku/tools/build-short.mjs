@@ -67,7 +67,7 @@ const NUM_MAP = {
   null: '0', eins: '1', zwei: '2', drei: '3', vier: '4', fünf: '5',
   sechs: '6', sieben: '7', acht: '8', neun: '9', zehn: '10', zwanzig: '20', dreißig: '30',
   dreissig: '30', vierzig: '40', fünfzig: '50', sechzig: '60', siebzig: '70', achtzig: '80',
-  neunzig: '90', hundert: '100', tausend: '1000',
+  neunzig: '90', hundert: '100', hundertdreißig: '130', hundertdreissig: '130', tausend: '1000',
   zero: '0', two: '2', three: '3', four: '4', five: '5', six: '6', seven: '7', eight: '8',
   nine: '9', ten: '10', twenty: '20', thirty: '30', forty: '40', fifty: '50', hundred: '100', thousand: '1000',
 };
@@ -388,6 +388,7 @@ const timelineMeta = {
   episodeId: ep.episodeId,
   soundProfile: ep.soundProfile || 'ep01-default',
   ambientConfig: ep.ambientConfig || null,
+  curatedAudioConfig: ep.curatedAudioConfig || null,
   total: TOTAL,
   fps: ep.fps || 60,
   voiceIntroOffset: v01IntroOffset,
@@ -407,7 +408,7 @@ const rawBedFile = `${audioDir}/raw_audio_bed.wav`;
 const ac = ep.audioConfig || {};
 
 let shortsSfx = [];
-if (ep.soundProfile === 'raw-audio' || ep.soundProfile === 'clean-ambient') {
+if (ep.soundProfile === 'raw-audio' || ep.soundProfile === 'clean-ambient' || ep.soundProfile === 'curated-raw') {
   // Chỉ dùng raw audio / ambient thật sạch lọc lời từ video gốc, TUYỆT ĐỐI không chèn SFX giả!
   if (existsSync(rawBedFile)) {
     shortsSfx = [{ tag: 'raw_audio', file: rawBedFile, t: 0, db: ac.rawAudioDb ?? -2 }];

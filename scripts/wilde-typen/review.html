@@ -26,6 +26,16 @@
       <a href="?episode=koala" data-episode="koala">Der Koala</a>
       <a href="?episode=quokka" data-episode="quokka">Der Quokka</a>
       <a href="?episode=schuhschnabel" data-episode="schuhschnabel">Der Schuhschnabel</a>
+      <a href="?episode=kraehe-maske" data-episode="kraehe-maske">Die Krähe (Maske)</a>
+      <a href="?episode=nilpferd" data-episode="nilpferd">Das Nilpferd</a>
+      <a href="?episode=nilpferd-panzer-afrikas-short" data-episode="nilpferd-panzer-afrikas-short">Escobars Nilpferde</a>
+      <a href="?episode=krake-otto" data-episode="krake-otto">Krake Otto</a>
+      <a href="?episode=orca-port-starboard" data-episode="orca-port-starboard">Port &amp; Starboard</a>
+      <a href="?episode=kaenguru" data-episode="kaenguru">Das Känguru</a>
+      <a href="?episode=manul" data-episode="manul">Der Manul</a>
+      <a href="?episode=panda" data-episode="panda">Der Panda</a>
+      <a href="?episode=kasuar" data-episode="kasuar">Der Kasuar</a>
+      <a href="?episode=biber" data-episode="biber">Der Biber</a>
     </nav>
     <iframe title="Khung hình dọc Wilde Typen"></iframe>
     <footer>
@@ -34,9 +44,19 @@
     </footer>
   </main>
   <script>
-    const selected = new URLSearchParams(location.search).get('episode');
-    const episodes = [...document.querySelectorAll('[data-episode]')];
-    const activeEpisode = episodes.find(link => link.dataset.episode === selected) ?? episodes[0];
+    const selected = (new URLSearchParams(location.search).get('episode') || '').trim();
+    const nav = document.querySelector('nav');
+    const episodes = [...nav.querySelectorAll('[data-episode]')];
+    let activeEpisode = episodes.find(link => link.dataset.episode === selected);
+    if (!activeEpisode && selected && /^[\w-]+$/.test(selected)) {
+      // Hỗ trợ đọc động mọi tập mới chưa thêm vào <nav>, không bao giờ fallback nhầm về wombat!
+      activeEpisode = document.createElement('a');
+      activeEpisode.href = `?episode=${encodeURIComponent(selected)}`;
+      activeEpisode.dataset.episode = selected;
+      activeEpisode.textContent = selected;
+      nav.append(activeEpisode);
+    }
+    if (!activeEpisode) activeEpisode = episodes[0];
     const slug = activeEpisode.dataset.episode;
     const frame = document.querySelector('iframe');
     const audio = document.querySelector('audio');
