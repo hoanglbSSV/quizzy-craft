@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Subsurface EP01 · Thumbnail B (THE LIMIT · 40,230 FT)</title>
+<style>
+  @font-face { font-family:'Montserrat'; font-weight:100 900; font-display:block; src:url('../../../../fonts/montserrat/Montserrat-VF.ttf') format('truetype'); }
+  @font-face { font-family:'JetBrains Mono'; font-weight:700; font-display:block; src:url('../../../../fonts/impossible-hour/jetbrains-mono-latin-700-normal.woff2') format('woff2'); }
+  @font-face { font-family:'Barlow Condensed'; font-weight:700; font-display:block; src:url('../../../../fonts/impossible-hour/barlow-condensed-latin-700-normal.woff2') format('woff2'); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { width:1280px; height:720px; overflow:hidden; background:#05080f; }
+
+  .canvas { position:relative; width:1280px; height:720px; overflow:hidden; background:#05080f; }
+
+  /* Upper horizon band (0..268px): real Arctic aerial photo of the abandoned Russian Kola SG-3 complex (100% factual, zero KTB logo!) */
+  .sky-strip {
+    position:absolute; left:0; top:0; width:1280px; height:272px; overflow:hidden; z-index:1;
+  }
+  .kola-bg {
+    width:100%; height:100%; object-fit:cover; object-position:58% 36%;
+    transform:scale(1.08) translateX(70px);
+    filter:contrast(1.22) saturate(0.62) brightness(0.84);
+  }
+  .sky-scrim {
+    position:absolute; inset:0;
+    background:
+      linear-gradient(90deg, rgba(5,9,16,0.95) 0%, rgba(5,9,16,0.78) 40%, rgba(5,9,16,0.18) 68%, rgba(5,9,16,0.44) 100%),
+      linear-gradient(180deg, rgba(5,9,16,0.34) 0%, transparent 45%, #05080f 100%);
+  }
+
+  /* Lower deep-earth cross-section (266..720px): obsidian crust strata with subtle deep-geothermal warmth (no cartoon magma fireball) */
+  .earth-cut {
+    position:absolute; left:0; top:264px; width:1280px; height:456px; z-index:2;
+    background:
+      radial-gradient(ellipse 30% 44% at 59% 84%, rgba(249, 115, 22, 0.34) 0%, rgba(234, 88, 12, 0.14) 48%, rgba(5, 8, 15, 0) 76%),
+      linear-gradient(180deg, #070d17 0%, #0a111d 46%, #140e0e 84%, #1f110d 100%);
+  }
+
+  .overlay-svg { position:absolute; inset:0; width:1280px; height:720px; z-index:3; pointer-events:none; }
+
+  /* Ultra-crisp 2-word US headline on the left spanning clean across the horizon line */
+  .headline {
+    position:absolute; left:58px; top:56px; z-index:4;
+    display:flex; flex-direction:column; align-items:flex-start;
+  }
+  .kicker {
+    font-family:'JetBrains Mono', monospace;
+    font-weight:700;
+    font-size:30px;
+    letter-spacing:0.18em;
+    color:#38bdf8;
+    text-transform:uppercase;
+    margin-bottom:12px;
+    text-shadow:0 4px 16px #000;
+  }
+  .h1 {
+    font-family:'Montserrat', sans-serif;
+    font-weight:900;
+    font-size:126px;
+    line-height:0.88;
+    letter-spacing:-0.015em;
+    text-transform:uppercase;
+    color:#f8fafd;
+    text-shadow:0 12px 34px rgba(0,0,0,0.96), 0 5px 0 #000;
+  }
+  .h1 .hot {
+    color:#fb923c;
+    display:block;
+    margin-top:8px;
+    text-shadow:0 0 32px rgba(249,115,22,0.42), 0 6px 0 #000;
+  }
+
+  /* Hero depth readout bottom-left visually linked to the borehole tip */
+  .stat-left {
+    position:absolute; left:58px; bottom:58px; z-index:4;
+    display:flex; flex-direction:column; gap:6px;
+  }
+  .stat-val {
+    font-family:'Montserrat', sans-serif;
+    font-weight:900;
+    font-size:84px;
+    line-height:0.90;
+    letter-spacing:-0.02em;
+    color:#f8fafd;
+    text-shadow:0 8px 26px rgba(0,0,0,0.96), 0 4px 0 #000;
+  }
+  .stat-val em { font-style:normal; color:#38bdf8; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="sky-strip">
+    <img class="kola-bg" src="../../../../images/documentary/kola-bohrung/commons/kola-ruin-2020.jpg" alt="Abandoned Russian Kola Superdeep Borehole complex in Arctic tundra">
+    <div class="sky-scrim"></div>
+  </div>
+  <div class="earth-cut"></div>
+
+  <svg class="overlay-svg" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="drillBeam" gradientUnits="userSpaceOnUse" x1="756" y1="268" x2="756" y2="624">
+        <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.96"/>
+        <stop offset="40%" stop-color="#38bdf8" stop-opacity="0.96"/>
+        <stop offset="82%" stop-color="#f97316" stop-opacity="1"/>
+        <stop offset="100%" stop-color="#fb923c" stop-opacity="1"/>
+      </linearGradient>
+      <radialGradient id="tipGlow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#fff7ed" stop-opacity="0.95"/>
+        <stop offset="32%" stop-color="#fb923c" stop-opacity="0.65"/>
+        <stop offset="72%" stop-color="#ea580c" stop-opacity="0.20"/>
+        <stop offset="100%" stop-color="#ea580c" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+
+    <!-- Surface horizon line -->
+    <line x1="0" y1="268" x2="1280" y2="268" stroke="#38bdf8" stroke-opacity="0.70" stroke-width="3"/>
+
+    <!-- Subtle geological strata lines -->
+    <g fill="none" stroke="#94a3b8" stroke-opacity="0.16" stroke-width="2">
+      <path d="M 0 356 Q 360 338 740 364 T 1280 350"/>
+      <path d="M 0 454 Q 400 472 820 444 T 1280 460"/>
+      <path d="M 0 558 Q 380 540 790 568 T 1280 552"/>
+    </g>
+
+    <!-- Surface borehole marker pin on Kola complex -->
+    <circle cx="756" cy="268" r="7" fill="#38bdf8"/>
+    <circle cx="756" cy="268" r="16" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2.5"/>
+
+    <!-- Mobile-readable scale markers safely ABOVE YouTube duration box (y < 520) -->
+    <g font-family="'Barlow Condensed', sans-serif" font-weight="700" font-size="40" letter-spacing="1.5">
+      <!-- Everest 5.5 mi -->
+      <line x1="766" y1="408" x2="876" y2="408" stroke="#94a3b8" stroke-dasharray="8 7" stroke-width="3.5"/>
+      <circle cx="756" cy="408" r="5" fill="#e2e8f0"/>
+      <text x="892" y="421" fill="#f1f5f9">EVEREST · <tspan fill="#7dd3fc">5.5 MI</tspan></text>
+
+      <!-- Mariana Trench 6.8 mi -->
+      <line x1="766" y1="494" x2="876" y2="494" stroke="#94a3b8" stroke-dasharray="8 7" stroke-width="3.5"/>
+      <circle cx="756" cy="494" r="5" fill="#e2e8f0"/>
+      <text x="892" y="507" fill="#f1f5f9">MARIANA · <tspan fill="#7dd3fc">6.8 MI</tspan></text>
+    </g>
+
+    <!-- Vertical borehole shaft plunging past both Everest & Mariana to the hard wall -->
+    <rect x="747" y="268" width="18" height="356" fill="url(#drillBeam)" opacity="0.22"/>
+    <rect x="751" y="268" width="10" height="356" rx="5" fill="url(#drillBeam)"/>
+
+    <!-- Hard limit wall line at bottom of shaft (40,230 FT) -->
+    <circle cx="756" cy="624" r="58" fill="url(#tipGlow)"/>
+    <line x1="704" y1="628" x2="808" y2="628" stroke="#fb923c" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="756" cy="624" r="9" fill="#fff7ed"/>
+
+    <!-- Clean dashed callout connector linking bottom-left 40,230 FT straight to the shaft limit -->
+    <line x1="518" y1="624" x2="692" y2="624" stroke="#fb923c" stroke-opacity="0.88" stroke-dasharray="9 7" stroke-width="3.5"/>
+  </svg>
+
+  <div class="headline">
+    <div class="kicker">7.6 MILES DOWN</div>
+    <div class="h1">THE<span class="hot">LIMIT</span></div>
+  </div>
+
+  <div class="stat-left">
+    <div class="stat-val">40,230 <em>FT</em></div>
+  </div>
+</div>
+</body>
+</html>

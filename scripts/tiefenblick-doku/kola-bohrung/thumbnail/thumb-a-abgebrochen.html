@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="de">
+<meta charset="UTF-8">
+<title>Tiefenblick Doku 01 · Kola-Bohrung (Thumbnail A – 12.262 Meter Abgebrochen!)</title>
+<style>
+  @font-face {
+    font-family: "Anton";
+    src: url("../../../../fonts/kinetic-editorial/anton-latin.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Barlow Condensed";
+    src: url("../../../../fonts/impossible-hour/barlow-condensed-latin-700-normal.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    width: 1280px; height: 720px; margin: 0; padding: 0; overflow: hidden;
+    background: #080d14; -webkit-font-smoothing: antialiased;
+  }
+  .thumb {
+    position: relative; width: 1280px; height: 720px; overflow: hidden;
+    background: #080d14;
+  }
+  .bg-photo {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: cover; object-position: 50% 56%;
+    transform: scale(1.40) translate(16px, 38px);
+    filter: contrast(1.28) saturate(1.22) brightness(0.92);
+    display: block;
+  }
+  /* Cold Arctic vignette around edges + warm subterranean heat glow around the rusted cap */
+  .grade-cold {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 430px 290px at 50.5% 65%, rgba(255, 118, 24, 0.34) 0%, rgba(255, 72, 12, 0.14) 52%, rgba(8, 18, 34, 0.60) 100%),
+      linear-gradient(90deg, rgba(6, 12, 22, 0.70) 0%, rgba(6, 12, 22, 0.10) 28%, rgba(6, 12, 22, 0.10) 74%, rgba(6, 12, 22, 0.54) 100%);
+  }
+  .upper-scrim {
+    position: absolute; top: 0; left: 0; right: 0; height: 300px; z-index: 15;
+    background: linear-gradient(180deg, rgba(6, 10, 18, 0.94) 0%, rgba(6, 10, 18, 0.78) 54%, rgba(6, 10, 18, 0.20) 84%, rgba(6, 10, 18, 0) 100%);
+  }
+  .bottom-scrim {
+    position: absolute; bottom: 0; left: 0; right: 0; height: 145px; z-index: 15;
+    background: linear-gradient(0deg, rgba(6, 10, 18, 0.84) 0%, rgba(6, 10, 18, 0) 100%);
+  }
+  /* Glowing target ring cleanly framing the entire 12-bolt cap with clear breathing space below headline */
+  .cap-ring {
+    position: absolute; left: 50.5%; top: 472px; transform: translate(-50%, -50%);
+    width: 476px; height: 318px; border-radius: 50%; z-index: 18;
+    border: 6px solid #FFD600;
+    box-shadow: 0 0 34px rgba(255, 120, 20, 0.82), inset 0 0 28px rgba(255, 140, 20, 0.32);
+    pointer-events: none;
+  }
+  /* Vertical depth arrow on left side */
+  .depth-shaft {
+    position: absolute; left: 78px; top: 288px; width: 110px; height: 300px; z-index: 24;
+    pointer-events: none;
+  }
+  .headline {
+    position: absolute; top: 18px; left: 32px; right: 32px; z-index: 30;
+    text-align: center; pointer-events: none;
+  }
+  .line1, .line2 {
+    margin: 0; font-family: "Anton", Impact, sans-serif; font-weight: 400;
+    text-transform: uppercase; letter-spacing: 0.025em;
+    -webkit-text-stroke: 4px #06090f; paint-order: stroke fill;
+  }
+  .line1 {
+    font-size: 120px; line-height: 0.92; color: #ffffff;
+    text-shadow: 0 8px 28px rgba(0, 0, 0, 0.94);
+  }
+  .line2 {
+    font-size: 122px; line-height: 0.94; color: #FFD600; margin-top: 6px;
+    text-shadow: 0 10px 30px rgba(0, 0, 0, 0.96);
+  }
+  /* Shortened & enlarged bottom-left badge so every character stays razor-sharp at 168x94 */
+  .kicker {
+    position: absolute; left: 32px; bottom: 26px; z-index: 30;
+    padding: 13px 26px 12px; background: #D32F2F; color: #ffffff;
+    font-family: "Barlow Condensed", Impact, sans-serif; font-weight: 700;
+    font-size: 50px; line-height: 1; letter-spacing: 0.06em; text-transform: uppercase;
+    border-radius: 5px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.82);
+  }
+</style>
+<main class="thumb">
+  <img class="bg-photo" src="../../../../images/documentary/kola-bohrung/commons/kola-cap.jpg" alt="Original versiegelter Metalldeckel der Kola-Bohrung SG-3">
+  <div class="grade-cold"></div>
+  <div class="upper-scrim"></div>
+  <div class="bottom-scrim"></div>
+  <div class="cap-ring" aria-hidden="true"></div>
+  <svg class="depth-shaft" viewBox="0 0 110 300" fill="none" aria-hidden="true">
+    <line x1="55" y1="8" x2="55" y2="245" stroke="#FFD600" stroke-width="10" stroke-linecap="round"/>
+    <path d="M22 212 L55 258 L88 212" stroke="#FFD600" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="25" y1="54" x2="43" y2="54" stroke="#ffffff" stroke-width="4" opacity="0.85"/>
+    <line x1="25" y1="112" x2="43" y2="112" stroke="#ffffff" stroke-width="4" opacity="0.85"/>
+    <line x1="25" y1="170" x2="43" y2="170" stroke="#ffffff" stroke-width="4" opacity="0.85"/>
+  </svg>
+  <div class="headline">
+    <h1 class="line1">12.262 METER</h1>
+    <div class="line2">ABGEBROCHEN!</div>
+  </div>
+  <div class="kicker">180 °C · PLASTIK</div>
+</main>
+</html>

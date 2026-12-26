@@ -1,0 +1,12 @@
+# Sources · Subsurface 01 (`kola-superdeep`)
+
+- [Kola Superdeep Borehole · Kozlovsky (1987) / Geological Survey](https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole)
+- [EarthDate · UT Austin Bureau of Economic Geology (Kola 356°F / 180°C)](https://www.earthdate.org/episodes/the-deepest-hole)
+- [National Academies / NSF · Project Mohole (1961–1966)](https://www.nationalacademies.org/our-work/project-mohole)
+- [NASA · Apollo 11 & Earth–Moon Distance (238,000 miles)](https://science.nasa.gov/mission/apollo-11/)
+- [USGS · Earth Radius (3,959 miles) & Continental Crust](https://www.usgs.gov/faqs/how-thick-earths-crust)
+- [GFZ Potsdam · German Continental Deep Drilling Program (KTB)](https://www.gfz.de/en/section/geoenergy/infrastructure/ktb-deep-crustal-lab)
+- [GEO-Zentrum an der KTB · Windischeschenbach (272 ft Rig, 29,859 ft, 509°F)](https://www.geozentrum-ktb.de/de/tiefbohrung/)
+- [Emmermann & Lauterjung (1997) · Journal of Geophysical Research (KTB / VBS)](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/96JB03945)
+- [Snopes · Well to Hell Urban Legend Debunked](https://www.snopes.com/fact-check/the-well-to-hell/)
+- [Natural Earth · 1:50m Cultural & Physical Vectors](https://www.naturalearthdata.com/)

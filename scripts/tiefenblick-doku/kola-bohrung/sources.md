@@ -1,0 +1,12 @@
+# Quellen · Tiefenblick Doku 01 (`kola-bohrung`)
+
+- [Kola Superdeep Borehole · Kozlovsky (1987) / Geological Survey](https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole)
+- [EarthDate · UT Austin Bureau of Economic Geology (Kola 180 °C)](https://www.earthdate.org/episodes/the-deepest-hole)
+- [National Academies / NSF · Project Mohole (1961–1966)](https://www.nationalacademies.org/our-work/project-mohole)
+- [NASA · Apollo 11 & Earth–Moon Distance (384.000 km)](https://science.nasa.gov/mission/apollo-11/)
+- [USGS · Earth Radius (6.371 km) & Continental Crust](https://www.usgs.gov/faqs/how-thick-earths-crust)
+- [GFZ Potsdam · Kontinentales Tiefbohrprogramm der BRD (KTB)](https://www.gfz.de/en/section/geoenergy/infrastructure/ktb-deep-crustal-lab)
+- [GEO-Zentrum an der KTB · Windischeschenbach (83 m Bohrturm, 9.101 m, 265 °C)](https://www.geozentrum-ktb.de/de/tiefbohrung/)
+- [Emmermann & Lauterjung (1997) · Journal of Geophysical Research (KTB 9.101 m / VBS)](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/96JB03945)
+- [Snopes · Well to Hell Urban Legend Debunked](https://www.snopes.com/fact-check/the-well-to-hell/)
+- [Natural Earth · 1:50m Cultural & Physical Vectors](https://www.naturalearthdata.com/)

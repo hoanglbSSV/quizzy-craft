@@ -1,0 +1,50 @@
+# Tiefenblick Doku 01 · Kola-Bohrung & KTB Bayern — Micro-Shot Plan
+# Target v2 budget: B-roll 55-65% | Graphic 20-25% | Photo-card 15-20%
+# B = Pixabay B-roll clip | C = wk-chapter (counts as broll) | P = wk-photo-card (Commons)
+# G = tb-kola-gfx (custom editorial technical diagram) | M = geo-map (Natural Earth)
+# S = stat-callout (editorial big stat over B-roll) | K = compare-bars | T = timeline-band
+
+# HOOK (v001-v004 · 64s)
+001 B:arctic-tundra P:kola-ruin-2020 P:kola-cap M:kola-north B:rusty-metal
+002 B:rock-tunnel G:depth-cutaway P:zugspitze-eibsee B:mountain-peaks
+003 P:apollo-lander S:moon-384k B:earth-space
+004 B:granite-quarry S:twelve-km-limit P:ktb-tower-wide-1
+
+# KAPITEL 1 · Der vergessene Wettlauf in die Tiefe (v005-v011)
+005 C:wettlauf B:space-stars P:apollo-bootprint B:industrial-dusk
+006 M:mohole-global P:ocean-drill-ship B:ocean-deep B:dark-clouds
+007 P:kola-tundra S:kola-1970 P:kola-site-01 B:arctic-highland B:drilling-rig
+008 B:excavation-site S:steel-weight B:gears-closeup B:industrial-pipes
+009 B:factory-valve G:turbodrill B:machinery-dark B:drilling-rig-2
+010 B:granite-wall S:full-workday P:kola-site-12 B:steel-tower B:industrial-refinery
+011 S:twenty-years B:granite-aerial B:rock-gorge B:misty-ridge
+
+# KAPITEL 2 · Was zwölf Kilometer unter der Erde alles veränderte (v012-v019)
+012 C:entdeckungen P:seismograph-weston S:seismic-7km B:granite-wall-2
+013 P:drill-core-boxes G:crust-surprise B:lava-glow B:granite-aerial-2
+014 P:drill-core-pull B:geothermal-pool B:geothermal-rock
+015 B:rock-gorge-2 S:trapped-water B:geyser-plume B:lava-crater
+016 B:microscope-1 P:microfossils-dsdp S:fossils-2bn P:microfossils-cyano
+017 B:geothermal-fumarole S:deep-gases B:geothermal-steam-2 B:volcano-smoke
+018 B:lava-night S:temp-180c B:molten-flow B:lava-splash B:lava-fissure-2
+019 B:molten-crater S:record-12262 P:kola-site-03 B:bavaria-hills
+
+# KAPITEL 3 · Deutschlands vergessenes Megaprojekt in Bayern (v020-v026)
+020 C:bayern M:kola-to-bayern S:tower-83m P:ktb-bohrturm
+021 T:ktb-timeline S:cost-528m B:bavaria-forest B:industrial-dusk-2 B:bavaria-valley
+022 M:variscan-seam B:mountain-alps B:alpine-ridge
+023 B:rock-quarry-2 P:ktb-bohrkrone B:gears-dark B:excavator-rock-2
+024 B:microscope-lens G:vbs-compare B:drilling-rig-3 B:factory-valve-2
+025 P:ktb-blv-vb P:ktb-blv-hb S:depth-9101 B:lava-night-2
+026 B:volcano-erupt K:temp-compare B:molten-flow-2 B:dark-storm
+
+# KAPITEL 4 · Der Preis der Tiefe – und was wirklich dahintersteckt (v027-v031)
+027 C:preis B:abandoned-factory P:kola-site-02 B:abandoned-ruin B:arctic-glacier
+028 B:storm-monochrome P:kola-site-08 S:well-to-hell B:storm-rays
+029 B:earth-orbit B:apple-rain G:earth-apple
+030 S:radius-6371 B:earth-rotate B:mountain-lake B:alpine-autumn
+031 B:lava-splash-2 B:space-moon S:space-vs-rock B:granite-wall-3 B:dark-storm-2
+
+# FAZIT · Der ungelöste Kontinent unter unseren Füßen (v032-v033)
+032 C:fazit P:kola-site-25 P:ktb-tower-wide-2 P:seismometer-czech B:bavaria-hills-2
+033 B:laser-cut B:plasma-arc S:closer-than-supermarket B:earth-orbit-2

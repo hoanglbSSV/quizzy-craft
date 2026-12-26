@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Tiefenblick Doku · Avatar (800×800)</title>
+<style>
+  @font-face { font-family:'Montserrat'; font-weight:100 900; font-display:block; src:url('../../../fonts/montserrat/Montserrat-VF.ttf') format('truetype'); }
+  @font-face { font-family:'Barlow Condensed'; font-weight:700; font-display:block; src:url('../../../fonts/impossible-hour/barlow-condensed-latin-700-normal.woff2') format('woff2'); }
+  @font-face { font-family:'JetBrains Mono'; font-weight:700; font-display:block; src:url('../../../fonts/impossible-hour/jetbrains-mono-latin-700-normal.woff2') format('woff2'); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { width:800px; height:800px; overflow:hidden; background:#090e16; }
+
+  .canvas {
+    position:relative; width:800px; height:800px; overflow:hidden;
+    background:
+      radial-gradient(circle at 50% 42%, #18263a 0%, #0e1623 54%, #070b12 100%);
+    display:flex; align-items:center; justify-content:center;
+  }
+
+  /* Blueprint depth grid & precision reticle SVG */
+  .reticle {
+    position:absolute; inset:0; width:800px; height:800px; pointer-events:none;
+  }
+
+  /* Center monogram lockup */
+  .lockup {
+    position:relative; z-index:4;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    transform:translateY(10px);
+  }
+
+  .monogram {
+    font-family:'Montserrat', sans-serif;
+    font-weight:800;
+    font-size:300px;
+    line-height:0.86;
+    letter-spacing:0.03em;
+    display:flex; align-items:baseline; gap:10px;
+  }
+  .monogram .t {
+    color:#f8fafd;
+    text-shadow:0 12px 28px rgba(0, 0, 0, 0.65);
+  }
+  .monogram .b {
+    color:#f2be49;
+    background:linear-gradient(180deg, #ffea9c 0%, #f0b840 58%, #d4921e 100%);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    text-shadow:none;
+    filter:drop-shadow(0 12px 24px rgba(0,0,0,0.62));
+  }
+
+  .rule {
+    width:360px; height:5px; margin-top:26px; margin-bottom:22px;
+    background:linear-gradient(90deg, transparent 0%, #e5a93c 18%, #ffd875 50%, #e5a93c 82%, transparent 100%);
+    border-radius:3px;
+  }
+
+  .sub {
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight:700;
+    font-size:74px;
+    line-height:1;
+    letter-spacing:0.32em;
+    padding-left:0.32em;
+    color:#e2e9f3;
+    text-transform:uppercase;
+    text-shadow:0 6px 20px rgba(0, 0, 0, 0.8);
+  }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <svg class="reticle" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="glow" cx="50%" cy="46%" r="48%">
+        <stop offset="0%" stop-color="#e5a93c" stop-opacity="0.14"/>
+        <stop offset="70%" stop-color="#e5a93c" stop-opacity="0.02"/>
+        <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#ffd875" stop-opacity="0.95"/>
+        <stop offset="50%" stop-color="#e5a93c" stop-opacity="0.85"/>
+        <stop offset="100%" stop-color="#9e6916" stop-opacity="0.75"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Subtle warm depth glow -->
+    <circle cx="400" cy="400" r="390" fill="url(#glow)"/>
+
+    <!-- Fine architectural blueprint grid -->
+    <g stroke="#8fb3d9" stroke-opacity="0.075" stroke-width="1">
+      <line x1="100" y1="0" x2="100" y2="800"/>
+      <line x1="200" y1="0" x2="200" y2="800"/>
+      <line x1="300" y1="0" x2="300" y2="800"/>
+      <line x1="400" y1="0" x2="400" y2="800"/>
+      <line x1="500" y1="0" x2="500" y2="800"/>
+      <line x1="600" y1="0" x2="600" y2="800"/>
+      <line x1="700" y1="0" x2="700" y2="800"/>
+      <line x1="0" y1="100" x2="800" y2="100"/>
+      <line x1="0" y1="200" x2="800" y2="200"/>
+      <line x1="0" y1="300" x2="800" y2="300"/>
+      <line x1="0" y1="400" x2="800" y2="400"/>
+      <line x1="0" y1="500" x2="800" y2="500"/>
+      <line x1="0" y1="600" x2="800" y2="600"/>
+      <line x1="0" y1="700" x2="800" y2="700"/>
+    </g>
+
+    <!-- Inner technical depth rings -->
+    <circle cx="400" cy="400" r="350" fill="none" stroke="url(#ringGrad)" stroke-width="10"/>
+    <circle cx="400" cy="400" r="326" fill="none" stroke="#e5a93c" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="10 14"/>
+
+    <!-- Cardinal precision engineering ticks -->
+    <g stroke="#ffd875" stroke-width="6" stroke-linecap="round">
+      <line x1="400" y1="34" x2="400" y2="70"/>
+      <line x1="400" y1="730" x2="400" y2="766"/>
+      <line x1="34" y1="400" x2="70" y2="400"/>
+      <line x1="730" y1="400" x2="766" y2="400"/>
+    </g>
+
+    <!-- Top depth marker arrow pointing down ("Tiefenblick") -->
+    <polygon points="400,104 384,80 416,80" fill="#f0b840"/>
+  </svg>
+
+  <div class="lockup">
+    <div class="monogram"><span class="t">T</span><span class="b">B</span></div>
+    <div class="rule"></div>
+    <div class="sub">DOKU</div>
+  </div>
+</div>
+</body>
+</html>

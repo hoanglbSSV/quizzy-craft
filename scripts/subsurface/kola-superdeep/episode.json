@@ -1,0 +1,3955 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "kola-superdeep",
+  "title": "Why Russia Sealed the Deepest Hole on Earth",
+  "channelId": "weltkompass",
+  "styleVersion": "v2",
+  "language": "en-US",
+  "format": "landscape",
+  "fps": 30,
+  "introMark": "Twelve Bolts in the Tundra",
+  "style": {
+    "palette": {
+      "bg": "#060A10",
+      "bgSoft": "#0D1522",
+      "ink": "#F5F9FD",
+      "muted": "#94A3B8",
+      "accent": "#38BDF8",
+      "paper": "#ECE7DC",
+      "desk": "#04070C",
+      "chipBg": "rgba(6,10,16,0.92)",
+      "captionBg": "rgba(4,7,12,0.88)"
+    },
+    "sfx": {
+      "arctic-wind": {
+        "gain": 1,
+        "steps": [
+          {
+            "noise": {
+              "d": 1.6,
+              "gain": 0.11,
+              "type": "bandpass",
+              "f": 420,
+              "to": 860,
+              "q": 2.4,
+              "rise": 0.45
+            }
+          }
+        ]
+      },
+      "sub-drop": {
+        "gain": 1,
+        "steps": [
+          {
+            "tone": {
+              "f": 88,
+              "to": 42,
+              "d": 0.58,
+              "gain": 0.16
+            }
+          }
+        ]
+      }
+    }
+  },
+  "assets": {
+    "p-kola-ruin-2020": {
+      "file": "images/documentary/kola-bohrung/commons/kola-ruin-2020.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Шелковников Евгений Анатольевич · CC BY-SA 4.0"
+    },
+    "p-kola-cap": {
+      "file": "images/documentary/kola-bohrung/commons/kola-cap.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Rakot13 · CC BY-SA 3.0"
+    },
+    "p-kola-site-08": {
+      "file": "images/documentary/kola-bohrung/commons/kola-site-08.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Alexander Novikov · CC BY-SA 4.0"
+    },
+    "p-apollo-lander": {
+      "file": "images/documentary/kola-bohrung/commons/apollo-lander.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Neil Armstrong · Public domain"
+    },
+    "p-apollo-bootprint": {
+      "file": "images/documentary/kola-bohrung/commons/apollo-bootprint.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "NASA / Buzz Aldrin · Public domain"
+    },
+    "p-ocean-drill-ship": {
+      "file": "images/documentary/kola-bohrung/commons/ocean-drill-ship.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Batholith · Public domain"
+    },
+    "p-drill-core-pull": {
+      "file": "images/documentary/kola-bohrung/commons/drill-core-pull.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Joshua Doubek · CC BY-SA 3.0"
+    },
+    "p-kola-tundra": {
+      "file": "images/documentary/kola-bohrung/commons/kola-tundra.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Ninaras · CC BY-SA 4.0"
+    },
+    "p-kola-site-01": {
+      "file": "images/documentary/kola-bohrung/commons/kola-site-01.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Alexander Novikov · CC BY-SA 4.0"
+    },
+    "p-kola-site-12": {
+      "file": "images/documentary/kola-bohrung/commons/kola-site-12.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Alexander Novikov · CC BY-SA 4.0"
+    },
+    "p-seismograph-weston": {
+      "file": "images/documentary/kola-bohrung/commons/seismograph-weston.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Z22 · CC BY-SA 3.0"
+    },
+    "p-drill-core-boxes": {
+      "file": "images/documentary/kola-bohrung/commons/drill-core-boxes.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "kallerna · CC BY-SA 4.0"
+    },
+    "p-microfossils-dsdp": {
+      "file": "images/documentary/kola-bohrung/commons/microfossils-dsdp.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Hannes Grobe (talk), Alfred Wegener Institute · CC BY 3.0"
+    },
+    "p-microfossils-cyano": {
+      "file": "images/documentary/kola-bohrung/commons/microfossils-cyano.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Christopher Castellani, Andreas Maas, Mats … · CC BY-SA 4.0"
+    },
+    "p-kola-site-03": {
+      "file": "images/documentary/kola-bohrung/commons/kola-site-03.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Alexander Novikov · CC BY-SA 4.0"
+    },
+    "p-ktb-bohrturm": {
+      "file": "images/documentary/kola-bohrung/commons/ktb-bohrturm.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Kreuzschnabel · CC BY-SA 3.0"
+    },
+    "p-ktb-tower-wide-1": {
+      "file": "images/documentary/kola-bohrung/commons/ktb-tower-wide-1.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Lubor Ferenc · CC BY-SA 4.0"
+    },
+    "p-ktb-bohrkrone": {
+      "file": "images/documentary/kola-bohrung/commons/ktb-bohrkrone.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Urfin7 · CC BY-SA 4.0"
+    },
+    "p-ktb-blv-vb": {
+      "file": "images/documentary/kola-bohrung/commons/ktb-blv-vb.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Fred Fieberg · CC BY-SA 4.0"
+    },
+    "p-ktb-blv-hb": {
+      "file": "images/documentary/kola-bohrung/commons/ktb-blv-hb.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Fred Fieberg · CC BY-SA 4.0"
+    },
+    "p-kola-site-02": {
+      "file": "images/documentary/kola-bohrung/commons/kola-site-02.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Alexander Novikov · CC BY-SA 4.0"
+    },
+    "p-kola-site-25": {
+      "file": "images/documentary/kola-bohrung/commons/kola-site-25.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Alexander Novikov · CC BY-SA 4.0"
+    },
+    "v-px134739": {
+      "file": "images/documentary/kola-bohrung/broll/px134739.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "deep ocean underwater"
+        ],
+        "mustShow": "Deep dark Pacific ocean underwater",
+        "pixabay": 134739,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px56713": {
+      "file": "images/documentary/kola-bohrung/broll/px56713.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "red apple rain steel"
+        ],
+        "mustShow": "Single red apple in rain",
+        "pixabay": 56713,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px99385": {
+      "file": "images/documentary/kola-bohrung/broll/px99385.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "rusty metal iron"
+        ],
+        "mustShow": "Heavy rusted iron and steel",
+        "pixabay": 99385,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px262340": {
+      "file": "images/documentary/kola-bohrung/broll/px262340.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "dark basalt rock tunnel"
+        ],
+        "mustShow": "Dark natural basalt rock tunnel",
+        "pixabay": 262340,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px20763": {
+      "file": "images/documentary/kola-bohrung/broll/px20763.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "earth orbit horizon"
+        ],
+        "mustShow": "Earth horizon from orbit",
+        "pixabay": 20763,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px296296": {
+      "file": "images/documentary/kola-bohrung/broll/px296296.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "moon dark space"
+        ],
+        "mustShow": "Dark starry night sky",
+        "pixabay": 296296,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px55990": {
+      "file": "images/documentary/kola-bohrung/broll/px55990.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "moon dark space"
+        ],
+        "mustShow": "Dark starry night sky",
+        "pixabay": 55990,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px66547": {
+      "file": "images/documentary/kola-bohrung/broll/px66547.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "rock gorge canyon water"
+        ],
+        "mustShow": "Deep canyon rock and water",
+        "pixabay": 66547,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px212001": {
+      "file": "images/documentary/kola-bohrung/broll/px212001.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "heavy machinery gears"
+        ],
+        "mustShow": "Rotating heavy steel gears",
+        "pixabay": 212001,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px212000": {
+      "file": "images/documentary/kola-bohrung/broll/px212000.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "dark industrial gears"
+        ],
+        "mustShow": "Dark industrial gear train",
+        "pixabay": 212000,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px89091": {
+      "file": "images/documentary/kola-bohrung/broll/px89091.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "water rock gorge"
+        ],
+        "mustShow": "Water cutting through ancient rock",
+        "pixabay": 89091,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px149810": {
+      "file": "images/documentary/kola-bohrung/broll/px149810.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "heavy rock digging"
+        ],
+        "mustShow": "Heavy rock excavation machinery",
+        "pixabay": 149810,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px18533": {
+      "file": "images/documentary/kola-bohrung/broll/px18533.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "industrial laser cutting steel"
+        ],
+        "mustShow": "High-energy industrial laser beam",
+        "pixabay": 18533,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px11414": {
+      "file": "images/documentary/kola-bohrung/broll/px11414.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "plasma electric discharge"
+        ],
+        "mustShow": "High-energy electric plasma discharge",
+        "pixabay": 11414,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px103103": {
+      "file": "images/documentary/kola-bohrung/broll/px103103.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "arctic tundra snow"
+        ],
+        "mustShow": "Arctic tundra and snowy fjords",
+        "pixabay": 103103,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px239130": {
+      "file": "images/documentary/kola-bohrung/broll/px239130.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "monochrome storm clouds"
+        ],
+        "mustShow": "Moody monochrome storm clouds",
+        "pixabay": 239130,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px92285": {
+      "file": "images/documentary/kola-bohrung/broll/px92285.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lava eruption night red"
+        ],
+        "mustShow": "Dark subterranean heat inferno",
+        "pixabay": 92285,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px125252": {
+      "file": "images/documentary/kola-bohrung/broll/px125252.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "abandoned concrete ruin"
+        ],
+        "mustShow": "Weathered concrete ruin",
+        "pixabay": 125252,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px198216": {
+      "file": "images/documentary/kola-bohrung/broll/px198216.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "dark storm clouds"
+        ],
+        "mustShow": "Dark storm clouds over landscape",
+        "pixabay": 198216,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px289775": {
+      "file": "images/documentary/kola-bohrung/broll/px289775.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "granite cliff stone"
+        ],
+        "mustShow": "Solid carved granite cliff face",
+        "pixabay": 289775,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px134865": {
+      "file": "images/documentary/kola-bohrung/broll/px134865.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "high mountain snow peaks"
+        ],
+        "mustShow": "High snow-capped mountain peaks",
+        "pixabay": 134865,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px289773": {
+      "file": "images/documentary/kola-bohrung/broll/px289773.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "granite rock quarry"
+        ],
+        "mustShow": "Massive granite rock quarry wall",
+        "pixabay": 289773,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px92597": {
+      "file": "images/documentary/kola-bohrung/broll/px92597.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "overcast dark clouds"
+        ],
+        "mustShow": "Heavy dark overcast clouds",
+        "pixabay": 92597,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px141582": {
+      "file": "images/documentary/kola-bohrung/broll/px141582.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "industrial plant dusk"
+        ],
+        "mustShow": "Industrial complex at dusk",
+        "pixabay": 141582,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px19136": {
+      "file": "images/documentary/kola-bohrung/broll/px19136.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "dramatic storm sky"
+        ],
+        "mustShow": "Dramatic storm sky over horizon",
+        "pixabay": 19136,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px48343": {
+      "file": "images/documentary/kola-bohrung/broll/px48343.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "industrial plant dusk"
+        ],
+        "mustShow": "Industrial complex at dusk",
+        "pixabay": 48343,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px24099": {
+      "file": "images/documentary/kola-bohrung/broll/px24099.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "arctic tundra highland"
+        ],
+        "mustShow": "Snow-covered Arctic highland",
+        "pixabay": 24099,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px52895": {
+      "file": "images/documentary/kola-bohrung/broll/px52895.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "drilling rig construction"
+        ],
+        "mustShow": "Industrial drilling rig tower",
+        "pixabay": 52895,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px52890": {
+      "file": "images/documentary/kola-bohrung/broll/px52890.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "excavation foundation site"
+        ],
+        "mustShow": "Deep excavation and heavy steel rig",
+        "pixabay": 52890,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px43629": {
+      "file": "images/documentary/kola-bohrung/broll/px43629.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "industrial pipes refinery"
+        ],
+        "mustShow": "High-pressure steel pipes",
+        "pixabay": 43629,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px123941": {
+      "file": "images/documentary/kola-bohrung/broll/px123941.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "industrial steel valve pipe"
+        ],
+        "mustShow": "High-pressure steel pipe valve",
+        "pixabay": 123941,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px112085": {
+      "file": "images/documentary/kola-bohrung/broll/px112085.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "misty dark mountain ridge"
+        ],
+        "mustShow": "Misty dark mountain ridge",
+        "pixabay": 112085,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px219833": {
+      "file": "images/documentary/kola-bohrung/broll/px219833.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lava glow dark rock"
+        ],
+        "mustShow": "Extreme subterranean rock heat",
+        "pixabay": 219833,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px4434": {
+      "file": "images/documentary/kola-bohrung/broll/px4434.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "boiling geothermal pool"
+        ],
+        "mustShow": "Boiling geothermal water pool",
+        "pixabay": 4434,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px62048": {
+      "file": "images/documentary/kola-bohrung/broll/px62048.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "geothermal sulfur rock"
+        ],
+        "mustShow": "Mineral-rich geothermal rock field",
+        "pixabay": 62048,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px104002": {
+      "file": "images/documentary/kola-bohrung/broll/px104002.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "geyser eruption steam"
+        ],
+        "mustShow": "Pressurized geothermal geyser",
+        "pixabay": 104002,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px211700": {
+      "file": "images/documentary/kola-bohrung/broll/px211700.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "volcanic crater smoke"
+        ],
+        "mustShow": "Steaming volcanic crater rock",
+        "pixabay": 211700,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px262189": {
+      "file": "images/documentary/kola-bohrung/broll/px262189.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "microscope laboratory closeup"
+        ],
+        "mustShow": "High-resolution laboratory microscope",
+        "pixabay": 262189,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px266644": {
+      "file": "images/documentary/kola-bohrung/broll/px266644.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "geothermal fumarole gas"
+        ],
+        "mustShow": "Gases escaping deep crust",
+        "pixabay": 266644,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px92265": {
+      "file": "images/documentary/kola-bohrung/broll/px92265.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "volcanic gas smoke"
+        ],
+        "mustShow": "Rising subterranean gases and smoke",
+        "pixabay": 92265,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px92288": {
+      "file": "images/documentary/kola-bohrung/broll/px92288.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lava eruption night red"
+        ],
+        "mustShow": "Dark subterranean heat inferno",
+        "pixabay": 92288,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px262905": {
+      "file": "images/documentary/kola-bohrung/broll/px262905.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "molten lava flowing"
+        ],
+        "mustShow": "Thick glowing plastic-like flow",
+        "pixabay": 262905,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px379249": {
+      "file": "images/documentary/kola-bohrung/broll/px379249.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "bavaria hills village"
+        ],
+        "mustShow": "Green hills and forests of Bavaria",
+        "pixabay": 379249,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px361541": {
+      "file": "images/documentary/kola-bohrung/broll/px361541.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "bavaria hills village"
+        ],
+        "mustShow": "Green hills and forests of Bavaria",
+        "pixabay": 361541,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px240403": {
+      "file": "images/documentary/kola-bohrung/broll/px240403.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "bavaria conifer forest aerial"
+        ],
+        "mustShow": "Dense Bavarian forest aerial",
+        "pixabay": 240403,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px74254": {
+      "file": "images/documentary/kola-bohrung/broll/px74254.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "microscope lens dark"
+        ],
+        "mustShow": "Precision optical sensor lens",
+        "pixabay": 74254,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px53260": {
+      "file": "images/documentary/kola-bohrung/broll/px53260.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "abandoned factory concrete"
+        ],
+        "mustShow": "Abandoned concrete industrial plant aerial",
+        "pixabay": 53260,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px329286": {
+      "file": "images/documentary/kola-bohrung/broll/px329286.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "arctic glacier ice"
+        ],
+        "mustShow": "Frozen Arctic glacial landscape",
+        "pixabay": 329286,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px222841": {
+      "file": "images/documentary/kola-bohrung/broll/px222841.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "dark sky clouds"
+        ],
+        "mustShow": "Dark approaching storm wall",
+        "pixabay": 222841,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px25213": {
+      "file": "images/documentary/kola-bohrung/broll/px25213.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "deep ocean underwater"
+        ],
+        "mustShow": "Deep dark Pacific ocean underwater",
+        "pixabay": 25213,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px64224": {
+      "file": "images/documentary/kola-bohrung/broll/px64224.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "deep ocean underwater"
+        ],
+        "mustShow": "Deep dark Pacific ocean underwater",
+        "pixabay": 64224,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px44518": {
+      "file": "images/documentary/kola-bohrung/broll/px44518.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "abandoned factory concrete"
+        ],
+        "mustShow": "Abandoned concrete industrial plant aerial",
+        "pixabay": 44518,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px262188": {
+      "file": "images/documentary/kola-bohrung/broll/px262188.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "microscope laboratory closeup"
+        ],
+        "mustShow": "High-resolution laboratory microscope",
+        "pixabay": 262188,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px262187": {
+      "file": "images/documentary/kola-bohrung/broll/px262187.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "microscope glass slide"
+        ],
+        "mustShow": "Microscope specimen analysis",
+        "pixabay": 262187,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px197486": {
+      "file": "images/documentary/kola-bohrung/broll/px197486.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "chemistry laboratory analysis"
+        ],
+        "mustShow": "Chemical lab sample analysis",
+        "pixabay": 197486,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    },
+    "v-px278373": {
+      "file": "images/documentary/kola-bohrung/broll/px278373.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "bavaria conifer forest aerial"
+        ],
+        "mustShow": "Dense Bavarian forest aerial",
+        "pixabay": 278373,
+        "match": "Illustrative B-roll"
+      },
+      "status": "ready"
+    }
+  },
+  "sources": {
+    "Kola Superdeep Borehole · Kozlovsky (1987) / Geological Survey": {
+      "title": "Kola Superdeep Borehole",
+      "url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+    },
+    "EarthDate · UT Austin Bureau of Economic Geology (Kola 356°F / 180°C)": {
+      "title": "EarthDate",
+      "url": "https://www.earthdate.org/episodes/the-deepest-hole"
+    },
+    "National Academies / NSF · Project Mohole (1961–1966)": {
+      "title": "National Academies / NSF",
+      "url": "https://www.nationalacademies.org/our-work/project-mohole"
+    },
+    "NASA · Apollo 11 & Earth–Moon Distance (238,000 miles)": {
+      "title": "NASA",
+      "url": "https://science.nasa.gov/mission/apollo-11/"
+    },
+    "USGS · Earth Radius (3,959 miles) & Continental Crust": {
+      "title": "USGS",
+      "url": "https://www.usgs.gov/faqs/how-thick-earths-crust"
+    },
+    "GFZ Potsdam · German Continental Deep Drilling Program (KTB)": {
+      "title": "GFZ Potsdam",
+      "url": "https://www.gfz.de/en/section/geoenergy/infrastructure/ktb-deep-crustal-lab"
+    },
+    "GEO-Zentrum an der KTB · Windischeschenbach (272 ft Rig, 29,859 ft, 509°F)": {
+      "title": "GEO-Zentrum an der KTB",
+      "url": "https://www.geozentrum-ktb.de/de/tiefbohrung/"
+    },
+    "Emmermann & Lauterjung (1997) · Journal of Geophysical Research (KTB / VBS)": {
+      "title": "Emmermann & Lauterjung (1997)",
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/96JB03945"
+    },
+    "Snopes · Well to Hell Urban Legend Debunked": {
+      "title": "Snopes",
+      "url": "https://www.snopes.com/fact-check/the-well-to-hell/"
+    },
+    "Natural Earth · 1:50m Cultural & Physical Vectors": {
+      "title": "Natural Earth",
+      "url": "https://www.naturalearthdata.com/"
+    }
+  },
+  "voice": [
+    {
+      "id": "v001",
+      "text": "Sixty-nine degrees north, near the frozen border of Norway and Russia, sits the hollow shell of an abandoned concrete building. Bolted into the cracked floor is a heavy, rusted steel cap—twelve thick bolts sealing a shaft that narrows to just nine inches wide at the bottom, barely the width of a dinner plate.",
+      "file": "audio/documentary/kola-superdeep/v001.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 21.2,
+      "status": "ready"
+    },
+    {
+      "id": "v002",
+      "text": "In nineteen eighty-nine, a bizarre rumor swept across American radio and television. Soviet engineers, the story claimed, had drilled so deep into the Earth that they broke into a cavern of unthinkable heat—lowered a microphone down the shaft—and recorded something terrifying before sealing it forever.",
+      "file": "audio/documentary/kola-superdeep/v002.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 18.0,
+      "status": "ready"
+    },
+    {
+      "id": "v003",
+      "text": "That story—and the eerie recording that later went viral—was a complete hoax. We will get to how it fooled millions in a moment. Because the real reason Russia welded that metal cap shut is far stranger—and far more humbling.",
+      "file": "audio/documentary/kola-superdeep/v003.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 15.6,
+      "status": "ready"
+    },
+    {
+      "id": "v004",
+      "text": "Beneath that rusted lid, a narrow borehole plunges forty thousand two hundred thirty feet into solid rock. Seven point six miles down. Deeper than the Mariana Trench. Deeper than Mount Everest is tall, with more than two miles still left over.",
+      "file": "audio/documentary/kola-superdeep/v004.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 16.4,
+      "status": "ready"
+    },
+    {
+      "id": "v005",
+      "text": "Think about that paradox. In nineteen sixty-nine, we sent human beings two hundred thirty-eight thousand miles across empty space to walk on the Moon. Our probes have already left the solar system. Yet directly beneath our own feet, humanity hit an invisible wall less than eight miles down—and for more than three decades, no borehole on Earth has reached a deeper vertical point.",
+      "file": "audio/documentary/kola-superdeep/v005.wav",
+      "gapAfter": 0.65,
+      "estimatedSeconds": 25.2,
+      "status": "ready"
+    },
+    {
+      "id": "v006",
+      "text": "To understand why Moscow spent two decades tearing into Arctic bedrock, you have to go back to a wine-fueled dinner in California in nineteen fifty-seven. Most people assume the Soviets started the race into the Earth. They didn’t. It began with a group of American geologists who jokingly called themselves the American Miscellaneous Society.",
+      "file": "audio/documentary/kola-superdeep/v006.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 21.6,
+      "status": "ready"
+    },
+    {
+      "id": "v007",
+      "text": "While everyone else stared up at Sputnik, they pitched a wild idea: drill straight through the Earth’s crust to reach the Mohorovicic discontinuity—the mysterious boundary between the crust and the mantle below. Drilling through twenty-five miles of continental rock on land seemed impossible, so they chose a daring shortcut: drill from the open ocean, where seafloor crust is only three to six miles thick. They called it Project Mohole.",
+      "file": "audio/documentary/kola-superdeep/v007.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 27.6,
+      "status": "ready"
+    },
+    {
+      "id": "v008",
+      "text": "In the spring of nineteen sixty-one, off the coast of Guadalupe Island in Mexico, a converted oil barge named CUSS One floated over eleven thousand seven hundred feet of pitch-black Pacific water. With no anchors able to reach the seabed, engineers invented one of the world’s first dynamic positioning systems—four giant outboard thrusters firing continuously to hold the ship steady over a single pinpoint two miles below.",
+      "file": "audio/documentary/kola-superdeep/v008.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 26.8,
+      "status": "ready"
+    },
+    {
+      "id": "v009",
+      "text": "Against all odds, it worked. The drill bit punched six hundred one feet into the ocean floor and pulled up the first-ever core samples of oceanic basalt crust. For a brief moment, the United States was winning the inner-space race.",
+      "file": "audio/documentary/kola-superdeep/v009.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 16.0,
+      "status": "ready"
+    },
+    {
+      "id": "v010",
+      "text": "Then Washington pulled the plug. Costs spiraled, management imploded, and with Apollo swallowing billions of federal dollars, Congress killed Project Mohole in nineteen sixty-six. Four years later, Moscow saw an open lane—and went all in.",
+      "file": "audio/documentary/kola-superdeep/v010.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 14.0,
+      "status": "ready"
+    },
+    {
+      "id": "v011",
+      "text": "On May twenty-fourth, nineteen seventy, on the frigid Kola Peninsula above the Arctic Circle, Soviet engineers began drilling borehole S-G-three. Unlike the Americans, they had no congressional budget battles and no strict deadline. Their orders were brutally simple: drill straight into ancient continental bedrock as deep as human engineering would allow.",
+      "file": "audio/documentary/kola-superdeep/v011.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 20.4,
+      "status": "ready"
+    },
+    {
+      "id": "v012",
+      "text": "On paper, it looked like a bigger version of an oil rig. In reality, physics almost broke the project before it passed five miles. A normal drill spins an entire metal pipe from the surface. Try doing that with seven miles of steel pipe, and the shaft weighs hundreds of tons—it twists like wet spaghetti and snaps under its own weight.",
+      "file": "audio/documentary/kola-superdeep/v012.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 24.4,
+      "status": "ready"
+    },
+    {
+      "id": "v013",
+      "text": "So Soviet engineers flipped the design upside down. The pipe itself barely rotated at all. Instead, they pumped pressurized drilling mud down the hollow core, spinning a compact turbine right at the tip so only the drill bit turned against the granite.",
+      "file": "audio/documentary/kola-superdeep/v013.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 16.8,
+      "status": "ready"
+    },
+    {
+      "id": "v014",
+      "text": "Even then, every single foot was brutal warfare. The solid rock ground drill heads flat in just a few hours. To swap out one dull bit, crews had to haul miles of pipe up section by section, unthread it, bolt on a fresh head, and lower the entire stack back down—an eighteen-hour round trip just to gain a few more yards. And yet, the biggest shock waiting below had nothing to do with their machines.",
+      "file": "audio/documentary/kola-superdeep/v014.wav",
+      "gapAfter": 0.65,
+      "estimatedSeconds": 30.0,
+      "status": "ready"
+    },
+    {
+      "id": "v015",
+      "text": "For nearly two decades, the drill chewed downward through some of the oldest rock on the planet. And almost immediately, the Earth began contradicting every geology textbook on the shelf.",
+      "file": "audio/documentary/kola-superdeep/v015.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 12.0,
+      "status": "ready"
+    },
+    {
+      "id": "v016",
+      "text": "For decades, scientists had relied on seismic shockwaves to map the planet’s interior. Around four and a half miles down, those shockwaves suddenly changed speed. The consensus was rock-solid: that was the transition line where lighter granite ended and denser, darker basalt began.",
+      "file": "audio/documentary/kola-superdeep/v016.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 17.2,
+      "status": "ready"
+    },
+    {
+      "id": "v017",
+      "text": "When the Kola drill bit crossed that depth and brought up core samples, the geologists stared at the trays in disbelief. There was no basalt. Not a single grain. It was still granite. The seismic waves hadn’t shifted because of a new type of rock—they had shifted because immense heat and pressure had crushed and metamorphosed the exact same granite into a denser structure.",
+      "file": "audio/documentary/kola-superdeep/v017.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 25.6,
+      "status": "ready"
+    },
+    {
+      "id": "v018",
+      "text": "Decades of indirect theory collapsed overnight. And that was only the first anomaly. Right around that same four-mile mark, the sensors detected something no model said should exist down there: liquid water.",
+      "file": "audio/documentary/kola-superdeep/v018.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 12.8,
+      "status": "ready"
+    },
+    {
+      "id": "v019",
+      "text": "No rain or river water can ever seep through four miles of solid, impermeable granite. Instead, extreme heat and crushing pressure had squeezed hydrogen and oxygen atoms straight out of the crystal structure of the minerals themselves. Sealed beneath a cap of unbroken rock, the deep crust was acting like a colossal underground pressure cooker.",
+      "file": "audio/documentary/kola-superdeep/v019.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 22.0,
+      "status": "ready"
+    },
+    {
+      "id": "v020",
+      "text": "Even stranger discoveries waited inside the crushed rock dust pulled from four point two miles down. Under a microscope, researchers found the fossilized remains of microscopic, single-celled plankton—preserved inside rock more than two billion years old. Somehow, ancient biological traces had survived heat and pressures that should have erased them completely.",
+      "file": "audio/documentary/kola-superdeep/v020.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 20.4,
+      "status": "ready"
+    },
+    {
+      "id": "v021",
+      "text": "At the same time, the drilling mud returning to the surface was fizzing with hydrogen, helium, nitrogen, and carbon dioxide. The deep crust wasn’t a dead, dry block of stone. It was a chemically hyperactive, pressurized engine.",
+      "file": "audio/documentary/kola-superdeep/v021.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 14.8,
+      "status": "ready"
+    },
+    {
+      "id": "v022",
+      "text": "And in nineteen eighty-nine, that engine finally fought back. Soviet models had predicted temperatures around two hundred twelve degrees Fahrenheit at seven and a half miles—the boiling point of water. Instead, the gauges spiked to three hundred fifty-six degrees.",
+      "file": "audio/documentary/kola-superdeep/v022.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 15.6,
+      "status": "ready"
+    },
+    {
+      "id": "v023",
+      "text": "At that heat and pressure, solid granite stops shattering cleanly and starts behaving like thick, hot plastic. Every time the crew pulled the bit back to swap it, the surrounding rock slowly oozed inward and squeezed the nine-inch hole shut behind them. At forty thousand two hundred thirty feet, the rock won—and no attempt before nineteen ninety-two ever pushed deeper. Yet across Europe, a quiet Western rival was about to discover that Kola’s heat was only a warning.",
+      "file": "audio/documentary/kola-superdeep/v023.wav",
+      "gapAfter": 0.65,
+      "estimatedSeconds": 31.2,
+      "status": "ready"
+    },
+    {
+      "id": "v024",
+      "text": "In nineteen eighty-seven, right near the Cold War border in Bavaria, West Germany launched a three-hundred-million-dollar deep-earth laboratory known as K-T-B.",
+      "file": "audio/documentary/kola-superdeep/v024.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 8.4,
+      "status": "ready"
+    },
+    {
+      "id": "v025",
+      "text": "The centerpiece looked like a skyscraper dropped into a quiet forest: a two-hundred-seventy-two-foot automated drilling tower, one of the largest land rigs ever built. Unlike Kola, this wasn’t just a race for raw depth. German engineers wanted to solve a flaw that had quietly plagued the Soviets for twenty years.",
+      "file": "audio/documentary/kola-superdeep/v025.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 20.0,
+      "status": "ready"
+    },
+    {
+      "id": "v026",
+      "text": "Whenever you drill miles through tilted underground rock layers, the bit naturally drifts sideways—like a nail bending through hardwood grain. By the bottom of the Kola shaft, the Russian borehole wasn’t straight at all; it twisted downward like an irregular corkscrew, creating catastrophic friction.",
+      "file": "audio/documentary/kola-superdeep/v026.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 17.6,
+      "status": "ready"
+    },
+    {
+      "id": "v027",
+      "text": "So engineers at K-T-B invented a pioneering self-steering vertical drilling system. Sensors tucked directly behind the bit measured microscopic deviations in real time and automatically nudged the drill back toward dead center. For nearly five miles straight down, the shaft stayed arrow-straight—a breakthrough that later transformed deep drilling worldwide.",
+      "file": "audio/documentary/kola-superdeep/v027.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 19.6,
+      "status": "ready"
+    },
+    {
+      "id": "v028",
+      "text": "Yet when the main shaft reached twenty-nine thousand eight hundred fifty-nine feet—over five and a half miles down—it slammed into an inferno far worse than Kola. Because Central Europe’s crust is geologically younger than Russia’s Arctic shield, temperatures skyrocketed to five hundred nine degrees Fahrenheit—more than one hundred fifty degrees hotter than Kola, despite being two miles shallower. Rubber seals melted, electronics fried, and in nineteen ninety-four, the drill stopped.",
+      "file": "audio/documentary/kola-superdeep/v028.wav",
+      "gapAfter": 0.65,
+      "estimatedSeconds": 28.0,
+      "status": "ready"
+    },
+    {
+      "id": "v029",
+      "text": "By the mid-nineteen-nineties, the Soviet Union had collapsed and funding on the Kola Peninsula dried up. The Arctic station limped on as a research lab into the mid-two-thousands before being abandoned, stripped for scrap, and finally sealed beneath that welded steel lid so nothing could ever fall down the seven-mile shaft. And in the silence left behind, the internet’s favorite urban legend took over.",
+      "file": "audio/documentary/kola-superdeep/v029.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 25.6,
+      "status": "ready"
+    },
+    {
+      "id": "v030",
+      "text": "Remember that nineteen eighty-nine rumor about screams from the bottom of the shaft? It began as a garbled chain of translations from a small Finnish Christian newsletter, broadcast across the United States by the Trinity Broadcasting Network as real news. The chilling audio clip that later went viral online wasn’t recorded seven miles underground—it was a looped sound effect lifted from a nineteen seventy-two horror film.",
+      "file": "audio/documentary/kola-superdeep/v030.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 26.4,
+      "status": "ready"
+    },
+    {
+      "id": "v031",
+      "text": "The real truth doesn’t need sound effects to feel unsettling. Imagine shrinking the entire Earth down to the size of an ordinary apple. The deepest hole humanity has ever managed to drill—after nineteen years, millions of dollars, and the full weight of a superpower—hasn’t even pierced the apple’s skin.",
+      "file": "audio/documentary/kola-superdeep/v031.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 19.6,
+      "status": "ready"
+    },
+    {
+      "id": "v032",
+      "text": "The distance to the center of the Earth is nearly four thousand miles. Our absolute record of seven point six miles is barely zero point two percent of that journey. Outer space is cold, empty, and forgiving—a probe can glide for billions of miles without hitting a single obstacle.",
+      "file": "audio/documentary/kola-superdeep/v032.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 19.6,
+      "status": "ready"
+    },
+    {
+      "id": "v033",
+      "text": "The world directly beneath your feet is dense, crushing, and scalding hot. Until we invent a way to vaporize solid stone with high-energy beams without ever touching it, the ground eight miles below your shoes remains more unreachable than the Moon.",
+      "file": "audio/documentary/kola-superdeep/v033.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 16.4,
+      "status": "ready"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s001",
+      "cue": "v001",
+      "range": [
+        0,
+        "@sits"
+      ],
+      "label": false,
+      "kind": "clip",
+      "sfx": "arctic-wind",
+      "sfxOffset": 0.1,
+      "sfxGain": 0.65,
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px103103"
+    },
+    {
+      "id": "s002",
+      "cue": "v001",
+      "range": [
+        "@sits",
+        "@into"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "geo-map",
+      "params": {
+        "theme": "archival-dark",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        },
+        "kicker": "KOLA PENINSULA · ARCTIC RUSSIA",
+        "title": "69°N Near the Norwegian Border",
+        "subtitle": "69° 23′ N · 30° 36′ E · Remote Arctic tundra northwest of Murmansk",
+        "bounds": [
+          [
+            14,
+            62
+          ],
+          [
+            44,
+            73
+          ]
+        ],
+        "highlights": [
+          {
+            "iso": "RU",
+            "fill": "#22384F"
+          }
+        ],
+        "pins": [
+          {
+            "coords": [
+              30.608,
+              69.396
+            ],
+            "name": "Kola Borehole SG-3",
+            "sub": "40,230 ft (7.6 mi)",
+            "color": "#FB923C",
+            "dir": "tr",
+            "arm": 48,
+            "shelf": 22
+          },
+          {
+            "coords": [
+              33.08,
+              68.97
+            ],
+            "name": "Murmansk",
+            "sub": "Arctic Circle",
+            "color": "#94A3B8",
+            "dir": "br",
+            "arm": 48,
+            "shelf": 22
+          }
+        ],
+        "note": "Map data: Natural Earth 1:50m"
+      },
+      "transition": "atlas-dissolve",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.52
+    },
+    {
+      "id": "s003",
+      "cue": "v001",
+      "range": [
+        "@into",
+        "@bolts"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-kola-ruin-2020"
+      },
+      "params": {
+        "title": "Abandoned Kola SG-3 Station · Arctic Russia",
+        "side": "right",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px44518"
+    },
+    {
+      "id": "s004",
+      "cue": "v001",
+      "range": [
+        "@bolts",
+        "@wide"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-kola-cap"
+      },
+      "params": {
+        "title": "Welded 12-Bolt Steel Cap · Kola Borehole SG-3",
+        "side": "left",
+        "creditPrefix": "Photo",
+        "focal": [
+          0.5,
+          0.44
+        ]
+      },
+      "sfx": "paper",
+      "sfxOffset": 0.2,
+      "sfxGain": 0.52,
+      "clipFrom": 8.44,
+      "rate": 0.84,
+      "bg": "v-px125252"
+    },
+    {
+      "id": "s005",
+      "cue": "v001",
+      "range": [
+        "@wide",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px99385"
+    },
+    {
+      "id": "s006",
+      "cue": "v002",
+      "range": [
+        0,
+        "@television"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px239130"
+    },
+    {
+      "id": "s007",
+      "cue": "v002",
+      "range": [
+        "@television",
+        "@the#2"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-kola-site-08"
+      },
+      "params": {
+        "title": "Abandoned Concrete Shell · Kola SG-3",
+        "side": "right",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 13.81,
+      "rate": 0.94,
+      "bg": "v-px92597"
+    },
+    {
+      "id": "s008",
+      "cue": "v002",
+      "range": [
+        "@the#2",
+        "@microphone"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px92285"
+    },
+    {
+      "id": "s009",
+      "cue": "v002",
+      "range": [
+        "@microphone",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Snopes · Well to Hell Urban Legend Debunked"
+      ],
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "AMERICAN RADIO & TV RUMOR · 1989",
+        "stats": [
+          {
+            "value": "“Well to Hell”",
+            "label": "A viral Cold War urban legend",
+            "detail": "Claimed Soviets recorded terrifying sounds miles underground",
+            "highlight": true
+          }
+        ],
+        "note": "Source: Snopes / Fact-check archive",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 8.68,
+      "rate": 0.94,
+      "bg": "v-px19136"
+    },
+    {
+      "id": "s010",
+      "cue": "v003",
+      "range": [
+        0,
+        "@will"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px125252"
+    },
+    {
+      "id": "s011",
+      "cue": "v003",
+      "range": [
+        "@will",
+        "@reason"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px198216"
+    },
+    {
+      "id": "s012",
+      "cue": "v003",
+      "range": [
+        "@reason",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px289775"
+    },
+    {
+      "id": "s013",
+      "cue": "v004",
+      "range": [
+        0,
+        "@two"
+      ],
+      "label": false,
+      "kind": "clip",
+      "sfx": "sub-drop",
+      "sfxOffset": 0.12,
+      "sfxGain": 0.7,
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px262340"
+    },
+    {
+      "id": "s014",
+      "cue": "v004",
+      "range": [
+        "@two",
+        "@miles"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "sub-kola-gfx",
+      "params": {
+        "mode": "depth-cutaway"
+      },
+      "sfx": "sub-drop",
+      "sfxOffset": 0.12,
+      "sfxGain": 0.58
+    },
+    {
+      "id": "s015",
+      "cue": "v004",
+      "range": [
+        "@miles",
+        "@is"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px134865"
+    },
+    {
+      "id": "s016",
+      "cue": "v004",
+      "range": [
+        "@is",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px134739"
+    },
+    {
+      "id": "s017",
+      "cue": "v005",
+      "range": [
+        0,
+        "@across"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-apollo-lander"
+      },
+      "params": {
+        "title": "Apollo 11 Lunar Module · July 1969 (NASA)",
+        "side": "right",
+        "creditPrefix": "Photo",
+        "focal": [
+          0.5,
+          0.44
+        ]
+      },
+      "sfx": "paper",
+      "sfxOffset": 0.2,
+      "sfxGain": 0.52,
+      "clipFrom": 7.79,
+      "rate": 0.94,
+      "bg": "v-px24099"
+    },
+    {
+      "id": "s018",
+      "cue": "v005",
+      "range": [
+        "@across",
+        "@yet"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "NASA · Apollo 11 & Earth–Moon Distance (238,000 miles)"
+      ],
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "THE EXPLORATION PARADOX",
+        "stats": [
+          {
+            "value": "238,000 mi",
+            "label": "Apollo 11 Moon Landing · 1969",
+            "detail": "Human beings walked across empty space"
+          },
+          {
+            "value": "7.6 mi",
+            "label": "Deepest Vertical Point on Earth",
+            "detail": "Unbeaten for more than three decades",
+            "highlight": true
+          }
+        ],
+        "note": "Sources: NASA Apollo 11 / Geological Survey",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 6.35,
+      "rate": 0.94,
+      "bg": "v-px103103"
+    },
+    {
+      "id": "s019",
+      "cue": "v005",
+      "range": [
+        "@yet",
+        "@down"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px20763"
+    },
+    {
+      "id": "s020",
+      "cue": "v005",
+      "range": [
+        "@down",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px289773"
+    },
+    {
+      "id": "s021",
+      "cue": "v006",
+      "range": [
+        0,
+        "@go"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bgDim": 0.3,
+      "chapterMark": "America’s Forgotten Race",
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.58,
+      "params": {
+        "kicker": "CHAPTER 01",
+        "title": "America’s Forgotten Race",
+        "subtitle": "How a 1957 California dinner sparked the race to Earth’s mantle",
+        "place": "SUBSURFACE"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px296296"
+    },
+    {
+      "id": "s022",
+      "cue": "v006",
+      "range": [
+        "@go",
+        "@assume"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px55990"
+    },
+    {
+      "id": "s023",
+      "cue": "v006",
+      "range": [
+        "@assume",
+        "@with"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px92597"
+    },
+    {
+      "id": "s024",
+      "cue": "v006",
+      "range": [
+        "@with",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px141582"
+    },
+    {
+      "id": "s025",
+      "cue": "v007",
+      "range": [
+        0,
+        "@through"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-apollo-bootprint"
+      },
+      "params": {
+        "title": "Lunar Bootprint · 238,000 Miles from Earth",
+        "side": "right",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 21.6,
+      "rate": 0.94,
+      "bg": "v-px55990"
+    },
+    {
+      "id": "s026",
+      "cue": "v007",
+      "range": [
+        "@through",
+        "@and"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "geo-map",
+      "params": {
+        "theme": "archival-dark",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        },
+        "projection": "naturalEarth",
+        "kicker": "COLD WAR · INNER-SPACE RACE",
+        "title": "Project Mohole (USA) vs. Kola SG-3 (USSR)",
+        "subtitle": "From the deep Pacific off Guadalupe Island to the Arctic Kola Peninsula",
+        "bounds": [
+          [
+            -130,
+            15
+          ],
+          [
+            55,
+            74
+          ]
+        ],
+        "highlights": [
+          {
+            "iso": "US",
+            "fill": "#1C354E"
+          },
+          {
+            "iso": "RU",
+            "fill": "#2B2430"
+          }
+        ],
+        "pins": [
+          {
+            "coords": [
+              -118.28,
+              28.97
+            ],
+            "name": "Project Mohole (1961–1966)",
+            "sub": "Guadalupe Island · 11,700 ft ocean",
+            "color": "#38BDF8",
+            "dir": "br",
+            "arm": 42,
+            "shelf": 20
+          },
+          {
+            "coords": [
+              30.608,
+              69.396
+            ],
+            "name": "Kola SG-3 (1970–1992)",
+            "sub": "Continental granite crust",
+            "color": "#FB923C",
+            "dir": "tl",
+            "arm": 42,
+            "shelf": 20
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              -118.28,
+              28.97
+            ],
+            "to": [
+              30.608,
+              69.396
+            ],
+            "label": "Race to the Mantle",
+            "color": "#38BDF8"
+          }
+        ],
+        "note": "Map data: Natural Earth 1:50m"
+      },
+      "transition": "atlas-dissolve",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.52
+    },
+    {
+      "id": "s027",
+      "cue": "v007",
+      "range": [
+        "@and",
+        "@seemed"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.71,
+      "rate": 0.94,
+      "asset": "v-px289775"
+    },
+    {
+      "id": "s028",
+      "cue": "v007",
+      "range": [
+        "@seemed",
+        "@seafloor"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 5.15,
+      "rate": 0.94,
+      "asset": "v-px134739"
+    },
+    {
+      "id": "s029",
+      "cue": "v007",
+      "range": [
+        "@seafloor",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px66547"
+    },
+    {
+      "id": "s030",
+      "cue": "v008",
+      "range": [
+        0,
+        "@mexico"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-ocean-drill-ship"
+      },
+      "params": {
+        "title": "Deep-Ocean Scientific Drilling Vessel",
+        "side": "left",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px25213"
+    },
+    {
+      "id": "s031",
+      "cue": "v008",
+      "range": [
+        "@mexico",
+        "@feet"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "National Academies / NSF · Project Mohole (1961–1966)"
+      ],
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "PROJECT MOHOLE · GUADALUPE ISLAND (1961)",
+        "stats": [
+          {
+            "value": "11,700 ft",
+            "label": "Pitch-black Pacific water beneath CUSS I",
+            "detail": "Held steady with four pioneering dynamic thrusters"
+          },
+          {
+            "value": "601 ft",
+            "label": "Drilled into the ocean floor",
+            "detail": "First-ever core samples of oceanic basalt crust",
+            "highlight": true
+          }
+        ],
+        "note": "Source: National Academies / NSF Project Mohole",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px64224"
+    },
+    {
+      "id": "s032",
+      "cue": "v008",
+      "range": [
+        "@feet",
+        "@engineers"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 12.98,
+      "rate": 0.94,
+      "asset": "v-px134739"
+    },
+    {
+      "id": "s033",
+      "cue": "v008",
+      "range": [
+        "@engineers",
+        "@continuously"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px19136"
+    },
+    {
+      "id": "s034",
+      "cue": "v008",
+      "range": [
+        "@continuously",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px48343"
+    },
+    {
+      "id": "s035",
+      "cue": "v009",
+      "range": [
+        0,
+        "@into"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-drill-core-pull"
+      },
+      "params": {
+        "title": "Retrieving Solid Rock Core Samples",
+        "side": "right",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 15.03,
+      "rate": 0.94,
+      "bg": "v-px66547"
+    },
+    {
+      "id": "s036",
+      "cue": "v009",
+      "range": [
+        "@into",
+        "@crust"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 8.54,
+      "rate": 0.94,
+      "asset": "v-px289773"
+    },
+    {
+      "id": "s037",
+      "cue": "v009",
+      "range": [
+        "@crust",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px212001"
+    },
+    {
+      "id": "s038",
+      "cue": "v010",
+      "range": [
+        0,
+        "@swallowing"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "National Academies / NSF · Project Mohole (1961–1966)"
+      ],
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "WASHINGTON PULLS THE PLUG",
+        "stats": [
+          {
+            "value": "1966",
+            "label": "U.S. Congress cancels Project Mohole",
+            "detail": "Apollo absorbed billions—leaving Moscow an open lane",
+            "highlight": true
+          }
+        ],
+        "note": "Source: National Academies / NSF",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 12.66,
+      "rate": 0.94,
+      "bg": "v-px198216"
+    },
+    {
+      "id": "s039",
+      "cue": "v010",
+      "range": [
+        "@swallowing",
+        "@sixty"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.29,
+      "rate": 0.94,
+      "asset": "v-px296296"
+    },
+    {
+      "id": "s040",
+      "cue": "v010",
+      "range": [
+        "@sixty",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px24099"
+    },
+    {
+      "id": "s041",
+      "cue": "v011",
+      "range": [
+        0,
+        "@circle"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-kola-tundra"
+      },
+      "params": {
+        "title": "Arctic Tundra · Kola Peninsula, Russia",
+        "side": "right",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 7.33,
+      "rate": 0.94,
+      "bg": "v-px329286"
+    },
+    {
+      "id": "s042",
+      "cue": "v011",
+      "range": [
+        "@circle",
+        "@congressional"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Kola Superdeep Borehole · Kozlovsky (1987) / Geological Survey"
+      ],
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "ARCTIC CIRCLE · SOVIET UNION",
+        "stats": [
+          {
+            "value": "May 24, 1970",
+            "label": "Drilling begins on Borehole SG-3",
+            "detail": "No budget battles, no deadline—drill as deep as physics allows",
+            "highlight": true
+          }
+        ],
+        "note": "Source: Kozlovsky (1987) / Kola Superdeep Borehole",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 13.46,
+      "rate": 0.72,
+      "bg": "v-px103103"
+    },
+    {
+      "id": "s043",
+      "cue": "v011",
+      "range": [
+        "@congressional",
+        "@drill"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-kola-site-01"
+      },
+      "params": {
+        "title": "Kola SG-3 Wellhead · 40,230 ft (12,262 m)",
+        "side": "right",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 15.91,
+      "rate": 0.94,
+      "bg": "v-px24099"
+    },
+    {
+      "id": "s044",
+      "cue": "v011",
+      "range": [
+        "@drill",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px52895"
+    },
+    {
+      "id": "s045",
+      "cue": "v012",
+      "range": [
+        0,
+        "@almost"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px52890"
+    },
+    {
+      "id": "s046",
+      "cue": "v012",
+      "range": [
+        "@almost",
+        "@metal"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Kola Superdeep Borehole · Kozlovsky (1987) / Geological Survey"
+      ],
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "THE PHYSICS OF DEEP STEEL",
+        "stats": [
+          {
+            "value": "7 miles",
+            "label": "Hundreds of tons of suspended steel pipe",
+            "detail": "Twists like wet spaghetti and snaps if spun from the surface",
+            "highlight": true
+          }
+        ],
+        "note": "Source: Kozlovsky (1987) / Kola Superdeep Borehole",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 6.57,
+      "rate": 0.94,
+      "bg": "v-px53260"
+    },
+    {
+      "id": "s047",
+      "cue": "v012",
+      "range": [
+        "@metal",
+        "@shaft"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px212000"
+    },
+    {
+      "id": "s048",
+      "cue": "v012",
+      "range": [
+        "@shaft",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px43629"
+    },
+    {
+      "id": "s049",
+      "cue": "v013",
+      "range": [
+        0,
+        "@itself"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px123941"
+    },
+    {
+      "id": "s050",
+      "cue": "v013",
+      "range": [
+        "@itself",
+        "@down#2"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "sub-kola-gfx",
+      "params": {
+        "mode": "turbodrill"
+      },
+      "sfx": "soft-whoosh",
+      "sfxOffset": 0.15,
+      "sfxGain": 0.58
+    },
+    {
+      "id": "s051",
+      "cue": "v013",
+      "range": [
+        "@down#2",
+        "@tip"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.81,
+      "rate": 0.94,
+      "asset": "v-px212001"
+    },
+    {
+      "id": "s052",
+      "cue": "v013",
+      "range": [
+        "@tip",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.4,
+      "rate": 0.94,
+      "asset": "v-px52890"
+    },
+    {
+      "id": "s053",
+      "cue": "v014",
+      "range": [
+        0,
+        "@hours"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 7.39,
+      "rate": 0.94,
+      "asset": "v-px66547"
+    },
+    {
+      "id": "s054",
+      "cue": "v014",
+      "range": [
+        "@hours",
+        "@it"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Kola Superdeep Borehole · Kozlovsky (1987) / Geological Survey"
+      ],
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "BRUTAL WARFARE AGAINST GRANITE",
+        "stats": [
+          {
+            "value": "18 Hours",
+            "label": "Round trip to swap a single dull drill bit",
+            "detail": "Hauling miles of steel pipe section by section for a few yards",
+            "highlight": true
+          }
+        ],
+        "note": "Source: Kola Superdeep Borehole · Geological Survey",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 17.98,
+      "rate": 0.94,
+      "bg": "v-px149810"
+    },
+    {
+      "id": "s055",
+      "cue": "v014",
+      "range": [
+        "@it",
+        "@gain"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-kola-site-12"
+      },
+      "params": {
+        "title": "Kola SG-3 Drilling Veteran · Murmansk Region",
+        "side": "right",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 6.36,
+      "rate": 0.94,
+      "bg": "v-px62048"
+    },
+    {
+      "id": "s056",
+      "cue": "v014",
+      "range": [
+        "@gain",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 8.0,
+      "rate": 0.94,
+      "asset": "v-px141582"
+    },
+    {
+      "id": "s057",
+      "cue": "v015",
+      "range": [
+        0,
+        "@of"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bgDim": 0.3,
+      "chapterMark": "What They Found Below",
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.58,
+      "params": {
+        "kicker": "CHAPTER 02",
+        "title": "What They Found Below",
+        "subtitle": "No basalt, trapped liquid water, and 356°F plastic granite",
+        "place": "SUBSURFACE"
+      },
+      "clipFrom": 7.84,
+      "rate": 0.94,
+      "bg": "v-px149810"
+    },
+    {
+      "id": "s058",
+      "cue": "v015",
+      "range": [
+        "@of",
+        "@the#4"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 15.09,
+      "rate": 0.94,
+      "asset": "v-px289773"
+    },
+    {
+      "id": "s059",
+      "cue": "v015",
+      "range": [
+        "@the#4",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px112085"
+    },
+    {
+      "id": "s060",
+      "cue": "v016",
+      "range": [
+        0,
+        "@four"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-seismograph-weston"
+      },
+      "params": {
+        "title": "Seismic Shockwave Recordings · Crust Mapping",
+        "side": "left",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 14.8,
+      "rate": 0.94,
+      "bg": "v-px222841"
+    },
+    {
+      "id": "s061",
+      "cue": "v016",
+      "range": [
+        "@four",
+        "@that"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Kola Superdeep Borehole · Kozlovsky (1987) / Geological Survey"
+      ],
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "SEISMIC ANOMALY",
+        "stats": [
+          {
+            "value": "4.5 miles",
+            "label": "Sudden shift in seismic shockwave speed",
+            "detail": "Every textbook assumed lighter granite ended and basalt began",
+            "highlight": true
+          }
+        ],
+        "note": "Source: Kozlovsky (1987) / Kola Superdeep Borehole",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 11.94,
+      "rate": 0.94,
+      "bg": "v-px89091"
+    },
+    {
+      "id": "s062",
+      "cue": "v016",
+      "range": [
+        "@that",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 13.41,
+      "rate": 0.94,
+      "asset": "v-px289775"
+    },
+    {
+      "id": "s063",
+      "cue": "v017",
+      "range": [
+        0,
+        "@at"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-drill-core-boxes"
+      },
+      "params": {
+        "title": "Deep Granite Core Samples in Storage Trays",
+        "side": "right",
+        "creditPrefix": "Photo"
+      },
+      "sfx": "paper",
+      "sfxOffset": 0.2,
+      "sfxGain": 0.52,
+      "clipFrom": 4.31,
+      "rate": 0.94,
+      "bg": "v-px266644"
+    },
+    {
+      "id": "s064",
+      "cue": "v017",
+      "range": [
+        "@at",
+        "@granite"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "sub-kola-gfx",
+      "params": {
+        "mode": "crust-surprise"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.45,
+      "sfxGain": 0.58
+    },
+    {
+      "id": "s065",
+      "cue": "v017",
+      "range": [
+        "@granite",
+        "@immense"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px219833"
+    },
+    {
+      "id": "s066",
+      "cue": "v017",
+      "range": [
+        "@immense",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 20.04,
+      "rate": 0.72,
+      "asset": "v-px289773"
+    },
+    {
+      "id": "s067",
+      "cue": "v018",
+      "range": [
+        0,
+        "@first"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px89091"
+    },
+    {
+      "id": "s068",
+      "cue": "v018",
+      "range": [
+        "@first",
+        "@detected"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px4434"
+    },
+    {
+      "id": "s069",
+      "cue": "v018",
+      "range": [
+        "@detected",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px62048"
+    },
+    {
+      "id": "s070",
+      "cue": "v019",
+      "range": [
+        0,
+        "@granite"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 5.85,
+      "rate": 0.94,
+      "asset": "v-px89091"
+    },
+    {
+      "id": "s071",
+      "cue": "v019",
+      "range": [
+        "@granite",
+        "@out"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Kola Superdeep Borehole · Kozlovsky (1987) / Geological Survey"
+      ],
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "IMPOSSIBLE DISCOVERY · 4 MILES DOWN",
+        "stats": [
+          {
+            "value": "Liquid Water",
+            "label": "Squeezed straight out of solid mineral crystals",
+            "detail": "Sealed under unbroken granite like a colossal pressure cooker",
+            "highlight": true
+          }
+        ],
+        "note": "Source: Kozlovsky (1987) / Kola Superdeep Borehole",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 10.99,
+      "rate": 0.94,
+      "bg": "v-px266644"
+    },
+    {
+      "id": "s072",
+      "cue": "v019",
+      "range": [
+        "@out",
+        "@of#4"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px104002"
+    },
+    {
+      "id": "s073",
+      "cue": "v019",
+      "range": [
+        "@of#4",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px211700"
+    },
+    {
+      "id": "s074",
+      "cue": "v020",
+      "range": [
+        0,
+        "@two"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px262189"
+    },
+    {
+      "id": "s075",
+      "cue": "v020",
+      "range": [
+        "@two",
+        "@single"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-microfossils-dsdp"
+      },
+      "params": {
+        "title": "Microscopic Plankton Fossils from Deep Cores",
+        "side": "right",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px262188"
+    },
+    {
+      "id": "s076",
+      "cue": "v020",
+      "range": [
+        "@single",
+        "@biological"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Kola Superdeep Borehole · Kozlovsky (1987) / Geological Survey"
+      ],
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "TRACES OF ANCIENT LIFE · 4.2 MILES DOWN",
+        "stats": [
+          {
+            "value": "> 2 Billion Yrs",
+            "label": "Microscopic single-celled plankton fossils",
+            "detail": "Preserved intact despite crushing pressure and extreme heat",
+            "highlight": true
+          }
+        ],
+        "note": "Source: Kozlovsky (1987) / Kola Superdeep Borehole",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px262187"
+    },
+    {
+      "id": "s077",
+      "cue": "v020",
+      "range": [
+        "@biological",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-microfossils-cyano"
+      },
+      "params": {
+        "title": "2-Billion-Year-Old Single-Celled Microfossils",
+        "side": "right",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 6.72,
+      "rate": 0.94,
+      "bg": "v-px262189"
+    },
+    {
+      "id": "s078",
+      "cue": "v021",
+      "range": [
+        0,
+        "@the#3"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px266644"
+    },
+    {
+      "id": "s079",
+      "cue": "v021",
+      "range": [
+        "@the#3",
+        "@carbon"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Kola Superdeep Borehole · Kozlovsky (1987) / Geological Survey"
+      ],
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "A HYPERACTIVE DEEP CRUST",
+        "stats": [
+          {
+            "value": "H₂ · He · N₂ · CO₂",
+            "label": "Gases fizzing in returning drilling mud",
+            "detail": "Not dead stone—a chemically active, pressurized engine",
+            "highlight": true
+          }
+        ],
+        "note": "Source: Kozlovsky (1987) / Kola Superdeep Borehole",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px197486"
+    },
+    {
+      "id": "s080",
+      "cue": "v021",
+      "range": [
+        "@carbon",
+        "@of"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.34,
+      "rate": 0.94,
+      "asset": "v-px104002"
+    },
+    {
+      "id": "s081",
+      "cue": "v021",
+      "range": [
+        "@of",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px92265"
+    },
+    {
+      "id": "s082",
+      "cue": "v022",
+      "range": [
+        0,
+        "@temperatures"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px92288"
+    },
+    {
+      "id": "s083",
+      "cue": "v022",
+      "range": [
+        "@temperatures",
+        "@boiling"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "EarthDate · UT Austin Bureau of Economic Geology (Kola 356°F / 180°C)"
+      ],
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "THERMAL WALL · 1989",
+        "stats": [
+          {
+            "value": "212°F",
+            "label": "Predicted at 7.5 miles down",
+            "detail": "Boiling point of water expected by Soviet models"
+          },
+          {
+            "value": "356°F",
+            "label": "Actual measured temperature",
+            "detail": "Solid granite began oozing like thick, hot plastic",
+            "highlight": true
+          }
+        ],
+        "note": "Source: EarthDate / UT Austin Bureau of Economic Geology",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 3.79,
+      "rate": 0.94,
+      "bg": "v-px361541"
+    },
+    {
+      "id": "s084",
+      "cue": "v022",
+      "range": [
+        "@boiling",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px262905"
+    },
+    {
+      "id": "s085",
+      "cue": "v023",
+      "range": [
+        0,
+        "@plastic"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 5.25,
+      "rate": 0.94,
+      "asset": "v-px92285"
+    },
+    {
+      "id": "s086",
+      "cue": "v023",
+      "range": [
+        "@plastic",
+        "@slowly"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 7.38,
+      "rate": 0.94,
+      "asset": "v-px219833"
+    },
+    {
+      "id": "s087",
+      "cue": "v023",
+      "range": [
+        "@slowly",
+        "@thirty"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Kola Superdeep Borehole · Kozlovsky (1987) / Geological Survey"
+      ],
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "THE HARD LIMIT · 1989–1992",
+        "stats": [
+          {
+            "value": "40,230 ft",
+            "label": "Final record depth of Kola SG-3",
+            "detail": "Granite squeezed the 9-inch shaft shut behind every pull",
+            "highlight": true
+          }
+        ],
+        "note": "Source: Geological Survey / Kola Superdeep Borehole",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 7.29,
+      "rate": 0.94,
+      "bg": "v-px211700"
+    },
+    {
+      "id": "s088",
+      "cue": "v023",
+      "range": [
+        "@thirty",
+        "@europe"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-kola-site-03"
+      },
+      "params": {
+        "title": "Collapsed Drilling Hall · Kola Peninsula",
+        "side": "left",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 22.14,
+      "rate": 0.94,
+      "bg": "v-px24099"
+    },
+    {
+      "id": "s089",
+      "cue": "v023",
+      "range": [
+        "@europe",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px379249"
+    },
+    {
+      "id": "s090",
+      "cue": "v024",
+      "range": [
+        0,
+        "@war"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bgDim": 0.3,
+      "chapterMark": "The Western Rival",
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.58,
+      "params": {
+        "kicker": "CHAPTER 03",
+        "title": "The Western Rival",
+        "subtitle": "West Germany’s $300 million borehole that hit 509°F",
+        "place": "SUBSURFACE"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px361541"
+    },
+    {
+      "id": "s091",
+      "cue": "v024",
+      "range": [
+        "@war",
+        "@a"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "geo-map",
+      "params": {
+        "theme": "archival-dark",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        },
+        "kicker": "COLD WAR BORDER · WEST GERMANY",
+        "title": "From the Arctic Circle to Bavaria",
+        "subtitle": "1,550 miles south, West Germany built a $300 million deep-earth laboratory",
+        "bounds": [
+          [
+            4,
+            46
+          ],
+          [
+            38,
+            71
+          ]
+        ],
+        "highlights": [
+          {
+            "iso": "DE",
+            "fill": "#233E57"
+          },
+          {
+            "iso": "RU",
+            "fill": "#1A2A3B"
+          }
+        ],
+        "pins": [
+          {
+            "coords": [
+              30.608,
+              69.396
+            ],
+            "name": "Kola SG-3 (USSR)",
+            "sub": "40,230 ft · 356°F",
+            "color": "#94A3B8",
+            "dir": "tl",
+            "arm": 42,
+            "shelf": 20
+          },
+          {
+            "coords": [
+              12.12,
+              49.816
+            ],
+            "name": "KTB Bavaria (West Germany)",
+            "sub": "29,859 ft · 509°F",
+            "color": "#FB923C",
+            "dir": "br",
+            "arm": 44,
+            "shelf": 20
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              30.608,
+              69.396
+            ],
+            "to": [
+              12.12,
+              49.816
+            ],
+            "label": "≈ 1,550 miles",
+            "color": "#38BDF8"
+          }
+        ],
+        "note": "Map data: Natural Earth 1:50m"
+      },
+      "transition": "atlas-dissolve",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.52
+    },
+    {
+      "id": "s092",
+      "cue": "v024",
+      "range": [
+        "@a",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "GFZ Potsdam · German Continental Deep Drilling Program (KTB)"
+      ],
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "KTB DEEP-EARTH LAB · BAVARIA (1987)",
+        "stats": [
+          {
+            "value": "$300 Million",
+            "label": "West Germany’s deep-crust program",
+            "detail": "272-foot automated tower near the Cold War border",
+            "highlight": true
+          }
+        ],
+        "note": "Source: GFZ Potsdam / GEO-Zentrum an der KTB",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 6.37,
+      "rate": 0.94,
+      "bg": "v-px240403"
+    },
+    {
+      "id": "s093",
+      "cue": "v025",
+      "range": [
+        0,
+        "@two"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-ktb-bohrturm"
+      },
+      "params": {
+        "title": "272-Foot KTB Automated Drilling Tower · Bavaria",
+        "side": "right",
+        "creditPrefix": "Photo",
+        "focal": [
+          0.5,
+          0.44
+        ]
+      },
+      "sfx": "paper",
+      "sfxOffset": 0.2,
+      "sfxGain": 0.52,
+      "clipFrom": 13.65,
+      "rate": 0.94,
+      "bg": "v-px379249"
+    },
+    {
+      "id": "s094",
+      "cue": "v025",
+      "range": [
+        "@two",
+        "@kola"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-ktb-tower-wide-1"
+      },
+      "params": {
+        "title": "KTB Deep-Earth Rig · Windischeschenbach, Germany",
+        "side": "left",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 10.28,
+      "rate": 0.94,
+      "bg": "v-px361541"
+    },
+    {
+      "id": "s095",
+      "cue": "v025",
+      "range": [
+        "@kola",
+        "@solve"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px240403"
+    },
+    {
+      "id": "s096",
+      "cue": "v025",
+      "range": [
+        "@solve",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 8.02,
+      "rate": 0.94,
+      "asset": "v-px379249"
+    },
+    {
+      "id": "s097",
+      "cue": "v026",
+      "range": [
+        0,
+        "@naturally"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 12.53,
+      "rate": 0.94,
+      "asset": "v-px149810"
+    },
+    {
+      "id": "s098",
+      "cue": "v026",
+      "range": [
+        "@naturally",
+        "@bottom"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-ktb-bohrkrone"
+      },
+      "params": {
+        "title": "Original 6-Roller Deep-Earth Drill Bit · KTB",
+        "side": "left",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 5.37,
+      "rate": 0.94,
+      "bg": "v-px198216"
+    },
+    {
+      "id": "s099",
+      "cue": "v026",
+      "range": [
+        "@bottom",
+        "@all"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.44,
+      "rate": 0.94,
+      "asset": "v-px212000"
+    },
+    {
+      "id": "s100",
+      "cue": "v026",
+      "range": [
+        "@all",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px149810"
+    },
+    {
+      "id": "s101",
+      "cue": "v027",
+      "range": [
+        0,
+        "@tucked"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px74254"
+    },
+    {
+      "id": "s102",
+      "cue": "v027",
+      "range": [
+        "@tucked",
+        "@automatically"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "sub-kola-gfx",
+      "params": {
+        "mode": "vbs-compare"
+      },
+      "sfx": "soft-whoosh",
+      "sfxOffset": 0.15,
+      "sfxGain": 0.58
+    },
+    {
+      "id": "s103",
+      "cue": "v027",
+      "range": [
+        "@automatically",
+        "@down"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.78,
+      "rate": 0.94,
+      "asset": "v-px48343"
+    },
+    {
+      "id": "s104",
+      "cue": "v027",
+      "range": [
+        "@down",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 16.62,
+      "rate": 0.94,
+      "asset": "v-px141582"
+    },
+    {
+      "id": "s105",
+      "cue": "v028",
+      "range": [
+        0,
+        "@a"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-ktb-blv-vb"
+      },
+      "params": {
+        "title": "KTB Pilot Borehole · 13,123 ft",
+        "side": "right",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 12.83,
+      "rate": 0.94,
+      "bg": "v-px240403"
+    },
+    {
+      "id": "s106",
+      "cue": "v028",
+      "range": [
+        "@a",
+        "@europe"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-ktb-blv-hb"
+      },
+      "params": {
+        "title": "KTB Main Borehole Wellhead · 29,859 ft",
+        "side": "left",
+        "creditPrefix": "Photo"
+      },
+      "sfx": "paper",
+      "sfxOffset": 0.2,
+      "sfxGain": 0.52,
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px278373"
+    },
+    {
+      "id": "s107",
+      "cue": "v028",
+      "range": [
+        "@europe",
+        "@nine#3"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "compare-bars",
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "THERMAL SHOCK · ARCTIC RUSSIA VS. BAVARIA",
+        "title": "Two Miles Shallower—Over 150°F Hotter",
+        "subtitle": "Central Europe’s younger crust heats up far faster than Russia’s Arctic shield",
+        "unit": "°F",
+        "max": 560,
+        "items": [
+          {
+            "label": "Kola Predicted (7.5 mi)",
+            "sub": "Pre-1970 Soviet thermal estimate",
+            "value": 212
+          },
+          {
+            "label": "Kola SG-3 Actual (7.6 mi)",
+            "sub": "Ancient Arctic shield · 40,230 ft",
+            "value": 356
+          },
+          {
+            "label": "KTB Bavaria Actual (5.65 mi)",
+            "sub": "Younger crust · 29,859 ft · seals melted",
+            "value": 509,
+            "highlight": true
+          }
+        ],
+        "note": "Sources: EarthDate / GFZ Potsdam / GEO-Zentrum an der KTB",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.4,
+      "sfxGain": 0.58
+    },
+    {
+      "id": "s108",
+      "cue": "v028",
+      "range": [
+        "@nine#3",
+        "@miles#2"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 5.72,
+      "rate": 0.94,
+      "asset": "v-px92265"
+    },
+    {
+      "id": "s109",
+      "cue": "v028",
+      "range": [
+        "@miles#2",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 12.82,
+      "rate": 0.94,
+      "asset": "v-px92285"
+    },
+    {
+      "id": "s110",
+      "cue": "v029",
+      "range": [
+        0,
+        "@peninsula"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bgDim": 0.3,
+      "chapterMark": "The Hoax & the Reality",
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.58,
+      "params": {
+        "kicker": "CHAPTER 04",
+        "title": "The Hoax & the Reality",
+        "subtitle": "A 1972 horror tape, a welded lid, and 0.2% of Earth’s radius",
+        "place": "SUBSURFACE"
+      },
+      "clipFrom": 6.25,
+      "rate": 0.94,
+      "bg": "v-px239130"
+    },
+    {
+      "id": "s111",
+      "cue": "v029",
+      "range": [
+        "@peninsula",
+        "@the#5"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px53260"
+    },
+    {
+      "id": "s112",
+      "cue": "v029",
+      "range": [
+        "@the#5",
+        "@that"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-kola-site-02"
+      },
+      "params": {
+        "title": "Derelict Ruins of the Kola Peninsula Station",
+        "side": "left",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 6.21,
+      "rate": 0.94,
+      "bg": "v-px44518"
+    },
+    {
+      "id": "s113",
+      "cue": "v029",
+      "range": [
+        "@that",
+        "@and#3"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.38,
+      "media": {
+        "photo": "p-kola-site-25"
+      },
+      "params": {
+        "title": "Stripped Concrete Complex · Kola Borehole",
+        "side": "right",
+        "creditPrefix": "Photo"
+      },
+      "clipFrom": 5.87,
+      "rate": 0.94,
+      "bg": "v-px25213"
+    },
+    {
+      "id": "s114",
+      "cue": "v029",
+      "range": [
+        "@and#3",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px329286"
+    },
+    {
+      "id": "s115",
+      "cue": "v030",
+      "range": [
+        0,
+        "@a"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.32,
+      "rate": 0.94,
+      "asset": "v-px92597"
+    },
+    {
+      "id": "s116",
+      "cue": "v030",
+      "range": [
+        "@a",
+        "@the#4"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Snopes · Well to Hell Urban Legend Debunked"
+      ],
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "DEBUNKED · URBAN LEGEND",
+        "stats": [
+          {
+            "value": "1972 Horror Film",
+            "label": "Real origin of the viral “screams” audio",
+            "detail": "Garbled Finnish newsletter → TBN broadcast → looped movie SFX",
+            "highlight": true
+          }
+        ],
+        "note": "Source: Snopes Fact Check",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 19.95,
+      "rate": 0.94,
+      "bg": "v-px198216"
+    },
+    {
+      "id": "s117",
+      "cue": "v030",
+      "range": [
+        "@the#4",
+        "@recorded"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 5.96,
+      "rate": 0.94,
+      "asset": "v-px112085"
+    },
+    {
+      "id": "s118",
+      "cue": "v030",
+      "range": [
+        "@recorded",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px222841"
+    },
+    {
+      "id": "s119",
+      "cue": "v031",
+      "range": [
+        0,
+        "@to#2"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.87,
+      "rate": 0.94,
+      "asset": "v-px20763"
+    },
+    {
+      "id": "s120",
+      "cue": "v031",
+      "range": [
+        "@to#2",
+        "@years"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px56713"
+    },
+    {
+      "id": "s121",
+      "cue": "v031",
+      "range": [
+        "@years",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "sub-kola-gfx",
+      "params": {
+        "mode": "earth-apple"
+      },
+      "sfx": "sub-drop",
+      "sfxOffset": 0.15,
+      "sfxGain": 0.58
+    },
+    {
+      "id": "s122",
+      "cue": "v032",
+      "range": [
+        0,
+        "@of#2"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "USGS · Earth Radius (3,959 miles) & Continental Crust"
+      ],
+      "params": {
+        "theme": "archival-dark",
+        "kicker": "JOURNEY TO THE CENTER OF THE EARTH",
+        "stats": [
+          {
+            "value": "3,959 mi",
+            "label": "Distance from surface to Earth’s core",
+            "detail": "Our 7.6-mile record is barely 0.2% of the way down",
+            "bar": 0.02,
+            "barLabel": "0.2% reached (7.6 mi of 3,959 mi)",
+            "highlight": true
+          }
+        ],
+        "note": "Source: USGS / NASA Earth Fact Sheet",
+        "themeOverrides": {
+          "accent": "#38BDF8",
+          "ocean": "#060A10",
+          "landContext": "#131F2E",
+          "landFocus": "#1E3248",
+          "ink": "#F5F9FD",
+          "muted": "#94A3B8"
+        }
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 8.64,
+      "rate": 0.94,
+      "bg": "v-px222841"
+    },
+    {
+      "id": "s123",
+      "cue": "v032",
+      "range": [
+        "@of#2",
+        "@cold"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.8,
+      "rate": 0.94,
+      "asset": "v-px55990"
+    },
+    {
+      "id": "s124",
+      "cue": "v032",
+      "range": [
+        "@cold",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 12.5,
+      "rate": 0.94,
+      "asset": "v-px296296"
+    },
+    {
+      "id": "s125",
+      "cue": "v033",
+      "range": [
+        0,
+        "@scalding"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 7.79,
+      "rate": 0.94,
+      "asset": "v-px92288"
+    },
+    {
+      "id": "s126",
+      "cue": "v033",
+      "range": [
+        "@scalding",
+        "@stone"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px18533"
+    },
+    {
+      "id": "s127",
+      "cue": "v033",
+      "range": [
+        "@stone",
+        "@miles"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px11414"
+    },
+    {
+      "id": "s128",
+      "cue": "v033",
+      "range": [
+        "@miles",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 14.26,
+      "rate": 0.94,
+      "asset": "v-px55990"
+    }
+  ],
+  "captions": {
+    "mode": "none"
+  },
+  "music": {
+    "status": "ready",
+    "preset": "channel-default",
+    "volume": 0.25,
+    "name": "History Historical Music",
+    "file": "audio/documentary/kola-bohrung/delosound-history-historical-music-442837.mp3",
+    "rights": "DELOSound · Pixabay Content License (No Content ID)",
+    "where": [
+      "https://pixabay.com/music/main-title-history-historical-music-442837/"
+    ],
+    "brief": "Calm, atmospheric documentary score (verified clean, no Content ID)"
+  }
+}

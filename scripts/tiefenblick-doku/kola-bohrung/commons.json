@@ -1,0 +1,152 @@
+[
+  {
+    "id": "kola-cap",
+    "titles": ["Сама скважина(заварена), август 2012.JPG"],
+    "label": "Versiegelter Deckel der Kola-Bohrung SG-3",
+    "brief": "Original welded metal cap of Kola SG-3 (August 2012)"
+  },
+  {
+    "id": "kola-ruin-2020",
+    "titles": ["Kola sverhglubokaya 2020.jpg"],
+    "label": "Verlassene Forschungsstation Kola SG-3",
+    "brief": "Abandoned concrete building of the Kola Superdeep Borehole"
+  },
+  {
+    "id": "kola-site-01",
+    "titles": ["Kolskaya-sverhglubokaya-001.jpg"],
+    "label": "Ruine der Kola-Tiefbohrung am Polarkreis",
+    "brief": "Kola Superdeep Borehole complex in summer 2022"
+  },
+  {
+    "id": "kola-site-02",
+    "titles": ["Kolskaya-sverhglubokaya-002.jpg"],
+    "label": "Gelände der Kola-Tiefbohrung SG-3",
+    "brief": "Exterior view of the Kola station ruins"
+  },
+  {
+    "id": "kola-site-03",
+    "titles": ["Kolskaya-sverhglubokaya-003.jpg"],
+    "label": "Verfallene Bohrhalle auf der Kola-Halbinsel",
+    "brief": "Derelict hall of Kola SG-3"
+  },
+  {
+    "id": "kola-site-08",
+    "titles": ["Kolskaya-sverhglubokaya-008.jpg"],
+    "label": "Blick in die ehemalige Bohrstation Kola",
+    "brief": "Interior/structure of Kola SG-3"
+  },
+  {
+    "id": "kola-site-12",
+    "titles": ["Kolskaya-sverhglubokaya-012.jpg"],
+    "label": "Zeitzeuge der Kola-Bohrung (V. Kirpitschnikow)",
+    "brief": "Veteran worker at Kola Superdeep Borehole"
+  },
+  {
+    "id": "kola-site-25",
+    "titles": ["Kolskaya-sverhglubokaya-025.jpg"],
+    "label": "Überreste der Station auf der Kola-Halbinsel",
+    "brief": "Kola Superdeep site overview"
+  },
+  {
+    "id": "kola-tundra",
+    "titles": ["Tundra on the Kola Peninsula, Russia.jpg"],
+    "label": "Arktische Tundra auf der Kola-Halbinsel",
+    "brief": "Real Kola Peninsula tundra landscape"
+  },
+  {
+    "id": "apollo-lander",
+    "titles": ["Buzz Aldrin and Apollo 11 Lunar Lander, AS11-40-5927.jpg"],
+    "label": "Apollo 11 auf dem Mond · Juli 1969",
+    "brief": "NASA Apollo 11 lunar surface photo"
+  },
+  {
+    "id": "apollo-bootprint",
+    "titles": ["Apollo 11 bootprint.jpg"],
+    "label": "Fußabdruck auf dem Mond · 384.000 km entfernt",
+    "brief": "Buzz Aldrin's bootprint on the Moon (NASA)"
+  },
+  {
+    "id": "zugspitze-eibsee",
+    "titles": ["Eibsee & Zugspitze.jpg"],
+    "label": "Zugspitze (2.962 m) · Höchster Berg Deutschlands",
+    "brief": "Zugspitze mountain in Bavaria"
+  },
+  {
+    "id": "drill-core-boxes",
+    "titles": ["Drill core boxes Onkalo 1.jpg"],
+    "label": "Granit-Bohrkerne aus der tiefen Erdkruste",
+    "brief": "Granite drill core samples in boxes"
+  },
+  {
+    "id": "drill-core-pull",
+    "titles": ["Pulling the Bakken Core out of the core barrell.JPG"],
+    "label": "Bergung eines Gesteins-Bohrkerns",
+    "brief": "Pulling a drill core out of core barrel"
+  },
+  {
+    "id": "microfossils-dsdp",
+    "titles": ["Deep Sea Drilling Project microfossils.jpg"],
+    "label": "Mikroskopische Fossilien aus Tiefbohrkernen",
+    "brief": "Microfossils from a deep drilling core"
+  },
+  {
+    "id": "microfossils-cyano",
+    "titles": ["Cyanobacterial microfossils.jpg"],
+    "label": "Urzeitliche einzellige Mikrofossilien",
+    "brief": "Precambrian cyanobacterial microfossils"
+  },
+  {
+    "id": "ktb-bohrturm",
+    "titles": ["KTB-Bohrturm.jpg"],
+    "label": "83 Meter hoher KTB-Bohrturm in Windischeschenbach",
+    "brief": "Original 83m KTB drilling tower in Bavaria"
+  },
+  {
+    "id": "ktb-bohrkrone",
+    "titles": ["6-Rollen-Bohrkrone.jpg"],
+    "label": "Original 6-Rollen-Bohrkrone der KTB Bayern",
+    "brief": "Original KTB 6-roller drill bit"
+  },
+  {
+    "id": "ktb-blv-hb",
+    "titles": ["BLV HB.JPG"],
+    "label": "KTB-Hauptbohrung · 9.101 Meter tief",
+    "brief": "Wellhead of KTB Hauptbohrung (9.101 m)"
+  },
+  {
+    "id": "ktb-blv-vb",
+    "titles": ["BLV VB.JPG"],
+    "label": "KTB-Vorbohrung · 4.000 Meter tief",
+    "brief": "Wellhead of KTB Vorbohrung (4.000 m)"
+  },
+  {
+    "id": "seismograph-weston",
+    "titles": ["Seismogram at Weston Observatory.JPG"],
+    "label": "Seismische Messungen in der Erdkruste",
+    "brief": "Seismogram recording earthquake waves"
+  },
+  {
+    "id": "seismometer-czech",
+    "titles": ["Seismogram on historical seismometer at Institute of Geophysis of the Czech Academy of Science (12).jpg"],
+    "label": "Historisches Seismometer zur Krustenmessung",
+    "brief": "Historical seismometer measuring seismic waves"
+  },
+  {
+    "id": "ktb-tower-wide-1",
+    "titles": ["GEO-centrum u KTB vrtná věž (2).jpg", "GEO-centrum u KTB vrtná věž (1).jpg"],
+    "label": "GEO-Zentrum an der KTB · Oberpfalz in Bayern",
+    "brief": "Wide 4K view of KTB drilling tower in Windischeschenbach"
+  },
+  {
+    "id": "ktb-tower-wide-2",
+    "titles": ["GEO-centrum u KTB vrtná věž (6).jpg", "GEO-centrum u KTB vrtná věž (7).jpg"],
+    "label": "83 Meter Stahlkonstruktion · Tiefbohrturm KTB",
+    "brief": "Second wide angle of KTB Windischeschenbach tower"
+  },
+  {
+    "id": "ocean-drill-ship",
+    "titles": ["Chikyu (ship, 2002) 20120929.jpg", "Chikyu 1.jpg"],
+    "label": "Tiefsee-Forschungsbohrschiff · Ozeanische Kruste",
+    "brief": "Scientific deep-sea drilling ship for oceanic crust context"
+  }
+]

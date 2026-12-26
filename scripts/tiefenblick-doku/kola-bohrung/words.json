@@ -1,0 +1,8095 @@
+{
+  "v001": {
+    "text": "Ganz im Nordwesten Russlands, nahe der norwegischen Grenze, steht ein verlassenes Betongebäude im arktischen Wind. Im bröckelnden Boden steckt ein rostiger Metalldeckel, gesichert mit zwölf dicken Bolzen. Der Schacht darunter misst am tiefsten Punkt gerade einmal dreiundzwanzig Zentimeter – kaum breiter als ein Essteller.",
+    "key": "1775862:1798097448127",
+    "words": [
+      {
+        "w": "Ganz",
+        "s": 0.0,
+        "e": 0.325
+      },
+      {
+        "w": "im",
+        "s": 0.395,
+        "e": 0.476
+      },
+      {
+        "w": "Nordwesten",
+        "s": 0.522,
+        "e": 1.057
+      },
+      {
+        "w": "Russlands,",
+        "s": 1.115,
+        "e": 1.823
+      },
+      {
+        "w": "nahe",
+        "s": 1.916,
+        "e": 2.171
+      },
+      {
+        "w": "der",
+        "s": 2.218,
+        "e": 2.322
+      },
+      {
+        "w": "norwegischen",
+        "s": 2.38,
+        "e": 2.914
+      },
+      {
+        "w": "Grenze,",
+        "s": 2.949,
+        "e": 3.541
+      },
+      {
+        "w": "steht",
+        "s": 3.715,
+        "e": 3.936
+      },
+      {
+        "w": "ein",
+        "s": 3.982,
+        "e": 4.052
+      },
+      {
+        "w": "verlassenes",
+        "s": 4.098,
+        "e": 4.621
+      },
+      {
+        "w": "Betongebäude",
+        "s": 4.679,
+        "e": 5.41
+      },
+      {
+        "w": "im",
+        "s": 5.445,
+        "e": 5.526
+      },
+      {
+        "w": "arktischen",
+        "s": 5.619,
+        "e": 6.072
+      },
+      {
+        "w": "Wind.",
+        "s": 6.118,
+        "e": 6.548
+      },
+      {
+        "w": "Im",
+        "s": 7.07,
+        "e": 7.198
+      },
+      {
+        "w": "bröckelnden",
+        "s": 7.233,
+        "e": 7.686
+      },
+      {
+        "w": "Boden",
+        "s": 7.744,
+        "e": 8.139
+      },
+      {
+        "w": "steckt",
+        "s": 8.29,
+        "e": 8.568
+      },
+      {
+        "w": "ein",
+        "s": 8.615,
+        "e": 8.684
+      },
+      {
+        "w": "rostiger",
+        "s": 8.766,
+        "e": 9.195
+      },
+      {
+        "w": "Metalldeckel,",
+        "s": 9.23,
+        "e": 10.089
+      },
+      {
+        "w": "gesichert",
+        "s": 10.298,
+        "e": 10.855
+      },
+      {
+        "w": "mit",
+        "s": 10.948,
+        "e": 11.088
+      },
+      {
+        "w": "zwölf",
+        "s": 11.134,
+        "e": 11.471
+      },
+      {
+        "w": "dicken",
+        "s": 11.552,
+        "e": 11.784
+      },
+      {
+        "w": "Bolzen.",
+        "s": 11.831,
+        "e": 12.388
+      },
+      {
+        "w": "Der",
+        "s": 12.91,
+        "e": 13.05
+      },
+      {
+        "w": "Schacht",
+        "s": 13.096,
+        "e": 13.363
+      },
+      {
+        "w": "darunter",
+        "s": 13.386,
+        "e": 13.862
+      },
+      {
+        "w": "misst",
+        "s": 14.013,
+        "e": 14.234
+      },
+      {
+        "w": "am",
+        "s": 14.28,
+        "e": 14.373
+      },
+      {
+        "w": "tiefsten",
+        "s": 14.454,
+        "e": 14.849
+      },
+      {
+        "w": "Punkt",
+        "s": 14.907,
+        "e": 15.197
+      },
+      {
+        "w": "gerade",
+        "s": 15.279,
+        "e": 15.697
+      },
+      {
+        "w": "einmal",
+        "s": 15.755,
+        "e": 16.022
+      },
+      {
+        "w": "dreiundzwanzig",
+        "s": 16.08,
+        "e": 16.869
+      },
+      {
+        "w": "Zentimeter",
+        "s": 16.904,
+        "e": 17.543
+      },
+      {
+        "w": "–",
+        "s": 17.717,
+        "e": 17.926
+      },
+      {
+        "w": "kaum",
+        "s": 18.1,
+        "e": 18.344
+      },
+      {
+        "w": "breiter",
+        "s": 18.413,
+        "e": 18.866
+      },
+      {
+        "w": "als",
+        "s": 18.982,
+        "e": 19.133
+      },
+      {
+        "w": "ein",
+        "s": 19.191,
+        "e": 19.273
+      },
+      {
+        "w": "Essteller.",
+        "s": 19.354,
+        "e": 20.039
+      }
+    ]
+  },
+  "v002": {
+    "text": "Und doch verschließt dieser unscheinbare Deckel den tiefsten Punkt, den die Menschheit jemals erreicht hat. Unter dem Rost stürzt das Bohrloch zwölftausendzweihundertzweiundsechzig Meter in den Fels – tiefer als der Marianengraben, tiefer als der Mount Everest und die Zugspitze zusammen.",
+    "key": "1553422:1798097448452",
+    "words": [
+      {
+        "w": "Und",
+        "s": 0.045,
+        "e": 0.254
+      },
+      {
+        "w": "doch",
+        "s": 0.288,
+        "e": 0.555
+      },
+      {
+        "w": "verschließt",
+        "s": 0.637,
+        "e": 1.101
+      },
+      {
+        "w": "dieser",
+        "s": 1.124,
+        "e": 1.368
+      },
+      {
+        "w": "unscheinbare",
+        "s": 1.461,
+        "e": 2.1
+      },
+      {
+        "w": "Deckel",
+        "s": 2.158,
+        "e": 2.459
+      },
+      {
+        "w": "den",
+        "s": 2.541,
+        "e": 2.703
+      },
+      {
+        "w": "tiefsten",
+        "s": 2.785,
+        "e": 3.272
+      },
+      {
+        "w": "Punkt,",
+        "s": 3.33,
+        "e": 3.748
+      },
+      {
+        "w": "den",
+        "s": 3.864,
+        "e": 4.027
+      },
+      {
+        "w": "die",
+        "s": 4.062,
+        "e": 4.143
+      },
+      {
+        "w": "Menschheit",
+        "s": 4.189,
+        "e": 4.596
+      },
+      {
+        "w": "jemals",
+        "s": 4.689,
+        "e": 5.072
+      },
+      {
+        "w": "erreicht",
+        "s": 5.118,
+        "e": 5.478
+      },
+      {
+        "w": "hat.",
+        "s": 5.524,
+        "e": 5.896
+      },
+      {
+        "w": "Unter",
+        "s": 6.349,
+        "e": 6.604
+      },
+      {
+        "w": "dem",
+        "s": 6.639,
+        "e": 6.744
+      },
+      {
+        "w": "Rost",
+        "s": 6.813,
+        "e": 7.196
+      },
+      {
+        "w": "stürzt",
+        "s": 7.324,
+        "e": 7.753
+      },
+      {
+        "w": "das",
+        "s": 7.776,
+        "e": 7.916
+      },
+      {
+        "w": "Bohrloch",
+        "s": 7.997,
+        "e": 8.392
+      },
+      {
+        "w": "zwölftausendzweihundertzweiundsechzig",
+        "s": 8.485,
+        "e": 10.516
+      },
+      {
+        "w": "Meter",
+        "s": 10.563,
+        "e": 10.818
+      },
+      {
+        "w": "in",
+        "s": 10.853,
+        "e": 10.911
+      },
+      {
+        "w": "den",
+        "s": 10.946,
+        "e": 11.074
+      },
+      {
+        "w": "Fels",
+        "s": 11.143,
+        "e": 11.515
+      },
+      {
+        "w": "–",
+        "s": 11.793,
+        "e": 11.944
+      },
+      {
+        "w": "tiefer",
+        "s": 12.095,
+        "e": 12.537
+      },
+      {
+        "w": "als",
+        "s": 12.618,
+        "e": 12.78
+      },
+      {
+        "w": "der",
+        "s": 12.827,
+        "e": 12.908
+      },
+      {
+        "w": "Marianengraben,",
+        "s": 12.954,
+        "e": 14.023
+      },
+      {
+        "w": "tiefer",
+        "s": 14.174,
+        "e": 14.626
+      },
+      {
+        "w": "als",
+        "s": 14.708,
+        "e": 14.87
+      },
+      {
+        "w": "der",
+        "s": 14.917,
+        "e": 15.009
+      },
+      {
+        "w": "Mount",
+        "s": 15.056,
+        "e": 15.23
+      },
+      {
+        "w": "Everest",
+        "s": 15.3,
+        "e": 15.764
+      },
+      {
+        "w": "und",
+        "s": 15.88,
+        "e": 16.089
+      },
+      {
+        "w": "die",
+        "s": 16.17,
+        "e": 16.275
+      },
+      {
+        "w": "Zugspitze",
+        "s": 16.333,
+        "e": 16.844
+      },
+      {
+        "w": "zusammen.",
+        "s": 16.902,
+        "e": 17.517
+      }
+    ]
+  },
+  "v003": {
+    "text": "Schon neunzehnhundertneunundsechzig flogen Menschen dreihundertvierundachtzigtausend Kilometer weit bis zum Mond. Doch direkt unter deinen eigenen Füßen scheitert unsere Technik bis heute an einer unsichtbaren Grenze.",
+    "key": "1177690:1798097448499",
+    "words": [
+      {
+        "w": "Schon",
+        "s": 0.045,
+        "e": 0.3
+      },
+      {
+        "w": "neunzehnhundertneunundsechzig",
+        "s": 0.416,
+        "e": 2.019
+      },
+      {
+        "w": "flogen",
+        "s": 2.065,
+        "e": 2.39
+      },
+      {
+        "w": "Menschen",
+        "s": 2.425,
+        "e": 2.773
+      },
+      {
+        "w": "dreihundertvierundachtzigtausend",
+        "s": 2.842,
+        "e": 4.491
+      },
+      {
+        "w": "Kilometer",
+        "s": 4.526,
+        "e": 5.014
+      },
+      {
+        "w": "weit",
+        "s": 5.083,
+        "e": 5.432
+      },
+      {
+        "w": "bis",
+        "s": 5.548,
+        "e": 5.768
+      },
+      {
+        "w": "zum",
+        "s": 5.884,
+        "e": 6.07
+      },
+      {
+        "w": "Mond.",
+        "s": 6.117,
+        "e": 6.709
+      },
+      {
+        "w": "Doch",
+        "s": 7.324,
+        "e": 7.533
+      },
+      {
+        "w": "direkt",
+        "s": 7.579,
+        "e": 7.962
+      },
+      {
+        "w": "unter",
+        "s": 8.021,
+        "e": 8.195
+      },
+      {
+        "w": "deinen",
+        "s": 8.241,
+        "e": 8.473
+      },
+      {
+        "w": "eigenen",
+        "s": 8.589,
+        "e": 8.973
+      },
+      {
+        "w": "Füßen",
+        "s": 9.031,
+        "e": 9.449
+      },
+      {
+        "w": "scheitert",
+        "s": 9.53,
+        "e": 9.948
+      },
+      {
+        "w": "unsere",
+        "s": 10.006,
+        "e": 10.273
+      },
+      {
+        "w": "Technik",
+        "s": 10.331,
+        "e": 10.691
+      },
+      {
+        "w": "bis",
+        "s": 10.749,
+        "e": 10.935
+      },
+      {
+        "w": "heute",
+        "s": 11.028,
+        "e": 11.364
+      },
+      {
+        "w": "an",
+        "s": 11.434,
+        "e": 11.527
+      },
+      {
+        "w": "einer",
+        "s": 11.585,
+        "e": 11.771
+      },
+      {
+        "w": "unsichtbaren",
+        "s": 11.852,
+        "e": 12.537
+      },
+      {
+        "w": "Grenze.",
+        "s": 12.583,
+        "e": 13.257
+      }
+    ]
+  },
+  "v004": {
+    "text": "Warum musste die Menschheit bei gut zwölf Kilometern Tiefe aufgeben – und was fanden die Forscher dort unten? Und weshalb baute ausgerechnet Deutschland mitten in Bayern wenig später einen noch heißeren Gegenentwurf?",
+    "key": "1132520:1798097448570",
+    "words": [
+      {
+        "w": "Warum",
+        "s": 0.045,
+        "e": 0.44
+      },
+      {
+        "w": "musste",
+        "s": 0.486,
+        "e": 0.776
+      },
+      {
+        "w": "die",
+        "s": 0.834,
+        "e": 0.916
+      },
+      {
+        "w": "Menschheit",
+        "s": 0.962,
+        "e": 1.415
+      },
+      {
+        "w": "bei",
+        "s": 1.484,
+        "e": 1.589
+      },
+      {
+        "w": "gut",
+        "s": 1.635,
+        "e": 1.81
+      },
+      {
+        "w": "zwölf",
+        "s": 1.856,
+        "e": 2.158
+      },
+      {
+        "w": "Kilometern",
+        "s": 2.216,
+        "e": 2.704
+      },
+      {
+        "w": "Tiefe",
+        "s": 2.762,
+        "e": 3.075
+      },
+      {
+        "w": "aufgeben",
+        "s": 3.133,
+        "e": 3.609
+      },
+      {
+        "w": "–",
+        "s": 3.783,
+        "e": 3.899
+      },
+      {
+        "w": "und",
+        "s": 4.294,
+        "e": 4.445
+      },
+      {
+        "w": "was",
+        "s": 4.503,
+        "e": 4.677
+      },
+      {
+        "w": "fanden",
+        "s": 4.746,
+        "e": 5.002
+      },
+      {
+        "w": "die",
+        "s": 5.037,
+        "e": 5.118
+      },
+      {
+        "w": "Forscher",
+        "s": 5.164,
+        "e": 5.478
+      },
+      {
+        "w": "dort",
+        "s": 5.524,
+        "e": 5.699
+      },
+      {
+        "w": "unten?",
+        "s": 5.78,
+        "e": 6.314
+      },
+      {
+        "w": "Und",
+        "s": 6.709,
+        "e": 6.86
+      },
+      {
+        "w": "weshalb",
+        "s": 6.918,
+        "e": 7.301
+      },
+      {
+        "w": "baute",
+        "s": 7.336,
+        "e": 7.649
+      },
+      {
+        "w": "ausgerechnet",
+        "s": 7.765,
+        "e": 8.462
+      },
+      {
+        "w": "Deutschland",
+        "s": 8.543,
+        "e": 9.077
+      },
+      {
+        "w": "mitten",
+        "s": 9.158,
+        "e": 9.414
+      },
+      {
+        "w": "in",
+        "s": 9.46,
+        "e": 9.518
+      },
+      {
+        "w": "Bayern",
+        "s": 9.588,
+        "e": 9.89
+      },
+      {
+        "w": "wenig",
+        "s": 9.959,
+        "e": 10.284
+      },
+      {
+        "w": "später",
+        "s": 10.308,
+        "e": 10.726
+      },
+      {
+        "w": "einen",
+        "s": 10.795,
+        "e": 11.004
+      },
+      {
+        "w": "noch",
+        "s": 11.039,
+        "e": 11.202
+      },
+      {
+        "w": "heißeren",
+        "s": 11.236,
+        "e": 11.712
+      },
+      {
+        "w": "Gegenentwurf?",
+        "s": 11.771,
+        "e": 12.839
+      }
+    ]
+  },
+  "v005": {
+    "text": "Um das zu verstehen, müssen wir zurück in den Kalten Krieg. In den neunzehnhundertsechziger Jahren kämpften die Vereinigten Staaten und die Sowjetunion nicht nur um die Vorherrschaft im Weltall. Fast völlig im Schatten der Mondlandung begann ein zweites, stilles Großprojekt: der Wettlauf bis zur Grenze zwischen Erdkruste und Erdmantel.",
+    "key": "1690838:1798097448617",
+    "words": [
+      {
+        "w": "Um",
+        "s": 0.0,
+        "e": 0.151
+      },
+      {
+        "w": "das",
+        "s": 0.197,
+        "e": 0.348
+      },
+      {
+        "w": "zu",
+        "s": 0.418,
+        "e": 0.499
+      },
+      {
+        "w": "verstehen,",
+        "s": 0.557,
+        "e": 1.115
+      },
+      {
+        "w": "müssen",
+        "s": 1.149,
+        "e": 1.393
+      },
+      {
+        "w": "wir",
+        "s": 1.428,
+        "e": 1.533
+      },
+      {
+        "w": "zurück",
+        "s": 1.591,
+        "e": 1.892
+      },
+      {
+        "w": "in",
+        "s": 1.95,
+        "e": 2.009
+      },
+      {
+        "w": "den",
+        "s": 2.032,
+        "e": 2.136
+      },
+      {
+        "w": "Kalten",
+        "s": 2.194,
+        "e": 2.508
+      },
+      {
+        "w": "Krieg.",
+        "s": 2.554,
+        "e": 3.065
+      },
+      {
+        "w": "In",
+        "s": 3.68,
+        "e": 3.808
+      },
+      {
+        "w": "den",
+        "s": 3.843,
+        "e": 3.959
+      },
+      {
+        "w": "neunzehnhundertsechziger",
+        "s": 4.005,
+        "e": 5.062
+      },
+      {
+        "w": "Jahren",
+        "s": 5.108,
+        "e": 5.468
+      },
+      {
+        "w": "kämpften",
+        "s": 5.538,
+        "e": 5.909
+      },
+      {
+        "w": "die",
+        "s": 5.944,
+        "e": 6.014
+      },
+      {
+        "w": "Vereinigten",
+        "s": 6.06,
+        "e": 6.536
+      },
+      {
+        "w": "Staaten",
+        "s": 6.583,
+        "e": 7.024
+      },
+      {
+        "w": "und",
+        "s": 7.105,
+        "e": 7.21
+      },
+      {
+        "w": "die",
+        "s": 7.233,
+        "e": 7.314
+      },
+      {
+        "w": "Sowjetunion",
+        "s": 7.338,
+        "e": 8.011
+      },
+      {
+        "w": "nicht",
+        "s": 8.081,
+        "e": 8.313
+      },
+      {
+        "w": "nur",
+        "s": 8.348,
+        "e": 8.464
+      },
+      {
+        "w": "um",
+        "s": 8.498,
+        "e": 8.557
+      },
+      {
+        "w": "die",
+        "s": 8.603,
+        "e": 8.684
+      },
+      {
+        "w": "Vorherrschaft",
+        "s": 8.754,
+        "e": 9.416
+      },
+      {
+        "w": "im",
+        "s": 9.462,
+        "e": 9.532
+      },
+      {
+        "w": "Weltall.",
+        "s": 9.578,
+        "e": 10.252
+      },
+      {
+        "w": "Fast",
+        "s": 10.704,
+        "e": 10.948
+      },
+      {
+        "w": "völlig",
+        "s": 11.006,
+        "e": 11.331
+      },
+      {
+        "w": "im",
+        "s": 11.378,
+        "e": 11.459
+      },
+      {
+        "w": "Schatten",
+        "s": 11.517,
+        "e": 11.807
+      },
+      {
+        "w": "der",
+        "s": 11.842,
+        "e": 11.935
+      },
+      {
+        "w": "Mondlandung",
+        "s": 11.981,
+        "e": 12.585
+      },
+      {
+        "w": "begann",
+        "s": 12.655,
+        "e": 12.922
+      },
+      {
+        "w": "ein",
+        "s": 12.98,
+        "e": 13.061
+      },
+      {
+        "w": "zweites,",
+        "s": 13.119,
+        "e": 13.7
+      },
+      {
+        "w": "stilles",
+        "s": 13.746,
+        "e": 14.153
+      },
+      {
+        "w": "Großprojekt:",
+        "s": 14.222,
+        "e": 15.093
+      },
+      {
+        "w": "der",
+        "s": 15.546,
+        "e": 15.662
+      },
+      {
+        "w": "Wettlauf",
+        "s": 15.708,
+        "e": 16.173
+      },
+      {
+        "w": "bis",
+        "s": 16.266,
+        "e": 16.428
+      },
+      {
+        "w": "zur",
+        "s": 16.486,
+        "e": 16.614
+      },
+      {
+        "w": "Grenze",
+        "s": 16.649,
+        "e": 17.02
+      },
+      {
+        "w": "zwischen",
+        "s": 17.078,
+        "e": 17.38
+      },
+      {
+        "w": "Erdkruste",
+        "s": 17.45,
+        "e": 18.042
+      },
+      {
+        "w": "und",
+        "s": 18.135,
+        "e": 18.262
+      },
+      {
+        "w": "Erdmantel.",
+        "s": 18.344,
+        "e": 19.075
+      }
+    ]
+  },
+  "v006": {
+    "text": "Den ersten Versuch wagten tatsächlich die Amerikaner. Unter dem Namen Projekt Mohole wollten sie vor der Küste Mexikos vom offenen Meer aus durch die dünnere ozeanische Kruste bohren. Doch schon nach wenigen hundert Metern im Meeresboden explodierten die Kosten. Im Jahr neunzehnhundertsechsundsechzig strich der amerikanische Kongress die Mittel komplett.",
+    "key": "1803382:1798097448673",
+    "words": [
+      {
+        "w": "Den",
+        "s": 0.045,
+        "e": 0.208
+      },
+      {
+        "w": "ersten",
+        "s": 0.278,
+        "e": 0.556
+      },
+      {
+        "w": "Versuch",
+        "s": 0.603,
+        "e": 1.021
+      },
+      {
+        "w": "wagten",
+        "s": 1.102,
+        "e": 1.404
+      },
+      {
+        "w": "tatsächlich",
+        "s": 1.439,
+        "e": 1.915
+      },
+      {
+        "w": "die",
+        "s": 1.949,
+        "e": 2.019
+      },
+      {
+        "w": "Amerikaner.",
+        "s": 2.066,
+        "e": 2.89
+      },
+      {
+        "w": "Unter",
+        "s": 3.412,
+        "e": 3.633
+      },
+      {
+        "w": "dem",
+        "s": 3.656,
+        "e": 3.772
+      },
+      {
+        "w": "Namen",
+        "s": 3.819,
+        "e": 4.121
+      },
+      {
+        "w": "Projekt",
+        "s": 4.202,
+        "e": 4.62
+      },
+      {
+        "w": "Mohole",
+        "s": 4.678,
+        "e": 5.247
+      },
+      {
+        "w": "wollten",
+        "s": 5.34,
+        "e": 5.676
+      },
+      {
+        "w": "sie",
+        "s": 5.711,
+        "e": 5.804
+      },
+      {
+        "w": "vor",
+        "s": 5.85,
+        "e": 6.001
+      },
+      {
+        "w": "der",
+        "s": 6.036,
+        "e": 6.117
+      },
+      {
+        "w": "Küste",
+        "s": 6.164,
+        "e": 6.454
+      },
+      {
+        "w": "Mexikos",
+        "s": 6.5,
+        "e": 7.058
+      },
+      {
+        "w": "vom",
+        "s": 7.116,
+        "e": 7.267
+      },
+      {
+        "w": "offenen",
+        "s": 7.348,
+        "e": 7.696
+      },
+      {
+        "w": "Meer",
+        "s": 7.754,
+        "e": 7.952
+      },
+      {
+        "w": "aus",
+        "s": 8.01,
+        "e": 8.254
+      },
+      {
+        "w": "durch",
+        "s": 8.312,
+        "e": 8.486
+      },
+      {
+        "w": "die",
+        "s": 8.532,
+        "e": 8.613
+      },
+      {
+        "w": "dünnere",
+        "s": 8.672,
+        "e": 9.101
+      },
+      {
+        "w": "ozeanische",
+        "s": 9.159,
+        "e": 9.786
+      },
+      {
+        "w": "Kruste",
+        "s": 9.844,
+        "e": 10.181
+      },
+      {
+        "w": "bohren.",
+        "s": 10.227,
+        "e": 10.773
+      },
+      {
+        "w": "Doch",
+        "s": 11.11,
+        "e": 11.284
+      },
+      {
+        "w": "schon",
+        "s": 11.307,
+        "e": 11.481
+      },
+      {
+        "w": "nach",
+        "s": 11.504,
+        "e": 11.655
+      },
+      {
+        "w": "wenigen",
+        "s": 11.713,
+        "e": 12.085
+      },
+      {
+        "w": "hundert",
+        "s": 12.12,
+        "e": 12.41
+      },
+      {
+        "w": "Metern",
+        "s": 12.468,
+        "e": 12.781
+      },
+      {
+        "w": "im",
+        "s": 12.816,
+        "e": 12.886
+      },
+      {
+        "w": "Meeresboden",
+        "s": 12.932,
+        "e": 13.606
+      },
+      {
+        "w": "explodierten",
+        "s": 13.675,
+        "e": 14.314
+      },
+      {
+        "w": "die",
+        "s": 14.349,
+        "e": 14.43
+      },
+      {
+        "w": "Kosten.",
+        "s": 14.476,
+        "e": 15.103
+      },
+      {
+        "w": "Im",
+        "s": 15.44,
+        "e": 15.568
+      },
+      {
+        "w": "Jahr",
+        "s": 15.649,
+        "e": 15.846
+      },
+      {
+        "w": "neunzehnhundertsechsundsechzig",
+        "s": 15.963,
+        "e": 17.576
+      },
+      {
+        "w": "strich",
+        "s": 17.623,
+        "e": 17.925
+      },
+      {
+        "w": "der",
+        "s": 17.983,
+        "e": 18.064
+      },
+      {
+        "w": "amerikanische",
+        "s": 18.099,
+        "e": 18.761
+      },
+      {
+        "w": "Kongress",
+        "s": 18.795,
+        "e": 19.213
+      },
+      {
+        "w": "die",
+        "s": 19.271,
+        "e": 19.352
+      },
+      {
+        "w": "Mittel",
+        "s": 19.399,
+        "e": 19.631
+      },
+      {
+        "w": "komplett.",
+        "s": 19.689,
+        "e": 20.351
+      }
+    ]
+  },
+  "v007": {
+    "text": "Für Moskau war das die perfekte Vorlage. Am vierundzwanzigsten Mai neunzehnhundertsiebzig startete auf der eisigen Kola-Halbinsel ein Projekt ohne enges Zeitlimit und mit einem einzigen klaren Ziel: so tief in die kontinentale Erdkruste vorzudringen, wie es menschliche Technik überhaupt zulässt. Der Name der Anlage klang sachlich und nüchtern: Kola-Tiefbohrung S-G-drei.",
+    "key": "2157594:1798097448757",
+    "words": [
+      {
+        "w": "Für",
+        "s": 0.045,
+        "e": 0.219
+      },
+      {
+        "w": "Moskau",
+        "s": 0.265,
+        "e": 0.706
+      },
+      {
+        "w": "war",
+        "s": 0.776,
+        "e": 0.904
+      },
+      {
+        "w": "das",
+        "s": 0.927,
+        "e": 1.032
+      },
+      {
+        "w": "die",
+        "s": 1.09,
+        "e": 1.171
+      },
+      {
+        "w": "perfekte",
+        "s": 1.217,
+        "e": 1.728
+      },
+      {
+        "w": "Vorlage.",
+        "s": 1.786,
+        "e": 2.494
+      },
+      {
+        "w": "Am",
+        "s": 3.319,
+        "e": 3.446
+      },
+      {
+        "w": "vierundzwanzigsten",
+        "s": 3.516,
+        "e": 4.317
+      },
+      {
+        "w": "Mai",
+        "s": 4.375,
+        "e": 4.573
+      },
+      {
+        "w": "neunzehnhundertsiebzig",
+        "s": 4.689,
+        "e": 5.85
+      },
+      {
+        "w": "startete",
+        "s": 5.908,
+        "e": 6.419
+      },
+      {
+        "w": "auf",
+        "s": 6.465,
+        "e": 6.558
+      },
+      {
+        "w": "der",
+        "s": 6.604,
+        "e": 6.686
+      },
+      {
+        "w": "eisigen",
+        "s": 6.767,
+        "e": 7.162
+      },
+      {
+        "w": "Kola-Halbinsel",
+        "s": 7.208,
+        "e": 8.079
+      },
+      {
+        "w": "ein",
+        "s": 8.148,
+        "e": 8.218
+      },
+      {
+        "w": "Projekt",
+        "s": 8.276,
+        "e": 8.741
+      },
+      {
+        "w": "ohne",
+        "s": 8.857,
+        "e": 9.135
+      },
+      {
+        "w": "enges",
+        "s": 9.193,
+        "e": 9.426
+      },
+      {
+        "w": "Zeitlimit",
+        "s": 9.495,
+        "e": 10.099
+      },
+      {
+        "w": "und",
+        "s": 10.552,
+        "e": 10.691
+      },
+      {
+        "w": "mit",
+        "s": 10.726,
+        "e": 10.83
+      },
+      {
+        "w": "einem",
+        "s": 10.888,
+        "e": 11.063
+      },
+      {
+        "w": "einzigen",
+        "s": 11.179,
+        "e": 11.631
+      },
+      {
+        "w": "klaren",
+        "s": 11.678,
+        "e": 12.073
+      },
+      {
+        "w": "Ziel:",
+        "s": 12.131,
+        "e": 12.63
+      },
+      {
+        "w": "so",
+        "s": 13.083,
+        "e": 13.326
+      },
+      {
+        "w": "tief",
+        "s": 13.408,
+        "e": 13.686
+      },
+      {
+        "w": "in",
+        "s": 13.744,
+        "e": 13.814
+      },
+      {
+        "w": "die",
+        "s": 13.849,
+        "e": 13.93
+      },
+      {
+        "w": "kontinentale",
+        "s": 13.976,
+        "e": 14.708
+      },
+      {
+        "w": "Erdkruste",
+        "s": 14.777,
+        "e": 15.3
+      },
+      {
+        "w": "vorzudringen,",
+        "s": 15.346,
+        "e": 16.124
+      },
+      {
+        "w": "wie",
+        "s": 16.252,
+        "e": 16.38
+      },
+      {
+        "w": "es",
+        "s": 16.414,
+        "e": 16.484
+      },
+      {
+        "w": "menschliche",
+        "s": 16.565,
+        "e": 16.972
+      },
+      {
+        "w": "Technik",
+        "s": 17.03,
+        "e": 17.378
+      },
+      {
+        "w": "überhaupt",
+        "s": 17.425,
+        "e": 17.796
+      },
+      {
+        "w": "zulässt.",
+        "s": 17.819,
+        "e": 18.458
+      },
+      {
+        "w": "Der",
+        "s": 18.911,
+        "e": 19.062
+      },
+      {
+        "w": "Name",
+        "s": 19.108,
+        "e": 19.363
+      },
+      {
+        "w": "der",
+        "s": 19.398,
+        "e": 19.491
+      },
+      {
+        "w": "Anlage",
+        "s": 19.538,
+        "e": 19.967
+      },
+      {
+        "w": "klang",
+        "s": 20.014,
+        "e": 20.246
+      },
+      {
+        "w": "sachlich",
+        "s": 20.304,
+        "e": 20.757
+      },
+      {
+        "w": "und",
+        "s": 20.838,
+        "e": 20.919
+      },
+      {
+        "w": "nüchtern:",
+        "s": 20.989,
+        "e": 21.581
+      },
+      {
+        "w": "Kola-Tiefbohrung",
+        "s": 21.918,
+        "e": 23.113
+      },
+      {
+        "w": "S-G-drei.",
+        "s": 23.264,
+        "e": 24.367
+      }
+    ]
+  },
+  "v008": {
+    "text": "Das Problem dabei war enorm. Wenn du ein gewöhnliches Loch in den Boden bohrst, dreht ein Motor an der Oberfläche das gesamte Metallgestänge bis hinunter zur Spitze. Doch bei zehn oder zwölf Kilometern Tiefe wäre ein durchgehender Stahlstrang mehrere hundert Tonnen schwer. Er würde sich wie weiche Spaghetti verdrehen und unter seinem eigenen Gewicht abreißen.",
+    "key": "1937534:1798097448815",
+    "words": [
+      {
+        "w": "Das",
+        "s": 0.045,
+        "e": 0.208
+      },
+      {
+        "w": "Problem",
+        "s": 0.266,
+        "e": 0.579
+      },
+      {
+        "w": "dabei",
+        "s": 0.637,
+        "e": 0.893
+      },
+      {
+        "w": "war",
+        "s": 0.951,
+        "e": 1.067
+      },
+      {
+        "w": "enorm.",
+        "s": 1.113,
+        "e": 1.763
+      },
+      {
+        "w": "Wenn",
+        "s": 2.379,
+        "e": 2.541
+      },
+      {
+        "w": "du",
+        "s": 2.564,
+        "e": 2.634
+      },
+      {
+        "w": "ein",
+        "s": 2.681,
+        "e": 2.762
+      },
+      {
+        "w": "gewöhnliches",
+        "s": 2.808,
+        "e": 3.389
+      },
+      {
+        "w": "Loch",
+        "s": 3.482,
+        "e": 3.644
+      },
+      {
+        "w": "in",
+        "s": 3.702,
+        "e": 3.749
+      },
+      {
+        "w": "den",
+        "s": 3.772,
+        "e": 3.876
+      },
+      {
+        "w": "Boden",
+        "s": 3.934,
+        "e": 4.213
+      },
+      {
+        "w": "bohrst,",
+        "s": 4.259,
+        "e": 4.724
+      },
+      {
+        "w": "dreht",
+        "s": 4.874,
+        "e": 5.13
+      },
+      {
+        "w": "ein",
+        "s": 5.188,
+        "e": 5.281
+      },
+      {
+        "w": "Motor",
+        "s": 5.339,
+        "e": 5.641
+      },
+      {
+        "w": "an",
+        "s": 5.676,
+        "e": 5.745
+      },
+      {
+        "w": "der",
+        "s": 5.78,
+        "e": 5.861
+      },
+      {
+        "w": "Oberfläche",
+        "s": 5.908,
+        "e": 6.407
+      },
+      {
+        "w": "das",
+        "s": 6.453,
+        "e": 6.57
+      },
+      {
+        "w": "gesamte",
+        "s": 6.616,
+        "e": 7.057
+      },
+      {
+        "w": "Metallgestänge",
+        "s": 7.115,
+        "e": 7.858
+      },
+      {
+        "w": "bis",
+        "s": 7.951,
+        "e": 8.183
+      },
+      {
+        "w": "hinunter",
+        "s": 8.241,
+        "e": 8.636
+      },
+      {
+        "w": "zur",
+        "s": 8.683,
+        "e": 8.81
+      },
+      {
+        "w": "Spitze.",
+        "s": 8.845,
+        "e": 9.484
+      },
+      {
+        "w": "Doch",
+        "s": 9.936,
+        "e": 10.134
+      },
+      {
+        "w": "bei",
+        "s": 10.169,
+        "e": 10.285
+      },
+      {
+        "w": "zehn",
+        "s": 10.366,
+        "e": 10.749
+      },
+      {
+        "w": "oder",
+        "s": 10.865,
+        "e": 11.097
+      },
+      {
+        "w": "zwölf",
+        "s": 11.155,
+        "e": 11.469
+      },
+      {
+        "w": "Kilometern",
+        "s": 11.527,
+        "e": 12.015
+      },
+      {
+        "w": "Tiefe",
+        "s": 12.073,
+        "e": 12.525
+      },
+      {
+        "w": "wäre",
+        "s": 12.92,
+        "e": 13.257
+      },
+      {
+        "w": "ein",
+        "s": 13.303,
+        "e": 13.396
+      },
+      {
+        "w": "durchgehender",
+        "s": 13.477,
+        "e": 14.104
+      },
+      {
+        "w": "Stahlstrang",
+        "s": 14.151,
+        "e": 14.813
+      },
+      {
+        "w": "mehrere",
+        "s": 14.929,
+        "e": 15.393
+      },
+      {
+        "w": "hundert",
+        "s": 15.44,
+        "e": 15.741
+      },
+      {
+        "w": "Tonnen",
+        "s": 15.765,
+        "e": 16.055
+      },
+      {
+        "w": "schwer.",
+        "s": 16.101,
+        "e": 16.612
+      },
+      {
+        "w": "Er",
+        "s": 17.065,
+        "e": 17.169
+      },
+      {
+        "w": "würde",
+        "s": 17.204,
+        "e": 17.413
+      },
+      {
+        "w": "sich",
+        "s": 17.46,
+        "e": 17.622
+      },
+      {
+        "w": "wie",
+        "s": 17.692,
+        "e": 17.82
+      },
+      {
+        "w": "weiche",
+        "s": 17.878,
+        "e": 18.168
+      },
+      {
+        "w": "Spaghetti",
+        "s": 18.203,
+        "e": 18.667
+      },
+      {
+        "w": "verdrehen",
+        "s": 18.714,
+        "e": 19.167
+      },
+      {
+        "w": "und",
+        "s": 19.619,
+        "e": 19.759
+      },
+      {
+        "w": "unter",
+        "s": 19.828,
+        "e": 20.003
+      },
+      {
+        "w": "seinem",
+        "s": 20.037,
+        "e": 20.27
+      },
+      {
+        "w": "eigenen",
+        "s": 20.362,
+        "e": 20.757
+      },
+      {
+        "w": "Gewicht",
+        "s": 20.804,
+        "e": 21.164
+      },
+      {
+        "w": "abreißen.",
+        "s": 21.222,
+        "e": 21.872
+      }
+    ]
+  },
+  "v009": {
+    "text": "Die sowjetischen Ingenieure mussten also ein völlig neues Prinzip nutzen. Sie verzichteten darauf, das gesamte Gestänge zu rotieren. Stattdessen pumpten sie unter extremem Druck schwere Bohrspülung durch das hohle Rohr nach unten. Erst ganz an der Spitze trieb dieser Hochdruckstrahl eine winzige Turbine an, die ausschließlich den Bohrkopf bewegte.",
+    "key": "1732732:1798097448930",
+    "words": [
+      {
+        "w": "Die",
+        "s": 0.045,
+        "e": 0.173
+      },
+      {
+        "w": "sowjetischen",
+        "s": 0.208,
+        "e": 0.719
+      },
+      {
+        "w": "Ingenieure",
+        "s": 0.765,
+        "e": 1.334
+      },
+      {
+        "w": "mussten",
+        "s": 1.392,
+        "e": 1.763
+      },
+      {
+        "w": "also",
+        "s": 1.821,
+        "e": 2.054
+      },
+      {
+        "w": "ein",
+        "s": 2.112,
+        "e": 2.205
+      },
+      {
+        "w": "völlig",
+        "s": 2.286,
+        "e": 2.669
+      },
+      {
+        "w": "neues",
+        "s": 2.727,
+        "e": 2.982
+      },
+      {
+        "w": "Prinzip",
+        "s": 3.041,
+        "e": 3.447
+      },
+      {
+        "w": "nutzen.",
+        "s": 3.517,
+        "e": 4.004
+      },
+      {
+        "w": "Sie",
+        "s": 4.341,
+        "e": 4.48
+      },
+      {
+        "w": "verzichteten",
+        "s": 4.527,
+        "e": 5.154
+      },
+      {
+        "w": "darauf,",
+        "s": 5.188,
+        "e": 5.572
+      },
+      {
+        "w": "das",
+        "s": 5.595,
+        "e": 5.711
+      },
+      {
+        "w": "gesamte",
+        "s": 5.757,
+        "e": 6.21
+      },
+      {
+        "w": "Gestänge",
+        "s": 6.256,
+        "e": 6.64
+      },
+      {
+        "w": "zu",
+        "s": 6.698,
+        "e": 6.791
+      },
+      {
+        "w": "rotieren.",
+        "s": 6.849,
+        "e": 7.429
+      },
+      {
+        "w": "Stattdessen",
+        "s": 7.882,
+        "e": 8.381
+      },
+      {
+        "w": "pumpten",
+        "s": 8.462,
+        "e": 8.799
+      },
+      {
+        "w": "sie",
+        "s": 8.846,
+        "e": 8.938
+      },
+      {
+        "w": "unter",
+        "s": 8.985,
+        "e": 9.182
+      },
+      {
+        "w": "extremem",
+        "s": 9.217,
+        "e": 9.716
+      },
+      {
+        "w": "Druck",
+        "s": 9.774,
+        "e": 9.995
+      },
+      {
+        "w": "schwere",
+        "s": 10.041,
+        "e": 10.436
+      },
+      {
+        "w": "Bohrspülung",
+        "s": 10.482,
+        "e": 11.074
+      },
+      {
+        "w": "durch",
+        "s": 11.109,
+        "e": 11.249
+      },
+      {
+        "w": "das",
+        "s": 11.283,
+        "e": 11.4
+      },
+      {
+        "w": "hohle",
+        "s": 11.469,
+        "e": 11.736
+      },
+      {
+        "w": "Rohr",
+        "s": 11.794,
+        "e": 11.968
+      },
+      {
+        "w": "nach",
+        "s": 12.015,
+        "e": 12.154
+      },
+      {
+        "w": "unten.",
+        "s": 12.224,
+        "e": 12.688
+      },
+      {
+        "w": "Erst",
+        "s": 13.083,
+        "e": 13.327
+      },
+      {
+        "w": "ganz",
+        "s": 13.408,
+        "e": 13.652
+      },
+      {
+        "w": "an",
+        "s": 13.71,
+        "e": 13.78
+      },
+      {
+        "w": "der",
+        "s": 13.814,
+        "e": 13.907
+      },
+      {
+        "w": "Spitze",
+        "s": 13.965,
+        "e": 14.36
+      },
+      {
+        "w": "trieb",
+        "s": 14.418,
+        "e": 14.639
+      },
+      {
+        "w": "dieser",
+        "s": 14.685,
+        "e": 14.894
+      },
+      {
+        "w": "Hochdruckstrahl",
+        "s": 14.941,
+        "e": 15.684
+      },
+      {
+        "w": "eine",
+        "s": 15.742,
+        "e": 15.904
+      },
+      {
+        "w": "winzige",
+        "s": 15.974,
+        "e": 16.427
+      },
+      {
+        "w": "Turbine",
+        "s": 16.473,
+        "e": 16.937
+      },
+      {
+        "w": "an,",
+        "s": 16.996,
+        "e": 17.263
+      },
+      {
+        "w": "die",
+        "s": 17.437,
+        "e": 17.553
+      },
+      {
+        "w": "ausschließlich",
+        "s": 17.622,
+        "e": 18.249
+      },
+      {
+        "w": "den",
+        "s": 18.296,
+        "e": 18.4
+      },
+      {
+        "w": "Bohrkopf",
+        "s": 18.458,
+        "e": 18.876
+      },
+      {
+        "w": "bewegte.",
+        "s": 18.923,
+        "e": 19.55
+      }
+    ]
+  },
+  "v010": {
+    "text": "Trotzdem war jeder einzelne Fortschritt eine Zerreißprobe. Nach wenigen Stunden war der Bohrkopf durch den harten Granit komplett stumpf geschliffen. Um nur diese eine Spitze auszutauschen, musste die Mannschaft das kilometerlange Gestänge Stück für Stück aus dem Schacht ziehen, auseinanderschrauben, den Meißel wechseln und alles wieder hinablassen – ein Vorgang, der in großen Tiefen einen ganzen Arbeitstag dauerte.",
+    "key": "2225330:1798097449011",
+    "words": [
+      {
+        "w": "Trotzdem",
+        "s": 0.045,
+        "e": 0.591
+      },
+      {
+        "w": "war",
+        "s": 0.649,
+        "e": 0.765
+      },
+      {
+        "w": "jeder",
+        "s": 0.847,
+        "e": 1.148
+      },
+      {
+        "w": "einzelne",
+        "s": 1.218,
+        "e": 1.601
+      },
+      {
+        "w": "Fortschritt",
+        "s": 1.659,
+        "e": 2.101
+      },
+      {
+        "w": "eine",
+        "s": 2.159,
+        "e": 2.31
+      },
+      {
+        "w": "Zerreißprobe.",
+        "s": 2.368,
+        "e": 3.296
+      },
+      {
+        "w": "Nach",
+        "s": 3.749,
+        "e": 3.935
+      },
+      {
+        "w": "wenigen",
+        "s": 3.981,
+        "e": 4.33
+      },
+      {
+        "w": "Stunden",
+        "s": 4.365,
+        "e": 4.713
+      },
+      {
+        "w": "war",
+        "s": 4.759,
+        "e": 4.864
+      },
+      {
+        "w": "der",
+        "s": 4.899,
+        "e": 4.98
+      },
+      {
+        "w": "Bohrkopf",
+        "s": 5.038,
+        "e": 5.514
+      },
+      {
+        "w": "durch",
+        "s": 5.56,
+        "e": 5.688
+      },
+      {
+        "w": "den",
+        "s": 5.735,
+        "e": 5.839
+      },
+      {
+        "w": "harten",
+        "s": 5.92,
+        "e": 6.199
+      },
+      {
+        "w": "Granit",
+        "s": 6.234,
+        "e": 6.605
+      },
+      {
+        "w": "komplett",
+        "s": 6.663,
+        "e": 7.128
+      },
+      {
+        "w": "stumpf",
+        "s": 7.186,
+        "e": 7.534
+      },
+      {
+        "w": "geschliffen.",
+        "s": 7.592,
+        "e": 8.231
+      },
+      {
+        "w": "Um",
+        "s": 8.684,
+        "e": 8.823
+      },
+      {
+        "w": "nur",
+        "s": 8.858,
+        "e": 8.974
+      },
+      {
+        "w": "diese",
+        "s": 8.997,
+        "e": 9.229
+      },
+      {
+        "w": "eine",
+        "s": 9.31,
+        "e": 9.554
+      },
+      {
+        "w": "Spitze",
+        "s": 9.589,
+        "e": 9.961
+      },
+      {
+        "w": "auszutauschen,",
+        "s": 10.019,
+        "e": 10.878
+      },
+      {
+        "w": "musste",
+        "s": 11.052,
+        "e": 11.342
+      },
+      {
+        "w": "die",
+        "s": 11.389,
+        "e": 11.47
+      },
+      {
+        "w": "Mannschaft",
+        "s": 11.516,
+        "e": 11.911
+      },
+      {
+        "w": "das",
+        "s": 11.934,
+        "e": 12.062
+      },
+      {
+        "w": "kilometerlange",
+        "s": 12.143,
+        "e": 13.002
+      },
+      {
+        "w": "Gestänge",
+        "s": 13.06,
+        "e": 13.513
+      },
+      {
+        "w": "Stück",
+        "s": 13.571,
+        "e": 13.885
+      },
+      {
+        "w": "für",
+        "s": 13.943,
+        "e": 14.082
+      },
+      {
+        "w": "Stück",
+        "s": 14.117,
+        "e": 14.384
+      },
+      {
+        "w": "aus",
+        "s": 14.453,
+        "e": 14.558
+      },
+      {
+        "w": "dem",
+        "s": 14.604,
+        "e": 14.721
+      },
+      {
+        "w": "Schacht",
+        "s": 14.767,
+        "e": 15.069
+      },
+      {
+        "w": "ziehen,",
+        "s": 15.115,
+        "e": 15.568
+      },
+      {
+        "w": "auseinanderschrauben,",
+        "s": 15.847,
+        "e": 17.031
+      },
+      {
+        "w": "den",
+        "s": 17.147,
+        "e": 17.298
+      },
+      {
+        "w": "Meißel",
+        "s": 17.344,
+        "e": 17.658
+      },
+      {
+        "w": "wechseln",
+        "s": 17.716,
+        "e": 18.134
+      },
+      {
+        "w": "und",
+        "s": 18.378,
+        "e": 18.563
+      },
+      {
+        "w": "alles",
+        "s": 18.691,
+        "e": 19.005
+      },
+      {
+        "w": "wieder",
+        "s": 19.063,
+        "e": 19.272
+      },
+      {
+        "w": "hinablassen",
+        "s": 19.306,
+        "e": 19.933
+      },
+      {
+        "w": "–",
+        "s": 20.084,
+        "e": 20.2
+      },
+      {
+        "w": "ein",
+        "s": 20.653,
+        "e": 20.816
+      },
+      {
+        "w": "Vorgang,",
+        "s": 20.909,
+        "e": 21.489
+      },
+      {
+        "w": "der",
+        "s": 21.524,
+        "e": 21.64
+      },
+      {
+        "w": "in",
+        "s": 21.687,
+        "e": 21.756
+      },
+      {
+        "w": "großen",
+        "s": 21.826,
+        "e": 22.279
+      },
+      {
+        "w": "Tiefen",
+        "s": 22.337,
+        "e": 22.801
+      },
+      {
+        "w": "einen",
+        "s": 22.917,
+        "e": 23.173
+      },
+      {
+        "w": "ganzen",
+        "s": 23.289,
+        "e": 23.765
+      },
+      {
+        "w": "Arbeitstag",
+        "s": 23.881,
+        "e": 24.508
+      },
+      {
+        "w": "dauerte.",
+        "s": 24.566,
+        "e": 25.135
+      }
+    ]
+  },
+  "v011": {
+    "text": "Fast zwanzig Jahre lang fraß sich der Bohrer Meter um Meter in urzeitlichen Stein. Immer wieder riss das Gestänge, steckte fest und zwang die Ingenieure dazu, knapp oberhalb der Blockade einen neuen Seitenarm abzuzweigen. Doch die größte Überraschung kam nicht aus der Technik – sondern aus dem Gestein selbst.",
+    "key": "1656848:1798097449015",
+    "words": [
+      {
+        "w": "Fast",
+        "s": 0.045,
+        "e": 0.324
+      },
+      {
+        "w": "zwanzig",
+        "s": 0.382,
+        "e": 0.811
+      },
+      {
+        "w": "Jahre",
+        "s": 0.835,
+        "e": 1.113
+      },
+      {
+        "w": "lang",
+        "s": 1.16,
+        "e": 1.334
+      },
+      {
+        "w": "fraß",
+        "s": 1.415,
+        "e": 1.694
+      },
+      {
+        "w": "sich",
+        "s": 1.717,
+        "e": 1.856
+      },
+      {
+        "w": "der",
+        "s": 1.903,
+        "e": 2.007
+      },
+      {
+        "w": "Bohrer",
+        "s": 2.065,
+        "e": 2.414
+      },
+      {
+        "w": "Meter",
+        "s": 2.506,
+        "e": 2.89
+      },
+      {
+        "w": "um",
+        "s": 2.959,
+        "e": 3.052
+      },
+      {
+        "w": "Meter",
+        "s": 3.11,
+        "e": 3.47
+      },
+      {
+        "w": "in",
+        "s": 3.528,
+        "e": 3.621
+      },
+      {
+        "w": "urzeitlichen",
+        "s": 3.738,
+        "e": 4.423
+      },
+      {
+        "w": "Stein.",
+        "s": 4.469,
+        "e": 4.991
+      },
+      {
+        "w": "Immer",
+        "s": 5.444,
+        "e": 5.804
+      },
+      {
+        "w": "wieder",
+        "s": 5.862,
+        "e": 6.141
+      },
+      {
+        "w": "riss",
+        "s": 6.199,
+        "e": 6.361
+      },
+      {
+        "w": "das",
+        "s": 6.408,
+        "e": 6.536
+      },
+      {
+        "w": "Gestänge,",
+        "s": 6.594,
+        "e": 7.209
+      },
+      {
+        "w": "steckte",
+        "s": 7.337,
+        "e": 7.697
+      },
+      {
+        "w": "fest",
+        "s": 7.755,
+        "e": 8.08
+      },
+      {
+        "w": "und",
+        "s": 8.173,
+        "e": 8.277
+      },
+      {
+        "w": "zwang",
+        "s": 8.323,
+        "e": 8.579
+      },
+      {
+        "w": "die",
+        "s": 8.625,
+        "e": 8.707
+      },
+      {
+        "w": "Ingenieure",
+        "s": 8.741,
+        "e": 9.206
+      },
+      {
+        "w": "dazu,",
+        "s": 9.252,
+        "e": 9.612
+      },
+      {
+        "w": "knapp",
+        "s": 9.635,
+        "e": 9.926
+      },
+      {
+        "w": "oberhalb",
+        "s": 10.019,
+        "e": 10.448
+      },
+      {
+        "w": "der",
+        "s": 10.506,
+        "e": 10.576
+      },
+      {
+        "w": "Blockade",
+        "s": 10.611,
+        "e": 11.098
+      },
+      {
+        "w": "einen",
+        "s": 11.156,
+        "e": 11.354
+      },
+      {
+        "w": "neuen",
+        "s": 11.412,
+        "e": 11.667
+      },
+      {
+        "w": "Seitenarm",
+        "s": 11.714,
+        "e": 12.213
+      },
+      {
+        "w": "abzuzweigen.",
+        "s": 12.271,
+        "e": 13.072
+      },
+      {
+        "w": "Doch",
+        "s": 13.525,
+        "e": 13.722
+      },
+      {
+        "w": "die",
+        "s": 13.757,
+        "e": 13.827
+      },
+      {
+        "w": "größte",
+        "s": 13.873,
+        "e": 14.256
+      },
+      {
+        "w": "Überraschung",
+        "s": 14.326,
+        "e": 14.837
+      },
+      {
+        "w": "kam",
+        "s": 14.906,
+        "e": 15.092
+      },
+      {
+        "w": "nicht",
+        "s": 15.173,
+        "e": 15.429
+      },
+      {
+        "w": "aus",
+        "s": 15.487,
+        "e": 15.603
+      },
+      {
+        "w": "der",
+        "s": 15.661,
+        "e": 15.754
+      },
+      {
+        "w": "Technik",
+        "s": 15.8,
+        "e": 16.241
+      },
+      {
+        "w": "–",
+        "s": 16.392,
+        "e": 16.427
+      },
+      {
+        "w": "sondern",
+        "s": 16.636,
+        "e": 17.043
+      },
+      {
+        "w": "aus",
+        "s": 17.112,
+        "e": 17.24
+      },
+      {
+        "w": "dem",
+        "s": 17.286,
+        "e": 17.391
+      },
+      {
+        "w": "Gestein",
+        "s": 17.437,
+        "e": 17.82
+      },
+      {
+        "w": "selbst.",
+        "s": 17.878,
+        "e": 18.784
+      }
+    ]
+  },
+  "v012": {
+    "text": "Vor dem Start im Jahr neunzehnhundertsiebzig waren sich die Geologen eigentlich ziemlich sicher, was sie im Untergrund erwartet. Durch seismische Wellen wussten sie, dass sich die Geschwindigkeit der Erschütterungen in etwa sieben Kilometern Tiefe plötzlich verändert. Die Lehrbücher hatten dafür eine einfache Erklärung: Dort endet der leichte Granit und beginnt schwerer, dunkler Basalt.",
+    "key": "2009328:1798097449122",
+    "words": [
+      {
+        "w": "Vor",
+        "s": 0.0,
+        "e": 0.197
+      },
+      {
+        "w": "dem",
+        "s": 0.221,
+        "e": 0.325
+      },
+      {
+        "w": "Start",
+        "s": 0.383,
+        "e": 0.662
+      },
+      {
+        "w": "im",
+        "s": 0.708,
+        "e": 0.766
+      },
+      {
+        "w": "Jahr",
+        "s": 0.836,
+        "e": 0.952
+      },
+      {
+        "w": "neunzehnhundertsiebzig",
+        "s": 1.033,
+        "e": 2.252
+      },
+      {
+        "w": "waren",
+        "s": 2.31,
+        "e": 2.554
+      },
+      {
+        "w": "sich",
+        "s": 2.589,
+        "e": 2.717
+      },
+      {
+        "w": "die",
+        "s": 2.763,
+        "e": 2.833
+      },
+      {
+        "w": "Geologen",
+        "s": 2.879,
+        "e": 3.437
+      },
+      {
+        "w": "eigentlich",
+        "s": 3.553,
+        "e": 4.04
+      },
+      {
+        "w": "ziemlich",
+        "s": 4.122,
+        "e": 4.528
+      },
+      {
+        "w": "sicher,",
+        "s": 4.574,
+        "e": 4.946
+      },
+      {
+        "w": "was",
+        "s": 4.992,
+        "e": 5.132
+      },
+      {
+        "w": "sie",
+        "s": 5.155,
+        "e": 5.248
+      },
+      {
+        "w": "im",
+        "s": 5.271,
+        "e": 5.341
+      },
+      {
+        "w": "Untergrund",
+        "s": 5.422,
+        "e": 5.863
+      },
+      {
+        "w": "erwartet.",
+        "s": 5.909,
+        "e": 6.594
+      },
+      {
+        "w": "Durch",
+        "s": 6.989,
+        "e": 7.21
+      },
+      {
+        "w": "seismische",
+        "s": 7.256,
+        "e": 7.732
+      },
+      {
+        "w": "Wellen",
+        "s": 7.802,
+        "e": 8.104
+      },
+      {
+        "w": "wussten",
+        "s": 8.173,
+        "e": 8.533
+      },
+      {
+        "w": "sie,",
+        "s": 8.58,
+        "e": 8.905
+      },
+      {
+        "w": "dass",
+        "s": 9.079,
+        "e": 9.242
+      },
+      {
+        "w": "sich",
+        "s": 9.265,
+        "e": 9.392
+      },
+      {
+        "w": "die",
+        "s": 9.439,
+        "e": 9.509
+      },
+      {
+        "w": "Geschwindigkeit",
+        "s": 9.543,
+        "e": 10.368
+      },
+      {
+        "w": "der",
+        "s": 10.403,
+        "e": 10.484
+      },
+      {
+        "w": "Erschütterungen",
+        "s": 10.53,
+        "e": 11.204
+      },
+      {
+        "w": "in",
+        "s": 11.262,
+        "e": 11.331
+      },
+      {
+        "w": "etwa",
+        "s": 11.401,
+        "e": 11.634
+      },
+      {
+        "w": "sieben",
+        "s": 11.68,
+        "e": 11.947
+      },
+      {
+        "w": "Kilometern",
+        "s": 11.994,
+        "e": 12.504
+      },
+      {
+        "w": "Tiefe",
+        "s": 12.574,
+        "e": 12.922
+      },
+      {
+        "w": "plötzlich",
+        "s": 12.992,
+        "e": 13.468
+      },
+      {
+        "w": "verändert.",
+        "s": 13.526,
+        "e": 14.304
+      },
+      {
+        "w": "Die",
+        "s": 14.757,
+        "e": 14.896
+      },
+      {
+        "w": "Lehrbücher",
+        "s": 14.943,
+        "e": 15.477
+      },
+      {
+        "w": "hatten",
+        "s": 15.535,
+        "e": 15.744
+      },
+      {
+        "w": "dafür",
+        "s": 15.778,
+        "e": 16.045
+      },
+      {
+        "w": "eine",
+        "s": 16.092,
+        "e": 16.243
+      },
+      {
+        "w": "einfache",
+        "s": 16.312,
+        "e": 16.788
+      },
+      {
+        "w": "Erklärung:",
+        "s": 16.847,
+        "e": 17.566
+      },
+      {
+        "w": "Dort",
+        "s": 17.961,
+        "e": 18.275
+      },
+      {
+        "w": "endet",
+        "s": 18.391,
+        "e": 18.716
+      },
+      {
+        "w": "der",
+        "s": 18.762,
+        "e": 18.867
+      },
+      {
+        "w": "leichte",
+        "s": 18.925,
+        "e": 19.227
+      },
+      {
+        "w": "Granit",
+        "s": 19.273,
+        "e": 19.726
+      },
+      {
+        "w": "und",
+        "s": 20.121,
+        "e": 20.271
+      },
+      {
+        "w": "beginnt",
+        "s": 20.318,
+        "e": 20.62
+      },
+      {
+        "w": "schwerer,",
+        "s": 20.655,
+        "e": 21.351
+      },
+      {
+        "w": "dunkler",
+        "s": 21.502,
+        "e": 21.955
+      },
+      {
+        "w": "Basalt.",
+        "s": 22.001,
+        "e": 22.686
+      }
+    ]
+  },
+  "v013": {
+    "text": "Als der Bohrer auf der Kola-Halbinsel diese Marke durchbrach, schauten die Forscher auf ihre Bohrkerne – und konnten ihren Augen nicht trauen. Da war überhaupt kein Basalt. Es war immer noch Granit. Die veränderten Messwerte stammten nicht von einer anderen Gesteinsart, sondern davon, dass gewaltiger Druck und Hitze denselben Granit über Milliarden Jahre hinweg zermalmt und umgewandelt hatten.",
+    "key": "1991688:1798097449219",
+    "words": [
+      {
+        "w": "Als",
+        "s": 0.045,
+        "e": 0.23
+      },
+      {
+        "w": "der",
+        "s": 0.277,
+        "e": 0.37
+      },
+      {
+        "w": "Bohrer",
+        "s": 0.416,
+        "e": 0.753
+      },
+      {
+        "w": "auf",
+        "s": 0.788,
+        "e": 0.881
+      },
+      {
+        "w": "der",
+        "s": 0.939,
+        "e": 1.02
+      },
+      {
+        "w": "Kola-Halbinsel",
+        "s": 1.078,
+        "e": 1.902
+      },
+      {
+        "w": "diese",
+        "s": 1.96,
+        "e": 2.146
+      },
+      {
+        "w": "Marke",
+        "s": 2.204,
+        "e": 2.46
+      },
+      {
+        "w": "durchbrach,",
+        "s": 2.494,
+        "e": 3.202
+      },
+      {
+        "w": "schauten",
+        "s": 3.411,
+        "e": 3.748
+      },
+      {
+        "w": "die",
+        "s": 3.783,
+        "e": 3.864
+      },
+      {
+        "w": "Forscher",
+        "s": 3.91,
+        "e": 4.282
+      },
+      {
+        "w": "auf",
+        "s": 4.317,
+        "e": 4.398
+      },
+      {
+        "w": "ihre",
+        "s": 4.468,
+        "e": 4.642
+      },
+      {
+        "w": "Bohrkerne",
+        "s": 4.7,
+        "e": 5.292
+      },
+      {
+        "w": "–",
+        "s": 5.42,
+        "e": 5.443
+      },
+      {
+        "w": "und",
+        "s": 5.721,
+        "e": 5.826
+      },
+      {
+        "w": "konnten",
+        "s": 5.884,
+        "e": 6.163
+      },
+      {
+        "w": "ihren",
+        "s": 6.209,
+        "e": 6.406
+      },
+      {
+        "w": "Augen",
+        "s": 6.476,
+        "e": 6.743
+      },
+      {
+        "w": "nicht",
+        "s": 6.766,
+        "e": 6.929
+      },
+      {
+        "w": "trauen.",
+        "s": 6.952,
+        "e": 7.463
+      },
+      {
+        "w": "Da",
+        "s": 7.985,
+        "e": 8.113
+      },
+      {
+        "w": "war",
+        "s": 8.171,
+        "e": 8.264
+      },
+      {
+        "w": "überhaupt",
+        "s": 8.31,
+        "e": 8.752
+      },
+      {
+        "w": "kein",
+        "s": 8.798,
+        "e": 8.949
+      },
+      {
+        "w": "Basalt.",
+        "s": 8.995,
+        "e": 9.646
+      },
+      {
+        "w": "Es",
+        "s": 9.924,
+        "e": 10.064
+      },
+      {
+        "w": "war",
+        "s": 10.122,
+        "e": 10.249
+      },
+      {
+        "w": "immer",
+        "s": 10.319,
+        "e": 10.516
+      },
+      {
+        "w": "noch",
+        "s": 10.551,
+        "e": 10.702
+      },
+      {
+        "w": "Granit.",
+        "s": 10.749,
+        "e": 11.434
+      },
+      {
+        "w": "Die",
+        "s": 11.677,
+        "e": 11.805
+      },
+      {
+        "w": "veränderten",
+        "s": 11.84,
+        "e": 12.362
+      },
+      {
+        "w": "Messwerte",
+        "s": 12.409,
+        "e": 12.931
+      },
+      {
+        "w": "stammten",
+        "s": 12.989,
+        "e": 13.372
+      },
+      {
+        "w": "nicht",
+        "s": 13.396,
+        "e": 13.581
+      },
+      {
+        "w": "von",
+        "s": 13.616,
+        "e": 13.721
+      },
+      {
+        "w": "einer",
+        "s": 13.779,
+        "e": 13.953
+      },
+      {
+        "w": "anderen",
+        "s": 14.011,
+        "e": 14.359
+      },
+      {
+        "w": "Gesteinsart,",
+        "s": 14.406,
+        "e": 15.265
+      },
+      {
+        "w": "sondern",
+        "s": 15.439,
+        "e": 15.718
+      },
+      {
+        "w": "davon,",
+        "s": 15.764,
+        "e": 16.263
+      },
+      {
+        "w": "dass",
+        "s": 16.379,
+        "e": 16.565
+      },
+      {
+        "w": "gewaltiger",
+        "s": 16.612,
+        "e": 17.192
+      },
+      {
+        "w": "Druck",
+        "s": 17.239,
+        "e": 17.506
+      },
+      {
+        "w": "und",
+        "s": 17.599,
+        "e": 17.703
+      },
+      {
+        "w": "Hitze",
+        "s": 17.773,
+        "e": 18.086
+      },
+      {
+        "w": "denselben",
+        "s": 18.133,
+        "e": 18.655
+      },
+      {
+        "w": "Granit",
+        "s": 18.69,
+        "e": 19.073
+      },
+      {
+        "w": "über",
+        "s": 19.143,
+        "e": 19.317
+      },
+      {
+        "w": "Milliarden",
+        "s": 19.363,
+        "e": 19.886
+      },
+      {
+        "w": "Jahre",
+        "s": 19.944,
+        "e": 20.234
+      },
+      {
+        "w": "hinweg",
+        "s": 20.269,
+        "e": 20.571
+      },
+      {
+        "w": "zermalmt",
+        "s": 20.652,
+        "e": 21.163
+      },
+      {
+        "w": "und",
+        "s": 21.232,
+        "e": 21.325
+      },
+      {
+        "w": "umgewandelt",
+        "s": 21.418,
+        "e": 21.975
+      },
+      {
+        "w": "hatten.",
+        "s": 22.022,
+        "e": 22.486
+      }
+    ]
+  },
+  "v014": {
+    "text": "Eine einzige Bohrung hatte damit Jahrzehnte der indirekten Deutung korrigiert. Und das war erst der Anfang. In derselben Tiefe stießen die Wissenschaftler auf etwas, das es dort unten nach allen bisherigen Modellen gar nicht geben durfte: freies Wasser.",
+    "key": "1334334:1798097449290",
+    "words": [
+      {
+        "w": "Eine",
+        "s": 0.045,
+        "e": 0.265
+      },
+      {
+        "w": "einzige",
+        "s": 0.347,
+        "e": 0.857
+      },
+      {
+        "w": "Bohrung",
+        "s": 0.927,
+        "e": 1.392
+      },
+      {
+        "w": "hatte",
+        "s": 1.484,
+        "e": 1.705
+      },
+      {
+        "w": "damit",
+        "s": 1.751,
+        "e": 1.972
+      },
+      {
+        "w": "Jahrzehnte",
+        "s": 2.03,
+        "e": 2.576
+      },
+      {
+        "w": "der",
+        "s": 2.622,
+        "e": 2.727
+      },
+      {
+        "w": "indirekten",
+        "s": 2.796,
+        "e": 3.33
+      },
+      {
+        "w": "Deutung",
+        "s": 3.388,
+        "e": 3.702
+      },
+      {
+        "w": "korrigiert.",
+        "s": 3.737,
+        "e": 4.422
+      },
+      {
+        "w": "Und",
+        "s": 4.875,
+        "e": 5.037
+      },
+      {
+        "w": "das",
+        "s": 5.095,
+        "e": 5.362
+      },
+      {
+        "w": "war",
+        "s": 5.513,
+        "e": 5.664
+      },
+      {
+        "w": "erst",
+        "s": 5.71,
+        "e": 5.861
+      },
+      {
+        "w": "der",
+        "s": 5.885,
+        "e": 5.966
+      },
+      {
+        "w": "Anfang.",
+        "s": 6.024,
+        "e": 6.57
+      },
+      {
+        "w": "In",
+        "s": 7.022,
+        "e": 7.138
+      },
+      {
+        "w": "derselben",
+        "s": 7.173,
+        "e": 7.626
+      },
+      {
+        "w": "Tiefe",
+        "s": 7.684,
+        "e": 8.067
+      },
+      {
+        "w": "stießen",
+        "s": 8.091,
+        "e": 8.474
+      },
+      {
+        "w": "die",
+        "s": 8.509,
+        "e": 8.578
+      },
+      {
+        "w": "Wissenschaftler",
+        "s": 8.625,
+        "e": 9.263
+      },
+      {
+        "w": "auf",
+        "s": 9.298,
+        "e": 9.391
+      },
+      {
+        "w": "etwas,",
+        "s": 9.484,
+        "e": 9.995
+      },
+      {
+        "w": "das",
+        "s": 10.041,
+        "e": 10.192
+      },
+      {
+        "w": "es",
+        "s": 10.25,
+        "e": 10.331
+      },
+      {
+        "w": "dort",
+        "s": 10.378,
+        "e": 10.552
+      },
+      {
+        "w": "unten",
+        "s": 10.633,
+        "e": 10.947
+      },
+      {
+        "w": "nach",
+        "s": 10.982,
+        "e": 11.144
+      },
+      {
+        "w": "allen",
+        "s": 11.225,
+        "e": 11.458
+      },
+      {
+        "w": "bisherigen",
+        "s": 11.516,
+        "e": 12.026
+      },
+      {
+        "w": "Modellen",
+        "s": 12.061,
+        "e": 12.433
+      },
+      {
+        "w": "gar",
+        "s": 12.514,
+        "e": 12.677
+      },
+      {
+        "w": "nicht",
+        "s": 12.711,
+        "e": 12.874
+      },
+      {
+        "w": "geben",
+        "s": 12.932,
+        "e": 13.153
+      },
+      {
+        "w": "durfte:",
+        "s": 13.187,
+        "e": 13.768
+      },
+      {
+        "w": "freies",
+        "s": 14.047,
+        "e": 14.441
+      },
+      {
+        "w": "Wasser.",
+        "s": 14.523,
+        "e": 15.033
+      }
+    ]
+  },
+  "v015": {
+    "text": "Nicht aus Flüssen oder Regen von oben – kein Tropfen Oberflächenwasser könnte jemals sieben Kilometer durch dichtes Urgestein sickern. Stattdessen hatten Druck und Hitze Wasserstoff- und Sauerstoffatome direkt aus den Kristallgittern der Minerale herausgepresst. Eine undurchlässige Gesteinsschicht darüber hielt dieses uralte Wasser wie in einem gigantischen Schnellkochtopf gefangen.",
+    "key": "1951822:1798097449296",
+    "words": [
+      {
+        "w": "Nicht",
+        "s": 0.045,
+        "e": 0.289
+      },
+      {
+        "w": "aus",
+        "s": 0.335,
+        "e": 0.44
+      },
+      {
+        "w": "Flüssen",
+        "s": 0.51,
+        "e": 0.869
+      },
+      {
+        "w": "oder",
+        "s": 0.951,
+        "e": 1.125
+      },
+      {
+        "w": "Regen",
+        "s": 1.171,
+        "e": 1.45
+      },
+      {
+        "w": "von",
+        "s": 1.496,
+        "e": 1.636
+      },
+      {
+        "w": "oben",
+        "s": 1.705,
+        "e": 1.996
+      },
+      {
+        "w": "–",
+        "s": 2.17,
+        "e": 2.286
+      },
+      {
+        "w": "kein",
+        "s": 2.437,
+        "e": 2.669
+      },
+      {
+        "w": "Tropfen",
+        "s": 2.727,
+        "e": 3.11
+      },
+      {
+        "w": "Oberflächenwasser",
+        "s": 3.18,
+        "e": 4.004
+      },
+      {
+        "w": "könnte",
+        "s": 4.051,
+        "e": 4.283
+      },
+      {
+        "w": "jemals",
+        "s": 4.376,
+        "e": 4.852
+      },
+      {
+        "w": "sieben",
+        "s": 4.875,
+        "e": 5.154
+      },
+      {
+        "w": "Kilometer",
+        "s": 5.188,
+        "e": 5.699
+      },
+      {
+        "w": "durch",
+        "s": 5.746,
+        "e": 5.908
+      },
+      {
+        "w": "dichtes",
+        "s": 5.966,
+        "e": 6.303
+      },
+      {
+        "w": "Urgestein",
+        "s": 6.396,
+        "e": 6.884
+      },
+      {
+        "w": "sickern.",
+        "s": 6.942,
+        "e": 7.464
+      },
+      {
+        "w": "Stattdessen",
+        "s": 7.859,
+        "e": 8.404
+      },
+      {
+        "w": "hatten",
+        "s": 8.463,
+        "e": 8.671
+      },
+      {
+        "w": "Druck",
+        "s": 8.73,
+        "e": 8.962
+      },
+      {
+        "w": "und",
+        "s": 9.055,
+        "e": 9.159
+      },
+      {
+        "w": "Hitze",
+        "s": 9.229,
+        "e": 9.577
+      },
+      {
+        "w": "Wasserstoff-",
+        "s": 9.635,
+        "e": 10.308
+      },
+      {
+        "w": "und",
+        "s": 10.332,
+        "e": 10.425
+      },
+      {
+        "w": "Sauerstoffatome",
+        "s": 10.471,
+        "e": 11.481
+      },
+      {
+        "w": "direkt",
+        "s": 11.562,
+        "e": 12.073
+      },
+      {
+        "w": "aus",
+        "s": 12.131,
+        "e": 12.247
+      },
+      {
+        "w": "den",
+        "s": 12.294,
+        "e": 12.398
+      },
+      {
+        "w": "Kristallgittern",
+        "s": 12.445,
+        "e": 13.141
+      },
+      {
+        "w": "der",
+        "s": 13.188,
+        "e": 13.269
+      },
+      {
+        "w": "Minerale",
+        "s": 13.304,
+        "e": 13.791
+      },
+      {
+        "w": "herausgepresst.",
+        "s": 13.85,
+        "e": 14.825
+      },
+      {
+        "w": "Eine",
+        "s": 15.347,
+        "e": 15.672
+      },
+      {
+        "w": "undurchlässige",
+        "s": 15.788,
+        "e": 16.555
+      },
+      {
+        "w": "Gesteinsschicht",
+        "s": 16.613,
+        "e": 17.367
+      },
+      {
+        "w": "darüber",
+        "s": 17.391,
+        "e": 17.82
+      },
+      {
+        "w": "hielt",
+        "s": 17.913,
+        "e": 18.157
+      },
+      {
+        "w": "dieses",
+        "s": 18.18,
+        "e": 18.447
+      },
+      {
+        "w": "uralte",
+        "s": 18.563,
+        "e": 19.004
+      },
+      {
+        "w": "Wasser",
+        "s": 19.051,
+        "e": 19.399
+      },
+      {
+        "w": "wie",
+        "s": 19.469,
+        "e": 19.62
+      },
+      {
+        "w": "in",
+        "s": 19.678,
+        "e": 19.747
+      },
+      {
+        "w": "einem",
+        "s": 19.805,
+        "e": 19.98
+      },
+      {
+        "w": "gigantischen",
+        "s": 20.026,
+        "e": 20.653
+      },
+      {
+        "w": "Schnellkochtopf",
+        "s": 20.699,
+        "e": 21.466
+      },
+      {
+        "w": "gefangen.",
+        "s": 21.512,
+        "e": 22.034
+      }
+    ]
+  },
+  "v016": {
+    "text": "Noch verblüffender waren winzige Einschlüsse im Bohrklein aus knapp sechs Komma sieben Kilometern Tiefe. Unter dem Mikroskop zeigten sich versteinerte Überreste einzelliger Meeresorganismen – eingebettet in Gestein, das über zwei Milliarden Jahre alt war. Trotz enormer Hitze und extremem Druck hatten sich diese mikroskopischen Spuren der frühen Erdgeschichte erhalten.",
+    "key": "1919100:1798097449373",
+    "words": [
+      {
+        "w": "Noch",
+        "s": 0.045,
+        "e": 0.243
+      },
+      {
+        "w": "verblüffender",
+        "s": 0.277,
+        "e": 0.846
+      },
+      {
+        "w": "waren",
+        "s": 0.904,
+        "e": 1.148
+      },
+      {
+        "w": "winzige",
+        "s": 1.218,
+        "e": 1.659
+      },
+      {
+        "w": "Einschlüsse",
+        "s": 1.729,
+        "e": 2.193
+      },
+      {
+        "w": "im",
+        "s": 2.24,
+        "e": 2.309
+      },
+      {
+        "w": "Bohrklein",
+        "s": 2.356,
+        "e": 2.89
+      },
+      {
+        "w": "aus",
+        "s": 2.959,
+        "e": 3.099
+      },
+      {
+        "w": "knapp",
+        "s": 3.168,
+        "e": 3.435
+      },
+      {
+        "w": "sechs",
+        "s": 3.505,
+        "e": 3.772
+      },
+      {
+        "w": "Komma",
+        "s": 3.853,
+        "e": 4.12
+      },
+      {
+        "w": "sieben",
+        "s": 4.167,
+        "e": 4.422
+      },
+      {
+        "w": "Kilometern",
+        "s": 4.457,
+        "e": 4.968
+      },
+      {
+        "w": "Tiefe.",
+        "s": 5.026,
+        "e": 5.537
+      },
+      {
+        "w": "Unter",
+        "s": 5.99,
+        "e": 6.233
+      },
+      {
+        "w": "dem",
+        "s": 6.268,
+        "e": 6.373
+      },
+      {
+        "w": "Mikroskop",
+        "s": 6.396,
+        "e": 6.976
+      },
+      {
+        "w": "zeigten",
+        "s": 7.058,
+        "e": 7.371
+      },
+      {
+        "w": "sich",
+        "s": 7.418,
+        "e": 7.545
+      },
+      {
+        "w": "versteinerte",
+        "s": 7.592,
+        "e": 8.161
+      },
+      {
+        "w": "Überreste",
+        "s": 8.242,
+        "e": 8.788
+      },
+      {
+        "w": "einzelliger",
+        "s": 8.881,
+        "e": 9.438
+      },
+      {
+        "w": "Meeresorganismen",
+        "s": 9.484,
+        "e": 10.401
+      },
+      {
+        "w": "–",
+        "s": 10.552,
+        "e": 10.796
+      },
+      {
+        "w": "eingebettet",
+        "s": 11.005,
+        "e": 11.516
+      },
+      {
+        "w": "in",
+        "s": 11.574,
+        "e": 11.62
+      },
+      {
+        "w": "Gestein,",
+        "s": 11.667,
+        "e": 12.364
+      },
+      {
+        "w": "das",
+        "s": 12.514,
+        "e": 12.665
+      },
+      {
+        "w": "über",
+        "s": 12.723,
+        "e": 12.886
+      },
+      {
+        "w": "zwei",
+        "s": 12.944,
+        "e": 13.211
+      },
+      {
+        "w": "Milliarden",
+        "s": 13.258,
+        "e": 13.699
+      },
+      {
+        "w": "Jahre",
+        "s": 13.757,
+        "e": 14.047
+      },
+      {
+        "w": "alt",
+        "s": 14.07,
+        "e": 14.244
+      },
+      {
+        "w": "war.",
+        "s": 14.291,
+        "e": 14.639
+      },
+      {
+        "w": "Trotz",
+        "s": 15.162,
+        "e": 15.533
+      },
+      {
+        "w": "enormer",
+        "s": 15.626,
+        "e": 16.09
+      },
+      {
+        "w": "Hitze",
+        "s": 16.137,
+        "e": 16.566
+      },
+      {
+        "w": "und",
+        "s": 16.682,
+        "e": 16.833
+      },
+      {
+        "w": "extremem",
+        "s": 16.891,
+        "e": 17.425
+      },
+      {
+        "w": "Druck",
+        "s": 17.484,
+        "e": 17.774
+      },
+      {
+        "w": "hatten",
+        "s": 17.948,
+        "e": 18.215
+      },
+      {
+        "w": "sich",
+        "s": 18.261,
+        "e": 18.389
+      },
+      {
+        "w": "diese",
+        "s": 18.447,
+        "e": 18.645
+      },
+      {
+        "w": "mikroskopischen",
+        "s": 18.691,
+        "e": 19.446
+      },
+      {
+        "w": "Spuren",
+        "s": 19.48,
+        "e": 19.91
+      },
+      {
+        "w": "der",
+        "s": 19.945,
+        "e": 20.038
+      },
+      {
+        "w": "frühen",
+        "s": 20.084,
+        "e": 20.374
+      },
+      {
+        "w": "Erdgeschichte",
+        "s": 20.456,
+        "e": 21.025
+      },
+      {
+        "w": "erhalten.",
+        "s": 21.071,
+        "e": 21.663
+      }
+    ]
+  },
+  "v017": {
+    "text": "Gleichzeitig stieg aus dem Schacht Bohrschlamm an die Oberfläche, der voller Wasserstoff, Helium, Stickstoff und Kohlendioxid brodelte. Die tiefe Erdkruste war keine tote, trockene Steinmasse, wie man lange angenommen hatte. Sie war ein chemisch hochaktives System unter unvorstellbarem Druck.",
+    "key": "1721442:1798097449425",
+    "words": [
+      {
+        "w": "Gleichzeitig",
+        "s": 0.045,
+        "e": 0.788
+      },
+      {
+        "w": "stieg",
+        "s": 0.823,
+        "e": 1.055
+      },
+      {
+        "w": "aus",
+        "s": 1.101,
+        "e": 1.194
+      },
+      {
+        "w": "dem",
+        "s": 1.229,
+        "e": 1.345
+      },
+      {
+        "w": "Schacht",
+        "s": 1.392,
+        "e": 1.67
+      },
+      {
+        "w": "Bohrschlamm",
+        "s": 1.74,
+        "e": 2.193
+      },
+      {
+        "w": "an",
+        "s": 2.251,
+        "e": 2.309
+      },
+      {
+        "w": "die",
+        "s": 2.344,
+        "e": 2.425
+      },
+      {
+        "w": "Oberfläche,",
+        "s": 2.483,
+        "e": 3.296
+      },
+      {
+        "w": "der",
+        "s": 3.423,
+        "e": 3.54
+      },
+      {
+        "w": "voller",
+        "s": 3.586,
+        "e": 3.807
+      },
+      {
+        "w": "Wasserstoff,",
+        "s": 3.841,
+        "e": 4.596
+      },
+      {
+        "w": "Helium,",
+        "s": 4.712,
+        "e": 5.327
+      },
+      {
+        "w": "Stickstoff",
+        "s": 5.409,
+        "e": 6.012
+      },
+      {
+        "w": "und",
+        "s": 6.221,
+        "e": 6.372
+      },
+      {
+        "w": "Kohlendioxid",
+        "s": 6.442,
+        "e": 7.243
+      },
+      {
+        "w": "brodelte.",
+        "s": 7.278,
+        "e": 8.033
+      },
+      {
+        "w": "Die",
+        "s": 9.008,
+        "e": 9.147
+      },
+      {
+        "w": "tiefe",
+        "s": 9.194,
+        "e": 9.495
+      },
+      {
+        "w": "Erdkruste",
+        "s": 9.565,
+        "e": 10.088
+      },
+      {
+        "w": "war",
+        "s": 10.134,
+        "e": 10.25
+      },
+      {
+        "w": "keine",
+        "s": 10.297,
+        "e": 10.564
+      },
+      {
+        "w": "tote,",
+        "s": 10.622,
+        "e": 11.098
+      },
+      {
+        "w": "trockene",
+        "s": 11.167,
+        "e": 11.608
+      },
+      {
+        "w": "Steinmasse,",
+        "s": 11.643,
+        "e": 12.352
+      },
+      {
+        "w": "wie",
+        "s": 12.398,
+        "e": 12.526
+      },
+      {
+        "w": "man",
+        "s": 12.56,
+        "e": 12.677
+      },
+      {
+        "w": "lange",
+        "s": 12.723,
+        "e": 12.909
+      },
+      {
+        "w": "angenommen",
+        "s": 12.967,
+        "e": 13.443
+      },
+      {
+        "w": "hatte.",
+        "s": 13.466,
+        "e": 13.942
+      },
+      {
+        "w": "Sie",
+        "s": 14.766,
+        "e": 14.906
+      },
+      {
+        "w": "war",
+        "s": 14.952,
+        "e": 15.068
+      },
+      {
+        "w": "ein",
+        "s": 15.126,
+        "e": 15.208
+      },
+      {
+        "w": "chemisch",
+        "s": 15.266,
+        "e": 15.718
+      },
+      {
+        "w": "hochaktives",
+        "s": 15.799,
+        "e": 16.484
+      },
+      {
+        "w": "System",
+        "s": 16.508,
+        "e": 17.018
+      },
+      {
+        "w": "unter",
+        "s": 17.471,
+        "e": 17.785
+      },
+      {
+        "w": "unvorstellbarem",
+        "s": 17.901,
+        "e": 18.899
+      },
+      {
+        "w": "Druck.",
+        "s": 18.946,
+        "e": 19.422
+      }
+    ]
+  },
+  "v018": {
+    "text": "Doch genau diese extremen Bedingungen setzten dem Projekt im Jahr neunzehnhundertneunundachtzig seine endgültige Grenze. Die Forscher hatten für zwölf Kilometer Tiefe mit etwa hundert Grad Celsius gerechnet. Das Thermometer zeigte aber hundertachtzig Grad. Und ab dieser Temperatur passiert mit massivem Fels etwas völlig Absurdes: Er bricht nicht mehr sauber – er beginnt, sich wie zähes Plastik zu verhalten.",
+    "key": "2286806:1798097449430",
+    "words": [
+      {
+        "w": "Doch",
+        "s": 0.045,
+        "e": 0.254
+      },
+      {
+        "w": "genau",
+        "s": 0.289,
+        "e": 0.637
+      },
+      {
+        "w": "diese",
+        "s": 0.718,
+        "e": 1.02
+      },
+      {
+        "w": "extremen",
+        "s": 1.067,
+        "e": 1.647
+      },
+      {
+        "w": "Bedingungen",
+        "s": 1.694,
+        "e": 2.274
+      },
+      {
+        "w": "setzten",
+        "s": 2.483,
+        "e": 2.89
+      },
+      {
+        "w": "dem",
+        "s": 2.924,
+        "e": 3.029
+      },
+      {
+        "w": "Projekt",
+        "s": 3.087,
+        "e": 3.447
+      },
+      {
+        "w": "im",
+        "s": 3.493,
+        "e": 3.563
+      },
+      {
+        "w": "Jahr",
+        "s": 3.633,
+        "e": 3.807
+      },
+      {
+        "w": "neunzehnhundertneunundachtzig",
+        "s": 3.923,
+        "e": 5.525
+      },
+      {
+        "w": "seine",
+        "s": 5.595,
+        "e": 5.908
+      },
+      {
+        "w": "endgültige",
+        "s": 5.989,
+        "e": 6.64
+      },
+      {
+        "w": "Grenze.",
+        "s": 6.686,
+        "e": 7.325
+      },
+      {
+        "w": "Die",
+        "s": 7.94,
+        "e": 8.091
+      },
+      {
+        "w": "Forscher",
+        "s": 8.16,
+        "e": 8.578
+      },
+      {
+        "w": "hatten",
+        "s": 8.66,
+        "e": 8.903
+      },
+      {
+        "w": "für",
+        "s": 8.962,
+        "e": 9.089
+      },
+      {
+        "w": "zwölf",
+        "s": 9.136,
+        "e": 9.461
+      },
+      {
+        "w": "Kilometer",
+        "s": 9.519,
+        "e": 9.983
+      },
+      {
+        "w": "Tiefe",
+        "s": 10.041,
+        "e": 10.482
+      },
+      {
+        "w": "mit",
+        "s": 10.819,
+        "e": 10.982
+      },
+      {
+        "w": "etwa",
+        "s": 11.04,
+        "e": 11.237
+      },
+      {
+        "w": "hundert",
+        "s": 11.295,
+        "e": 11.667
+      },
+      {
+        "w": "Grad",
+        "s": 11.725,
+        "e": 11.934
+      },
+      {
+        "w": "Celsius",
+        "s": 11.969,
+        "e": 12.433
+      },
+      {
+        "w": "gerechnet.",
+        "s": 12.491,
+        "e": 13.153
+      },
+      {
+        "w": "Das",
+        "s": 13.606,
+        "e": 13.78
+      },
+      {
+        "w": "Thermometer",
+        "s": 13.826,
+        "e": 14.361
+      },
+      {
+        "w": "zeigte",
+        "s": 14.419,
+        "e": 14.697
+      },
+      {
+        "w": "aber",
+        "s": 14.732,
+        "e": 14.918
+      },
+      {
+        "w": "hundertachtzig",
+        "s": 14.976,
+        "e": 15.823
+      },
+      {
+        "w": "Grad.",
+        "s": 15.87,
+        "e": 16.357
+      },
+      {
+        "w": "Und",
+        "s": 16.752,
+        "e": 16.915
+      },
+      {
+        "w": "ab",
+        "s": 16.996,
+        "e": 17.124
+      },
+      {
+        "w": "dieser",
+        "s": 17.182,
+        "e": 17.402
+      },
+      {
+        "w": "Temperatur",
+        "s": 17.437,
+        "e": 18.052
+      },
+      {
+        "w": "passiert",
+        "s": 18.099,
+        "e": 18.436
+      },
+      {
+        "w": "mit",
+        "s": 18.482,
+        "e": 18.587
+      },
+      {
+        "w": "massivem",
+        "s": 18.645,
+        "e": 19.202
+      },
+      {
+        "w": "Fels",
+        "s": 19.272,
+        "e": 19.573
+      },
+      {
+        "w": "etwas",
+        "s": 19.62,
+        "e": 19.887
+      },
+      {
+        "w": "völlig",
+        "s": 20.003,
+        "e": 20.351
+      },
+      {
+        "w": "Absurdes:",
+        "s": 20.398,
+        "e": 21.152
+      },
+      {
+        "w": "Er",
+        "s": 21.547,
+        "e": 21.663
+      },
+      {
+        "w": "bricht",
+        "s": 21.698,
+        "e": 21.942
+      },
+      {
+        "w": "nicht",
+        "s": 21.977,
+        "e": 22.128
+      },
+      {
+        "w": "mehr",
+        "s": 22.162,
+        "e": 22.267
+      },
+      {
+        "w": "sauber",
+        "s": 22.302,
+        "e": 22.662
+      },
+      {
+        "w": "–",
+        "s": 22.813,
+        "e": 22.964
+      },
+      {
+        "w": "er",
+        "s": 23.172,
+        "e": 23.265
+      },
+      {
+        "w": "beginnt,",
+        "s": 23.312,
+        "e": 23.811
+      },
+      {
+        "w": "sich",
+        "s": 23.881,
+        "e": 24.066
+      },
+      {
+        "w": "wie",
+        "s": 24.101,
+        "e": 24.194
+      },
+      {
+        "w": "zähes",
+        "s": 24.241,
+        "e": 24.554
+      },
+      {
+        "w": "Plastik",
+        "s": 24.612,
+        "e": 24.995
+      },
+      {
+        "w": "zu",
+        "s": 25.042,
+        "e": 25.123
+      },
+      {
+        "w": "verhalten.",
+        "s": 25.181,
+        "e": 25.832
+      }
+    ]
+  },
+  "v019": {
+    "text": "Sobald der Bohrkopf kurz zurückgezogen wurde, quoll das heiße Gestein sofort wieder in den schmalen Schacht und schloss das Loch. Bei zwölftausendzweihundertzweiundsechzig Metern war Schluss – kein späterer Versuch bis neunzehnhundertzweiundneunzig kam tiefer. Doch während die Sowjetunion an ihrem Limit ankam, stand mitten in Bayern bereits der nächste riesige Bohrturm bereit.",
+    "key": "1939344:1798097449434",
+    "words": [
+      {
+        "w": "Sobald",
+        "s": 0.045,
+        "e": 0.417
+      },
+      {
+        "w": "der",
+        "s": 0.452,
+        "e": 0.545
+      },
+      {
+        "w": "Bohrkopf",
+        "s": 0.603,
+        "e": 1.044
+      },
+      {
+        "w": "kurz",
+        "s": 1.125,
+        "e": 1.381
+      },
+      {
+        "w": "zurückgezogen",
+        "s": 1.439,
+        "e": 2.1
+      },
+      {
+        "w": "wurde,",
+        "s": 2.135,
+        "e": 2.507
+      },
+      {
+        "w": "quoll",
+        "s": 2.6,
+        "e": 2.901
+      },
+      {
+        "w": "das",
+        "s": 2.936,
+        "e": 3.052
+      },
+      {
+        "w": "heiße",
+        "s": 3.122,
+        "e": 3.389
+      },
+      {
+        "w": "Gestein",
+        "s": 3.436,
+        "e": 3.83
+      },
+      {
+        "w": "sofort",
+        "s": 3.877,
+        "e": 4.318
+      },
+      {
+        "w": "wieder",
+        "s": 4.353,
+        "e": 4.562
+      },
+      {
+        "w": "in",
+        "s": 4.596,
+        "e": 4.655
+      },
+      {
+        "w": "den",
+        "s": 4.678,
+        "e": 4.782
+      },
+      {
+        "w": "schmalen",
+        "s": 4.829,
+        "e": 5.2
+      },
+      {
+        "w": "Schacht",
+        "s": 5.247,
+        "e": 5.572
+      },
+      {
+        "w": "und",
+        "s": 5.665,
+        "e": 5.781
+      },
+      {
+        "w": "schloss",
+        "s": 5.816,
+        "e": 6.094
+      },
+      {
+        "w": "das",
+        "s": 6.141,
+        "e": 6.268
+      },
+      {
+        "w": "Loch.",
+        "s": 6.338,
+        "e": 6.756
+      },
+      {
+        "w": "Bei",
+        "s": 7.151,
+        "e": 7.313
+      },
+      {
+        "w": "zwölftausendzweihundertzweiundsechzig",
+        "s": 7.371,
+        "e": 9.299
+      },
+      {
+        "w": "Metern",
+        "s": 9.345,
+        "e": 9.647
+      },
+      {
+        "w": "war",
+        "s": 9.716,
+        "e": 9.844
+      },
+      {
+        "w": "Schluss",
+        "s": 9.902,
+        "e": 10.239
+      },
+      {
+        "w": "–",
+        "s": 10.483,
+        "e": 10.599
+      },
+      {
+        "w": "kein",
+        "s": 10.808,
+        "e": 11.075
+      },
+      {
+        "w": "späterer",
+        "s": 11.121,
+        "e": 11.574
+      },
+      {
+        "w": "Versuch",
+        "s": 11.621,
+        "e": 12.05
+      },
+      {
+        "w": "bis",
+        "s": 12.12,
+        "e": 12.282
+      },
+      {
+        "w": "neunzehnhundertzweiundneunzig",
+        "s": 12.398,
+        "e": 13.791
+      },
+      {
+        "w": "kam",
+        "s": 13.826,
+        "e": 14.0
+      },
+      {
+        "w": "tiefer.",
+        "s": 14.082,
+        "e": 14.697
+      },
+      {
+        "w": "Doch",
+        "s": 15.092,
+        "e": 15.278
+      },
+      {
+        "w": "während",
+        "s": 15.312,
+        "e": 15.579
+      },
+      {
+        "w": "die",
+        "s": 15.603,
+        "e": 15.684
+      },
+      {
+        "w": "Sowjetunion",
+        "s": 15.719,
+        "e": 16.392
+      },
+      {
+        "w": "an",
+        "s": 16.45,
+        "e": 16.52
+      },
+      {
+        "w": "ihrem",
+        "s": 16.566,
+        "e": 16.764
+      },
+      {
+        "w": "Limit",
+        "s": 16.845,
+        "e": 17.1
+      },
+      {
+        "w": "ankam,",
+        "s": 17.17,
+        "e": 17.809
+      },
+      {
+        "w": "stand",
+        "s": 18.018,
+        "e": 18.296
+      },
+      {
+        "w": "mitten",
+        "s": 18.412,
+        "e": 18.703
+      },
+      {
+        "w": "in",
+        "s": 18.749,
+        "e": 18.819
+      },
+      {
+        "w": "Bayern",
+        "s": 18.877,
+        "e": 19.19
+      },
+      {
+        "w": "bereits",
+        "s": 19.248,
+        "e": 19.585
+      },
+      {
+        "w": "der",
+        "s": 19.631,
+        "e": 19.736
+      },
+      {
+        "w": "nächste",
+        "s": 19.805,
+        "e": 20.212
+      },
+      {
+        "w": "riesige",
+        "s": 20.305,
+        "e": 20.746
+      },
+      {
+        "w": "Bohrturm",
+        "s": 20.792,
+        "e": 21.187
+      },
+      {
+        "w": "bereit.",
+        "s": 21.245,
+        "e": 21.988
+      }
+    ]
+  },
+  "v020": {
+    "text": "Fährst du heute durch das beschauliche Windischeschenbach in der bayerischen Oberpfalz, siehst du zwischen grünen Wiesen und Wäldern plötzlich ein stählernes Bauwerk in den Himmel ragen, das eigentlich an eine Ölplattform erinnert. Dreiundachtzig Meter hoch – einer der größten Landbohrtürme, die jemals auf der Erde errichtet wurden.",
+    "key": "1721620:1798097449438",
+    "words": [
+      {
+        "w": "Fährst",
+        "s": 0.0,
+        "e": 0.325
+      },
+      {
+        "w": "du",
+        "s": 0.348,
+        "e": 0.406
+      },
+      {
+        "w": "heute",
+        "s": 0.476,
+        "e": 0.743
+      },
+      {
+        "w": "durch",
+        "s": 0.778,
+        "e": 0.929
+      },
+      {
+        "w": "das",
+        "s": 0.964,
+        "e": 1.08
+      },
+      {
+        "w": "beschauliche",
+        "s": 1.138,
+        "e": 1.788
+      },
+      {
+        "w": "Windischeschenbach",
+        "s": 1.846,
+        "e": 2.728
+      },
+      {
+        "w": "in",
+        "s": 2.786,
+        "e": 2.844
+      },
+      {
+        "w": "der",
+        "s": 2.879,
+        "e": 2.972
+      },
+      {
+        "w": "bayerischen",
+        "s": 3.03,
+        "e": 3.46
+      },
+      {
+        "w": "Oberpfalz,",
+        "s": 3.529,
+        "e": 4.389
+      },
+      {
+        "w": "siehst",
+        "s": 4.841,
+        "e": 5.097
+      },
+      {
+        "w": "du",
+        "s": 5.12,
+        "e": 5.19
+      },
+      {
+        "w": "zwischen",
+        "s": 5.259,
+        "e": 5.55
+      },
+      {
+        "w": "grünen",
+        "s": 5.608,
+        "e": 6.026
+      },
+      {
+        "w": "Wiesen",
+        "s": 6.084,
+        "e": 6.397
+      },
+      {
+        "w": "und",
+        "s": 6.455,
+        "e": 6.536
+      },
+      {
+        "w": "Wäldern",
+        "s": 6.606,
+        "e": 7.001
+      },
+      {
+        "w": "plötzlich",
+        "s": 7.082,
+        "e": 7.581
+      },
+      {
+        "w": "ein",
+        "s": 7.651,
+        "e": 7.767
+      },
+      {
+        "w": "stählernes",
+        "s": 7.825,
+        "e": 8.394
+      },
+      {
+        "w": "Bauwerk",
+        "s": 8.475,
+        "e": 8.905
+      },
+      {
+        "w": "in",
+        "s": 8.963,
+        "e": 9.009
+      },
+      {
+        "w": "den",
+        "s": 9.044,
+        "e": 9.149
+      },
+      {
+        "w": "Himmel",
+        "s": 9.195,
+        "e": 9.416
+      },
+      {
+        "w": "ragen,",
+        "s": 9.474,
+        "e": 9.938
+      },
+      {
+        "w": "das",
+        "s": 10.275,
+        "e": 10.437
+      },
+      {
+        "w": "eigentlich",
+        "s": 10.53,
+        "e": 11.006
+      },
+      {
+        "w": "an",
+        "s": 11.088,
+        "e": 11.169
+      },
+      {
+        "w": "eine",
+        "s": 11.227,
+        "e": 11.389
+      },
+      {
+        "w": "Ölplattform",
+        "s": 11.459,
+        "e": 12.202
+      },
+      {
+        "w": "erinnert.",
+        "s": 12.284,
+        "e": 12.864
+      },
+      {
+        "w": "Dreiundachtzig",
+        "s": 13.259,
+        "e": 14.06
+      },
+      {
+        "w": "Meter",
+        "s": 14.118,
+        "e": 14.374
+      },
+      {
+        "w": "hoch",
+        "s": 14.42,
+        "e": 14.687
+      },
+      {
+        "w": "–",
+        "s": 14.861,
+        "e": 15.105
+      },
+      {
+        "w": "einer",
+        "s": 15.256,
+        "e": 15.5
+      },
+      {
+        "w": "der",
+        "s": 15.535,
+        "e": 15.627
+      },
+      {
+        "w": "größten",
+        "s": 15.674,
+        "e": 16.161
+      },
+      {
+        "w": "Landbohrtürme,",
+        "s": 16.243,
+        "e": 17.125
+      },
+      {
+        "w": "die",
+        "s": 17.16,
+        "e": 17.264
+      },
+      {
+        "w": "jemals",
+        "s": 17.357,
+        "e": 17.903
+      },
+      {
+        "w": "auf",
+        "s": 17.961,
+        "e": 18.054
+      },
+      {
+        "w": "der",
+        "s": 18.112,
+        "e": 18.193
+      },
+      {
+        "w": "Erde",
+        "s": 18.251,
+        "e": 18.483
+      },
+      {
+        "w": "errichtet",
+        "s": 18.53,
+        "e": 18.925
+      },
+      {
+        "w": "wurden.",
+        "s": 18.971,
+        "e": 19.424
+      }
+    ]
+  },
+  "v021": {
+    "text": "Hier lief zwischen neunzehnhundertsiebenundachtzig und neunzehnhundertvierundneunzig eines der ehrgeizigsten Forschungsprojekte der deutschen Nachkriegsgeschichte: das Kontinentale Tiefbohrprogramm der Bundesrepublik Deutschland, kurz K-T-B. Rund fünfhundertachtundzwanzig Millionen D-Mark investierte der Bund – umgerechnet etwa zweihundertsiebzig Millionen Euro. Und fast schon ungewöhnlich für ein deutsches Großprojekt: Es blieb weitgehend im Zeit- und Kostenrahmen.",
+    "key": "2528298:1798097449443",
+    "words": [
+      {
+        "w": "Hier",
+        "s": 0.045,
+        "e": 0.288
+      },
+      {
+        "w": "lief",
+        "s": 0.335,
+        "e": 0.486
+      },
+      {
+        "w": "zwischen",
+        "s": 0.555,
+        "e": 0.869
+      },
+      {
+        "w": "neunzehnhundertsiebenundachtzig",
+        "s": 0.939,
+        "e": 2.518
+      },
+      {
+        "w": "und",
+        "s": 2.599,
+        "e": 2.715
+      },
+      {
+        "w": "neunzehnhundertvierundneunzig",
+        "s": 2.796,
+        "e": 4.329
+      },
+      {
+        "w": "eines",
+        "s": 4.41,
+        "e": 4.689
+      },
+      {
+        "w": "der",
+        "s": 4.747,
+        "e": 4.863
+      },
+      {
+        "w": "ehrgeizigsten",
+        "s": 4.956,
+        "e": 5.71
+      },
+      {
+        "w": "Forschungsprojekte",
+        "s": 5.768,
+        "e": 6.627
+      },
+      {
+        "w": "der",
+        "s": 6.674,
+        "e": 6.767
+      },
+      {
+        "w": "deutschen",
+        "s": 6.813,
+        "e": 7.138
+      },
+      {
+        "w": "Nachkriegsgeschichte:",
+        "s": 7.184,
+        "e": 8.369
+      },
+      {
+        "w": "das",
+        "s": 8.705,
+        "e": 8.845
+      },
+      {
+        "w": "Kontinentale",
+        "s": 8.903,
+        "e": 9.669
+      },
+      {
+        "w": "Tiefbohrprogramm",
+        "s": 10.284,
+        "e": 11.26
+      },
+      {
+        "w": "der",
+        "s": 11.329,
+        "e": 11.422
+      },
+      {
+        "w": "Bundesrepublik",
+        "s": 11.469,
+        "e": 12.165
+      },
+      {
+        "w": "Deutschland,",
+        "s": 12.223,
+        "e": 12.862
+      },
+      {
+        "w": "kurz",
+        "s": 12.978,
+        "e": 13.384
+      },
+      {
+        "w": "K-T-B.",
+        "s": 13.5,
+        "e": 14.685
+      },
+      {
+        "w": "Rund",
+        "s": 15.021,
+        "e": 15.288
+      },
+      {
+        "w": "fünfhundertachtundzwanzig",
+        "s": 15.369,
+        "e": 16.786
+      },
+      {
+        "w": "Millionen",
+        "s": 16.832,
+        "e": 17.274
+      },
+      {
+        "w": "D-Mark",
+        "s": 17.343,
+        "e": 17.784
+      },
+      {
+        "w": "investierte",
+        "s": 17.854,
+        "e": 18.4
+      },
+      {
+        "w": "der",
+        "s": 18.446,
+        "e": 18.527
+      },
+      {
+        "w": "Bund",
+        "s": 18.574,
+        "e": 18.829
+      },
+      {
+        "w": "–",
+        "s": 19.038,
+        "e": 19.131
+      },
+      {
+        "w": "umgerechnet",
+        "s": 19.375,
+        "e": 19.99
+      },
+      {
+        "w": "etwa",
+        "s": 20.048,
+        "e": 20.269
+      },
+      {
+        "w": "zweihundertsiebzig",
+        "s": 20.338,
+        "e": 21.244
+      },
+      {
+        "w": "Millionen",
+        "s": 21.279,
+        "e": 21.685
+      },
+      {
+        "w": "Euro.",
+        "s": 21.766,
+        "e": 22.289
+      },
+      {
+        "w": "Und",
+        "s": 22.625,
+        "e": 22.8
+      },
+      {
+        "w": "fast",
+        "s": 22.881,
+        "e": 23.148
+      },
+      {
+        "w": "schon",
+        "s": 23.183,
+        "e": 23.392
+      },
+      {
+        "w": "ungewöhnlich",
+        "s": 23.508,
+        "e": 24.146
+      },
+      {
+        "w": "für",
+        "s": 24.204,
+        "e": 24.321
+      },
+      {
+        "w": "ein",
+        "s": 24.355,
+        "e": 24.425
+      },
+      {
+        "w": "deutsches",
+        "s": 24.506,
+        "e": 24.866
+      },
+      {
+        "w": "Großprojekt:",
+        "s": 24.924,
+        "e": 25.772
+      },
+      {
+        "w": "Es",
+        "s": 26.108,
+        "e": 26.271
+      },
+      {
+        "w": "blieb",
+        "s": 26.317,
+        "e": 26.492
+      },
+      {
+        "w": "weitgehend",
+        "s": 26.55,
+        "e": 27.06
+      },
+      {
+        "w": "im",
+        "s": 27.107,
+        "e": 27.188
+      },
+      {
+        "w": "Zeit-",
+        "s": 27.269,
+        "e": 27.571
+      },
+      {
+        "w": "und",
+        "s": 27.595,
+        "e": 27.664
+      },
+      {
+        "w": "Kostenrahmen.",
+        "s": 27.722,
+        "e": 28.57
+      }
+    ]
+  },
+  "v022": {
+    "text": "Das Ziel in Bayern war ausdrücklich kein reiner Tiefenrekord gegen Moskau. Die deutschen Ingenieure wollten ein hochpräzises Tiefenlabor bauen – direkt an der Nahtstelle zweier urzeitlicher Kontinentalplatten, die vor über dreihundert Millionen Jahren mitten in Mitteleuropa aufeinanderprallten.",
+    "key": "1438762:1798097449447",
+    "words": [
+      {
+        "w": "Das",
+        "s": 0.045,
+        "e": 0.23
+      },
+      {
+        "w": "Ziel",
+        "s": 0.312,
+        "e": 0.521
+      },
+      {
+        "w": "in",
+        "s": 0.59,
+        "e": 0.637
+      },
+      {
+        "w": "Bayern",
+        "s": 0.695,
+        "e": 0.997
+      },
+      {
+        "w": "war",
+        "s": 1.055,
+        "e": 1.159
+      },
+      {
+        "w": "ausdrücklich",
+        "s": 1.229,
+        "e": 1.809
+      },
+      {
+        "w": "kein",
+        "s": 1.879,
+        "e": 2.03
+      },
+      {
+        "w": "reiner",
+        "s": 2.1,
+        "e": 2.355
+      },
+      {
+        "w": "Tiefenrekord",
+        "s": 2.401,
+        "e": 3.04
+      },
+      {
+        "w": "gegen",
+        "s": 3.086,
+        "e": 3.272
+      },
+      {
+        "w": "Moskau.",
+        "s": 3.295,
+        "e": 3.876
+      },
+      {
+        "w": "Die",
+        "s": 4.271,
+        "e": 4.41
+      },
+      {
+        "w": "deutschen",
+        "s": 4.456,
+        "e": 4.758
+      },
+      {
+        "w": "Ingenieure",
+        "s": 4.793,
+        "e": 5.339
+      },
+      {
+        "w": "wollten",
+        "s": 5.385,
+        "e": 5.664
+      },
+      {
+        "w": "ein",
+        "s": 5.71,
+        "e": 5.803
+      },
+      {
+        "w": "hochpräzises",
+        "s": 5.873,
+        "e": 6.674
+      },
+      {
+        "w": "Tiefenlabor",
+        "s": 6.744,
+        "e": 7.371
+      },
+      {
+        "w": "bauen",
+        "s": 7.417,
+        "e": 7.696
+      },
+      {
+        "w": "–",
+        "s": 7.87,
+        "e": 7.986
+      },
+      {
+        "w": "direkt",
+        "s": 8.23,
+        "e": 8.624
+      },
+      {
+        "w": "an",
+        "s": 8.671,
+        "e": 8.729
+      },
+      {
+        "w": "der",
+        "s": 8.764,
+        "e": 8.857
+      },
+      {
+        "w": "Nahtstelle",
+        "s": 8.915,
+        "e": 9.402
+      },
+      {
+        "w": "zweier",
+        "s": 9.46,
+        "e": 9.774
+      },
+      {
+        "w": "urzeitlicher",
+        "s": 9.855,
+        "e": 10.482
+      },
+      {
+        "w": "Kontinentalplatten,",
+        "s": 10.528,
+        "e": 11.666
+      },
+      {
+        "w": "die",
+        "s": 11.84,
+        "e": 11.956
+      },
+      {
+        "w": "vor",
+        "s": 12.003,
+        "e": 12.131
+      },
+      {
+        "w": "über",
+        "s": 12.2,
+        "e": 12.432
+      },
+      {
+        "w": "dreihundert",
+        "s": 12.479,
+        "e": 13.036
+      },
+      {
+        "w": "Millionen",
+        "s": 13.083,
+        "e": 13.443
+      },
+      {
+        "w": "Jahren",
+        "s": 13.512,
+        "e": 13.861
+      },
+      {
+        "w": "mitten",
+        "s": 13.953,
+        "e": 14.267
+      },
+      {
+        "w": "in",
+        "s": 14.325,
+        "e": 14.383
+      },
+      {
+        "w": "Mitteleuropa",
+        "s": 14.441,
+        "e": 15.091
+      },
+      {
+        "w": "aufeinanderprallten.",
+        "s": 15.126,
+        "e": 16.217
+      }
+    ]
+  },
+  "v023": {
+    "text": "Und sie lösten ein Problem, an dem die Russen jahrelang verzweifelt waren. Bohrt man kilometerweit in schräg geschichtetes Gestein, weicht jeder Bohrer automatisch zur Seite ab – genau wie ein Nagel, der auf hartes Holz trifft. In Kola verlief der Schacht deshalb am Ende wie ein unregelmäßiger Korkenzieher, was die Reibung ins Unermessliche trieb.",
+    "key": "1800296:1798097449453",
+    "words": [
+      {
+        "w": "Und",
+        "s": 0.045,
+        "e": 0.231
+      },
+      {
+        "w": "sie",
+        "s": 0.277,
+        "e": 0.382
+      },
+      {
+        "w": "lösten",
+        "s": 0.428,
+        "e": 0.742
+      },
+      {
+        "w": "ein",
+        "s": 0.788,
+        "e": 0.858
+      },
+      {
+        "w": "Problem,",
+        "s": 0.916,
+        "e": 1.461
+      },
+      {
+        "w": "an",
+        "s": 1.496,
+        "e": 1.589
+      },
+      {
+        "w": "dem",
+        "s": 1.636,
+        "e": 1.763
+      },
+      {
+        "w": "die",
+        "s": 1.81,
+        "e": 1.879
+      },
+      {
+        "w": "Russen",
+        "s": 1.926,
+        "e": 2.239
+      },
+      {
+        "w": "jahrelang",
+        "s": 2.355,
+        "e": 2.878
+      },
+      {
+        "w": "verzweifelt",
+        "s": 2.936,
+        "e": 3.505
+      },
+      {
+        "w": "waren.",
+        "s": 3.54,
+        "e": 4.016
+      },
+      {
+        "w": "Bohrt",
+        "s": 4.41,
+        "e": 4.654
+      },
+      {
+        "w": "man",
+        "s": 4.712,
+        "e": 4.84
+      },
+      {
+        "w": "kilometerweit",
+        "s": 4.898,
+        "e": 5.734
+      },
+      {
+        "w": "in",
+        "s": 5.792,
+        "e": 5.862
+      },
+      {
+        "w": "schräg",
+        "s": 5.931,
+        "e": 6.245
+      },
+      {
+        "w": "geschichtetes",
+        "s": 6.268,
+        "e": 6.848
+      },
+      {
+        "w": "Gestein,",
+        "s": 6.895,
+        "e": 7.499
+      },
+      {
+        "w": "weicht",
+        "s": 7.615,
+        "e": 7.928
+      },
+      {
+        "w": "jeder",
+        "s": 8.021,
+        "e": 8.253
+      },
+      {
+        "w": "Bohrer",
+        "s": 8.3,
+        "e": 8.59
+      },
+      {
+        "w": "automatisch",
+        "s": 8.636,
+        "e": 9.217
+      },
+      {
+        "w": "zur",
+        "s": 9.287,
+        "e": 9.414
+      },
+      {
+        "w": "Seite",
+        "s": 9.449,
+        "e": 9.728
+      },
+      {
+        "w": "ab",
+        "s": 9.786,
+        "e": 9.902
+      },
+      {
+        "w": "–",
+        "s": 10.076,
+        "e": 10.146
+      },
+      {
+        "w": "genau",
+        "s": 10.273,
+        "e": 10.633
+      },
+      {
+        "w": "wie",
+        "s": 10.668,
+        "e": 10.796
+      },
+      {
+        "w": "ein",
+        "s": 10.842,
+        "e": 10.935
+      },
+      {
+        "w": "Nagel,",
+        "s": 10.993,
+        "e": 11.4
+      },
+      {
+        "w": "der",
+        "s": 11.434,
+        "e": 11.539
+      },
+      {
+        "w": "auf",
+        "s": 11.574,
+        "e": 11.678
+      },
+      {
+        "w": "hartes",
+        "s": 11.771,
+        "e": 12.108
+      },
+      {
+        "w": "Holz",
+        "s": 12.154,
+        "e": 12.386
+      },
+      {
+        "w": "trifft.",
+        "s": 12.444,
+        "e": 12.909
+      },
+      {
+        "w": "In",
+        "s": 13.246,
+        "e": 13.385
+      },
+      {
+        "w": "Kola",
+        "s": 13.454,
+        "e": 13.861
+      },
+      {
+        "w": "verlief",
+        "s": 13.942,
+        "e": 14.267
+      },
+      {
+        "w": "der",
+        "s": 14.314,
+        "e": 14.395
+      },
+      {
+        "w": "Schacht",
+        "s": 14.43,
+        "e": 14.709
+      },
+      {
+        "w": "deshalb",
+        "s": 14.743,
+        "e": 15.068
+      },
+      {
+        "w": "am",
+        "s": 15.138,
+        "e": 15.219
+      },
+      {
+        "w": "Ende",
+        "s": 15.301,
+        "e": 15.533
+      },
+      {
+        "w": "wie",
+        "s": 15.591,
+        "e": 15.719
+      },
+      {
+        "w": "ein",
+        "s": 15.765,
+        "e": 15.858
+      },
+      {
+        "w": "unregelmäßiger",
+        "s": 15.986,
+        "e": 16.88
+      },
+      {
+        "w": "Korkenzieher,",
+        "s": 16.938,
+        "e": 17.82
+      },
+      {
+        "w": "was",
+        "s": 18.029,
+        "e": 18.18
+      },
+      {
+        "w": "die",
+        "s": 18.238,
+        "e": 18.308
+      },
+      {
+        "w": "Reibung",
+        "s": 18.366,
+        "e": 18.737
+      },
+      {
+        "w": "ins",
+        "s": 18.807,
+        "e": 18.969
+      },
+      {
+        "w": "Unermessliche",
+        "s": 19.085,
+        "e": 19.794
+      },
+      {
+        "w": "trieb.",
+        "s": 19.84,
+        "e": 20.316
+      }
+    ]
+  },
+  "v024": {
+    "text": "Für die bayerische Hauptbohrung entwickelten deutsche Spezialisten deshalb ein neuartiges Vertikalbohrsystem. Sensoren direkt hinter dem Meißel maßen ununterbrochen jede winzige Abweichung und lenkten den Bohrkopf automatisch zurück ins exakte Lot. Bis in siebeneinhalb Kilometer Tiefe blieb das deutsche Bohrloch schnurgerade – eine Ingenieursleistung, die später weltweit zum Standard für Tiefbohrungen wurde.",
+    "key": "2149478:1798097449511",
+    "words": [
+      {
+        "w": "Für",
+        "s": 0.045,
+        "e": 0.207
+      },
+      {
+        "w": "die",
+        "s": 0.231,
+        "e": 0.3
+      },
+      {
+        "w": "bayerische",
+        "s": 0.335,
+        "e": 0.741
+      },
+      {
+        "w": "Hauptbohrung",
+        "s": 0.788,
+        "e": 1.461
+      },
+      {
+        "w": "entwickelten",
+        "s": 1.531,
+        "e": 2.03
+      },
+      {
+        "w": "deutsche",
+        "s": 2.088,
+        "e": 2.367
+      },
+      {
+        "w": "Spezialisten",
+        "s": 2.402,
+        "e": 3.121
+      },
+      {
+        "w": "deshalb",
+        "s": 3.214,
+        "e": 3.597
+      },
+      {
+        "w": "ein",
+        "s": 3.667,
+        "e": 3.76
+      },
+      {
+        "w": "neuartiges",
+        "s": 3.841,
+        "e": 4.468
+      },
+      {
+        "w": "Vertikalbohrsystem.",
+        "s": 4.538,
+        "e": 5.838
+      },
+      {
+        "w": "Sensoren",
+        "s": 6.233,
+        "e": 6.825
+      },
+      {
+        "w": "direkt",
+        "s": 6.895,
+        "e": 7.254
+      },
+      {
+        "w": "hinter",
+        "s": 7.278,
+        "e": 7.475
+      },
+      {
+        "w": "dem",
+        "s": 7.51,
+        "e": 7.614
+      },
+      {
+        "w": "Meißel",
+        "s": 7.661,
+        "e": 8.032
+      },
+      {
+        "w": "maßen",
+        "s": 8.102,
+        "e": 8.45
+      },
+      {
+        "w": "ununterbrochen",
+        "s": 8.566,
+        "e": 9.344
+      },
+      {
+        "w": "jede",
+        "s": 9.46,
+        "e": 9.762
+      },
+      {
+        "w": "winzige",
+        "s": 9.843,
+        "e": 10.308
+      },
+      {
+        "w": "Abweichung",
+        "s": 10.366,
+        "e": 10.993
+      },
+      {
+        "w": "und",
+        "s": 11.388,
+        "e": 11.538
+      },
+      {
+        "w": "lenkten",
+        "s": 11.608,
+        "e": 11.91
+      },
+      {
+        "w": "den",
+        "s": 11.945,
+        "e": 12.061
+      },
+      {
+        "w": "Bohrkopf",
+        "s": 12.119,
+        "e": 12.595
+      },
+      {
+        "w": "automatisch",
+        "s": 12.711,
+        "e": 13.373
+      },
+      {
+        "w": "zurück",
+        "s": 13.454,
+        "e": 13.791
+      },
+      {
+        "w": "ins",
+        "s": 13.872,
+        "e": 14.0
+      },
+      {
+        "w": "exakte",
+        "s": 14.046,
+        "e": 14.453
+      },
+      {
+        "w": "Lot.",
+        "s": 14.511,
+        "e": 14.963
+      },
+      {
+        "w": "Bis",
+        "s": 15.416,
+        "e": 15.637
+      },
+      {
+        "w": "in",
+        "s": 15.718,
+        "e": 15.799
+      },
+      {
+        "w": "siebeneinhalb",
+        "s": 15.881,
+        "e": 16.531
+      },
+      {
+        "w": "Kilometer",
+        "s": 16.589,
+        "e": 17.042
+      },
+      {
+        "w": "Tiefe",
+        "s": 17.1,
+        "e": 17.471
+      },
+      {
+        "w": "blieb",
+        "s": 17.529,
+        "e": 17.75
+      },
+      {
+        "w": "das",
+        "s": 17.796,
+        "e": 17.924
+      },
+      {
+        "w": "deutsche",
+        "s": 17.982,
+        "e": 18.272
+      },
+      {
+        "w": "Bohrloch",
+        "s": 18.33,
+        "e": 18.69
+      },
+      {
+        "w": "schnurgerade",
+        "s": 18.725,
+        "e": 19.468
+      },
+      {
+        "w": "–",
+        "s": 19.642,
+        "e": 19.793
+      },
+      {
+        "w": "eine",
+        "s": 19.886,
+        "e": 20.072
+      },
+      {
+        "w": "Ingenieursleistung,",
+        "s": 20.107,
+        "e": 21.128
+      },
+      {
+        "w": "die",
+        "s": 21.186,
+        "e": 21.302
+      },
+      {
+        "w": "später",
+        "s": 21.337,
+        "e": 21.674
+      },
+      {
+        "w": "weltweit",
+        "s": 21.744,
+        "e": 22.243
+      },
+      {
+        "w": "zum",
+        "s": 22.278,
+        "e": 22.405
+      },
+      {
+        "w": "Standard",
+        "s": 22.475,
+        "e": 22.881
+      },
+      {
+        "w": "für",
+        "s": 22.916,
+        "e": 23.044
+      },
+      {
+        "w": "Tiefbohrungen",
+        "s": 23.079,
+        "e": 23.741
+      },
+      {
+        "w": "wurde.",
+        "s": 23.799,
+        "e": 24.275
+      }
+    ]
+  },
+  "v025": {
+    "text": "Zuerst entstand eine Vorbohrung bis genau viertausend Meter Tiefe. Danach fraß sich ab neunzehnhundertneunzig die große Hauptbohrung hinab bis auf neuntausendeinhundertein Meter – bis heute das tiefste Loch Deutschlands. Doch schon dort trafen die Forscher in der Oberpfalz auf ein viel heißeres Inferno als ihre Kollegen am Polarkreis.",
+    "key": "1815642:1798097449516",
+    "words": [
+      {
+        "w": "Zuerst",
+        "s": 0.045,
+        "e": 0.544
+      },
+      {
+        "w": "entstand",
+        "s": 0.602,
+        "e": 0.927
+      },
+      {
+        "w": "eine",
+        "s": 0.985,
+        "e": 1.136
+      },
+      {
+        "w": "Vorbohrung",
+        "s": 1.206,
+        "e": 1.914
+      },
+      {
+        "w": "bis",
+        "s": 1.996,
+        "e": 2.146
+      },
+      {
+        "w": "genau",
+        "s": 2.205,
+        "e": 2.472
+      },
+      {
+        "w": "viertausend",
+        "s": 2.553,
+        "e": 3.157
+      },
+      {
+        "w": "Meter",
+        "s": 3.203,
+        "e": 3.447
+      },
+      {
+        "w": "Tiefe.",
+        "s": 3.505,
+        "e": 4.027
+      },
+      {
+        "w": "Danach",
+        "s": 4.364,
+        "e": 4.817
+      },
+      {
+        "w": "fraß",
+        "s": 4.886,
+        "e": 5.13
+      },
+      {
+        "w": "sich",
+        "s": 5.153,
+        "e": 5.281
+      },
+      {
+        "w": "ab",
+        "s": 5.328,
+        "e": 5.432
+      },
+      {
+        "w": "neunzehnhundertneunzig",
+        "s": 5.548,
+        "e": 6.744
+      },
+      {
+        "w": "die",
+        "s": 6.79,
+        "e": 6.872
+      },
+      {
+        "w": "große",
+        "s": 6.918,
+        "e": 7.301
+      },
+      {
+        "w": "Hauptbohrung",
+        "s": 7.348,
+        "e": 7.975
+      },
+      {
+        "w": "hinab",
+        "s": 8.021,
+        "e": 8.323
+      },
+      {
+        "w": "bis",
+        "s": 8.602,
+        "e": 8.776
+      },
+      {
+        "w": "auf",
+        "s": 8.845,
+        "e": 8.961
+      },
+      {
+        "w": "neuntausendeinhundertein",
+        "s": 9.078,
+        "e": 10.32
+      },
+      {
+        "w": "Meter",
+        "s": 10.378,
+        "e": 10.668
+      },
+      {
+        "w": "–",
+        "s": 10.842,
+        "e": 11.016
+      },
+      {
+        "w": "bis",
+        "s": 11.098,
+        "e": 11.272
+      },
+      {
+        "w": "heute",
+        "s": 11.341,
+        "e": 11.62
+      },
+      {
+        "w": "das",
+        "s": 11.667,
+        "e": 11.806
+      },
+      {
+        "w": "tiefste",
+        "s": 11.922,
+        "e": 12.363
+      },
+      {
+        "w": "Loch",
+        "s": 12.421,
+        "e": 12.607
+      },
+      {
+        "w": "Deutschlands.",
+        "s": 12.677,
+        "e": 13.443
+      },
+      {
+        "w": "Doch",
+        "s": 13.838,
+        "e": 14.035
+      },
+      {
+        "w": "schon",
+        "s": 14.058,
+        "e": 14.244
+      },
+      {
+        "w": "dort",
+        "s": 14.325,
+        "e": 14.615
+      },
+      {
+        "w": "trafen",
+        "s": 14.685,
+        "e": 15.022
+      },
+      {
+        "w": "die",
+        "s": 15.057,
+        "e": 15.126
+      },
+      {
+        "w": "Forscher",
+        "s": 15.184,
+        "e": 15.556
+      },
+      {
+        "w": "in",
+        "s": 15.591,
+        "e": 15.649
+      },
+      {
+        "w": "der",
+        "s": 15.684,
+        "e": 15.765
+      },
+      {
+        "w": "Oberpfalz",
+        "s": 15.823,
+        "e": 16.438
+      },
+      {
+        "w": "auf",
+        "s": 16.496,
+        "e": 16.589
+      },
+      {
+        "w": "ein",
+        "s": 16.659,
+        "e": 16.74
+      },
+      {
+        "w": "viel",
+        "s": 16.821,
+        "e": 17.135
+      },
+      {
+        "w": "heißeres",
+        "s": 17.205,
+        "e": 17.657
+      },
+      {
+        "w": "Inferno",
+        "s": 17.715,
+        "e": 18.238
+      },
+      {
+        "w": "als",
+        "s": 18.574,
+        "e": 18.737
+      },
+      {
+        "w": "ihre",
+        "s": 18.807,
+        "e": 18.981
+      },
+      {
+        "w": "Kollegen",
+        "s": 19.027,
+        "e": 19.434
+      },
+      {
+        "w": "am",
+        "s": 19.468,
+        "e": 19.538
+      },
+      {
+        "w": "Polarkreis.",
+        "s": 19.585,
+        "e": 20.49
+      }
+    ]
+  },
+  "v026": {
+    "text": "Weil die Erdkruste in Mitteleuropa geologisch viel jünger ist als auf der Kola-Halbinsel, stieg die Hitze in Bayern dramatisch schneller. Bei gut neun Kilometern herrschten bereits zweihundertfünfundsechzig Grad Celsius – fünfundachtzig Grad mehr als im russischen Rekordloch drei Kilometer tiefer. Dichtungen schmolzen, die Elektronik versagte – und plötzlich standen beide Großprojekte vor dem Aus.",
+    "key": "2125742:1798097449520",
+    "words": [
+      {
+        "w": "Weil",
+        "s": 0.045,
+        "e": 0.207
+      },
+      {
+        "w": "die",
+        "s": 0.254,
+        "e": 0.335
+      },
+      {
+        "w": "Erdkruste",
+        "s": 0.393,
+        "e": 0.962
+      },
+      {
+        "w": "in",
+        "s": 0.997,
+        "e": 1.067
+      },
+      {
+        "w": "Mitteleuropa",
+        "s": 1.113,
+        "e": 1.775
+      },
+      {
+        "w": "geologisch",
+        "s": 1.856,
+        "e": 2.471
+      },
+      {
+        "w": "viel",
+        "s": 2.541,
+        "e": 2.773
+      },
+      {
+        "w": "jünger",
+        "s": 2.843,
+        "e": 3.121
+      },
+      {
+        "w": "ist",
+        "s": 3.168,
+        "e": 3.354
+      },
+      {
+        "w": "als",
+        "s": 3.423,
+        "e": 3.528
+      },
+      {
+        "w": "auf",
+        "s": 3.574,
+        "e": 3.667
+      },
+      {
+        "w": "der",
+        "s": 3.714,
+        "e": 3.783
+      },
+      {
+        "w": "Kola-Halbinsel,",
+        "s": 3.83,
+        "e": 4.84
+      },
+      {
+        "w": "stieg",
+        "s": 5.014,
+        "e": 5.258
+      },
+      {
+        "w": "die",
+        "s": 5.304,
+        "e": 5.385
+      },
+      {
+        "w": "Hitze",
+        "s": 5.432,
+        "e": 5.71
+      },
+      {
+        "w": "in",
+        "s": 5.757,
+        "e": 5.827
+      },
+      {
+        "w": "Bayern",
+        "s": 5.908,
+        "e": 6.21
+      },
+      {
+        "w": "dramatisch",
+        "s": 6.245,
+        "e": 6.883
+      },
+      {
+        "w": "schneller.",
+        "s": 6.906,
+        "e": 7.487
+      },
+      {
+        "w": "Bei",
+        "s": 8.102,
+        "e": 8.241
+      },
+      {
+        "w": "gut",
+        "s": 8.276,
+        "e": 8.462
+      },
+      {
+        "w": "neun",
+        "s": 8.543,
+        "e": 8.764
+      },
+      {
+        "w": "Kilometern",
+        "s": 8.822,
+        "e": 9.402
+      },
+      {
+        "w": "herrschten",
+        "s": 9.472,
+        "e": 9.809
+      },
+      {
+        "w": "bereits",
+        "s": 9.844,
+        "e": 10.18
+      },
+      {
+        "w": "zweihundertfünfundsechzig",
+        "s": 10.273,
+        "e": 11.597
+      },
+      {
+        "w": "Grad",
+        "s": 11.632,
+        "e": 11.875
+      },
+      {
+        "w": "Celsius",
+        "s": 11.91,
+        "e": 12.456
+      },
+      {
+        "w": "–",
+        "s": 12.607,
+        "e": 12.723
+      },
+      {
+        "w": "fünfundachtzig",
+        "s": 12.932,
+        "e": 13.663
+      },
+      {
+        "w": "Grad",
+        "s": 13.698,
+        "e": 13.907
+      },
+      {
+        "w": "mehr",
+        "s": 13.977,
+        "e": 14.232
+      },
+      {
+        "w": "als",
+        "s": 14.29,
+        "e": 14.418
+      },
+      {
+        "w": "im",
+        "s": 14.464,
+        "e": 14.534
+      },
+      {
+        "w": "russischen",
+        "s": 14.604,
+        "e": 14.975
+      },
+      {
+        "w": "Rekordloch",
+        "s": 15.033,
+        "e": 15.625
+      },
+      {
+        "w": "drei",
+        "s": 15.683,
+        "e": 15.95
+      },
+      {
+        "w": "Kilometer",
+        "s": 15.997,
+        "e": 16.496
+      },
+      {
+        "w": "tiefer.",
+        "s": 16.543,
+        "e": 17.088
+      },
+      {
+        "w": "Dichtungen",
+        "s": 17.611,
+        "e": 18.098
+      },
+      {
+        "w": "schmolzen,",
+        "s": 18.145,
+        "e": 18.783
+      },
+      {
+        "w": "die",
+        "s": 18.876,
+        "e": 18.992
+      },
+      {
+        "w": "Elektronik",
+        "s": 19.027,
+        "e": 19.573
+      },
+      {
+        "w": "versagte",
+        "s": 19.631,
+        "e": 20.188
+      },
+      {
+        "w": "–",
+        "s": 20.339,
+        "e": 20.385
+      },
+      {
+        "w": "und",
+        "s": 20.838,
+        "e": 20.966
+      },
+      {
+        "w": "plötzlich",
+        "s": 21.036,
+        "e": 21.535
+      },
+      {
+        "w": "standen",
+        "s": 21.57,
+        "e": 21.906
+      },
+      {
+        "w": "beide",
+        "s": 21.999,
+        "e": 22.313
+      },
+      {
+        "w": "Großprojekte",
+        "s": 22.359,
+        "e": 23.044
+      },
+      {
+        "w": "vor",
+        "s": 23.091,
+        "e": 23.218
+      },
+      {
+        "w": "dem",
+        "s": 23.253,
+        "e": 23.358
+      },
+      {
+        "w": "Aus.",
+        "s": 23.427,
+        "e": 24.101
+      }
+    ]
+  },
+  "v027": {
+    "text": "Mitte der neunzehnhundertneunziger Jahre war damit endgültig Schluss. In Bayern endeten die Bohrarbeiten im Oktober neunzehnhundertvierundneunzig planmäßig an der Grenze der damaligen Hochtemperaturtechnik. Auf der Kola-Halbinsel dagegen zerfiel die Sowjetunion, das Geld versiegte, und die einst stolze Forschungsstation verfiel zur Ruine – bis der Schacht schließlich verschweißt und mit jenem rostigen Deckel versiegelt wurde.",
+    "key": "2220214:1798097449525",
+    "words": [
+      {
+        "w": "Mitte",
+        "s": 0.0,
+        "e": 0.267
+      },
+      {
+        "w": "der",
+        "s": 0.313,
+        "e": 0.418
+      },
+      {
+        "w": "neunzehnhundertneunziger",
+        "s": 0.488,
+        "e": 1.602
+      },
+      {
+        "w": "Jahre",
+        "s": 1.649,
+        "e": 1.974
+      },
+      {
+        "w": "war",
+        "s": 2.032,
+        "e": 2.148
+      },
+      {
+        "w": "damit",
+        "s": 2.183,
+        "e": 2.438
+      },
+      {
+        "w": "endgültig",
+        "s": 2.554,
+        "e": 3.146
+      },
+      {
+        "w": "Schluss.",
+        "s": 3.17,
+        "e": 3.727
+      },
+      {
+        "w": "In",
+        "s": 4.18,
+        "e": 4.307
+      },
+      {
+        "w": "Bayern",
+        "s": 4.365,
+        "e": 4.702
+      },
+      {
+        "w": "endeten",
+        "s": 4.783,
+        "e": 5.132
+      },
+      {
+        "w": "die",
+        "s": 5.178,
+        "e": 5.259
+      },
+      {
+        "w": "Bohrarbeiten",
+        "s": 5.306,
+        "e": 5.991
+      },
+      {
+        "w": "im",
+        "s": 6.037,
+        "e": 6.118
+      },
+      {
+        "w": "Oktober",
+        "s": 6.188,
+        "e": 6.594
+      },
+      {
+        "w": "neunzehnhundertvierundneunzig",
+        "s": 6.653,
+        "e": 8.057
+      },
+      {
+        "w": "planmäßig",
+        "s": 8.104,
+        "e": 8.8
+      },
+      {
+        "w": "an",
+        "s": 8.847,
+        "e": 8.916
+      },
+      {
+        "w": "der",
+        "s": 8.951,
+        "e": 9.044
+      },
+      {
+        "w": "Grenze",
+        "s": 9.091,
+        "e": 9.427
+      },
+      {
+        "w": "der",
+        "s": 9.474,
+        "e": 9.567
+      },
+      {
+        "w": "damaligen",
+        "s": 9.601,
+        "e": 10.089
+      },
+      {
+        "w": "Hochtemperaturtechnik.",
+        "s": 10.136,
+        "e": 11.54
+      },
+      {
+        "w": "Auf",
+        "s": 11.993,
+        "e": 12.132
+      },
+      {
+        "w": "der",
+        "s": 12.179,
+        "e": 12.26
+      },
+      {
+        "w": "Kola-Halbinsel",
+        "s": 12.318,
+        "e": 13.131
+      },
+      {
+        "w": "dagegen",
+        "s": 13.166,
+        "e": 13.56
+      },
+      {
+        "w": "zerfiel",
+        "s": 13.642,
+        "e": 14.013
+      },
+      {
+        "w": "die",
+        "s": 14.06,
+        "e": 14.141
+      },
+      {
+        "w": "Sowjetunion,",
+        "s": 14.176,
+        "e": 15.058
+      },
+      {
+        "w": "das",
+        "s": 15.209,
+        "e": 15.36
+      },
+      {
+        "w": "Geld",
+        "s": 15.43,
+        "e": 15.627
+      },
+      {
+        "w": "versiegte,",
+        "s": 15.673,
+        "e": 16.393
+      },
+      {
+        "w": "und",
+        "s": 16.602,
+        "e": 16.73
+      },
+      {
+        "w": "die",
+        "s": 16.753,
+        "e": 16.834
+      },
+      {
+        "w": "einst",
+        "s": 16.916,
+        "e": 17.229
+      },
+      {
+        "w": "stolze",
+        "s": 17.264,
+        "e": 17.67
+      },
+      {
+        "w": "Forschungsstation",
+        "s": 17.74,
+        "e": 18.622
+      },
+      {
+        "w": "verfiel",
+        "s": 18.68,
+        "e": 19.052
+      },
+      {
+        "w": "zur",
+        "s": 19.11,
+        "e": 19.249
+      },
+      {
+        "w": "Ruine",
+        "s": 19.272,
+        "e": 19.748
+      },
+      {
+        "w": "–",
+        "s": 19.923,
+        "e": 20.039
+      },
+      {
+        "w": "bis",
+        "s": 20.491,
+        "e": 20.677
+      },
+      {
+        "w": "der",
+        "s": 20.747,
+        "e": 20.851
+      },
+      {
+        "w": "Schacht",
+        "s": 20.909,
+        "e": 21.235
+      },
+      {
+        "w": "schließlich",
+        "s": 21.258,
+        "e": 21.664
+      },
+      {
+        "w": "verschweißt",
+        "s": 21.699,
+        "e": 22.349
+      },
+      {
+        "w": "und",
+        "s": 22.593,
+        "e": 22.732
+      },
+      {
+        "w": "mit",
+        "s": 22.779,
+        "e": 22.895
+      },
+      {
+        "w": "jenem",
+        "s": 22.976,
+        "e": 23.243
+      },
+      {
+        "w": "rostigen",
+        "s": 23.336,
+        "e": 23.777
+      },
+      {
+        "w": "Deckel",
+        "s": 23.847,
+        "e": 24.114
+      },
+      {
+        "w": "versiegelt",
+        "s": 24.172,
+        "e": 24.613
+      },
+      {
+        "w": "wurde.",
+        "s": 24.659,
+        "e": 25.077
+      }
+    ]
+  },
+  "v028": {
+    "text": "Kein Wunder, dass sich rund um das abgeschiedene Loch in Russland bald wilde Mythen rankten. Ende neunzehnhundertneunundachtzig kursierten Berichte über einen vermeintlichen Brunnen zur Hölle: Forscher hätten ein Mikrofon hinabgelassen und menschliche Schreie aufgenommen. In Wahrheit war alles eine Zeitungsente – die berüchtigte Tonaufnahme stammte bloß aus zusammengeschnittenen Filmgeräuschen.",
+    "key": "2017354:1798097449529",
+    "words": [
+      {
+        "w": "Kein",
+        "s": 0.045,
+        "e": 0.277
+      },
+      {
+        "w": "Wunder,",
+        "s": 0.358,
+        "e": 0.73
+      },
+      {
+        "w": "dass",
+        "s": 0.776,
+        "e": 0.916
+      },
+      {
+        "w": "sich",
+        "s": 0.939,
+        "e": 1.078
+      },
+      {
+        "w": "rund",
+        "s": 1.16,
+        "e": 1.392
+      },
+      {
+        "w": "um",
+        "s": 1.461,
+        "e": 1.519
+      },
+      {
+        "w": "das",
+        "s": 1.566,
+        "e": 1.694
+      },
+      {
+        "w": "abgeschiedene",
+        "s": 1.763,
+        "e": 2.355
+      },
+      {
+        "w": "Loch",
+        "s": 2.413,
+        "e": 2.599
+      },
+      {
+        "w": "in",
+        "s": 2.646,
+        "e": 2.692
+      },
+      {
+        "w": "Russland",
+        "s": 2.762,
+        "e": 3.203
+      },
+      {
+        "w": "bald",
+        "s": 3.284,
+        "e": 3.551
+      },
+      {
+        "w": "wilde",
+        "s": 3.621,
+        "e": 3.923
+      },
+      {
+        "w": "Mythen",
+        "s": 3.992,
+        "e": 4.317
+      },
+      {
+        "w": "rankten.",
+        "s": 4.399,
+        "e": 4.991
+      },
+      {
+        "w": "Ende",
+        "s": 5.328,
+        "e": 5.734
+      },
+      {
+        "w": "neunzehnhundertneunundachtzig",
+        "s": 5.85,
+        "e": 7.522
+      },
+      {
+        "w": "kursierten",
+        "s": 7.591,
+        "e": 8.056
+      },
+      {
+        "w": "Berichte",
+        "s": 8.091,
+        "e": 8.509
+      },
+      {
+        "w": "über",
+        "s": 8.578,
+        "e": 8.764
+      },
+      {
+        "w": "einen",
+        "s": 8.799,
+        "e": 8.973
+      },
+      {
+        "w": "vermeintlichen",
+        "s": 9.02,
+        "e": 9.623
+      },
+      {
+        "w": "Brunnen",
+        "s": 9.67,
+        "e": 9.983
+      },
+      {
+        "w": "zur",
+        "s": 10.041,
+        "e": 10.169
+      },
+      {
+        "w": "Hölle:",
+        "s": 10.204,
+        "e": 10.633
+      },
+      {
+        "w": "Forscher",
+        "s": 11.086,
+        "e": 11.516
+      },
+      {
+        "w": "hätten",
+        "s": 11.562,
+        "e": 11.771
+      },
+      {
+        "w": "ein",
+        "s": 11.818,
+        "e": 11.899
+      },
+      {
+        "w": "Mikrofon",
+        "s": 11.934,
+        "e": 12.444
+      },
+      {
+        "w": "hinabgelassen",
+        "s": 12.479,
+        "e": 13.187
+      },
+      {
+        "w": "und",
+        "s": 13.304,
+        "e": 13.442
+      },
+      {
+        "w": "menschliche",
+        "s": 13.524,
+        "e": 13.988
+      },
+      {
+        "w": "Schreie",
+        "s": 14.035,
+        "e": 14.394
+      },
+      {
+        "w": "aufgenommen.",
+        "s": 14.487,
+        "e": 15.196
+      },
+      {
+        "w": "In",
+        "s": 15.718,
+        "e": 15.846
+      },
+      {
+        "w": "Wahrheit",
+        "s": 15.904,
+        "e": 16.333
+      },
+      {
+        "w": "war",
+        "s": 16.415,
+        "e": 16.566
+      },
+      {
+        "w": "alles",
+        "s": 16.647,
+        "e": 16.937
+      },
+      {
+        "w": "eine",
+        "s": 16.995,
+        "e": 17.158
+      },
+      {
+        "w": "Zeitungsente",
+        "s": 17.216,
+        "e": 17.97
+      },
+      {
+        "w": "–",
+        "s": 18.121,
+        "e": 18.365
+      },
+      {
+        "w": "die",
+        "s": 18.458,
+        "e": 18.574
+      },
+      {
+        "w": "berüchtigte",
+        "s": 18.609,
+        "e": 19.143
+      },
+      {
+        "w": "Tonaufnahme",
+        "s": 19.201,
+        "e": 19.932
+      },
+      {
+        "w": "stammte",
+        "s": 19.967,
+        "e": 20.304
+      },
+      {
+        "w": "bloß",
+        "s": 20.35,
+        "e": 20.641
+      },
+      {
+        "w": "aus",
+        "s": 20.71,
+        "e": 20.826
+      },
+      {
+        "w": "zusammengeschnittenen",
+        "s": 20.896,
+        "e": 21.802
+      },
+      {
+        "w": "Filmgeräuschen.",
+        "s": 21.86,
+        "e": 22.777
+      }
+    ]
+  },
+  "v029": {
+    "text": "Die echte wissenschaftliche Realität ist zwar weniger gruselig, dafür aber umso ernüchternder. Wenn du dir die gesamte Erde in der Größe eines gewöhnlichen Apfels vorstellst, dann hat die tiefste Bohrung der Menschheitsgeschichte nicht einmal die dünne Apfelschale durchstochen.",
+    "key": "1443966:1798097449533",
+    "words": [
+      {
+        "w": "Die",
+        "s": 0.045,
+        "e": 0.208
+      },
+      {
+        "w": "echte",
+        "s": 0.289,
+        "e": 0.626
+      },
+      {
+        "w": "wissenschaftliche",
+        "s": 0.684,
+        "e": 1.38
+      },
+      {
+        "w": "Realität",
+        "s": 1.438,
+        "e": 2.054
+      },
+      {
+        "w": "ist",
+        "s": 2.112,
+        "e": 2.24
+      },
+      {
+        "w": "zwar",
+        "s": 2.263,
+        "e": 2.437
+      },
+      {
+        "w": "weniger",
+        "s": 2.495,
+        "e": 2.878
+      },
+      {
+        "w": "gruselig,",
+        "s": 2.925,
+        "e": 3.656
+      },
+      {
+        "w": "dafür",
+        "s": 3.9,
+        "e": 4.295
+      },
+      {
+        "w": "aber",
+        "s": 4.33,
+        "e": 4.562
+      },
+      {
+        "w": "umso",
+        "s": 4.678,
+        "e": 5.015
+      },
+      {
+        "w": "ernüchternder.",
+        "s": 5.084,
+        "e": 5.897
+      },
+      {
+        "w": "Wenn",
+        "s": 6.419,
+        "e": 6.594
+      },
+      {
+        "w": "du",
+        "s": 6.617,
+        "e": 6.686
+      },
+      {
+        "w": "dir",
+        "s": 6.733,
+        "e": 6.826
+      },
+      {
+        "w": "die",
+        "s": 6.861,
+        "e": 6.93
+      },
+      {
+        "w": "gesamte",
+        "s": 6.965,
+        "e": 7.476
+      },
+      {
+        "w": "Erde",
+        "s": 7.557,
+        "e": 7.836
+      },
+      {
+        "w": "in",
+        "s": 7.894,
+        "e": 7.952
+      },
+      {
+        "w": "der",
+        "s": 7.987,
+        "e": 8.08
+      },
+      {
+        "w": "Größe",
+        "s": 8.126,
+        "e": 8.532
+      },
+      {
+        "w": "eines",
+        "s": 8.579,
+        "e": 8.788
+      },
+      {
+        "w": "gewöhnlichen",
+        "s": 8.846,
+        "e": 9.484
+      },
+      {
+        "w": "Apfels",
+        "s": 9.543,
+        "e": 9.879
+      },
+      {
+        "w": "vorstellst,",
+        "s": 9.937,
+        "e": 10.704
+      },
+      {
+        "w": "dann",
+        "s": 11.04,
+        "e": 11.203
+      },
+      {
+        "w": "hat",
+        "s": 11.238,
+        "e": 11.354
+      },
+      {
+        "w": "die",
+        "s": 11.377,
+        "e": 11.458
+      },
+      {
+        "w": "tiefste",
+        "s": 11.551,
+        "e": 12.039
+      },
+      {
+        "w": "Bohrung",
+        "s": 12.097,
+        "e": 12.468
+      },
+      {
+        "w": "der",
+        "s": 12.515,
+        "e": 12.596
+      },
+      {
+        "w": "Menschheitsgeschichte",
+        "s": 12.642,
+        "e": 13.513
+      },
+      {
+        "w": "nicht",
+        "s": 13.629,
+        "e": 13.931
+      },
+      {
+        "w": "einmal",
+        "s": 14.001,
+        "e": 14.291
+      },
+      {
+        "w": "die",
+        "s": 14.337,
+        "e": 14.43
+      },
+      {
+        "w": "dünne",
+        "s": 14.5,
+        "e": 14.837
+      },
+      {
+        "w": "Apfelschale",
+        "s": 14.895,
+        "e": 15.498
+      },
+      {
+        "w": "durchstochen.",
+        "s": 15.545,
+        "e": 16.276
+      }
+    ]
+  },
+  "v030": {
+    "text": "Der Erdradius bis zum Mittelpunkt beträgt rund sechstausenddreihunderteinundsiebzig Kilometer. Unsere rekordverdächtigen zwölf Komma drei Kilometer auf der Kola-Halbinsel entsprechen gerade einmal null Komma zwei Prozent dieser Strecke. Selbst von der kontinentalen Erdkruste, die im Schnitt fünfunddreißig bis vierzig Kilometer dick ist, haben wir kaum ein Drittel angekratzt.",
+    "key": "1963022:1798097449538",
+    "words": [
+      {
+        "w": "Der",
+        "s": 0.045,
+        "e": 0.207
+      },
+      {
+        "w": "Erdradius",
+        "s": 0.265,
+        "e": 0.95
+      },
+      {
+        "w": "bis",
+        "s": 1.032,
+        "e": 1.159
+      },
+      {
+        "w": "zum",
+        "s": 1.229,
+        "e": 1.356
+      },
+      {
+        "w": "Mittelpunkt",
+        "s": 1.403,
+        "e": 1.914
+      },
+      {
+        "w": "beträgt",
+        "s": 1.96,
+        "e": 2.331
+      },
+      {
+        "w": "rund",
+        "s": 2.39,
+        "e": 2.61
+      },
+      {
+        "w": "sechstausenddreihunderteinundsiebzig",
+        "s": 2.68,
+        "e": 4.549
+      },
+      {
+        "w": "Kilometer.",
+        "s": 4.572,
+        "e": 5.315
+      },
+      {
+        "w": "Unsere",
+        "s": 5.71,
+        "e": 6.082
+      },
+      {
+        "w": "rekordverdächtigen",
+        "s": 6.151,
+        "e": 7.08
+      },
+      {
+        "w": "zwölf",
+        "s": 7.138,
+        "e": 7.44
+      },
+      {
+        "w": "Komma",
+        "s": 7.521,
+        "e": 7.846
+      },
+      {
+        "w": "drei",
+        "s": 7.893,
+        "e": 8.148
+      },
+      {
+        "w": "Kilometer",
+        "s": 8.195,
+        "e": 8.705
+      },
+      {
+        "w": "auf",
+        "s": 8.729,
+        "e": 8.821
+      },
+      {
+        "w": "der",
+        "s": 8.88,
+        "e": 8.961
+      },
+      {
+        "w": "Kola-Halbinsel",
+        "s": 9.007,
+        "e": 9.901
+      },
+      {
+        "w": "entsprechen",
+        "s": 10.238,
+        "e": 10.795
+      },
+      {
+        "w": "gerade",
+        "s": 10.842,
+        "e": 11.225
+      },
+      {
+        "w": "einmal",
+        "s": 11.283,
+        "e": 11.55
+      },
+      {
+        "w": "null",
+        "s": 11.619,
+        "e": 11.863
+      },
+      {
+        "w": "Komma",
+        "s": 11.933,
+        "e": 12.223
+      },
+      {
+        "w": "zwei",
+        "s": 12.293,
+        "e": 12.571
+      },
+      {
+        "w": "Prozent",
+        "s": 12.618,
+        "e": 13.013
+      },
+      {
+        "w": "dieser",
+        "s": 13.036,
+        "e": 13.256
+      },
+      {
+        "w": "Strecke.",
+        "s": 13.291,
+        "e": 13.814
+      },
+      {
+        "w": "Selbst",
+        "s": 14.336,
+        "e": 14.708
+      },
+      {
+        "w": "von",
+        "s": 14.754,
+        "e": 14.87
+      },
+      {
+        "w": "der",
+        "s": 14.894,
+        "e": 14.975
+      },
+      {
+        "w": "kontinentalen",
+        "s": 15.033,
+        "e": 15.741
+      },
+      {
+        "w": "Erdkruste,",
+        "s": 15.834,
+        "e": 16.542
+      },
+      {
+        "w": "die",
+        "s": 16.658,
+        "e": 16.774
+      },
+      {
+        "w": "im",
+        "s": 16.809,
+        "e": 16.879
+      },
+      {
+        "w": "Schnitt",
+        "s": 16.937,
+        "e": 17.204
+      },
+      {
+        "w": "fünfunddreißig",
+        "s": 17.274,
+        "e": 18.017
+      },
+      {
+        "w": "bis",
+        "s": 18.052,
+        "e": 18.191
+      },
+      {
+        "w": "vierzig",
+        "s": 18.272,
+        "e": 18.597
+      },
+      {
+        "w": "Kilometer",
+        "s": 18.632,
+        "e": 19.073
+      },
+      {
+        "w": "dick",
+        "s": 19.12,
+        "e": 19.282
+      },
+      {
+        "w": "ist,",
+        "s": 19.352,
+        "e": 19.689
+      },
+      {
+        "w": "haben",
+        "s": 19.932,
+        "e": 20.165
+      },
+      {
+        "w": "wir",
+        "s": 20.199,
+        "e": 20.315
+      },
+      {
+        "w": "kaum",
+        "s": 20.373,
+        "e": 20.641
+      },
+      {
+        "w": "ein",
+        "s": 20.733,
+        "e": 20.85
+      },
+      {
+        "w": "Drittel",
+        "s": 20.919,
+        "e": 21.267
+      },
+      {
+        "w": "angekratzt.",
+        "s": 21.349,
+        "e": 22.161
+      }
+    ]
+  },
+  "v031": {
+    "text": "Genau hier liegt der ehrliche Preis solcher Megaprojekte. Jeder weitere Kilometer in diese Hitze kostet exponentiell mehr Energie, Speziallegierungen und Geld – während Weltraumteleskope mühelos Millionen Kilometer durch das leere Vakuum blicken. Der Raum über uns ist leer und verzeihend. Der Fels unter uns ist glühend heiß und verzeiht keinen einzigen Millimeter.",
+    "key": "2106344:1798097449542",
+    "words": [
+      {
+        "w": "Genau",
+        "s": 0.045,
+        "e": 0.359
+      },
+      {
+        "w": "hier",
+        "s": 0.417,
+        "e": 0.707
+      },
+      {
+        "w": "liegt",
+        "s": 0.777,
+        "e": 0.951
+      },
+      {
+        "w": "der",
+        "s": 0.974,
+        "e": 1.067
+      },
+      {
+        "w": "ehrliche",
+        "s": 1.148,
+        "e": 1.508
+      },
+      {
+        "w": "Preis",
+        "s": 1.566,
+        "e": 1.856
+      },
+      {
+        "w": "solcher",
+        "s": 1.903,
+        "e": 2.216
+      },
+      {
+        "w": "Megaprojekte.",
+        "s": 2.274,
+        "e": 3.18
+      },
+      {
+        "w": "Jeder",
+        "s": 3.575,
+        "e": 3.853
+      },
+      {
+        "w": "weitere",
+        "s": 3.911,
+        "e": 4.26
+      },
+      {
+        "w": "Kilometer",
+        "s": 4.306,
+        "e": 4.805
+      },
+      {
+        "w": "in",
+        "s": 4.852,
+        "e": 4.91
+      },
+      {
+        "w": "diese",
+        "s": 4.979,
+        "e": 5.223
+      },
+      {
+        "w": "Hitze",
+        "s": 5.27,
+        "e": 5.56
+      },
+      {
+        "w": "kostet",
+        "s": 5.63,
+        "e": 5.99
+      },
+      {
+        "w": "exponentiell",
+        "s": 6.083,
+        "e": 6.918
+      },
+      {
+        "w": "mehr",
+        "s": 7.035,
+        "e": 7.302
+      },
+      {
+        "w": "Energie,",
+        "s": 7.348,
+        "e": 8.01
+      },
+      {
+        "w": "Speziallegierungen",
+        "s": 8.138,
+        "e": 9.217
+      },
+      {
+        "w": "und",
+        "s": 9.287,
+        "e": 9.38
+      },
+      {
+        "w": "Geld",
+        "s": 9.461,
+        "e": 9.775
+      },
+      {
+        "w": "–",
+        "s": 9.949,
+        "e": 10.065
+      },
+      {
+        "w": "während",
+        "s": 10.343,
+        "e": 10.657
+      },
+      {
+        "w": "Weltraumteleskope",
+        "s": 10.715,
+        "e": 11.737
+      },
+      {
+        "w": "mühelos",
+        "s": 11.806,
+        "e": 12.398
+      },
+      {
+        "w": "Millionen",
+        "s": 12.48,
+        "e": 13.037
+      },
+      {
+        "w": "Kilometer",
+        "s": 13.095,
+        "e": 13.664
+      },
+      {
+        "w": "durch",
+        "s": 13.71,
+        "e": 13.873
+      },
+      {
+        "w": "das",
+        "s": 13.919,
+        "e": 14.035
+      },
+      {
+        "w": "leere",
+        "s": 14.152,
+        "e": 14.442
+      },
+      {
+        "w": "Vakuum",
+        "s": 14.5,
+        "e": 14.906
+      },
+      {
+        "w": "blicken.",
+        "s": 14.953,
+        "e": 15.463
+      },
+      {
+        "w": "Der",
+        "s": 15.8,
+        "e": 15.951
+      },
+      {
+        "w": "Raum",
+        "s": 15.986,
+        "e": 16.148
+      },
+      {
+        "w": "über",
+        "s": 16.23,
+        "e": 16.427
+      },
+      {
+        "w": "uns",
+        "s": 16.485,
+        "e": 16.624
+      },
+      {
+        "w": "ist",
+        "s": 16.682,
+        "e": 16.799
+      },
+      {
+        "w": "leer",
+        "s": 16.88,
+        "e": 17.182
+      },
+      {
+        "w": "und",
+        "s": 17.576,
+        "e": 17.727
+      },
+      {
+        "w": "verzeihend.",
+        "s": 17.785,
+        "e": 18.517
+      },
+      {
+        "w": "Der",
+        "s": 18.795,
+        "e": 18.946
+      },
+      {
+        "w": "Fels",
+        "s": 19.016,
+        "e": 19.318
+      },
+      {
+        "w": "unter",
+        "s": 19.388,
+        "e": 19.597
+      },
+      {
+        "w": "uns",
+        "s": 19.666,
+        "e": 19.864
+      },
+      {
+        "w": "ist",
+        "s": 19.922,
+        "e": 20.073
+      },
+      {
+        "w": "glühend",
+        "s": 20.165,
+        "e": 20.56
+      },
+      {
+        "w": "heiß",
+        "s": 20.63,
+        "e": 20.955
+      },
+      {
+        "w": "und",
+        "s": 21.35,
+        "e": 21.477
+      },
+      {
+        "w": "verzeiht",
+        "s": 21.524,
+        "e": 21.919
+      },
+      {
+        "w": "keinen",
+        "s": 21.988,
+        "e": 22.348
+      },
+      {
+        "w": "einzigen",
+        "s": 22.464,
+        "e": 22.894
+      },
+      {
+        "w": "Millimeter.",
+        "s": 22.929,
+        "e": 23.881
+      }
+    ]
+  },
+  "v032": {
+    "text": "Heute stehen die beiden größten Zeugen dieser Epoche wie zwei völlig verschiedene Denkmäler da. Auf der russischen Kola-Halbinsel liegt nur noch ein einsamer, verschraubter Eisendeckel im Schutt. In Windischeschenbach in Bayern dagegen ragt der dreiundachtzig Meter hohe Bohrturm bis heute stolz über den Bäumen und dient als Geozentrum – inklusive eines Schachts, der immer noch für tiefe Erdbebenmessungen genutzt wird.",
+    "key": "2172146:1798097449546",
+    "words": [
+      {
+        "w": "Heute",
+        "s": 0.0,
+        "e": 0.372
+      },
+      {
+        "w": "stehen",
+        "s": 0.418,
+        "e": 0.673
+      },
+      {
+        "w": "die",
+        "s": 0.72,
+        "e": 0.789
+      },
+      {
+        "w": "beiden",
+        "s": 0.836,
+        "e": 1.091
+      },
+      {
+        "w": "größten",
+        "s": 1.138,
+        "e": 1.614
+      },
+      {
+        "w": "Zeugen",
+        "s": 1.66,
+        "e": 2.009
+      },
+      {
+        "w": "dieser",
+        "s": 2.043,
+        "e": 2.252
+      },
+      {
+        "w": "Epoche",
+        "s": 2.287,
+        "e": 2.763
+      },
+      {
+        "w": "wie",
+        "s": 2.833,
+        "e": 3.007
+      },
+      {
+        "w": "zwei",
+        "s": 3.053,
+        "e": 3.262
+      },
+      {
+        "w": "völlig",
+        "s": 3.344,
+        "e": 3.75
+      },
+      {
+        "w": "verschiedene",
+        "s": 3.785,
+        "e": 4.296
+      },
+      {
+        "w": "Denkmäler",
+        "s": 4.342,
+        "e": 4.83
+      },
+      {
+        "w": "da.",
+        "s": 4.876,
+        "e": 5.259
+      },
+      {
+        "w": "Auf",
+        "s": 5.875,
+        "e": 6.002
+      },
+      {
+        "w": "der",
+        "s": 6.049,
+        "e": 6.13
+      },
+      {
+        "w": "russischen",
+        "s": 6.165,
+        "e": 6.56
+      },
+      {
+        "w": "Kola-Halbinsel",
+        "s": 6.629,
+        "e": 7.581
+      },
+      {
+        "w": "liegt",
+        "s": 7.755,
+        "e": 7.976
+      },
+      {
+        "w": "nur",
+        "s": 8.022,
+        "e": 8.127
+      },
+      {
+        "w": "noch",
+        "s": 8.15,
+        "e": 8.29
+      },
+      {
+        "w": "ein",
+        "s": 8.336,
+        "e": 8.44
+      },
+      {
+        "w": "einsamer,",
+        "s": 8.557,
+        "e": 9.137
+      },
+      {
+        "w": "verschraubter",
+        "s": 9.172,
+        "e": 9.787
+      },
+      {
+        "w": "Eisendeckel",
+        "s": 9.868,
+        "e": 10.414
+      },
+      {
+        "w": "im",
+        "s": 10.449,
+        "e": 10.507
+      },
+      {
+        "w": "Schutt.",
+        "s": 10.565,
+        "e": 10.995
+      },
+      {
+        "w": "In",
+        "s": 11.447,
+        "e": 11.622
+      },
+      {
+        "w": "Windischeschenbach",
+        "s": 11.691,
+        "e": 12.539
+      },
+      {
+        "w": "in",
+        "s": 12.597,
+        "e": 12.666
+      },
+      {
+        "w": "Bayern",
+        "s": 12.736,
+        "e": 13.038
+      },
+      {
+        "w": "dagegen",
+        "s": 13.073,
+        "e": 13.525
+      },
+      {
+        "w": "ragt",
+        "s": 13.769,
+        "e": 14.025
+      },
+      {
+        "w": "der",
+        "s": 14.048,
+        "e": 14.141
+      },
+      {
+        "w": "dreiundachtzig",
+        "s": 14.187,
+        "e": 14.965
+      },
+      {
+        "w": "Meter",
+        "s": 15.012,
+        "e": 15.244
+      },
+      {
+        "w": "hohe",
+        "s": 15.29,
+        "e": 15.476
+      },
+      {
+        "w": "Bohrturm",
+        "s": 15.546,
+        "e": 16.022
+      },
+      {
+        "w": "bis",
+        "s": 16.08,
+        "e": 16.219
+      },
+      {
+        "w": "heute",
+        "s": 16.335,
+        "e": 16.637
+      },
+      {
+        "w": "stolz",
+        "s": 16.683,
+        "e": 17.055
+      },
+      {
+        "w": "über",
+        "s": 17.101,
+        "e": 17.252
+      },
+      {
+        "w": "den",
+        "s": 17.275,
+        "e": 17.38
+      },
+      {
+        "w": "Bäumen",
+        "s": 17.438,
+        "e": 17.821
+      },
+      {
+        "w": "und",
+        "s": 18.1,
+        "e": 18.262
+      },
+      {
+        "w": "dient",
+        "s": 18.309,
+        "e": 18.495
+      },
+      {
+        "w": "als",
+        "s": 18.553,
+        "e": 18.669
+      },
+      {
+        "w": "Geozentrum",
+        "s": 18.75,
+        "e": 19.458
+      },
+      {
+        "w": "–",
+        "s": 19.632,
+        "e": 19.748
+      },
+      {
+        "w": "inklusive",
+        "s": 19.992,
+        "e": 20.654
+      },
+      {
+        "w": "eines",
+        "s": 20.7,
+        "e": 20.898
+      },
+      {
+        "w": "Schachts,",
+        "s": 20.944,
+        "e": 21.513
+      },
+      {
+        "w": "der",
+        "s": 21.629,
+        "e": 21.745
+      },
+      {
+        "w": "immer",
+        "s": 21.792,
+        "e": 21.978
+      },
+      {
+        "w": "noch",
+        "s": 22.012,
+        "e": 22.152
+      },
+      {
+        "w": "für",
+        "s": 22.198,
+        "e": 22.326
+      },
+      {
+        "w": "tiefe",
+        "s": 22.361,
+        "e": 22.709
+      },
+      {
+        "w": "Erdbebenmessungen",
+        "s": 22.79,
+        "e": 23.626
+      },
+      {
+        "w": "genutzt",
+        "s": 23.673,
+        "e": 24.021
+      },
+      {
+        "w": "wird.",
+        "s": 24.067,
+        "e": 24.532
+      }
+    ]
+  },
+  "v033": {
+    "text": "Vielleicht wird die Menschheit eines Tages mit neuartiger Plasma- oder Laserbohrtechnik tiefer in unseren eigenen Planeten vordringen. Bis dahin bleibt der Raum direkt unter deinen Füßen das am wenigsten erforschte Grenzgebiet der Erde – näher als dein nächster Supermarkt, und doch unerreichbarer als der Mond.",
+    "key": "1572840:1798097449550",
+    "words": [
+      {
+        "w": "Vielleicht",
+        "s": 0.045,
+        "e": 0.545
+      },
+      {
+        "w": "wird",
+        "s": 0.591,
+        "e": 0.707
+      },
+      {
+        "w": "die",
+        "s": 0.73,
+        "e": 0.8
+      },
+      {
+        "w": "Menschheit",
+        "s": 0.847,
+        "e": 1.218
+      },
+      {
+        "w": "eines",
+        "s": 1.287,
+        "e": 1.496
+      },
+      {
+        "w": "Tages",
+        "s": 1.555,
+        "e": 1.88
+      },
+      {
+        "w": "mit",
+        "s": 1.938,
+        "e": 2.065
+      },
+      {
+        "w": "neuartiger",
+        "s": 2.147,
+        "e": 2.727
+      },
+      {
+        "w": "Plasma-",
+        "s": 2.774,
+        "e": 3.284
+      },
+      {
+        "w": "oder",
+        "s": 3.308,
+        "e": 3.505
+      },
+      {
+        "w": "Laserbohrtechnik",
+        "s": 3.563,
+        "e": 4.469
+      },
+      {
+        "w": "tiefer",
+        "s": 4.585,
+        "e": 5.003
+      },
+      {
+        "w": "in",
+        "s": 5.038,
+        "e": 5.107
+      },
+      {
+        "w": "unseren",
+        "s": 5.165,
+        "e": 5.479
+      },
+      {
+        "w": "eigenen",
+        "s": 5.572,
+        "e": 5.92
+      },
+      {
+        "w": "Planeten",
+        "s": 5.966,
+        "e": 6.407
+      },
+      {
+        "w": "vordringen.",
+        "s": 6.454,
+        "e": 7.116
+      },
+      {
+        "w": "Bis",
+        "s": 7.452,
+        "e": 7.603
+      },
+      {
+        "w": "dahin",
+        "s": 7.65,
+        "e": 7.917
+      },
+      {
+        "w": "bleibt",
+        "s": 7.975,
+        "e": 8.184
+      },
+      {
+        "w": "der",
+        "s": 8.207,
+        "e": 8.3
+      },
+      {
+        "w": "Raum",
+        "s": 8.346,
+        "e": 8.532
+      },
+      {
+        "w": "direkt",
+        "s": 8.613,
+        "e": 9.008
+      },
+      {
+        "w": "unter",
+        "s": 9.078,
+        "e": 9.264
+      },
+      {
+        "w": "deinen",
+        "s": 9.298,
+        "e": 9.531
+      },
+      {
+        "w": "Füßen",
+        "s": 9.577,
+        "e": 9.972
+      },
+      {
+        "w": "das",
+        "s": 10.041,
+        "e": 10.181
+      },
+      {
+        "w": "am",
+        "s": 10.25,
+        "e": 10.355
+      },
+      {
+        "w": "wenigsten",
+        "s": 10.436,
+        "e": 10.935
+      },
+      {
+        "w": "erforschte",
+        "s": 11.005,
+        "e": 11.458
+      },
+      {
+        "w": "Grenzgebiet",
+        "s": 11.504,
+        "e": 12.05
+      },
+      {
+        "w": "der",
+        "s": 12.085,
+        "e": 12.178
+      },
+      {
+        "w": "Erde",
+        "s": 12.259,
+        "e": 12.514
+      },
+      {
+        "w": "–",
+        "s": 12.688,
+        "e": 12.816
+      },
+      {
+        "w": "näher",
+        "s": 13.153,
+        "e": 13.432
+      },
+      {
+        "w": "als",
+        "s": 13.501,
+        "e": 13.629
+      },
+      {
+        "w": "dein",
+        "s": 13.687,
+        "e": 13.815
+      },
+      {
+        "w": "nächster",
+        "s": 13.861,
+        "e": 14.186
+      },
+      {
+        "w": "Supermarkt,",
+        "s": 14.221,
+        "e": 14.941
+      },
+      {
+        "w": "und",
+        "s": 15.278,
+        "e": 15.405
+      },
+      {
+        "w": "doch",
+        "s": 15.44,
+        "e": 15.672
+      },
+      {
+        "w": "unerreichbarer",
+        "s": 15.823,
+        "e": 16.706
+      },
+      {
+        "w": "als",
+        "s": 16.775,
+        "e": 16.926
+      },
+      {
+        "w": "der",
+        "s": 16.973,
+        "e": 17.077
+      },
+      {
+        "w": "Mond.",
+        "s": 17.123,
+        "e": 17.832
+      }
+    ]
+  }
+}

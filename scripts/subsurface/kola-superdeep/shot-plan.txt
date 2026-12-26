@@ -1,0 +1,48 @@
+# Subsurface 01 · Why Russia Sealed the Deepest Hole on Earth — Micro-Shot Plan
+# Target v2 budget: B-roll 55-65% | Graphic 20-25% | Photo-card 15-20%
+# B = Pixabay B-roll clip | C = wk-chapter (counts as broll) | P = wk-photo-card (Commons)
+# G = sub-kola-gfx (custom US Imperial technical diagram) | M = geo-map (Natural Earth)
+# S = stat-callout (editorial big stat over B-roll) | K = compare-bars
+
+# COLD OPEN · Twelve Bolts in the Tundra (v001-v005)
+001 B:arctic-tundra M:kola-north P:kola-ruin-2020 P:kola-cap B:rusty-metal
+002 B:storm-monochrome P:kola-site-08 B:lava-night S:well-to-hell-1989
+003 B:abandoned-ruin B:dark-clouds B:granite-wall
+004 B:rock-tunnel G:depth-cutaway B:mountain-peaks B:ocean-deep
+005 P:apollo-lander S:moon-238k B:earth-space B:granite-quarry
+
+# CHAPTER 1 · America's Forgotten Race to the Mantle (v006-v014)
+006 C:ch1-mohole B:space-stars B:dark-clouds-2 B:industrial-dusk
+007 P:apollo-bootprint M:mohole-global B:granite-wall B:ocean-deep B:rock-gorge
+008 P:ocean-drill-ship S:mohole-11700 B:ocean-deep B:dark-storm B:industrial-dusk
+009 P:drill-core-pull B:granite-wall-2 B:gears-closeup
+010 S:mohole-1966 B:space-moon B:arctic-highland
+011 P:kola-tundra S:kola-1970 P:kola-site-01 B:drilling-rig
+012 B:excavation-site S:steel-weight B:gears-dark B:industrial-pipes
+013 B:factory-valve G:turbodrill B:machinery-dark B:drilling-rig-2
+014 B:granite-wall S:trip-18h P:kola-site-12 B:steel-tower
+
+# CHAPTER 2 · What They Actually Found Below (v015-v023)
+015 C:ch2-below B:granite-aerial B:misty-ridge
+016 P:seismograph-weston S:seismic-45mi B:granite-wall-3
+017 P:drill-core-boxes G:crust-surprise B:lava-glow B:granite-aerial-2
+018 B:rock-gorge-2 B:geothermal-pool B:geothermal-rock
+019 B:quarry-lake S:trapped-water B:geyser-plume B:lava-crater
+020 B:microscope-1 P:microfossils-dsdp S:fossils-2bn P:microfossils-cyano
+021 B:geothermal-fumarole S:deep-gases B:geothermal-steam-2 B:volcano-smoke
+022 B:lava-night S:temp-356f B:molten-flow
+023 B:lava-splash B:lava-fissure-2 S:record-40230 P:kola-site-03 B:bavaria-hills
+
+# CHAPTER 3 · The Western Rival That Hit Something Even Hotter (v024-v028)
+024 C:ch3-rival M:kola-to-bayern S:ktb-300m
+025 P:ktb-bohrturm P:ktb-tower-wide-1 B:bavaria-forest B:bavaria-hills
+026 B:rock-quarry-2 P:ktb-bohrkrone B:gears-dark B:excavator-rock-2
+027 B:microscope-lens G:vbs-compare B:drilling-rig-3 B:industrial-dusk
+028 P:ktb-blv-vb P:ktb-blv-hb K:temp-compare B:volcano-erupt B:molten-flow-2
+
+# CHAPTER 4 · The Hoax—and the Humbling Reality (v029-v033)
+029 C:ch4-hoax B:abandoned-factory P:kola-site-02 P:kola-site-25 B:arctic-glacier
+030 B:storm-monochrome S:hoax-1972 B:storm-rays B:dark-storm-2
+031 B:earth-orbit B:apple-rain G:earth-apple
+032 S:radius-3959 B:earth-rotate B:space-moon
+033 B:lava-splash-2 B:laser-cut B:plasma-arc B:earth-orbit-2

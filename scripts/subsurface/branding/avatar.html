@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Subsurface · Avatar (800×800)</title>
+<style>
+  @font-face { font-family:'Montserrat'; font-weight:100 900; font-display:block; src:url('../../../fonts/montserrat/Montserrat-VF.ttf') format('truetype'); }
+  @font-face { font-family:'JetBrains Mono'; font-weight:700; font-display:block; src:url('../../../fonts/impossible-hour/jetbrains-mono-latin-700-normal.woff2') format('woff2'); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { width:800px; height:800px; overflow:hidden; background:#06090f; }
+
+  .canvas {
+    position:relative; width:800px; height:800px; overflow:hidden;
+    background:radial-gradient(circle at 50% 34%, #102033 0%, #09111c 48%, #05080d 100%);
+    display:flex; align-items:center; justify-content:center;
+  }
+
+  .art { position:absolute; inset:0; width:800px; height:800px; pointer-events:none; }
+
+  /* Minimalist geometric "S" emblem split by the surface horizon line */
+  .lockup {
+    position:relative; z-index:4;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+  }
+
+  .mark-wrap {
+    position:relative;
+    width:460px; height:420px;
+    display:flex; align-items:center; justify-content:center;
+  }
+
+  .letter {
+    font-family:'Montserrat', sans-serif;
+    font-weight:900;
+    font-size:380px;
+    line-height:0.85;
+    letter-spacing:-0.04em;
+    color:#f5f8fc;
+    text-shadow:0 18px 42px rgba(0, 0, 0, 0.78);
+    transform:translateY(-8px);
+  }
+
+  /* Crisp cyan surface horizon line slicing across the center */
+  .surface-cut {
+    position:absolute;
+    left:-70px; right:-70px; top:51%;
+    height:9px;
+    background:linear-gradient(90deg, transparent 0%, #38bdf8 18%, #e0f2fe 50%, #38bdf8 82%, transparent 100%);
+    box-shadow:0 0 26px rgba(56, 189, 248, 0.72), 0 0 8px rgba(224, 242, 254, 0.85);
+    border-radius:6px;
+  }
+
+  .sub {
+    margin-top:16px;
+    font-family:'JetBrains Mono', monospace;
+    font-weight:700;
+    font-size:44px;
+    line-height:1;
+    letter-spacing:0.24em;
+    padding-left:0.24em;
+    color:#7dd3fc;
+    text-transform:uppercase;
+    text-shadow:0 6px 20px rgba(0, 0, 0, 0.9);
+  }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <svg class="art" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="belowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#04070c" stop-opacity="0.10"/>
+        <stop offset="100%" stop-color="#020408" stop-opacity="0.88"/>
+      </linearGradient>
+      <linearGradient id="ringCyan" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.82"/>
+        <stop offset="52%" stop-color="#38bdf8" stop-opacity="0.95"/>
+        <stop offset="100%" stop-color="#0c4a6e" stop-opacity="0.72"/>
+      </linearGradient>
+      <linearGradient id="beam" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
+        <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Deeper tone below the 52% surface horizon -->
+    <rect x="0" y="416" width="800" height="384" fill="url(#belowGrad)"/>
+
+    <!-- Subtle downward sonar cone from surface -->
+    <polygon points="340,416 460,416 620,800 180,800" fill="url(#beam)"/>
+
+    <!-- Minimal depth elevation lines below surface -->
+    <g stroke="#38bdf8" stroke-opacity="0.14" stroke-width="1.5">
+      <line x1="120" y1="500" x2="680" y2="500"/>
+      <line x1="150" y1="575" x2="650" y2="575"/>
+      <line x1="190" y1="650" x2="610" y2="650"/>
+    </g>
+
+    <!-- Crisp circular border safe for YouTube circle crop -->
+    <circle cx="400" cy="400" r="352" fill="none" stroke="url(#ringCyan)" stroke-width="8"/>
+    <circle cx="400" cy="400" r="326" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="6 14"/>
+
+    <!-- Top & bottom vertical depth axis marks -->
+    <g stroke="#7dd3fc" stroke-width="5" stroke-linecap="round">
+      <line x1="400" y1="32" x2="400" y2="64"/>
+      <line x1="400" y1="736" x2="400" y2="768"/>
+    </g>
+    <!-- Downward depth chevron at bottom -->
+    <polyline points="384,704 400,722 416,704" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+
+  <div class="lockup">
+    <div class="mark-wrap">
+      <div class="letter">S</div>
+      <div class="surface-cut"></div>
+    </div>
+    <div class="sub">SUBSURFACE</div>
+  </div>
+</div>
+</body>
+</html>
