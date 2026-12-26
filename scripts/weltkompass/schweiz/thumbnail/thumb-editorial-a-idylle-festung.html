@@ -59,19 +59,19 @@
     display: block;
   }
 
-  /* Left half: Grindelwald chalets, green meadow & Wetterhorn under crisp blue sky */
+  /* Left half: Grindelwald chalets, green meadow & Wetterhorn (lowered slightly so full chalet sits cleanly below top headline) */
   .photo-left {
-    object-position: 36% 42%;
-    transform: scale(1.06) translateY(-34px);
-    transform-origin: 40% 42%;
+    object-position: 36% 46%;
+    transform: scale(1.06) translateY(16px);
+    transform-origin: 40% 50%;
     filter: contrast(1.06) saturate(1.10) brightness(1.01);
   }
 
-  /* Right half: Massive Swiss Gotthard armored fortress showing bunker wall + armored casemate */
+  /* Right half: Massive Swiss Gotthard armored fortress showing full bunker mass below top headline */
   .photo-right {
-    object-position: 74% 44%;
-    transform: scale(1.10) translateY(-20px);
-    transform-origin: 65% 45%;
+    object-position: 74% 38%;
+    transform: scale(1.08) translateY(24px);
+    transform-origin: 65% 50%;
     filter: contrast(1.18) saturate(0.42) brightness(0.95);
   }
 
@@ -80,7 +80,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(180deg, rgba(22, 38, 56, 0.14) 0%, rgba(12, 20, 30, 0.24) 100%);
+    background: linear-gradient(180deg, rgba(18, 32, 48, 0.22) 0%, rgba(12, 20, 30, 0.16) 100%);
     pointer-events: none;
   }
 
@@ -97,51 +97,42 @@
     z-index: 20;
   }
 
-  /* Smooth dark semi-transparent gradient along lower third */
-  .lower-scrim {
+  /* Smooth dark gradient along upper third so top headline pops effortlessly over bright sky & mountain */
+  .upper-scrim {
     position: absolute;
+    top: 0;
     left: 0;
     right: 0;
-    bottom: 0;
-    height: 350px;
+    height: 290px;
     background: linear-gradient(
       180deg,
-      rgba(8, 12, 18, 0) 0%,
-      rgba(8, 12, 18, 0.34) 30%,
-      rgba(8, 12, 18, 0.80) 68%,
-      rgba(8, 12, 18, 0.94) 100%
+      rgba(8, 12, 18, 0.88) 0%,
+      rgba(8, 12, 18, 0.68) 42%,
+      rgba(8, 12, 18, 0.24) 76%,
+      rgba(8, 12, 18, 0) 100%
     );
     z-index: 15;
     pointer-events: none;
   }
 
-  /* Top-left clean editorial red badge */
-  .kicker {
+  /* Subtle bottom-left scrim only under red kicker badge, keeping bottom-right 100% clear for YouTube 13:32 badge */
+  .bottom-left-scrim {
     position: absolute;
-    top: 28px;
-    left: 30px;
-    z-index: 30;
-    display: inline-flex;
-    align-items: center;
-    padding: 9px 18px 8px;
-    background: #D32F2F;
-    color: #ffffff;
-    font-family: "Barlow Condensed", Impact, sans-serif;
-    font-weight: 700;
-    font-size: 32px;
-    line-height: 1;
-    letter-spacing: 0.085em;
-    text-transform: uppercase;
-    border-radius: 3px;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.42), 0 1px 3px rgba(0, 0, 0, 0.55);
+    left: 0;
+    bottom: 0;
+    width: 520px;
+    height: 150px;
+    background: radial-gradient(ellipse at 20% 90%, rgba(8, 12, 18, 0.65) 0%, rgba(8, 12, 18, 0) 72%);
+    z-index: 15;
+    pointer-events: none;
   }
 
-  /* Main headline lifted 10% (72px) above bottom edge to keep bottom-right clear for 13:32 duration badge */
+  /* Main headline placed cleanly in top third — leaves entire bottom-right (YouTube 13:32 badge) and lower subjects 100% unobstructed */
   .headline-bar {
     position: absolute;
     left: 0;
     right: 0;
-    bottom: 72px;
+    top: 32px;
     z-index: 30;
     display: grid;
     grid-template-columns: 640px 640px;
@@ -165,24 +156,24 @@
     color: #ffffff;
     padding-right: 26px;
     text-shadow:
-      0 10px 28px rgba(0, 0, 0, 0.74),
-      0 3px 8px rgba(0, 0, 0, 0.90);
+      0 8px 26px rgba(0, 0, 0, 0.80),
+      0 3px 8px rgba(0, 0, 0, 0.94);
   }
 
   .word-right {
     color: #FFC107;
-    padding-left: 32px;
+    padding-left: 30px;
     padding-right: 16px;
     text-shadow:
-      0 10px 28px rgba(0, 0, 0, 0.80),
-      0 3px 8px rgba(0, 0, 0, 0.92);
+      0 8px 26px rgba(0, 0, 0, 0.84),
+      0 3px 8px rgba(0, 0, 0, 0.95);
   }
 
   /* Neat small dark box with yellow "vs." centered squarely on the 3px divider */
   .vs-badge {
     position: absolute;
     left: 50%;
-    bottom: 108px;
+    top: 72px;
     transform: translateX(-50%);
     z-index: 35;
     display: flex;
@@ -202,6 +193,27 @@
     letter-spacing: 0.04em;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.68);
   }
+
+  /* Bottom-left clean editorial red badge (far from YouTube's bottom-right 13:32 duration badge) */
+  .kicker {
+    position: absolute;
+    bottom: 28px;
+    left: 30px;
+    z-index: 30;
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 20px 9px;
+    background: #D32F2F;
+    color: #ffffff;
+    font-family: "Barlow Condensed", Impact, sans-serif;
+    font-weight: 700;
+    font-size: 34px;
+    line-height: 1;
+    letter-spacing: 0.085em;
+    text-transform: uppercase;
+    border-radius: 3px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.55), 0 1px 3px rgba(0, 0, 0, 0.65);
+  }
 </style>
 <main class="thumb">
   <section class="panel panel-left">
@@ -212,14 +224,15 @@
   </section>
 
   <div class="divider" aria-hidden="true"></div>
-  <div class="lower-scrim" aria-hidden="true"></div>
-
-  <div class="kicker">360.000 BUNKER</div>
+  <div class="upper-scrim" aria-hidden="true"></div>
+  <div class="bottom-left-scrim" aria-hidden="true"></div>
 
   <div class="headline-bar">
     <h1 class="word word-left">IDYLLE</h1>
     <h1 class="word word-right">FESTUNG</h1>
   </div>
   <div class="vs-badge">vs.</div>
+
+  <div class="kicker">360.000 BUNKER</div>
 </main>
 </html>

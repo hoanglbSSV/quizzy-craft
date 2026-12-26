@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "editorial-kit-demo",
+  "title": "Demo 3 module editorial dùng chung – compare-bars, timeline-band, stat-callout",
+  "channelId": "weltkompass",
+  "styleVersion": "v2",
+  "language": "de-DE",
+  "format": "landscape",
+  "fps": 30,
+  "notes": "Demo kiểm chứng 3 module trung lập kênh mới trong documentary/graphics/: compare-bars, timeline-band và stat-callout (gồm thử nghiệm themeOverrides cho kênh mới).",
+  "assets": {},
+  "sources": {
+    "pol": { "title": "Poliisi Finland / BfS", "url": "https://poliisi.fi/" }
+  },
+  "voice": [
+    {
+      "id": "v01",
+      "file": "audio/documentary/geo-map-demo/e01.wav",
+      "status": "planned",
+      "estimatedSeconds": 5.5,
+      "text": "Im Vergleich zur deutschen Pauschalstrafe steigt das finnische Tagessatz-Bußgeld direkt mit dem Einkommen."
+    },
+    {
+      "id": "v02",
+      "file": "audio/documentary/geo-map-demo/e02.wav",
+      "status": "planned",
+      "estimatedSeconds": 5.5,
+      "text": "Von der Unabhängigkeit über den Winterkrieg bis zum historischen NATO-Beitritt im Jahr 2023."
+    },
+    {
+      "id": "v03",
+      "file": "audio/documentary/geo-map-demo/e03.wav",
+      "status": "planned",
+      "estimatedSeconds": 5.5,
+      "text": "Fast jeder zweite Einwohner besitzt statistisch gesehen eine eigene Sauna."
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "cue": "v01",
+      "kind": "graphic",
+      "graphic": "compare-bars",
+      "params": {
+        "theme": "atlas-editorial",
+        "orientation": "horizontal",
+        "kicker": "VERKEHRSRECHT · EUROPA-VERGLEICH",
+        "title": "Ein Blitzer, drei Systeme",
+        "subtitle": "Höchststrafen für schwere Geschwindigkeitsüberschreitungen (Richtwerte / Rekordfälle)",
+        "unit": "€",
+        "max": 130000,
+        "note": "Quellen: ADAC · Bundesamt für Straßen ASTRA · Poliisi Finland (Päiväsakko 2023)",
+        "items": [
+          { "label": "Deutschland", "sub": "Fester Bußgeldkatalog (innerorts +31 km/h)", "value": 260, "at": "s+0.3", "countDuration": 0.7 },
+          { "label": "Österreich", "sub": "Verwaltungsstrafe bis Höchstgrenze", "value": 5000, "at": "s+0.7", "countDuration": 0.7 },
+          { "label": "Schweiz", "sub": "Einkommensabhängige Tagessätze (Raserdelikt)", "value": 45000, "at": "s+1.1", "countDuration": 0.8 },
+          { "label": "Finnland (Rekord 2023)", "sub": "14 Netto-Tagessätze (Päiväsakko-System)", "value": 121000, "highlight": true, "at": "s+1.5", "countDuration": 0.9 }
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "cue": "v02",
+      "kind": "graphic",
+      "graphic": "timeline-band",
+      "params": {
+        "theme": "field-journal",
+        "orientation": "horizontal",
+        "kicker": "ZEITACHSE · NORDEUROPA",
+        "title": "Ein Jahrhundert zwischen Ost und West",
+        "subtitle": "Vier historische Wendepunkte der finnischen Sicherheitsarchitektur",
+        "note": "Quelle: Finnisches Außenministerium · NATO-Archiv",
+        "items": [
+          { "year": "1917", "title": "Unabhängigkeit", "detail": "Loslösung vom Russischen Reich am 6. Dezember.", "at": "s+0.35" },
+          { "year": "1939", "title": "Winterkrieg", "detail": "105 Tage Abwehrkampf bei −40 °C an der Ostgrenze.", "at": "s+0.95" },
+          { "year": "1995", "title": "EU-Beitritt", "detail": "Politische und wirtschaftliche Integration in Europa.", "at": "s+1.55" },
+          { "year": "2023", "title": "NATO-Mitglied", "detail": "Ende der jahrzehntelangen Bündnisfreiheit am 4. April.", "highlight": true, "at": "s+2.15" }
+        ]
+      }
+    },
+    {
+      "id": "s03",
+      "cue": "v03",
+      "kind": "graphic",
+      "graphic": "stat-callout",
+      "params": {
+        "theme": "archival-dark",
+        "themeOverrides": {
+          "bg": "#161718",
+          "accent": "#F05A24",
+          "ink": "#F2EDE4"
+        },
+        "kicker": "GESELLSCHAFT · KENNZAHLEN (CUSTOM THEME OVERRIDE)",
+        "title": "Saunadichte im Landesvergleich",
+        "note": "Quelle: Statistics Finland · UNESCO-Kulturerbe (seit 2020)",
+        "stats": [
+          {
+            "value": "3,3",
+            "unit": "Mio.",
+            "countTo": 3.3,
+            "decimals": 1,
+            "label": "Registrierte Saunen in Finnland",
+            "detail": "In nahezu jedem Mehrfamilienhaus, jeder Hütte und selbst im Parlamentsgebäude.",
+            "bar": 0.6,
+            "barLabel": "≈ 0,6 Saunen pro Einwohner",
+            "highlight": true,
+            "at": "s+0.25",
+            "countDuration": 0.85
+          },
+          {
+            "value": "5,5",
+            "unit": "Mio.",
+            "countTo": 5.5,
+            "decimals": 1,
+            "label": "Einwohner insgesamt",
+            "detail": "Mehr Saunen als zugelassene Pkw auf finnischen Straßen.",
+            "highlight": false,
+            "at": "s+0.95",
+            "countDuration": 0.85
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "geo-map-finnland-16x9",
+  "title": "Demo geo-map v2 – Finnland (atlas-editorial, 16:9)",
+  "channelId": "weltkompass",
+  "styleVersion": "v2",
+  "language": "de-DE",
+  "format": "landscape",
+  "fps": 30,
+  "notes": "Demo bản đồ in châu Âu (atlas-editorial) dùng documentary/graphics/geo-map.mjs + design-tokens.mjs.",
+  "assets": {},
+  "sources": {
+    "raja": { "title": "Finnische Grenzbehörde (Raja)", "url": "https://raja.fi/" }
+  },
+  "voice": [
+    {
+      "id": "v01",
+      "file": "audio/documentary/geo-map-demo/v01.wav",
+      "status": "planned",
+      "estimatedSeconds": 7.5,
+      "text": "Im hohen Norden Europas teilt Finnland eine eintausenddreihundertvierzig Kilometer lange Ostgrenze mit Russland."
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "cue": "v01",
+      "kind": "graphic",
+      "graphic": "geo-map",
+      "sourceIds": ["raja"],
+      "params": {
+        "theme": "atlas-editorial",
+        "detail": "50m",
+        "projection": "mercator",
+        "bounds": [[8, 56.5], [40, 71.2]],
+        "kicker": "GEOGRAFIE · NORDEUROPA",
+        "title": "1.340 Kilometer\nOstgrenze",
+        "subtitle": "Direkte Landgrenze im Nordosten der EU",
+        "note": "Natural Earth 1:50m · Finnische Grenzbehörde (Raja)",
+        "scaleBar": true,
+        "compass": true,
+        "frameTicks": true,
+        "highlights": [
+          { "iso": "RU", "role": "context", "color": "#D7CFC0", "label": "Russland", "labelCoords": [36.2, 62.3], "immediate": true },
+          { "iso": "SE", "role": "context", "color": "#EAE4D8", "label": "Schweden", "labelCoords": [15.4, 62.4], "immediate": true },
+          { "iso": "NO", "role": "context", "color": "#EAE4D8", "immediate": true },
+          { "iso": "EE", "role": "context", "color": "#EAE4D8", "label": "Estland", "labelCoords": [26.3, 58.3], "immediate": true },
+          { "iso": "FI", "color": "#F2541B", "stroke": "#161B1E", "strokeWidth": 1.6, "opacity": 0.88, "emphasis": true, "label": "Finnland", "labelCoords": [25.6, 63.6], "labelColor": "#161B1E", "labelSize": 19, "at": "s+0.2" }
+        ],
+        "borderLines": [
+          { "between": ["FI", "RU"], "color": "#161B1E", "width": 4.2, "at": "s+0.8", "duration": 1.5, "label": "1.340 km", "labelCoords": [32.3, 64.9] }
+        ],
+        "routes": [
+          { "from": [24.9384, 60.1699], "to": [24.7536, 59.437], "color": "#161B1E", "width": 2.4, "dashed": true, "icon": "ship", "at": "s+2.2", "duration": 1.4 }
+        ],
+        "pins": [
+          { "coords": [24.9384, 60.1699], "name": "Helsinki", "sub": "60°10'N · HAUPTSTADT", "primary": true, "dir": "tl", "at": "s+0.8" },
+          { "coords": [25.7294, 66.5039], "name": "Rovaniemi", "sub": "66°30'N · POLARKREIS", "primary": false, "dir": "tl", "at": "s+1.4" },
+          { "coords": [24.7536, 59.437], "name": "Tallinn", "sub": "80 KM · FÄHRE", "primary": false, "dir": "br", "at": "s+2.4" }
+        ],
+        "stats": [
+          { "head": "1.340 km", "sub": "Längste NATO-Landgrenze zu Russland", "at": "s+0.9", "countTo": 1340, "countDuration": 1.1, "countPost": " km" },
+          { "head": "< 6 Std.", "sub": "Tageslicht im Dezember in Helsinki", "color": "#161B1E", "at": "s+2.0" },
+          { "head": "Rang 1", "sub": "World Happiness Report (seit 2018)", "color": "#161B1E", "at": "s+3.0" }
+        ],
+        "camera": [
+          { "bounds": [[6, 55.5], [42, 72.0]], "zoom": 1.0 },
+          { "at": "s+0.7", "duration": 5.6, "bounds": [[17, 58.2], [35.5, 70.3]], "zoom": 1.0 }
+        ]
+      }
+    }
+  ]
+}

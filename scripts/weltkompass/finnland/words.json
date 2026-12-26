@@ -1,0 +1,8544 @@
+{
+  "v001": {
+    "text": "Stell dir einen ganz normalen Dezembernachmittag in Helsinki vor. Es ist erst drei Uhr nachmittags, aber der Himmel ist schon tiefschwarz. Das Thermometer zeigt minus fünfzehn Grad, der Wind pfeift von der Ostsee durch die Straßen. Doch was kaum ein Besucher ahnt: Direkt unter seinen Füßen liegt eine zweite, völlig unsichtbare Stadt.",
+    "key": "1915130:1797931592701",
+    "words": [
+      {
+        "w": "Stell",
+        "s": 0.0,
+        "e": 0.302
+      },
+      {
+        "w": "dir",
+        "s": 0.337,
+        "e": 0.441
+      },
+      {
+        "w": "einen",
+        "s": 0.499,
+        "e": 0.708
+      },
+      {
+        "w": "ganz",
+        "s": 0.789,
+        "e": 1.091
+      },
+      {
+        "w": "normalen",
+        "s": 1.149,
+        "e": 1.602
+      },
+      {
+        "w": "Dezembernachmittag",
+        "s": 1.649,
+        "e": 2.601
+      },
+      {
+        "w": "in",
+        "s": 2.647,
+        "e": 2.694
+      },
+      {
+        "w": "Helsinki",
+        "s": 2.752,
+        "e": 3.181
+      },
+      {
+        "w": "vor.",
+        "s": 3.251,
+        "e": 3.738
+      },
+      {
+        "w": "Es",
+        "s": 4.017,
+        "e": 4.156
+      },
+      {
+        "w": "ist",
+        "s": 4.214,
+        "e": 4.319
+      },
+      {
+        "w": "erst",
+        "s": 4.389,
+        "e": 4.516
+      },
+      {
+        "w": "drei",
+        "s": 4.54,
+        "e": 4.783
+      },
+      {
+        "w": "Uhr",
+        "s": 4.865,
+        "e": 4.957
+      },
+      {
+        "w": "nachmittags,",
+        "s": 5.004,
+        "e": 5.921
+      },
+      {
+        "w": "aber",
+        "s": 6.13,
+        "e": 6.362
+      },
+      {
+        "w": "der",
+        "s": 6.397,
+        "e": 6.478
+      },
+      {
+        "w": "Himmel",
+        "s": 6.525,
+        "e": 6.85
+      },
+      {
+        "w": "ist",
+        "s": 6.943,
+        "e": 7.082
+      },
+      {
+        "w": "schon",
+        "s": 7.117,
+        "e": 7.291
+      },
+      {
+        "w": "tiefschwarz.",
+        "s": 7.361,
+        "e": 8.324
+      },
+      {
+        "w": "Das",
+        "s": 8.847,
+        "e": 8.998
+      },
+      {
+        "w": "Thermometer",
+        "s": 9.044,
+        "e": 9.636
+      },
+      {
+        "w": "zeigt",
+        "s": 9.718,
+        "e": 9.985
+      },
+      {
+        "w": "minus",
+        "s": 10.043,
+        "e": 10.344
+      },
+      {
+        "w": "fünfzehn",
+        "s": 10.414,
+        "e": 10.855
+      },
+      {
+        "w": "Grad,",
+        "s": 10.913,
+        "e": 11.575
+      },
+      {
+        "w": "der",
+        "s": 11.784,
+        "e": 11.912
+      },
+      {
+        "w": "Wind",
+        "s": 11.958,
+        "e": 12.167
+      },
+      {
+        "w": "pfeift",
+        "s": 12.237,
+        "e": 12.597
+      },
+      {
+        "w": "von",
+        "s": 12.643,
+        "e": 12.748
+      },
+      {
+        "w": "der",
+        "s": 12.783,
+        "e": 12.864
+      },
+      {
+        "w": "Ostsee",
+        "s": 12.922,
+        "e": 13.293
+      },
+      {
+        "w": "durch",
+        "s": 13.328,
+        "e": 13.468
+      },
+      {
+        "w": "die",
+        "s": 13.502,
+        "e": 13.572
+      },
+      {
+        "w": "Straßen.",
+        "s": 13.607,
+        "e": 14.327
+      },
+      {
+        "w": "Doch",
+        "s": 14.722,
+        "e": 14.896
+      },
+      {
+        "w": "was",
+        "s": 14.919,
+        "e": 15.047
+      },
+      {
+        "w": "kaum",
+        "s": 15.128,
+        "e": 15.36
+      },
+      {
+        "w": "ein",
+        "s": 15.441,
+        "e": 15.523
+      },
+      {
+        "w": "Besucher",
+        "s": 15.569,
+        "e": 16.01
+      },
+      {
+        "w": "ahnt:",
+        "s": 16.126,
+        "e": 16.719
+      },
+      {
+        "w": "Direkt",
+        "s": 16.997,
+        "e": 17.462
+      },
+      {
+        "w": "unter",
+        "s": 17.52,
+        "e": 17.717
+      },
+      {
+        "w": "seinen",
+        "s": 17.752,
+        "e": 17.984
+      },
+      {
+        "w": "Füßen",
+        "s": 18.054,
+        "e": 18.483
+      },
+      {
+        "w": "liegt",
+        "s": 18.565,
+        "e": 18.773
+      },
+      {
+        "w": "eine",
+        "s": 18.82,
+        "e": 18.971
+      },
+      {
+        "w": "zweite,",
+        "s": 19.041,
+        "e": 19.691
+      },
+      {
+        "w": "völlig",
+        "s": 19.865,
+        "e": 20.306
+      },
+      {
+        "w": "unsichtbare",
+        "s": 20.422,
+        "e": 21.061
+      },
+      {
+        "w": "Stadt.",
+        "s": 21.107,
+        "e": 21.618
+      }
+    ]
+  },
+  "v002": {
+    "text": "Tief in den massiven Granitfels gegraben erstrecken sich mehr als dreihundert Kilometer Tunnel. Darin verstecken sich ein komplettes Schwimmbad, Eisstadien, Einkaufszentren – und gigantische Schutzräume mit Platz für rund neunhunderttausend Menschen. Das ist deutlich mehr, als in ganz Helsinki überhaupt leben.",
+    "key": "1647708:1797931592705",
+    "words": [
+      {
+        "w": "Tief",
+        "s": 0.045,
+        "e": 0.428
+      },
+      {
+        "w": "in",
+        "s": 0.497,
+        "e": 0.567
+      },
+      {
+        "w": "den",
+        "s": 0.602,
+        "e": 0.718
+      },
+      {
+        "w": "massiven",
+        "s": 0.764,
+        "e": 1.229
+      },
+      {
+        "w": "Granitfels",
+        "s": 1.275,
+        "e": 1.879
+      },
+      {
+        "w": "gegraben",
+        "s": 1.925,
+        "e": 2.436
+      },
+      {
+        "w": "erstrecken",
+        "s": 2.483,
+        "e": 2.936
+      },
+      {
+        "w": "sich",
+        "s": 2.97,
+        "e": 3.121
+      },
+      {
+        "w": "mehr",
+        "s": 3.237,
+        "e": 3.493
+      },
+      {
+        "w": "als",
+        "s": 3.551,
+        "e": 3.702
+      },
+      {
+        "w": "dreihundert",
+        "s": 3.771,
+        "e": 4.41
+      },
+      {
+        "w": "Kilometer",
+        "s": 4.456,
+        "e": 4.944
+      },
+      {
+        "w": "Tunnel.",
+        "s": 4.99,
+        "e": 5.536
+      },
+      {
+        "w": "Darin",
+        "s": 5.931,
+        "e": 6.268
+      },
+      {
+        "w": "verstecken",
+        "s": 6.326,
+        "e": 6.744
+      },
+      {
+        "w": "sich",
+        "s": 6.779,
+        "e": 6.918
+      },
+      {
+        "w": "ein",
+        "s": 6.965,
+        "e": 7.046
+      },
+      {
+        "w": "komplettes",
+        "s": 7.104,
+        "e": 7.592
+      },
+      {
+        "w": "Schwimmbad,",
+        "s": 7.638,
+        "e": 8.427
+      },
+      {
+        "w": "Eisstadien,",
+        "s": 8.578,
+        "e": 9.484
+      },
+      {
+        "w": "Einkaufszentren",
+        "s": 9.6,
+        "e": 10.471
+      },
+      {
+        "w": "–",
+        "s": 10.68,
+        "e": 10.703
+      },
+      {
+        "w": "und",
+        "s": 10.877,
+        "e": 11.063
+      },
+      {
+        "w": "gigantische",
+        "s": 11.133,
+        "e": 11.829
+      },
+      {
+        "w": "Schutzräume",
+        "s": 11.887,
+        "e": 12.526
+      },
+      {
+        "w": "mit",
+        "s": 12.572,
+        "e": 12.7
+      },
+      {
+        "w": "Platz",
+        "s": 12.735,
+        "e": 13.025
+      },
+      {
+        "w": "für",
+        "s": 13.083,
+        "e": 13.222
+      },
+      {
+        "w": "rund",
+        "s": 13.246,
+        "e": 13.42
+      },
+      {
+        "w": "neunhunderttausend",
+        "s": 13.571,
+        "e": 14.43
+      },
+      {
+        "w": "Menschen.",
+        "s": 14.476,
+        "e": 15.01
+      },
+      {
+        "w": "Das",
+        "s": 15.405,
+        "e": 15.556
+      },
+      {
+        "w": "ist",
+        "s": 15.614,
+        "e": 15.73
+      },
+      {
+        "w": "deutlich",
+        "s": 15.765,
+        "e": 16.113
+      },
+      {
+        "w": "mehr,",
+        "s": 16.171,
+        "e": 16.543
+      },
+      {
+        "w": "als",
+        "s": 16.659,
+        "e": 16.787
+      },
+      {
+        "w": "in",
+        "s": 16.833,
+        "e": 16.891
+      },
+      {
+        "w": "ganz",
+        "s": 16.961,
+        "e": 17.216
+      },
+      {
+        "w": "Helsinki",
+        "s": 17.274,
+        "e": 17.669
+      },
+      {
+        "w": "überhaupt",
+        "s": 17.715,
+        "e": 18.064
+      },
+      {
+        "w": "leben.",
+        "s": 18.122,
+        "e": 18.586
+      }
+    ]
+  },
+  "v003": {
+    "text": "Nach jeder normalen Logik müsste das Leben hier ziemlich trostlos sein. Im Winter kaum sechs Stunden Tageslicht, monatelang Schnee, schweigsame Menschen an der Bushaltestelle – und im Osten eine über tausenddreihundert Kilometer lange Grenze zu Russland. Trotzdem steht ausgerechnet Finnland seit Jahren ununterbrochen auf Platz eins der glücklichsten Länder der Welt.",
+    "key": "1923156:1797931592708",
+    "words": [
+      {
+        "w": "Nach",
+        "s": 0.045,
+        "e": 0.242
+      },
+      {
+        "w": "jeder",
+        "s": 0.324,
+        "e": 0.567
+      },
+      {
+        "w": "normalen",
+        "s": 0.602,
+        "e": 1.02
+      },
+      {
+        "w": "Logik",
+        "s": 1.078,
+        "e": 1.473
+      },
+      {
+        "w": "müsste",
+        "s": 1.566,
+        "e": 1.81
+      },
+      {
+        "w": "das",
+        "s": 1.856,
+        "e": 1.972
+      },
+      {
+        "w": "Leben",
+        "s": 2.042,
+        "e": 2.274
+      },
+      {
+        "w": "hier",
+        "s": 2.309,
+        "e": 2.472
+      },
+      {
+        "w": "ziemlich",
+        "s": 2.553,
+        "e": 2.994
+      },
+      {
+        "w": "trostlos",
+        "s": 3.052,
+        "e": 3.563
+      },
+      {
+        "w": "sein.",
+        "s": 3.598,
+        "e": 4.016
+      },
+      {
+        "w": "Im",
+        "s": 4.353,
+        "e": 4.492
+      },
+      {
+        "w": "Winter",
+        "s": 4.538,
+        "e": 4.817
+      },
+      {
+        "w": "kaum",
+        "s": 4.887,
+        "e": 5.154
+      },
+      {
+        "w": "sechs",
+        "s": 5.223,
+        "e": 5.444
+      },
+      {
+        "w": "Stunden",
+        "s": 5.467,
+        "e": 5.815
+      },
+      {
+        "w": "Tageslicht,",
+        "s": 5.862,
+        "e": 6.686
+      },
+      {
+        "w": "monatelang",
+        "s": 6.802,
+        "e": 7.383
+      },
+      {
+        "w": "Schnee,",
+        "s": 7.429,
+        "e": 7.94
+      },
+      {
+        "w": "schweigsame",
+        "s": 8.114,
+        "e": 8.671
+      },
+      {
+        "w": "Menschen",
+        "s": 8.718,
+        "e": 9.008
+      },
+      {
+        "w": "an",
+        "s": 9.055,
+        "e": 9.113
+      },
+      {
+        "w": "der",
+        "s": 9.147,
+        "e": 9.229
+      },
+      {
+        "w": "Bushaltestelle",
+        "s": 9.264,
+        "e": 10.03
+      },
+      {
+        "w": "–",
+        "s": 10.158,
+        "e": 10.181
+      },
+      {
+        "w": "und",
+        "s": 10.517,
+        "e": 10.738
+      },
+      {
+        "w": "im",
+        "s": 10.808,
+        "e": 10.924
+      },
+      {
+        "w": "Osten",
+        "s": 10.993,
+        "e": 11.377
+      },
+      {
+        "w": "eine",
+        "s": 11.469,
+        "e": 11.644
+      },
+      {
+        "w": "über",
+        "s": 11.713,
+        "e": 11.957
+      },
+      {
+        "w": "tausenddreihundert",
+        "s": 12.027,
+        "e": 12.909
+      },
+      {
+        "w": "Kilometer",
+        "s": 12.956,
+        "e": 13.432
+      },
+      {
+        "w": "lange",
+        "s": 13.466,
+        "e": 13.652
+      },
+      {
+        "w": "Grenze",
+        "s": 13.699,
+        "e": 14.035
+      },
+      {
+        "w": "zu",
+        "s": 14.093,
+        "e": 14.186
+      },
+      {
+        "w": "Russland.",
+        "s": 14.244,
+        "e": 14.813
+      },
+      {
+        "w": "Trotzdem",
+        "s": 15.15,
+        "e": 15.707
+      },
+      {
+        "w": "steht",
+        "s": 15.777,
+        "e": 15.997
+      },
+      {
+        "w": "ausgerechnet",
+        "s": 16.09,
+        "e": 16.752
+      },
+      {
+        "w": "Finnland",
+        "s": 16.821,
+        "e": 17.274
+      },
+      {
+        "w": "seit",
+        "s": 17.321,
+        "e": 17.506
+      },
+      {
+        "w": "Jahren",
+        "s": 17.599,
+        "e": 18.017
+      },
+      {
+        "w": "ununterbrochen",
+        "s": 18.226,
+        "e": 19.19
+      },
+      {
+        "w": "auf",
+        "s": 19.248,
+        "e": 19.341
+      },
+      {
+        "w": "Platz",
+        "s": 19.399,
+        "e": 19.631
+      },
+      {
+        "w": "eins",
+        "s": 19.701,
+        "e": 19.944
+      },
+      {
+        "w": "der",
+        "s": 19.991,
+        "e": 20.095
+      },
+      {
+        "w": "glücklichsten",
+        "s": 20.177,
+        "e": 20.78
+      },
+      {
+        "w": "Länder",
+        "s": 20.838,
+        "e": 21.082
+      },
+      {
+        "w": "der",
+        "s": 21.117,
+        "e": 21.21
+      },
+      {
+        "w": "Welt.",
+        "s": 21.256,
+        "e": 21.709
+      }
+    ]
+  },
+  "v004": {
+    "text": "Wie schafft es ein kleines Volk im hohen Norden, aus Dunkelheit, Kälte und extremer Vorsicht das wohl entspannteste Land Europas zu machen? Und was ist der stille Preis, der auf keiner Postkarte steht?",
+    "key": "1071946:1797931592710",
+    "words": [
+      {
+        "w": "Wie",
+        "s": 0.045,
+        "e": 0.3
+      },
+      {
+        "w": "schafft",
+        "s": 0.346,
+        "e": 0.648
+      },
+      {
+        "w": "es",
+        "s": 0.695,
+        "e": 0.753
+      },
+      {
+        "w": "ein",
+        "s": 0.811,
+        "e": 0.892
+      },
+      {
+        "w": "kleines",
+        "s": 0.95,
+        "e": 1.31
+      },
+      {
+        "w": "Volk",
+        "s": 1.38,
+        "e": 1.623
+      },
+      {
+        "w": "im",
+        "s": 1.682,
+        "e": 1.751
+      },
+      {
+        "w": "hohen",
+        "s": 1.832,
+        "e": 2.088
+      },
+      {
+        "w": "Norden,",
+        "s": 2.146,
+        "e": 2.738
+      },
+      {
+        "w": "aus",
+        "s": 2.889,
+        "e": 3.075
+      },
+      {
+        "w": "Dunkelheit,",
+        "s": 3.168,
+        "e": 3.934
+      },
+      {
+        "w": "Kälte",
+        "s": 4.143,
+        "e": 4.642
+      },
+      {
+        "w": "und",
+        "s": 4.793,
+        "e": 4.99
+      },
+      {
+        "w": "extremer",
+        "s": 5.048,
+        "e": 5.582
+      },
+      {
+        "w": "Vorsicht",
+        "s": 5.641,
+        "e": 6.151
+      },
+      {
+        "w": "das",
+        "s": 6.221,
+        "e": 6.384
+      },
+      {
+        "w": "wohl",
+        "s": 6.442,
+        "e": 6.558
+      },
+      {
+        "w": "entspannteste",
+        "s": 6.605,
+        "e": 7.255
+      },
+      {
+        "w": "Land",
+        "s": 7.301,
+        "e": 7.475
+      },
+      {
+        "w": "Europas",
+        "s": 7.533,
+        "e": 7.951
+      },
+      {
+        "w": "zu",
+        "s": 8.021,
+        "e": 8.102
+      },
+      {
+        "w": "machen?",
+        "s": 8.16,
+        "e": 8.59
+      },
+      {
+        "w": "Und",
+        "s": 8.985,
+        "e": 9.147
+      },
+      {
+        "w": "was",
+        "s": 9.205,
+        "e": 9.356
+      },
+      {
+        "w": "ist",
+        "s": 9.414,
+        "e": 9.507
+      },
+      {
+        "w": "der",
+        "s": 9.53,
+        "e": 9.612
+      },
+      {
+        "w": "stille",
+        "s": 9.646,
+        "e": 9.914
+      },
+      {
+        "w": "Preis,",
+        "s": 9.96,
+        "e": 10.355
+      },
+      {
+        "w": "der",
+        "s": 10.378,
+        "e": 10.471
+      },
+      {
+        "w": "auf",
+        "s": 10.494,
+        "e": 10.587
+      },
+      {
+        "w": "keiner",
+        "s": 10.657,
+        "e": 10.947
+      },
+      {
+        "w": "Postkarte",
+        "s": 10.993,
+        "e": 11.516
+      },
+      {
+        "w": "steht?",
+        "s": 11.551,
+        "e": 12.153
+      }
+    ]
+  },
+  "v005": {
+    "text": "Wenn in Deutschland im Januar zehn Zentimeter Neuschnee fallen, bricht auf Autobahnen und Schienen oft innerhalb von Minuten das Chaos aus. In Finnland zuckt bei zwanzig Zentimetern Schnee nicht einmal jemand mit der Schulter. Denn dieses Land bekämpft den Winter nicht – es ist komplett um ihn herum gebaut.",
+    "key": "1562860:1797931592712",
+    "words": [
+      {
+        "w": "Wenn",
+        "s": 0.0,
+        "e": 0.197
+      },
+      {
+        "w": "in",
+        "s": 0.244,
+        "e": 0.29
+      },
+      {
+        "w": "Deutschland",
+        "s": 0.337,
+        "e": 0.801
+      },
+      {
+        "w": "im",
+        "s": 0.859,
+        "e": 0.929
+      },
+      {
+        "w": "Januar",
+        "s": 1.01,
+        "e": 1.416
+      },
+      {
+        "w": "zehn",
+        "s": 1.498,
+        "e": 1.741
+      },
+      {
+        "w": "Zentimeter",
+        "s": 1.8,
+        "e": 2.287
+      },
+      {
+        "w": "Neuschnee",
+        "s": 2.334,
+        "e": 2.728
+      },
+      {
+        "w": "fallen,",
+        "s": 2.786,
+        "e": 3.251
+      },
+      {
+        "w": "bricht",
+        "s": 3.425,
+        "e": 3.692
+      },
+      {
+        "w": "auf",
+        "s": 3.738,
+        "e": 3.82
+      },
+      {
+        "w": "Autobahnen",
+        "s": 3.913,
+        "e": 4.505
+      },
+      {
+        "w": "und",
+        "s": 4.563,
+        "e": 4.644
+      },
+      {
+        "w": "Schienen",
+        "s": 4.702,
+        "e": 5.062
+      },
+      {
+        "w": "oft",
+        "s": 5.178,
+        "e": 5.48
+      },
+      {
+        "w": "innerhalb",
+        "s": 5.55,
+        "e": 5.886
+      },
+      {
+        "w": "von",
+        "s": 5.944,
+        "e": 6.072
+      },
+      {
+        "w": "Minuten",
+        "s": 6.107,
+        "e": 6.583
+      },
+      {
+        "w": "das",
+        "s": 6.618,
+        "e": 6.757
+      },
+      {
+        "w": "Chaos",
+        "s": 6.827,
+        "e": 7.175
+      },
+      {
+        "w": "aus.",
+        "s": 7.245,
+        "e": 7.721
+      },
+      {
+        "w": "In",
+        "s": 8.173,
+        "e": 8.301
+      },
+      {
+        "w": "Finnland",
+        "s": 8.359,
+        "e": 8.8
+      },
+      {
+        "w": "zuckt",
+        "s": 8.916,
+        "e": 9.137
+      },
+      {
+        "w": "bei",
+        "s": 9.172,
+        "e": 9.276
+      },
+      {
+        "w": "zwanzig",
+        "s": 9.323,
+        "e": 9.764
+      },
+      {
+        "w": "Zentimetern",
+        "s": 9.81,
+        "e": 10.356
+      },
+      {
+        "w": "Schnee",
+        "s": 10.391,
+        "e": 10.704
+      },
+      {
+        "w": "nicht",
+        "s": 10.774,
+        "e": 11.018
+      },
+      {
+        "w": "einmal",
+        "s": 11.076,
+        "e": 11.308
+      },
+      {
+        "w": "jemand",
+        "s": 11.355,
+        "e": 11.598
+      },
+      {
+        "w": "mit",
+        "s": 11.645,
+        "e": 11.749
+      },
+      {
+        "w": "der",
+        "s": 11.773,
+        "e": 11.854
+      },
+      {
+        "w": "Schulter.",
+        "s": 11.9,
+        "e": 12.481
+      },
+      {
+        "w": "Denn",
+        "s": 12.876,
+        "e": 13.061
+      },
+      {
+        "w": "dieses",
+        "s": 13.131,
+        "e": 13.445
+      },
+      {
+        "w": "Land",
+        "s": 13.526,
+        "e": 13.758
+      },
+      {
+        "w": "bekämpft",
+        "s": 13.851,
+        "e": 14.28
+      },
+      {
+        "w": "den",
+        "s": 14.304,
+        "e": 14.42
+      },
+      {
+        "w": "Winter",
+        "s": 14.489,
+        "e": 14.791
+      },
+      {
+        "w": "nicht",
+        "s": 14.838,
+        "e": 15.105
+      },
+      {
+        "w": "–",
+        "s": 15.314,
+        "e": 15.407
+      },
+      {
+        "w": "es",
+        "s": 15.616,
+        "e": 15.732
+      },
+      {
+        "w": "ist",
+        "s": 15.79,
+        "e": 15.894
+      },
+      {
+        "w": "komplett",
+        "s": 15.952,
+        "e": 16.382
+      },
+      {
+        "w": "um",
+        "s": 16.463,
+        "e": 16.533
+      },
+      {
+        "w": "ihn",
+        "s": 16.591,
+        "e": 16.672
+      },
+      {
+        "w": "herum",
+        "s": 16.719,
+        "e": 16.962
+      },
+      {
+        "w": "gebaut.",
+        "s": 17.02,
+        "e": 17.624
+      }
+    ]
+  },
+  "v006": {
+    "text": "In der Innenstadt von Helsinki laufen viele Fußgänger sogar bei Frost über schneefreie Wege. Der Trick liegt direkt unter dem Pflaster: Ein gigantisches Netz aus Fernwärmerohren nutzt die Abwärme von Kraftwerken, um ausgewählte Gehwege und Einkaufsstraßen von unten eisfrei zu halten. Und selbst wenn die Ostsee im strengen Winter zufriert, schickt Finnland eine ganze Flotte schwerer Eisbrecher hinaus, damit kein einziger Hafen abgeschnitten wird.",
+    "key": "2350222:1797931592716",
+    "words": [
+      {
+        "w": "In",
+        "s": 0.045,
+        "e": 0.161
+      },
+      {
+        "w": "der",
+        "s": 0.196,
+        "e": 0.3
+      },
+      {
+        "w": "Innenstadt",
+        "s": 0.358,
+        "e": 0.799
+      },
+      {
+        "w": "von",
+        "s": 0.834,
+        "e": 0.95
+      },
+      {
+        "w": "Helsinki",
+        "s": 1.008,
+        "e": 1.507
+      },
+      {
+        "w": "laufen",
+        "s": 1.6,
+        "e": 1.891
+      },
+      {
+        "w": "viele",
+        "s": 1.949,
+        "e": 2.239
+      },
+      {
+        "w": "Fußgänger",
+        "s": 2.285,
+        "e": 2.773
+      },
+      {
+        "w": "sogar",
+        "s": 2.808,
+        "e": 3.04
+      },
+      {
+        "w": "bei",
+        "s": 3.086,
+        "e": 3.179
+      },
+      {
+        "w": "Frost",
+        "s": 3.237,
+        "e": 3.551
+      },
+      {
+        "w": "über",
+        "s": 3.609,
+        "e": 3.771
+      },
+      {
+        "w": "schneefreie",
+        "s": 3.806,
+        "e": 4.422
+      },
+      {
+        "w": "Wege.",
+        "s": 4.48,
+        "e": 5.025
+      },
+      {
+        "w": "Der",
+        "s": 5.362,
+        "e": 5.513
+      },
+      {
+        "w": "Trick",
+        "s": 5.559,
+        "e": 5.826
+      },
+      {
+        "w": "liegt",
+        "s": 5.977,
+        "e": 6.198
+      },
+      {
+        "w": "direkt",
+        "s": 6.221,
+        "e": 6.558
+      },
+      {
+        "w": "unter",
+        "s": 6.604,
+        "e": 6.778
+      },
+      {
+        "w": "dem",
+        "s": 6.802,
+        "e": 6.906
+      },
+      {
+        "w": "Pflaster:",
+        "s": 6.929,
+        "e": 7.591
+      },
+      {
+        "w": "Ein",
+        "s": 8.044,
+        "e": 8.207
+      },
+      {
+        "w": "gigantisches",
+        "s": 8.276,
+        "e": 9.054
+      },
+      {
+        "w": "Netz",
+        "s": 9.147,
+        "e": 9.379
+      },
+      {
+        "w": "aus",
+        "s": 9.449,
+        "e": 9.588
+      },
+      {
+        "w": "Fernwärmerohren",
+        "s": 9.67,
+        "e": 10.552
+      },
+      {
+        "w": "nutzt",
+        "s": 10.796,
+        "e": 11.086
+      },
+      {
+        "w": "die",
+        "s": 11.109,
+        "e": 11.225
+      },
+      {
+        "w": "Abwärme",
+        "s": 11.283,
+        "e": 11.759
+      },
+      {
+        "w": "von",
+        "s": 11.806,
+        "e": 11.945
+      },
+      {
+        "w": "Kraftwerken,",
+        "s": 12.003,
+        "e": 12.793
+      },
+      {
+        "w": "um",
+        "s": 13.002,
+        "e": 13.118
+      },
+      {
+        "w": "ausgewählte",
+        "s": 13.188,
+        "e": 13.768
+      },
+      {
+        "w": "Gehwege",
+        "s": 13.826,
+        "e": 14.349
+      },
+      {
+        "w": "und",
+        "s": 14.43,
+        "e": 14.546
+      },
+      {
+        "w": "Einkaufsstraßen",
+        "s": 14.639,
+        "e": 15.51
+      },
+      {
+        "w": "von",
+        "s": 15.568,
+        "e": 15.718
+      },
+      {
+        "w": "unten",
+        "s": 15.811,
+        "e": 16.136
+      },
+      {
+        "w": "eisfrei",
+        "s": 16.229,
+        "e": 16.647
+      },
+      {
+        "w": "zu",
+        "s": 16.705,
+        "e": 16.81
+      },
+      {
+        "w": "halten.",
+        "s": 16.868,
+        "e": 17.332
+      },
+      {
+        "w": "Und",
+        "s": 17.785,
+        "e": 17.913
+      },
+      {
+        "w": "selbst",
+        "s": 17.959,
+        "e": 18.296
+      },
+      {
+        "w": "wenn",
+        "s": 18.342,
+        "e": 18.458
+      },
+      {
+        "w": "die",
+        "s": 18.482,
+        "e": 18.551
+      },
+      {
+        "w": "Ostsee",
+        "s": 18.609,
+        "e": 18.992
+      },
+      {
+        "w": "im",
+        "s": 19.039,
+        "e": 19.12
+      },
+      {
+        "w": "strengen",
+        "s": 19.167,
+        "e": 19.515
+      },
+      {
+        "w": "Winter",
+        "s": 19.573,
+        "e": 19.84
+      },
+      {
+        "w": "zufriert,",
+        "s": 19.898,
+        "e": 20.548
+      },
+      {
+        "w": "schickt",
+        "s": 20.757,
+        "e": 21.024
+      },
+      {
+        "w": "Finnland",
+        "s": 21.082,
+        "e": 21.465
+      },
+      {
+        "w": "eine",
+        "s": 21.523,
+        "e": 21.674
+      },
+      {
+        "w": "ganze",
+        "s": 21.744,
+        "e": 22.092
+      },
+      {
+        "w": "Flotte",
+        "s": 22.15,
+        "e": 22.452
+      },
+      {
+        "w": "schwerer",
+        "s": 22.499,
+        "e": 22.905
+      },
+      {
+        "w": "Eisbrecher",
+        "s": 22.975,
+        "e": 23.462
+      },
+      {
+        "w": "hinaus,",
+        "s": 23.497,
+        "e": 24.055
+      },
+      {
+        "w": "damit",
+        "s": 24.171,
+        "e": 24.426
+      },
+      {
+        "w": "kein",
+        "s": 24.484,
+        "e": 24.716
+      },
+      {
+        "w": "einziger",
+        "s": 24.786,
+        "e": 25.181
+      },
+      {
+        "w": "Hafen",
+        "s": 25.227,
+        "e": 25.529
+      },
+      {
+        "w": "abgeschnitten",
+        "s": 25.575,
+        "e": 26.109
+      },
+      {
+        "w": "wird.",
+        "s": 26.156,
+        "e": 26.551
+      }
+    ]
+  },
+  "v007": {
+    "text": "Die eigentliche Meisterleistung liegt aber noch tiefer. Die ganze Hauptstadt ruht auf uraltem, extrem hartem Granitgestein. Seit Jahrzehnten sprengen finnische Ingenieure gewaltige Hallen in diesen Fels – und bauen eine Doppelwelt.",
+    "key": "1292350:1797931592719",
+    "words": [
+      {
+        "w": "Die",
+        "s": 0.045,
+        "e": 0.185
+      },
+      {
+        "w": "eigentliche",
+        "s": 0.254,
+        "e": 0.73
+      },
+      {
+        "w": "Meisterleistung",
+        "s": 0.788,
+        "e": 1.566
+      },
+      {
+        "w": "liegt",
+        "s": 1.648,
+        "e": 1.833
+      },
+      {
+        "w": "aber",
+        "s": 1.88,
+        "e": 2.042
+      },
+      {
+        "w": "noch",
+        "s": 2.089,
+        "e": 2.263
+      },
+      {
+        "w": "tiefer.",
+        "s": 2.309,
+        "e": 2.843
+      },
+      {
+        "w": "Die",
+        "s": 3.18,
+        "e": 3.319
+      },
+      {
+        "w": "ganze",
+        "s": 3.389,
+        "e": 3.749
+      },
+      {
+        "w": "Hauptstadt",
+        "s": 3.807,
+        "e": 4.295
+      },
+      {
+        "w": "ruht",
+        "s": 4.341,
+        "e": 4.562
+      },
+      {
+        "w": "auf",
+        "s": 4.62,
+        "e": 4.724
+      },
+      {
+        "w": "uraltem,",
+        "s": 4.84,
+        "e": 5.549
+      },
+      {
+        "w": "extrem",
+        "s": 5.572,
+        "e": 6.222
+      },
+      {
+        "w": "hartem",
+        "s": 6.338,
+        "e": 6.663
+      },
+      {
+        "w": "Granitgestein.",
+        "s": 6.721,
+        "e": 7.685
+      },
+      {
+        "w": "Seit",
+        "s": 8.08,
+        "e": 8.254
+      },
+      {
+        "w": "Jahrzehnten",
+        "s": 8.3,
+        "e": 8.892
+      },
+      {
+        "w": "sprengen",
+        "s": 8.938,
+        "e": 9.287
+      },
+      {
+        "w": "finnische",
+        "s": 9.333,
+        "e": 9.705
+      },
+      {
+        "w": "Ingenieure",
+        "s": 9.739,
+        "e": 10.273
+      },
+      {
+        "w": "gewaltige",
+        "s": 10.331,
+        "e": 10.958
+      },
+      {
+        "w": "Hallen",
+        "s": 11.016,
+        "e": 11.307
+      },
+      {
+        "w": "in",
+        "s": 11.365,
+        "e": 11.411
+      },
+      {
+        "w": "diesen",
+        "s": 11.446,
+        "e": 11.69
+      },
+      {
+        "w": "Fels",
+        "s": 11.748,
+        "e": 12.096
+      },
+      {
+        "w": "–",
+        "s": 12.34,
+        "e": 12.386
+      },
+      {
+        "w": "und",
+        "s": 12.723,
+        "e": 12.862
+      },
+      {
+        "w": "bauen",
+        "s": 12.92,
+        "e": 13.257
+      },
+      {
+        "w": "eine",
+        "s": 13.373,
+        "e": 13.571
+      },
+      {
+        "w": "Doppelwelt.",
+        "s": 13.664,
+        "e": 14.557
+      }
+    ]
+  },
+  "v008": {
+    "text": "Im friedlichen Alltag klettern dort Kinder auf unterirdischen Spielplätzen, Familien schwimmen in einer gigantischen Felsenhalle, und Autos parken geschützt vor Eis und Schnee. Doch jede dieser Anlagen hat einen doppelten Boden. Innerhalb von nur zweiundsiebzig Stunden lassen sich Stahltüren verriegeln, Luftfilter hochfahren und ganze Sportzentren in atombombensichere Bunker verwandeln.",
+    "key": "2046020:1797931592723",
+    "words": [
+      {
+        "w": "Im",
+        "s": 0.045,
+        "e": 0.207
+      },
+      {
+        "w": "friedlichen",
+        "s": 0.277,
+        "e": 0.753
+      },
+      {
+        "w": "Alltag",
+        "s": 0.823,
+        "e": 1.252
+      },
+      {
+        "w": "klettern",
+        "s": 1.333,
+        "e": 1.682
+      },
+      {
+        "w": "dort",
+        "s": 1.705,
+        "e": 1.856
+      },
+      {
+        "w": "Kinder",
+        "s": 1.914,
+        "e": 2.251
+      },
+      {
+        "w": "auf",
+        "s": 2.297,
+        "e": 2.402
+      },
+      {
+        "w": "unterirdischen",
+        "s": 2.483,
+        "e": 3.098
+      },
+      {
+        "w": "Spielplätzen,",
+        "s": 3.145,
+        "e": 4.039
+      },
+      {
+        "w": "Familien",
+        "s": 4.375,
+        "e": 4.933
+      },
+      {
+        "w": "schwimmen",
+        "s": 4.991,
+        "e": 5.339
+      },
+      {
+        "w": "in",
+        "s": 5.397,
+        "e": 5.455
+      },
+      {
+        "w": "einer",
+        "s": 5.513,
+        "e": 5.676
+      },
+      {
+        "w": "gigantischen",
+        "s": 5.71,
+        "e": 6.326
+      },
+      {
+        "w": "Felsenhalle,",
+        "s": 6.384,
+        "e": 7.15
+      },
+      {
+        "w": "und",
+        "s": 7.545,
+        "e": 7.695
+      },
+      {
+        "w": "Autos",
+        "s": 7.777,
+        "e": 8.171
+      },
+      {
+        "w": "parken",
+        "s": 8.288,
+        "e": 8.601
+      },
+      {
+        "w": "geschützt",
+        "s": 8.636,
+        "e": 9.065
+      },
+      {
+        "w": "vor",
+        "s": 9.112,
+        "e": 9.24
+      },
+      {
+        "w": "Eis",
+        "s": 9.309,
+        "e": 9.507
+      },
+      {
+        "w": "und",
+        "s": 9.588,
+        "e": 9.669
+      },
+      {
+        "w": "Schnee.",
+        "s": 9.704,
+        "e": 10.203
+      },
+      {
+        "w": "Doch",
+        "s": 10.54,
+        "e": 10.702
+      },
+      {
+        "w": "jede",
+        "s": 10.795,
+        "e": 11.016
+      },
+      {
+        "w": "dieser",
+        "s": 11.062,
+        "e": 11.295
+      },
+      {
+        "w": "Anlagen",
+        "s": 11.341,
+        "e": 11.817
+      },
+      {
+        "w": "hat",
+        "s": 11.863,
+        "e": 11.98
+      },
+      {
+        "w": "einen",
+        "s": 12.026,
+        "e": 12.223
+      },
+      {
+        "w": "doppelten",
+        "s": 12.316,
+        "e": 12.757
+      },
+      {
+        "w": "Boden.",
+        "s": 12.804,
+        "e": 13.338
+      },
+      {
+        "w": "Innerhalb",
+        "s": 13.791,
+        "e": 14.243
+      },
+      {
+        "w": "von",
+        "s": 14.302,
+        "e": 14.418
+      },
+      {
+        "w": "nur",
+        "s": 14.441,
+        "e": 14.545
+      },
+      {
+        "w": "zweiundsiebzig",
+        "s": 14.603,
+        "e": 15.277
+      },
+      {
+        "w": "Stunden",
+        "s": 15.3,
+        "e": 15.753
+      },
+      {
+        "w": "lassen",
+        "s": 15.822,
+        "e": 16.055
+      },
+      {
+        "w": "sich",
+        "s": 16.089,
+        "e": 16.229
+      },
+      {
+        "w": "Stahltüren",
+        "s": 16.252,
+        "e": 16.902
+      },
+      {
+        "w": "verriegeln,",
+        "s": 16.949,
+        "e": 17.61
+      },
+      {
+        "w": "Luftfilter",
+        "s": 17.819,
+        "e": 18.435
+      },
+      {
+        "w": "hochfahren",
+        "s": 18.481,
+        "e": 19.073
+      },
+      {
+        "w": "und",
+        "s": 19.41,
+        "e": 19.561
+      },
+      {
+        "w": "ganze",
+        "s": 19.63,
+        "e": 19.944
+      },
+      {
+        "w": "Sportzentren",
+        "s": 20.002,
+        "e": 20.745
+      },
+      {
+        "w": "in",
+        "s": 20.803,
+        "e": 20.873
+      },
+      {
+        "w": "atombombensichere",
+        "s": 20.943,
+        "e": 22.011
+      },
+      {
+        "w": "Bunker",
+        "s": 22.08,
+        "e": 22.371
+      },
+      {
+        "w": "verwandeln.",
+        "s": 22.429,
+        "e": 23.102
+      }
+    ]
+  },
+  "v009": {
+    "text": "Über das gesamte Land verteilt gibt es rund fünfzigtausend Schutzräume für knapp fünf Millionen Menschen. Während andere Länder erst über Notfallpläne diskutieren, ist Vorsorge in Finnland so normal wie eine Winterjacke. Und diese Vorbereitung hat einen sehr realen historischen Grund – ein Trauma aus dem Winterkrieg gegen die Sowjetunion, das das Land bis heute prägt.",
+    "key": "1843336:1797931592726",
+    "words": [
+      {
+        "w": "Über",
+        "s": 0.045,
+        "e": 0.22
+      },
+      {
+        "w": "das",
+        "s": 0.243,
+        "e": 0.347
+      },
+      {
+        "w": "gesamte",
+        "s": 0.394,
+        "e": 0.8
+      },
+      {
+        "w": "Land",
+        "s": 0.858,
+        "e": 1.021
+      },
+      {
+        "w": "verteilt",
+        "s": 1.079,
+        "e": 1.52
+      },
+      {
+        "w": "gibt",
+        "s": 1.578,
+        "e": 1.741
+      },
+      {
+        "w": "es",
+        "s": 1.775,
+        "e": 1.833
+      },
+      {
+        "w": "rund",
+        "s": 1.891,
+        "e": 2.077
+      },
+      {
+        "w": "fünfzigtausend",
+        "s": 2.158,
+        "e": 3.006
+      },
+      {
+        "w": "Schutzräume",
+        "s": 3.041,
+        "e": 3.598
+      },
+      {
+        "w": "für",
+        "s": 3.656,
+        "e": 3.795
+      },
+      {
+        "w": "knapp",
+        "s": 3.83,
+        "e": 4.074
+      },
+      {
+        "w": "fünf",
+        "s": 4.155,
+        "e": 4.422
+      },
+      {
+        "w": "Millionen",
+        "s": 4.48,
+        "e": 4.864
+      },
+      {
+        "w": "Menschen.",
+        "s": 4.922,
+        "e": 5.444
+      },
+      {
+        "w": "Während",
+        "s": 5.897,
+        "e": 6.176
+      },
+      {
+        "w": "andere",
+        "s": 6.245,
+        "e": 6.524
+      },
+      {
+        "w": "Länder",
+        "s": 6.582,
+        "e": 6.86
+      },
+      {
+        "w": "erst",
+        "s": 6.93,
+        "e": 7.093
+      },
+      {
+        "w": "über",
+        "s": 7.151,
+        "e": 7.302
+      },
+      {
+        "w": "Notfallpläne",
+        "s": 7.348,
+        "e": 7.998
+      },
+      {
+        "w": "diskutieren,",
+        "s": 8.045,
+        "e": 8.741
+      },
+      {
+        "w": "ist",
+        "s": 8.892,
+        "e": 9.078
+      },
+      {
+        "w": "Vorsorge",
+        "s": 9.148,
+        "e": 9.67
+      },
+      {
+        "w": "in",
+        "s": 9.705,
+        "e": 9.775
+      },
+      {
+        "w": "Finnland",
+        "s": 9.844,
+        "e": 10.251
+      },
+      {
+        "w": "so",
+        "s": 10.297,
+        "e": 10.413
+      },
+      {
+        "w": "normal",
+        "s": 10.471,
+        "e": 10.831
+      },
+      {
+        "w": "wie",
+        "s": 10.889,
+        "e": 10.993
+      },
+      {
+        "w": "eine",
+        "s": 11.028,
+        "e": 11.167
+      },
+      {
+        "w": "Winterjacke.",
+        "s": 11.214,
+        "e": 11.922
+      },
+      {
+        "w": "Und",
+        "s": 12.317,
+        "e": 12.456
+      },
+      {
+        "w": "diese",
+        "s": 12.479,
+        "e": 12.7
+      },
+      {
+        "w": "Vorbereitung",
+        "s": 12.746,
+        "e": 13.385
+      },
+      {
+        "w": "hat",
+        "s": 13.443,
+        "e": 13.547
+      },
+      {
+        "w": "einen",
+        "s": 13.605,
+        "e": 13.803
+      },
+      {
+        "w": "sehr",
+        "s": 13.872,
+        "e": 14.116
+      },
+      {
+        "w": "realen",
+        "s": 14.174,
+        "e": 14.674
+      },
+      {
+        "w": "historischen",
+        "s": 14.72,
+        "e": 15.3
+      },
+      {
+        "w": "Grund",
+        "s": 15.347,
+        "e": 15.672
+      },
+      {
+        "w": "–",
+        "s": 15.846,
+        "e": 15.997
+      },
+      {
+        "w": "ein",
+        "s": 16.148,
+        "e": 16.264
+      },
+      {
+        "w": "Trauma",
+        "s": 16.322,
+        "e": 16.752
+      },
+      {
+        "w": "aus",
+        "s": 16.798,
+        "e": 16.914
+      },
+      {
+        "w": "dem",
+        "s": 16.961,
+        "e": 17.065
+      },
+      {
+        "w": "Winterkrieg",
+        "s": 17.123,
+        "e": 17.692
+      },
+      {
+        "w": "gegen",
+        "s": 17.739,
+        "e": 17.959
+      },
+      {
+        "w": "die",
+        "s": 17.982,
+        "e": 18.064
+      },
+      {
+        "w": "Sowjetunion,",
+        "s": 18.087,
+        "e": 18.981
+      },
+      {
+        "w": "das",
+        "s": 19.132,
+        "e": 19.283
+      },
+      {
+        "w": "das",
+        "s": 19.329,
+        "e": 19.457
+      },
+      {
+        "w": "Land",
+        "s": 19.538,
+        "e": 19.724
+      },
+      {
+        "w": "bis",
+        "s": 19.794,
+        "e": 19.921
+      },
+      {
+        "w": "heute",
+        "s": 19.991,
+        "e": 20.235
+      },
+      {
+        "w": "prägt.",
+        "s": 20.281,
+        "e": 20.804
+      }
+    ]
+  },
+  "v010": {
+    "text": "Doch dicke Betonwände und beheizte Straßen erklären noch lange nicht, warum die Menschen hier oben im Dunkeln nicht durchdrehen. Um das zu verstehen, musst du die Tür zu dem Raum öffnen, der für Finnen wichtiger ist als jedes Wohnzimmer.",
+    "key": "1150946:1797931592730",
+    "words": [
+      {
+        "w": "Doch",
+        "s": 0.045,
+        "e": 0.254
+      },
+      {
+        "w": "dicke",
+        "s": 0.312,
+        "e": 0.51
+      },
+      {
+        "w": "Betonwände",
+        "s": 0.556,
+        "e": 1.23
+      },
+      {
+        "w": "und",
+        "s": 1.346,
+        "e": 1.462
+      },
+      {
+        "w": "beheizte",
+        "s": 1.508,
+        "e": 1.961
+      },
+      {
+        "w": "Straßen",
+        "s": 2.007,
+        "e": 2.483
+      },
+      {
+        "w": "erklären",
+        "s": 2.564,
+        "e": 2.971
+      },
+      {
+        "w": "noch",
+        "s": 2.994,
+        "e": 3.157
+      },
+      {
+        "w": "lange",
+        "s": 3.249,
+        "e": 3.493
+      },
+      {
+        "w": "nicht,",
+        "s": 3.528,
+        "e": 3.865
+      },
+      {
+        "w": "warum",
+        "s": 4.074,
+        "e": 4.341
+      },
+      {
+        "w": "die",
+        "s": 4.387,
+        "e": 4.469
+      },
+      {
+        "w": "Menschen",
+        "s": 4.515,
+        "e": 4.805
+      },
+      {
+        "w": "hier",
+        "s": 4.863,
+        "e": 4.991
+      },
+      {
+        "w": "oben",
+        "s": 5.072,
+        "e": 5.328
+      },
+      {
+        "w": "im",
+        "s": 5.351,
+        "e": 5.444
+      },
+      {
+        "w": "Dunkeln",
+        "s": 5.525,
+        "e": 5.885
+      },
+      {
+        "w": "nicht",
+        "s": 5.92,
+        "e": 6.129
+      },
+      {
+        "w": "durchdrehen.",
+        "s": 6.152,
+        "e": 6.849
+      },
+      {
+        "w": "Um",
+        "s": 7.301,
+        "e": 7.429
+      },
+      {
+        "w": "das",
+        "s": 7.476,
+        "e": 7.615
+      },
+      {
+        "w": "zu",
+        "s": 7.673,
+        "e": 7.743
+      },
+      {
+        "w": "verstehen,",
+        "s": 7.801,
+        "e": 8.358
+      },
+      {
+        "w": "musst",
+        "s": 8.509,
+        "e": 8.706
+      },
+      {
+        "w": "du",
+        "s": 8.729,
+        "e": 8.776
+      },
+      {
+        "w": "die",
+        "s": 8.834,
+        "e": 8.927
+      },
+      {
+        "w": "Tür",
+        "s": 8.973,
+        "e": 9.194
+      },
+      {
+        "w": "zu",
+        "s": 9.24,
+        "e": 9.333
+      },
+      {
+        "w": "dem",
+        "s": 9.38,
+        "e": 9.496
+      },
+      {
+        "w": "Raum",
+        "s": 9.577,
+        "e": 9.786
+      },
+      {
+        "w": "öffnen,",
+        "s": 9.867,
+        "e": 10.262
+      },
+      {
+        "w": "der",
+        "s": 10.32,
+        "e": 10.448
+      },
+      {
+        "w": "für",
+        "s": 10.494,
+        "e": 10.61
+      },
+      {
+        "w": "Finnen",
+        "s": 10.645,
+        "e": 10.935
+      },
+      {
+        "w": "wichtiger",
+        "s": 11.005,
+        "e": 11.458
+      },
+      {
+        "w": "ist",
+        "s": 11.504,
+        "e": 11.667
+      },
+      {
+        "w": "als",
+        "s": 11.736,
+        "e": 11.864
+      },
+      {
+        "w": "jedes",
+        "s": 11.957,
+        "e": 12.224
+      },
+      {
+        "w": "Wohnzimmer.",
+        "s": 12.282,
+        "e": 13.048
+      }
+    ]
+  },
+  "v011": {
+    "text": "In Finnland leben rund fünfeinhalb Millionen Menschen – und es gibt mehr als drei Millionen Saunen. Rein rechnerisch kommt also auf fast jeden zweiten Einwohner eine eigene Schwitzstube. Sauna ist hier kein teurer Wellnesstag am Wochenende. Sie gehört so selbstverständlich zur Wohnung wie die Küche oder das Bad.",
+    "key": "1585350:1797931592734",
+    "words": [
+      {
+        "w": "In",
+        "s": 0.0,
+        "e": 0.151
+      },
+      {
+        "w": "Finnland",
+        "s": 0.221,
+        "e": 0.639
+      },
+      {
+        "w": "leben",
+        "s": 0.708,
+        "e": 0.952
+      },
+      {
+        "w": "rund",
+        "s": 0.987,
+        "e": 1.161
+      },
+      {
+        "w": "fünfeinhalb",
+        "s": 1.242,
+        "e": 1.881
+      },
+      {
+        "w": "Millionen",
+        "s": 1.927,
+        "e": 2.299
+      },
+      {
+        "w": "Menschen",
+        "s": 2.357,
+        "e": 2.717
+      },
+      {
+        "w": "–",
+        "s": 2.926,
+        "e": 2.995
+      },
+      {
+        "w": "und",
+        "s": 3.204,
+        "e": 3.32
+      },
+      {
+        "w": "es",
+        "s": 3.367,
+        "e": 3.425
+      },
+      {
+        "w": "gibt",
+        "s": 3.471,
+        "e": 3.657
+      },
+      {
+        "w": "mehr",
+        "s": 3.715,
+        "e": 3.924
+      },
+      {
+        "w": "als",
+        "s": 3.982,
+        "e": 4.156
+      },
+      {
+        "w": "drei",
+        "s": 4.226,
+        "e": 4.528
+      },
+      {
+        "w": "Millionen",
+        "s": 4.586,
+        "e": 5.016
+      },
+      {
+        "w": "Saunen.",
+        "s": 5.074,
+        "e": 5.608
+      },
+      {
+        "w": "Rein",
+        "s": 6.13,
+        "e": 6.327
+      },
+      {
+        "w": "rechnerisch",
+        "s": 6.397,
+        "e": 6.896
+      },
+      {
+        "w": "kommt",
+        "s": 6.954,
+        "e": 7.14
+      },
+      {
+        "w": "also",
+        "s": 7.187,
+        "e": 7.361
+      },
+      {
+        "w": "auf",
+        "s": 7.419,
+        "e": 7.5
+      },
+      {
+        "w": "fast",
+        "s": 7.546,
+        "e": 7.767
+      },
+      {
+        "w": "jeden",
+        "s": 7.86,
+        "e": 8.15
+      },
+      {
+        "w": "zweiten",
+        "s": 8.185,
+        "e": 8.545
+      },
+      {
+        "w": "Einwohner",
+        "s": 8.603,
+        "e": 9.056
+      },
+      {
+        "w": "eine",
+        "s": 9.114,
+        "e": 9.3
+      },
+      {
+        "w": "eigene",
+        "s": 9.381,
+        "e": 9.718
+      },
+      {
+        "w": "Schwitzstube.",
+        "s": 9.752,
+        "e": 10.588
+      },
+      {
+        "w": "Sauna",
+        "s": 10.983,
+        "e": 11.389
+      },
+      {
+        "w": "ist",
+        "s": 11.447,
+        "e": 11.575
+      },
+      {
+        "w": "hier",
+        "s": 11.61,
+        "e": 11.726
+      },
+      {
+        "w": "kein",
+        "s": 11.784,
+        "e": 11.993
+      },
+      {
+        "w": "teurer",
+        "s": 12.063,
+        "e": 12.388
+      },
+      {
+        "w": "Wellnesstag",
+        "s": 12.434,
+        "e": 12.992
+      },
+      {
+        "w": "am",
+        "s": 13.038,
+        "e": 13.096
+      },
+      {
+        "w": "Wochenende.",
+        "s": 13.131,
+        "e": 13.851
+      },
+      {
+        "w": "Sie",
+        "s": 14.187,
+        "e": 14.315
+      },
+      {
+        "w": "gehört",
+        "s": 14.361,
+        "e": 14.629
+      },
+      {
+        "w": "so",
+        "s": 14.652,
+        "e": 14.733
+      },
+      {
+        "w": "selbstverständlich",
+        "s": 14.791,
+        "e": 15.569
+      },
+      {
+        "w": "zur",
+        "s": 15.615,
+        "e": 15.72
+      },
+      {
+        "w": "Wohnung",
+        "s": 15.755,
+        "e": 16.103
+      },
+      {
+        "w": "wie",
+        "s": 16.173,
+        "e": 16.289
+      },
+      {
+        "w": "die",
+        "s": 16.312,
+        "e": 16.393
+      },
+      {
+        "w": "Küche",
+        "s": 16.44,
+        "e": 16.823
+      },
+      {
+        "w": "oder",
+        "s": 16.939,
+        "e": 17.159
+      },
+      {
+        "w": "das",
+        "s": 17.194,
+        "e": 17.31
+      },
+      {
+        "w": "Bad.",
+        "s": 17.392,
+        "e": 17.879
+      }
+    ]
+  },
+  "v012": {
+    "text": "Fast jedes größere Mietshaus hat eine eigene Gemeinschaftssauna. Es gibt Saunen auf Booten, in Gondeln von Skiliften, im finnischen Parlament – und in Helsinki sogar in einer ganz normalen Filiale von Burger King. Früher wurden Kinder in der Sauna geboren, weil es der sauberste und wärmste Ort im Haus war.",
+    "key": "1580146:1797931592737",
+    "words": [
+      {
+        "w": "Fast",
+        "s": 0.045,
+        "e": 0.324
+      },
+      {
+        "w": "jedes",
+        "s": 0.393,
+        "e": 0.626
+      },
+      {
+        "w": "größere",
+        "s": 0.672,
+        "e": 1.044
+      },
+      {
+        "w": "Mietshaus",
+        "s": 1.09,
+        "e": 1.554
+      },
+      {
+        "w": "hat",
+        "s": 1.624,
+        "e": 1.74
+      },
+      {
+        "w": "eine",
+        "s": 1.798,
+        "e": 1.961
+      },
+      {
+        "w": "eigene",
+        "s": 2.042,
+        "e": 2.379
+      },
+      {
+        "w": "Gemeinschaftssauna.",
+        "s": 2.425,
+        "e": 3.493
+      },
+      {
+        "w": "Es",
+        "s": 3.83,
+        "e": 3.992
+      },
+      {
+        "w": "gibt",
+        "s": 4.039,
+        "e": 4.236
+      },
+      {
+        "w": "Saunen",
+        "s": 4.26,
+        "e": 4.596
+      },
+      {
+        "w": "auf",
+        "s": 4.654,
+        "e": 4.747
+      },
+      {
+        "w": "Booten,",
+        "s": 4.84,
+        "e": 5.362
+      },
+      {
+        "w": "in",
+        "s": 5.479,
+        "e": 5.618
+      },
+      {
+        "w": "Gondeln",
+        "s": 5.676,
+        "e": 6.036
+      },
+      {
+        "w": "von",
+        "s": 6.094,
+        "e": 6.233
+      },
+      {
+        "w": "Skiliften,",
+        "s": 6.28,
+        "e": 6.999
+      },
+      {
+        "w": "im",
+        "s": 7.174,
+        "e": 7.301
+      },
+      {
+        "w": "finnischen",
+        "s": 7.394,
+        "e": 7.754
+      },
+      {
+        "w": "Parlament",
+        "s": 7.801,
+        "e": 8.265
+      },
+      {
+        "w": "–",
+        "s": 8.439,
+        "e": 8.497
+      },
+      {
+        "w": "und",
+        "s": 8.706,
+        "e": 8.927
+      },
+      {
+        "w": "in",
+        "s": 8.996,
+        "e": 9.078
+      },
+      {
+        "w": "Helsinki",
+        "s": 9.136,
+        "e": 9.565
+      },
+      {
+        "w": "sogar",
+        "s": 9.612,
+        "e": 9.913
+      },
+      {
+        "w": "in",
+        "s": 9.972,
+        "e": 10.041
+      },
+      {
+        "w": "einer",
+        "s": 10.111,
+        "e": 10.273
+      },
+      {
+        "w": "ganz",
+        "s": 10.32,
+        "e": 10.529
+      },
+      {
+        "w": "normalen",
+        "s": 10.575,
+        "e": 10.97
+      },
+      {
+        "w": "Filiale",
+        "s": 11.028,
+        "e": 11.481
+      },
+      {
+        "w": "von",
+        "s": 11.527,
+        "e": 11.678
+      },
+      {
+        "w": "Burger",
+        "s": 11.736,
+        "e": 12.026
+      },
+      {
+        "w": "King.",
+        "s": 12.073,
+        "e": 12.502
+      },
+      {
+        "w": "Früher",
+        "s": 12.897,
+        "e": 13.234
+      },
+      {
+        "w": "wurden",
+        "s": 13.292,
+        "e": 13.536
+      },
+      {
+        "w": "Kinder",
+        "s": 13.594,
+        "e": 13.872
+      },
+      {
+        "w": "in",
+        "s": 13.896,
+        "e": 13.954
+      },
+      {
+        "w": "der",
+        "s": 13.989,
+        "e": 14.07
+      },
+      {
+        "w": "Sauna",
+        "s": 14.116,
+        "e": 14.383
+      },
+      {
+        "w": "geboren,",
+        "s": 14.43,
+        "e": 14.975
+      },
+      {
+        "w": "weil",
+        "s": 15.022,
+        "e": 15.173
+      },
+      {
+        "w": "es",
+        "s": 15.219,
+        "e": 15.277
+      },
+      {
+        "w": "der",
+        "s": 15.324,
+        "e": 15.417
+      },
+      {
+        "w": "sauberste",
+        "s": 15.475,
+        "e": 16.044
+      },
+      {
+        "w": "und",
+        "s": 16.136,
+        "e": 16.287
+      },
+      {
+        "w": "wärmste",
+        "s": 16.369,
+        "e": 16.787
+      },
+      {
+        "w": "Ort",
+        "s": 16.856,
+        "e": 17.019
+      },
+      {
+        "w": "im",
+        "s": 17.065,
+        "e": 17.135
+      },
+      {
+        "w": "Haus",
+        "s": 17.205,
+        "e": 17.402
+      },
+      {
+        "w": "war.",
+        "s": 17.46,
+        "e": 17.82
+      }
+    ]
+  },
+  "v013": {
+    "text": "Und genau dort bricht eine der wichtigsten Regeln der modernen Welt zusammen: Status. Wenn der Firmenchef neben dem Praktikanten oder ein Minister neben einem ausländischen Diplomaten bei neunzig Grad auf einer Holzbank sitzt, verschwinden Anzüge, Titel und Hierarchien. Jahrzehntelang betrieb Finnland eine echte Sauna-Diplomatie. Manche der heikelsten politischen Gespräche des Kalten Krieges wurden nicht am Konferenztisch gelöst, sondern zwischen dampfenden Steinen.",
+    "key": "2489400:1797931592741",
+    "words": [
+      {
+        "w": "Und",
+        "s": 0.045,
+        "e": 0.219
+      },
+      {
+        "w": "genau",
+        "s": 0.288,
+        "e": 0.544
+      },
+      {
+        "w": "dort",
+        "s": 0.625,
+        "e": 0.997
+      },
+      {
+        "w": "bricht",
+        "s": 1.089,
+        "e": 1.368
+      },
+      {
+        "w": "eine",
+        "s": 1.415,
+        "e": 1.566
+      },
+      {
+        "w": "der",
+        "s": 1.612,
+        "e": 1.705
+      },
+      {
+        "w": "wichtigsten",
+        "s": 1.763,
+        "e": 2.262
+      },
+      {
+        "w": "Regeln",
+        "s": 2.332,
+        "e": 2.657
+      },
+      {
+        "w": "der",
+        "s": 2.703,
+        "e": 2.785
+      },
+      {
+        "w": "modernen",
+        "s": 2.819,
+        "e": 3.203
+      },
+      {
+        "w": "Welt",
+        "s": 3.273,
+        "e": 3.458
+      },
+      {
+        "w": "zusammen:",
+        "s": 3.493,
+        "e": 4.027
+      },
+      {
+        "w": "Status.",
+        "s": 4.422,
+        "e": 5.27
+      },
+      {
+        "w": "Wenn",
+        "s": 5.513,
+        "e": 5.688
+      },
+      {
+        "w": "der",
+        "s": 5.711,
+        "e": 5.804
+      },
+      {
+        "w": "Firmenchef",
+        "s": 5.862,
+        "e": 6.454
+      },
+      {
+        "w": "neben",
+        "s": 6.535,
+        "e": 6.744
+      },
+      {
+        "w": "dem",
+        "s": 6.767,
+        "e": 6.872
+      },
+      {
+        "w": "Praktikanten",
+        "s": 6.907,
+        "e": 7.708
+      },
+      {
+        "w": "oder",
+        "s": 7.789,
+        "e": 8.01
+      },
+      {
+        "w": "ein",
+        "s": 8.044,
+        "e": 8.126
+      },
+      {
+        "w": "Minister",
+        "s": 8.172,
+        "e": 8.636
+      },
+      {
+        "w": "neben",
+        "s": 8.718,
+        "e": 8.95
+      },
+      {
+        "w": "einem",
+        "s": 8.985,
+        "e": 9.171
+      },
+      {
+        "w": "ausländischen",
+        "s": 9.24,
+        "e": 9.832
+      },
+      {
+        "w": "Diplomaten",
+        "s": 9.867,
+        "e": 10.494
+      },
+      {
+        "w": "bei",
+        "s": 10.564,
+        "e": 10.68
+      },
+      {
+        "w": "neunzig",
+        "s": 10.761,
+        "e": 11.179
+      },
+      {
+        "w": "Grad",
+        "s": 11.214,
+        "e": 11.481
+      },
+      {
+        "w": "auf",
+        "s": 11.516,
+        "e": 11.597
+      },
+      {
+        "w": "einer",
+        "s": 11.655,
+        "e": 11.818
+      },
+      {
+        "w": "Holzbank",
+        "s": 11.852,
+        "e": 12.328
+      },
+      {
+        "w": "sitzt,",
+        "s": 12.375,
+        "e": 12.862
+      },
+      {
+        "w": "verschwinden",
+        "s": 13.037,
+        "e": 13.536
+      },
+      {
+        "w": "Anzüge,",
+        "s": 13.629,
+        "e": 14.407
+      },
+      {
+        "w": "Titel",
+        "s": 14.523,
+        "e": 14.976
+      },
+      {
+        "w": "und",
+        "s": 15.15,
+        "e": 15.312
+      },
+      {
+        "w": "Hierarchien.",
+        "s": 15.37,
+        "e": 16.148
+      },
+      {
+        "w": "Jahrzehntelang",
+        "s": 16.543,
+        "e": 17.239
+      },
+      {
+        "w": "betrieb",
+        "s": 17.297,
+        "e": 17.599
+      },
+      {
+        "w": "Finnland",
+        "s": 17.657,
+        "e": 18.064
+      },
+      {
+        "w": "eine",
+        "s": 18.133,
+        "e": 18.319
+      },
+      {
+        "w": "echte",
+        "s": 18.4,
+        "e": 18.772
+      },
+      {
+        "w": "Sauna-Diplomatie.",
+        "s": 18.841,
+        "e": 20.165
+      },
+      {
+        "w": "Manche",
+        "s": 20.873,
+        "e": 21.175
+      },
+      {
+        "w": "der",
+        "s": 21.221,
+        "e": 21.326
+      },
+      {
+        "w": "heikelsten",
+        "s": 21.396,
+        "e": 21.895
+      },
+      {
+        "w": "politischen",
+        "s": 21.941,
+        "e": 22.394
+      },
+      {
+        "w": "Gespräche",
+        "s": 22.429,
+        "e": 22.916
+      },
+      {
+        "w": "des",
+        "s": 22.963,
+        "e": 23.067
+      },
+      {
+        "w": "Kalten",
+        "s": 23.125,
+        "e": 23.416
+      },
+      {
+        "w": "Krieges",
+        "s": 23.462,
+        "e": 23.892
+      },
+      {
+        "w": "wurden",
+        "s": 24.066,
+        "e": 24.379
+      },
+      {
+        "w": "nicht",
+        "s": 24.426,
+        "e": 24.67
+      },
+      {
+        "w": "am",
+        "s": 24.728,
+        "e": 24.797
+      },
+      {
+        "w": "Konferenztisch",
+        "s": 24.855,
+        "e": 25.552
+      },
+      {
+        "w": "gelöst,",
+        "s": 25.587,
+        "e": 26.156
+      },
+      {
+        "w": "sondern",
+        "s": 26.307,
+        "e": 26.585
+      },
+      {
+        "w": "zwischen",
+        "s": 26.62,
+        "e": 26.91
+      },
+      {
+        "w": "dampfenden",
+        "s": 26.992,
+        "e": 27.479
+      },
+      {
+        "w": "Steinen.",
+        "s": 27.526,
+        "e": 28.129
+      }
+    ]
+  },
+  "v014": {
+    "text": "Draußen auf der Straße wirken dieselben Menschen dagegen erst einmal wie ein Rätsel. Wenn du in Helsinki an einer Bushaltestelle stehst, halten die Wartenden ganz automatisch zwei Meter Abstand zueinander. Niemand macht erzwungenen Smalltalk über das Wetter. Niemand fragt dich aus Höflichkeit, wie es dir geht, wenn ihn die Antwort eigentlich gar nicht interessiert.",
+    "key": "1805320:1797931592745",
+    "words": [
+      {
+        "w": "Draußen",
+        "s": 0.045,
+        "e": 0.44
+      },
+      {
+        "w": "auf",
+        "s": 0.486,
+        "e": 0.568
+      },
+      {
+        "w": "der",
+        "s": 0.614,
+        "e": 0.695
+      },
+      {
+        "w": "Straße",
+        "s": 0.73,
+        "e": 1.218
+      },
+      {
+        "w": "wirken",
+        "s": 1.287,
+        "e": 1.589
+      },
+      {
+        "w": "dieselben",
+        "s": 1.624,
+        "e": 2.053
+      },
+      {
+        "w": "Menschen",
+        "s": 2.088,
+        "e": 2.402
+      },
+      {
+        "w": "dagegen",
+        "s": 2.448,
+        "e": 2.819
+      },
+      {
+        "w": "erst",
+        "s": 2.901,
+        "e": 3.121
+      },
+      {
+        "w": "einmal",
+        "s": 3.179,
+        "e": 3.435
+      },
+      {
+        "w": "wie",
+        "s": 3.493,
+        "e": 3.586
+      },
+      {
+        "w": "ein",
+        "s": 3.632,
+        "e": 3.725
+      },
+      {
+        "w": "Rätsel.",
+        "s": 3.806,
+        "e": 4.445
+      },
+      {
+        "w": "Wenn",
+        "s": 4.898,
+        "e": 5.049
+      },
+      {
+        "w": "du",
+        "s": 5.072,
+        "e": 5.141
+      },
+      {
+        "w": "in",
+        "s": 5.188,
+        "e": 5.246
+      },
+      {
+        "w": "Helsinki",
+        "s": 5.316,
+        "e": 5.768
+      },
+      {
+        "w": "an",
+        "s": 5.815,
+        "e": 5.885
+      },
+      {
+        "w": "einer",
+        "s": 5.931,
+        "e": 6.082
+      },
+      {
+        "w": "Bushaltestelle",
+        "s": 6.117,
+        "e": 6.813
+      },
+      {
+        "w": "stehst,",
+        "s": 6.848,
+        "e": 7.405
+      },
+      {
+        "w": "halten",
+        "s": 7.58,
+        "e": 7.835
+      },
+      {
+        "w": "die",
+        "s": 7.87,
+        "e": 7.939
+      },
+      {
+        "w": "Wartenden",
+        "s": 7.986,
+        "e": 8.427
+      },
+      {
+        "w": "ganz",
+        "s": 8.52,
+        "e": 8.81
+      },
+      {
+        "w": "automatisch",
+        "s": 8.868,
+        "e": 9.472
+      },
+      {
+        "w": "zwei",
+        "s": 9.588,
+        "e": 9.902
+      },
+      {
+        "w": "Meter",
+        "s": 9.96,
+        "e": 10.203
+      },
+      {
+        "w": "Abstand",
+        "s": 10.25,
+        "e": 10.598
+      },
+      {
+        "w": "zueinander.",
+        "s": 10.633,
+        "e": 11.353
+      },
+      {
+        "w": "Niemand",
+        "s": 11.806,
+        "e": 12.235
+      },
+      {
+        "w": "macht",
+        "s": 12.328,
+        "e": 12.514
+      },
+      {
+        "w": "erzwungenen",
+        "s": 12.572,
+        "e": 13.059
+      },
+      {
+        "w": "Smalltalk",
+        "s": 13.106,
+        "e": 13.617
+      },
+      {
+        "w": "über",
+        "s": 13.675,
+        "e": 13.837
+      },
+      {
+        "w": "das",
+        "s": 13.861,
+        "e": 13.965
+      },
+      {
+        "w": "Wetter.",
+        "s": 14.023,
+        "e": 14.464
+      },
+      {
+        "w": "Niemand",
+        "s": 14.859,
+        "e": 15.23
+      },
+      {
+        "w": "fragt",
+        "s": 15.288,
+        "e": 15.567
+      },
+      {
+        "w": "dich",
+        "s": 15.59,
+        "e": 15.706
+      },
+      {
+        "w": "aus",
+        "s": 15.741,
+        "e": 15.857
+      },
+      {
+        "w": "Höflichkeit,",
+        "s": 15.915,
+        "e": 16.577
+      },
+      {
+        "w": "wie",
+        "s": 16.6,
+        "e": 16.74
+      },
+      {
+        "w": "es",
+        "s": 16.763,
+        "e": 16.832
+      },
+      {
+        "w": "dir",
+        "s": 16.902,
+        "e": 16.995
+      },
+      {
+        "w": "geht,",
+        "s": 17.053,
+        "e": 17.506
+      },
+      {
+        "w": "wenn",
+        "s": 17.622,
+        "e": 17.784
+      },
+      {
+        "w": "ihn",
+        "s": 17.854,
+        "e": 17.924
+      },
+      {
+        "w": "die",
+        "s": 17.959,
+        "e": 18.051
+      },
+      {
+        "w": "Antwort",
+        "s": 18.109,
+        "e": 18.458
+      },
+      {
+        "w": "eigentlich",
+        "s": 18.551,
+        "e": 19.015
+      },
+      {
+        "w": "gar",
+        "s": 19.108,
+        "e": 19.259
+      },
+      {
+        "w": "nicht",
+        "s": 19.294,
+        "e": 19.456
+      },
+      {
+        "w": "interessiert.",
+        "s": 19.503,
+        "e": 20.373
+      }
+    ]
+  },
+  "v015": {
+    "text": "Für Deutsche oder Amerikaner wirkt diese Stille am Anfang oft kalt oder sogar unhöflich. Doch in Finnland ist Schweigen kein Zeichen von Ablehnung, sondern von Respekt. Du störst den anderen nicht mit leerem Gerede – und genau deshalb hat jedes Wort Gewicht, wenn es wirklich ausgesprochen wird.",
+    "key": "1512586:1797931592748",
+    "words": [
+      {
+        "w": "Für",
+        "s": 0.045,
+        "e": 0.208
+      },
+      {
+        "w": "Deutsche",
+        "s": 0.243,
+        "e": 0.591
+      },
+      {
+        "w": "oder",
+        "s": 0.661,
+        "e": 0.87
+      },
+      {
+        "w": "Amerikaner",
+        "s": 0.904,
+        "e": 1.543
+      },
+      {
+        "w": "wirkt",
+        "s": 1.613,
+        "e": 1.845
+      },
+      {
+        "w": "diese",
+        "s": 1.868,
+        "e": 2.065
+      },
+      {
+        "w": "Stille",
+        "s": 2.1,
+        "e": 2.367
+      },
+      {
+        "w": "am",
+        "s": 2.414,
+        "e": 2.518
+      },
+      {
+        "w": "Anfang",
+        "s": 2.576,
+        "e": 2.913
+      },
+      {
+        "w": "oft",
+        "s": 2.971,
+        "e": 3.122
+      },
+      {
+        "w": "kalt",
+        "s": 3.192,
+        "e": 3.551
+      },
+      {
+        "w": "oder",
+        "s": 3.888,
+        "e": 4.144
+      },
+      {
+        "w": "sogar",
+        "s": 4.178,
+        "e": 4.422
+      },
+      {
+        "w": "unhöflich.",
+        "s": 4.503,
+        "e": 5.351
+      },
+      {
+        "w": "Doch",
+        "s": 5.688,
+        "e": 5.885
+      },
+      {
+        "w": "in",
+        "s": 5.92,
+        "e": 5.978
+      },
+      {
+        "w": "Finnland",
+        "s": 6.059,
+        "e": 6.5
+      },
+      {
+        "w": "ist",
+        "s": 6.558,
+        "e": 6.721
+      },
+      {
+        "w": "Schweigen",
+        "s": 6.767,
+        "e": 7.162
+      },
+      {
+        "w": "kein",
+        "s": 7.22,
+        "e": 7.406
+      },
+      {
+        "w": "Zeichen",
+        "s": 7.475,
+        "e": 7.789
+      },
+      {
+        "w": "von",
+        "s": 7.835,
+        "e": 7.963
+      },
+      {
+        "w": "Ablehnung,",
+        "s": 8.033,
+        "e": 8.706
+      },
+      {
+        "w": "sondern",
+        "s": 8.857,
+        "e": 9.147
+      },
+      {
+        "w": "von",
+        "s": 9.194,
+        "e": 9.321
+      },
+      {
+        "w": "Respekt.",
+        "s": 9.391,
+        "e": 10.065
+      },
+      {
+        "w": "Du",
+        "s": 10.401,
+        "e": 10.541
+      },
+      {
+        "w": "störst",
+        "s": 10.587,
+        "e": 10.866
+      },
+      {
+        "w": "den",
+        "s": 10.889,
+        "e": 10.993
+      },
+      {
+        "w": "anderen",
+        "s": 11.063,
+        "e": 11.376
+      },
+      {
+        "w": "nicht",
+        "s": 11.411,
+        "e": 11.609
+      },
+      {
+        "w": "mit",
+        "s": 11.643,
+        "e": 11.748
+      },
+      {
+        "w": "leerem",
+        "s": 11.794,
+        "e": 12.061
+      },
+      {
+        "w": "Gerede",
+        "s": 12.108,
+        "e": 12.503
+      },
+      {
+        "w": "–",
+        "s": 12.677,
+        "e": 12.746
+      },
+      {
+        "w": "und",
+        "s": 13.025,
+        "e": 13.153
+      },
+      {
+        "w": "genau",
+        "s": 13.211,
+        "e": 13.455
+      },
+      {
+        "w": "deshalb",
+        "s": 13.536,
+        "e": 13.965
+      },
+      {
+        "w": "hat",
+        "s": 14.024,
+        "e": 14.128
+      },
+      {
+        "w": "jedes",
+        "s": 14.209,
+        "e": 14.488
+      },
+      {
+        "w": "Wort",
+        "s": 14.558,
+        "e": 14.732
+      },
+      {
+        "w": "Gewicht,",
+        "s": 14.79,
+        "e": 15.289
+      },
+      {
+        "w": "wenn",
+        "s": 15.324,
+        "e": 15.463
+      },
+      {
+        "w": "es",
+        "s": 15.498,
+        "e": 15.568
+      },
+      {
+        "w": "wirklich",
+        "s": 15.637,
+        "e": 15.962
+      },
+      {
+        "w": "ausgesprochen",
+        "s": 16.032,
+        "e": 16.636
+      },
+      {
+        "w": "wird.",
+        "s": 16.671,
+        "e": 17.054
+      }
+    ]
+  },
+  "v016": {
+    "text": "Passend dazu haben die Finnen sogar ein eigenes Wort für einen gemütlichen Abend allein zu Hause: Kalsarikännit. Wörtlich übersetzt heißt das so viel wie sich allein in Unterhose zu Hause zu betrinken – völlig ohne schlechtes Gewissen und ohne den Druck, ständig etwas Besonderes erleben zu müssen. Und genau in diesem einen Satz steckt das vielleicht größte Missverständnis über das finnische Glück.",
+    "key": "1988636:1797931592752",
+    "words": [
+      {
+        "w": "Passend",
+        "s": 0.045,
+        "e": 0.382
+      },
+      {
+        "w": "dazu",
+        "s": 0.405,
+        "e": 0.788
+      },
+      {
+        "w": "haben",
+        "s": 0.881,
+        "e": 1.102
+      },
+      {
+        "w": "die",
+        "s": 1.125,
+        "e": 1.206
+      },
+      {
+        "w": "Finnen",
+        "s": 1.253,
+        "e": 1.52
+      },
+      {
+        "w": "sogar",
+        "s": 1.555,
+        "e": 1.81
+      },
+      {
+        "w": "ein",
+        "s": 1.857,
+        "e": 1.938
+      },
+      {
+        "w": "eigenes",
+        "s": 2.031,
+        "e": 2.402
+      },
+      {
+        "w": "Wort",
+        "s": 2.484,
+        "e": 2.693
+      },
+      {
+        "w": "für",
+        "s": 2.727,
+        "e": 2.831
+      },
+      {
+        "w": "einen",
+        "s": 2.855,
+        "e": 3.017
+      },
+      {
+        "w": "gemütlichen",
+        "s": 3.052,
+        "e": 3.586
+      },
+      {
+        "w": "Abend",
+        "s": 3.679,
+        "e": 3.958
+      },
+      {
+        "w": "allein",
+        "s": 4.027,
+        "e": 4.294
+      },
+      {
+        "w": "zu",
+        "s": 4.352,
+        "e": 4.445
+      },
+      {
+        "w": "Hause:",
+        "s": 4.503,
+        "e": 4.979
+      },
+      {
+        "w": "Kalsarikännit.",
+        "s": 5.188,
+        "e": 6.372
+      },
+      {
+        "w": "Wörtlich",
+        "s": 6.767,
+        "e": 7.162
+      },
+      {
+        "w": "übersetzt",
+        "s": 7.22,
+        "e": 7.696
+      },
+      {
+        "w": "heißt",
+        "s": 7.754,
+        "e": 7.928
+      },
+      {
+        "w": "das",
+        "s": 7.951,
+        "e": 8.068
+      },
+      {
+        "w": "so",
+        "s": 8.091,
+        "e": 8.253
+      },
+      {
+        "w": "viel",
+        "s": 8.323,
+        "e": 8.52
+      },
+      {
+        "w": "wie",
+        "s": 8.578,
+        "e": 8.671
+      },
+      {
+        "w": "sich",
+        "s": 8.694,
+        "e": 8.834
+      },
+      {
+        "w": "allein",
+        "s": 8.903,
+        "e": 9.229
+      },
+      {
+        "w": "in",
+        "s": 9.287,
+        "e": 9.356
+      },
+      {
+        "w": "Unterhose",
+        "s": 9.449,
+        "e": 9.983
+      },
+      {
+        "w": "zu",
+        "s": 10.041,
+        "e": 10.123
+      },
+      {
+        "w": "Hause",
+        "s": 10.181,
+        "e": 10.424
+      },
+      {
+        "w": "zu",
+        "s": 10.471,
+        "e": 10.552
+      },
+      {
+        "w": "betrinken",
+        "s": 10.599,
+        "e": 11.063
+      },
+      {
+        "w": "–",
+        "s": 11.237,
+        "e": 11.388
+      },
+      {
+        "w": "völlig",
+        "s": 11.562,
+        "e": 11.945
+      },
+      {
+        "w": "ohne",
+        "s": 12.027,
+        "e": 12.259
+      },
+      {
+        "w": "schlechtes",
+        "s": 12.294,
+        "e": 12.653
+      },
+      {
+        "w": "Gewissen",
+        "s": 12.712,
+        "e": 13.141
+      },
+      {
+        "w": "und",
+        "s": 13.257,
+        "e": 13.385
+      },
+      {
+        "w": "ohne",
+        "s": 13.478,
+        "e": 13.687
+      },
+      {
+        "w": "den",
+        "s": 13.733,
+        "e": 13.849
+      },
+      {
+        "w": "Druck,",
+        "s": 13.884,
+        "e": 14.209
+      },
+      {
+        "w": "ständig",
+        "s": 14.267,
+        "e": 14.766
+      },
+      {
+        "w": "etwas",
+        "s": 14.825,
+        "e": 15.068
+      },
+      {
+        "w": "Besonderes",
+        "s": 15.126,
+        "e": 15.637
+      },
+      {
+        "w": "erleben",
+        "s": 15.706,
+        "e": 16.02
+      },
+      {
+        "w": "zu",
+        "s": 16.055,
+        "e": 16.136
+      },
+      {
+        "w": "müssen.",
+        "s": 16.194,
+        "e": 16.612
+      },
+      {
+        "w": "Und",
+        "s": 17.007,
+        "e": 17.146
+      },
+      {
+        "w": "genau",
+        "s": 17.204,
+        "e": 17.541
+      },
+      {
+        "w": "in",
+        "s": 17.622,
+        "e": 17.715
+      },
+      {
+        "w": "diesem",
+        "s": 17.808,
+        "e": 18.156
+      },
+      {
+        "w": "einen",
+        "s": 18.226,
+        "e": 18.47
+      },
+      {
+        "w": "Satz",
+        "s": 18.516,
+        "e": 18.818
+      },
+      {
+        "w": "steckt",
+        "s": 19.027,
+        "e": 19.294
+      },
+      {
+        "w": "das",
+        "s": 19.317,
+        "e": 19.422
+      },
+      {
+        "w": "vielleicht",
+        "s": 19.468,
+        "e": 19.874
+      },
+      {
+        "w": "größte",
+        "s": 19.944,
+        "e": 20.35
+      },
+      {
+        "w": "Missverständnis",
+        "s": 20.409,
+        "e": 21.128
+      },
+      {
+        "w": "über",
+        "s": 21.21,
+        "e": 21.384
+      },
+      {
+        "w": "das",
+        "s": 21.407,
+        "e": 21.511
+      },
+      {
+        "w": "finnische",
+        "s": 21.581,
+        "e": 21.906
+      },
+      {
+        "w": "Glück.",
+        "s": 21.953,
+        "e": 22.545
+      }
+    ]
+  },
+  "v017": {
+    "text": "Wer die Schlagzeilen vom glücklichsten Land der Welt liest, stellt sich oft Menschen vor, die mit einem breiten Lächeln durch verschneite Wälder tanzen. Wenn du einen Finnen darauf ansprichst, bekommst du meist nur ein trockenes Schmunzeln. Denn die große weltweite Glücksstudie misst gar keine ständige Euphorie – sie misst Lebenszufriedenheit. Und die entsteht in Finnland vor allem dadurch, dass die größten Existenzängste aus dem Alltag verschwinden.",
+    "key": "2283806:1797931592757",
+    "words": [
+      {
+        "w": "Wer",
+        "s": 0.0,
+        "e": 0.197
+      },
+      {
+        "w": "die",
+        "s": 0.232,
+        "e": 0.302
+      },
+      {
+        "w": "Schlagzeilen",
+        "s": 0.337,
+        "e": 0.987
+      },
+      {
+        "w": "vom",
+        "s": 1.045,
+        "e": 1.173
+      },
+      {
+        "w": "glücklichsten",
+        "s": 1.254,
+        "e": 1.811
+      },
+      {
+        "w": "Land",
+        "s": 1.869,
+        "e": 2.032
+      },
+      {
+        "w": "der",
+        "s": 2.067,
+        "e": 2.159
+      },
+      {
+        "w": "Welt",
+        "s": 2.218,
+        "e": 2.438
+      },
+      {
+        "w": "liest,",
+        "s": 2.496,
+        "e": 2.868
+      },
+      {
+        "w": "stellt",
+        "s": 2.949,
+        "e": 3.204
+      },
+      {
+        "w": "sich",
+        "s": 3.228,
+        "e": 3.355
+      },
+      {
+        "w": "oft",
+        "s": 3.425,
+        "e": 3.587
+      },
+      {
+        "w": "Menschen",
+        "s": 3.646,
+        "e": 3.936
+      },
+      {
+        "w": "vor,",
+        "s": 3.994,
+        "e": 4.319
+      },
+      {
+        "w": "die",
+        "s": 4.4,
+        "e": 4.505
+      },
+      {
+        "w": "mit",
+        "s": 4.54,
+        "e": 4.644
+      },
+      {
+        "w": "einem",
+        "s": 4.69,
+        "e": 4.876
+      },
+      {
+        "w": "breiten",
+        "s": 4.934,
+        "e": 5.341
+      },
+      {
+        "w": "Lächeln",
+        "s": 5.41,
+        "e": 5.747
+      },
+      {
+        "w": "durch",
+        "s": 5.793,
+        "e": 5.944
+      },
+      {
+        "w": "verschneite",
+        "s": 5.991,
+        "e": 6.56
+      },
+      {
+        "w": "Wälder",
+        "s": 6.606,
+        "e": 6.896
+      },
+      {
+        "w": "tanzen.",
+        "s": 6.943,
+        "e": 7.477
+      },
+      {
+        "w": "Wenn",
+        "s": 8.092,
+        "e": 8.266
+      },
+      {
+        "w": "du",
+        "s": 8.29,
+        "e": 8.371
+      },
+      {
+        "w": "einen",
+        "s": 8.429,
+        "e": 8.626
+      },
+      {
+        "w": "Finnen",
+        "s": 8.719,
+        "e": 9.033
+      },
+      {
+        "w": "darauf",
+        "s": 9.079,
+        "e": 9.346
+      },
+      {
+        "w": "ansprichst,",
+        "s": 9.427,
+        "e": 10.089
+      },
+      {
+        "w": "bekommst",
+        "s": 10.17,
+        "e": 10.542
+      },
+      {
+        "w": "du",
+        "s": 10.565,
+        "e": 10.623
+      },
+      {
+        "w": "meist",
+        "s": 10.693,
+        "e": 10.971
+      },
+      {
+        "w": "nur",
+        "s": 11.029,
+        "e": 11.146
+      },
+      {
+        "w": "ein",
+        "s": 11.192,
+        "e": 11.273
+      },
+      {
+        "w": "trockenes",
+        "s": 11.331,
+        "e": 11.796
+      },
+      {
+        "w": "Schmunzeln.",
+        "s": 11.831,
+        "e": 12.516
+      },
+      {
+        "w": "Denn",
+        "s": 12.969,
+        "e": 13.131
+      },
+      {
+        "w": "die",
+        "s": 13.166,
+        "e": 13.236
+      },
+      {
+        "w": "große",
+        "s": 13.282,
+        "e": 13.758
+      },
+      {
+        "w": "weltweite",
+        "s": 13.828,
+        "e": 14.466
+      },
+      {
+        "w": "Glücksstudie",
+        "s": 14.524,
+        "e": 15.163
+      },
+      {
+        "w": "misst",
+        "s": 15.279,
+        "e": 15.581
+      },
+      {
+        "w": "gar",
+        "s": 15.662,
+        "e": 15.825
+      },
+      {
+        "w": "keine",
+        "s": 15.883,
+        "e": 16.127
+      },
+      {
+        "w": "ständige",
+        "s": 16.161,
+        "e": 16.614
+      },
+      {
+        "w": "Euphorie",
+        "s": 16.661,
+        "e": 17.137
+      },
+      {
+        "w": "–",
+        "s": 17.288,
+        "e": 17.438
+      },
+      {
+        "w": "sie",
+        "s": 17.682,
+        "e": 17.822
+      },
+      {
+        "w": "misst",
+        "s": 17.868,
+        "e": 18.077
+      },
+      {
+        "w": "Lebenszufriedenheit.",
+        "s": 18.158,
+        "e": 19.319
+      },
+      {
+        "w": "Und",
+        "s": 19.772,
+        "e": 19.923
+      },
+      {
+        "w": "die",
+        "s": 19.993,
+        "e": 20.155
+      },
+      {
+        "w": "entsteht",
+        "s": 20.213,
+        "e": 20.55
+      },
+      {
+        "w": "in",
+        "s": 20.608,
+        "e": 20.666
+      },
+      {
+        "w": "Finnland",
+        "s": 20.736,
+        "e": 21.154
+      },
+      {
+        "w": "vor",
+        "s": 21.212,
+        "e": 21.339
+      },
+      {
+        "w": "allem",
+        "s": 21.397,
+        "e": 21.63
+      },
+      {
+        "w": "dadurch,",
+        "s": 21.711,
+        "e": 22.338
+      },
+      {
+        "w": "dass",
+        "s": 22.512,
+        "e": 22.675
+      },
+      {
+        "w": "die",
+        "s": 22.709,
+        "e": 22.791
+      },
+      {
+        "w": "größten",
+        "s": 22.849,
+        "e": 23.383
+      },
+      {
+        "w": "Existenzängste",
+        "s": 23.452,
+        "e": 24.381
+      },
+      {
+        "w": "aus",
+        "s": 24.439,
+        "e": 24.544
+      },
+      {
+        "w": "dem",
+        "s": 24.59,
+        "e": 24.706
+      },
+      {
+        "w": "Alltag",
+        "s": 24.776,
+        "e": 25.089
+      },
+      {
+        "w": "verschwinden.",
+        "s": 25.136,
+        "e": 25.798
+      }
+    ]
+  },
+  "v018": {
+    "text": "Das beginnt buchstäblich am ersten Tag des Lebens. Seit neunzehnhundertachtunddreißig bekommt jede werdende Mutter in Finnland ein Geschenk vom Staat: einen schlichten Pappkarton. Darin liegen Babykleidung, ein Schlafsack, ein Thermometer, Bilderbücher – und am Boden eine kleine Matratze. Der Karton selbst ist das erste Bett des Babys. Egal ob ein Kind in einer Villa in Helsinki oder in einem kleinen Dorf in Lappland geboren wird: Alle starten in exakt derselben Kiste.",
+    "key": "2656274:1797931592761",
+    "words": [
+      {
+        "w": "Das",
+        "s": 0.045,
+        "e": 0.207
+      },
+      {
+        "w": "beginnt",
+        "s": 0.265,
+        "e": 0.579
+      },
+      {
+        "w": "buchstäblich",
+        "s": 0.66,
+        "e": 1.473
+      },
+      {
+        "w": "am",
+        "s": 1.542,
+        "e": 1.682
+      },
+      {
+        "w": "ersten",
+        "s": 1.798,
+        "e": 2.204
+      },
+      {
+        "w": "Tag",
+        "s": 2.251,
+        "e": 2.471
+      },
+      {
+        "w": "des",
+        "s": 2.518,
+        "e": 2.634
+      },
+      {
+        "w": "Lebens.",
+        "s": 2.703,
+        "e": 3.249
+      },
+      {
+        "w": "Seit",
+        "s": 3.702,
+        "e": 3.946
+      },
+      {
+        "w": "neunzehnhundertachtunddreißig",
+        "s": 4.062,
+        "e": 5.466
+      },
+      {
+        "w": "bekommt",
+        "s": 5.536,
+        "e": 5.861
+      },
+      {
+        "w": "jede",
+        "s": 5.977,
+        "e": 6.244
+      },
+      {
+        "w": "werdende",
+        "s": 6.302,
+        "e": 6.662
+      },
+      {
+        "w": "Mutter",
+        "s": 6.709,
+        "e": 6.976
+      },
+      {
+        "w": "in",
+        "s": 7.011,
+        "e": 7.08
+      },
+      {
+        "w": "Finnland",
+        "s": 7.162,
+        "e": 7.568
+      },
+      {
+        "w": "ein",
+        "s": 7.638,
+        "e": 7.719
+      },
+      {
+        "w": "Geschenk",
+        "s": 7.765,
+        "e": 8.102
+      },
+      {
+        "w": "vom",
+        "s": 8.16,
+        "e": 8.288
+      },
+      {
+        "w": "Staat:",
+        "s": 8.346,
+        "e": 8.857
+      },
+      {
+        "w": "einen",
+        "s": 9.379,
+        "e": 9.658
+      },
+      {
+        "w": "schlichten",
+        "s": 9.704,
+        "e": 10.169
+      },
+      {
+        "w": "Pappkarton.",
+        "s": 10.238,
+        "e": 11.016
+      },
+      {
+        "w": "Darin",
+        "s": 11.631,
+        "e": 11.956
+      },
+      {
+        "w": "liegen",
+        "s": 12.015,
+        "e": 12.235
+      },
+      {
+        "w": "Babykleidung,",
+        "s": 12.282,
+        "e": 13.175
+      },
+      {
+        "w": "ein",
+        "s": 13.326,
+        "e": 13.443
+      },
+      {
+        "w": "Schlafsack,",
+        "s": 13.489,
+        "e": 14.197
+      },
+      {
+        "w": "ein",
+        "s": 14.313,
+        "e": 14.429
+      },
+      {
+        "w": "Thermometer,",
+        "s": 14.475,
+        "e": 15.207
+      },
+      {
+        "w": "Bilderbücher",
+        "s": 15.323,
+        "e": 16.043
+      },
+      {
+        "w": "–",
+        "s": 16.194,
+        "e": 16.217
+      },
+      {
+        "w": "und",
+        "s": 16.554,
+        "e": 16.739
+      },
+      {
+        "w": "am",
+        "s": 16.809,
+        "e": 16.902
+      },
+      {
+        "w": "Boden",
+        "s": 16.96,
+        "e": 17.308
+      },
+      {
+        "w": "eine",
+        "s": 17.378,
+        "e": 17.541
+      },
+      {
+        "w": "kleine",
+        "s": 17.587,
+        "e": 17.9
+      },
+      {
+        "w": "Matratze.",
+        "s": 17.947,
+        "e": 18.725
+      },
+      {
+        "w": "Der",
+        "s": 19.178,
+        "e": 19.317
+      },
+      {
+        "w": "Karton",
+        "s": 19.363,
+        "e": 19.677
+      },
+      {
+        "w": "selbst",
+        "s": 19.746,
+        "e": 20.164
+      },
+      {
+        "w": "ist",
+        "s": 20.234,
+        "e": 20.35
+      },
+      {
+        "w": "das",
+        "s": 20.373,
+        "e": 20.501
+      },
+      {
+        "w": "erste",
+        "s": 20.629,
+        "e": 20.919
+      },
+      {
+        "w": "Bett",
+        "s": 20.965,
+        "e": 21.128
+      },
+      {
+        "w": "des",
+        "s": 21.151,
+        "e": 21.267
+      },
+      {
+        "w": "Babys.",
+        "s": 21.349,
+        "e": 21.952
+      },
+      {
+        "w": "Egal",
+        "s": 22.289,
+        "e": 22.684
+      },
+      {
+        "w": "ob",
+        "s": 22.753,
+        "e": 22.835
+      },
+      {
+        "w": "ein",
+        "s": 22.904,
+        "e": 22.974
+      },
+      {
+        "w": "Kind",
+        "s": 23.032,
+        "e": 23.229
+      },
+      {
+        "w": "in",
+        "s": 23.287,
+        "e": 23.334
+      },
+      {
+        "w": "einer",
+        "s": 23.392,
+        "e": 23.566
+      },
+      {
+        "w": "Villa",
+        "s": 23.601,
+        "e": 23.822
+      },
+      {
+        "w": "in",
+        "s": 23.88,
+        "e": 23.938
+      },
+      {
+        "w": "Helsinki",
+        "s": 24.007,
+        "e": 24.599
+      },
+      {
+        "w": "oder",
+        "s": 24.774,
+        "e": 25.006
+      },
+      {
+        "w": "in",
+        "s": 25.041,
+        "e": 25.11
+      },
+      {
+        "w": "einem",
+        "s": 25.168,
+        "e": 25.331
+      },
+      {
+        "w": "kleinen",
+        "s": 25.377,
+        "e": 25.668
+      },
+      {
+        "w": "Dorf",
+        "s": 25.714,
+        "e": 25.923
+      },
+      {
+        "w": "in",
+        "s": 25.981,
+        "e": 26.039
+      },
+      {
+        "w": "Lappland",
+        "s": 26.097,
+        "e": 26.434
+      },
+      {
+        "w": "geboren",
+        "s": 26.48,
+        "e": 26.887
+      },
+      {
+        "w": "wird:",
+        "s": 26.921,
+        "e": 27.316
+      },
+      {
+        "w": "Alle",
+        "s": 27.595,
+        "e": 27.873
+      },
+      {
+        "w": "starten",
+        "s": 27.92,
+        "e": 28.338
+      },
+      {
+        "w": "in",
+        "s": 28.396,
+        "e": 28.465
+      },
+      {
+        "w": "exakt",
+        "s": 28.523,
+        "e": 28.964
+      },
+      {
+        "w": "derselben",
+        "s": 28.987,
+        "e": 29.417
+      },
+      {
+        "w": "Kiste.",
+        "s": 29.463,
+        "e": 30.021
+      }
+    ]
+  },
+  "v019": {
+    "text": "Dieses Prinzip zieht sich durch das gesamte Schulsystem. Kinder werden nicht schon mit zehn Jahren in verschiedene Schubladen sortiert wie oft in Deutschland. Alle lernen jahrelang gemeinsam, jedes Kind bekommt ein kostenloses warmes Mittagessen, und der Lehrerberuf gehört zu den begehrtesten Jobs im Land. Weniger Leistungsdruck in der Grundschule, weniger Hausaufgaben – und trotzdem landen finnische Schüler regelmäßig weit vorn.",
+    "key": "2205838:1797931592766",
+    "words": [
+      {
+        "w": "Dieses",
+        "s": 0.045,
+        "e": 0.347
+      },
+      {
+        "w": "Prinzip",
+        "s": 0.405,
+        "e": 0.847
+      },
+      {
+        "w": "zieht",
+        "s": 0.916,
+        "e": 1.079
+      },
+      {
+        "w": "sich",
+        "s": 1.125,
+        "e": 1.253
+      },
+      {
+        "w": "durch",
+        "s": 1.288,
+        "e": 1.439
+      },
+      {
+        "w": "das",
+        "s": 1.473,
+        "e": 1.578
+      },
+      {
+        "w": "gesamte",
+        "s": 1.636,
+        "e": 2.1
+      },
+      {
+        "w": "Schulsystem.",
+        "s": 2.147,
+        "e": 2.983
+      },
+      {
+        "w": "Kinder",
+        "s": 3.377,
+        "e": 3.691
+      },
+      {
+        "w": "werden",
+        "s": 3.737,
+        "e": 4.004
+      },
+      {
+        "w": "nicht",
+        "s": 4.039,
+        "e": 4.237
+      },
+      {
+        "w": "schon",
+        "s": 4.26,
+        "e": 4.469
+      },
+      {
+        "w": "mit",
+        "s": 4.515,
+        "e": 4.643
+      },
+      {
+        "w": "zehn",
+        "s": 4.689,
+        "e": 4.968
+      },
+      {
+        "w": "Jahren",
+        "s": 5.038,
+        "e": 5.374
+      },
+      {
+        "w": "in",
+        "s": 5.421,
+        "e": 5.479
+      },
+      {
+        "w": "verschiedene",
+        "s": 5.537,
+        "e": 5.978
+      },
+      {
+        "w": "Schubladen",
+        "s": 6.013,
+        "e": 6.489
+      },
+      {
+        "w": "sortiert",
+        "s": 6.524,
+        "e": 6.919
+      },
+      {
+        "w": "wie",
+        "s": 6.953,
+        "e": 7.046
+      },
+      {
+        "w": "oft",
+        "s": 7.093,
+        "e": 7.255
+      },
+      {
+        "w": "in",
+        "s": 7.29,
+        "e": 7.336
+      },
+      {
+        "w": "Deutschland.",
+        "s": 7.395,
+        "e": 8.021
+      },
+      {
+        "w": "Alle",
+        "s": 8.474,
+        "e": 8.741
+      },
+      {
+        "w": "lernen",
+        "s": 8.799,
+        "e": 9.101
+      },
+      {
+        "w": "jahrelang",
+        "s": 9.182,
+        "e": 9.647
+      },
+      {
+        "w": "gemeinsam,",
+        "s": 9.67,
+        "e": 10.448
+      },
+      {
+        "w": "jedes",
+        "s": 10.727,
+        "e": 11.017
+      },
+      {
+        "w": "Kind",
+        "s": 11.087,
+        "e": 11.319
+      },
+      {
+        "w": "bekommt",
+        "s": 11.4,
+        "e": 11.714
+      },
+      {
+        "w": "ein",
+        "s": 11.76,
+        "e": 11.841
+      },
+      {
+        "w": "kostenloses",
+        "s": 11.911,
+        "e": 12.677
+      },
+      {
+        "w": "warmes",
+        "s": 12.759,
+        "e": 13.072
+      },
+      {
+        "w": "Mittagessen,",
+        "s": 13.142,
+        "e": 13.908
+      },
+      {
+        "w": "und",
+        "s": 14.059,
+        "e": 14.163
+      },
+      {
+        "w": "der",
+        "s": 14.198,
+        "e": 14.291
+      },
+      {
+        "w": "Lehrerberuf",
+        "s": 14.338,
+        "e": 14.965
+      },
+      {
+        "w": "gehört",
+        "s": 15.046,
+        "e": 15.29
+      },
+      {
+        "w": "zu",
+        "s": 15.313,
+        "e": 15.394
+      },
+      {
+        "w": "den",
+        "s": 15.441,
+        "e": 15.545
+      },
+      {
+        "w": "begehrtesten",
+        "s": 15.592,
+        "e": 16.253
+      },
+      {
+        "w": "Jobs",
+        "s": 16.3,
+        "e": 16.544
+      },
+      {
+        "w": "im",
+        "s": 16.578,
+        "e": 16.648
+      },
+      {
+        "w": "Land.",
+        "s": 16.718,
+        "e": 17.124
+      },
+      {
+        "w": "Weniger",
+        "s": 17.646,
+        "e": 18.053
+      },
+      {
+        "w": "Leistungsdruck",
+        "s": 18.099,
+        "e": 18.715
+      },
+      {
+        "w": "in",
+        "s": 18.761,
+        "e": 18.807
+      },
+      {
+        "w": "der",
+        "s": 18.842,
+        "e": 18.924
+      },
+      {
+        "w": "Grundschule,",
+        "s": 18.97,
+        "e": 19.725
+      },
+      {
+        "w": "weniger",
+        "s": 19.968,
+        "e": 20.398
+      },
+      {
+        "w": "Hausaufgaben",
+        "s": 20.444,
+        "e": 21.164
+      },
+      {
+        "w": "–",
+        "s": 21.338,
+        "e": 21.362
+      },
+      {
+        "w": "und",
+        "s": 21.571,
+        "e": 21.687
+      },
+      {
+        "w": "trotzdem",
+        "s": 21.722,
+        "e": 22.163
+      },
+      {
+        "w": "landen",
+        "s": 22.244,
+        "e": 22.534
+      },
+      {
+        "w": "finnische",
+        "s": 22.616,
+        "e": 22.987
+      },
+      {
+        "w": "Schüler",
+        "s": 23.034,
+        "e": 23.37
+      },
+      {
+        "w": "regelmäßig",
+        "s": 23.451,
+        "e": 24.102
+      },
+      {
+        "w": "weit",
+        "s": 24.16,
+        "e": 24.392
+      },
+      {
+        "w": "vorn.",
+        "s": 24.462,
+        "e": 24.914
+      }
+    ]
+  },
+  "v020": {
+    "text": "Das vielleicht erstaunlichste Fundament dieses Landes ist aber das blinde Vertrauen zwischen Fremden. Bei einem bekannten internationalen Ehrlichkeitstest wurden in Großstädten rund um den Globus jeweils zwölf Geldbörsen mit Bargeld und Adresse absichtlich auf der Straße liegen gelassen. Das Ergebnis in Helsinki: Elf von zwölf Geldbörsen kamen vollständig zurück. Spitzenplatz weltweit.",
+    "key": "2167912:1797931592771",
+    "words": [
+      {
+        "w": "Das",
+        "s": 0.045,
+        "e": 0.219
+      },
+      {
+        "w": "vielleicht",
+        "s": 0.277,
+        "e": 0.66
+      },
+      {
+        "w": "erstaunlichste",
+        "s": 0.73,
+        "e": 1.45
+      },
+      {
+        "w": "Fundament",
+        "s": 1.496,
+        "e": 1.972
+      },
+      {
+        "w": "dieses",
+        "s": 1.996,
+        "e": 2.251
+      },
+      {
+        "w": "Landes",
+        "s": 2.321,
+        "e": 2.715
+      },
+      {
+        "w": "ist",
+        "s": 3.11,
+        "e": 3.342
+      },
+      {
+        "w": "aber",
+        "s": 3.4,
+        "e": 3.563
+      },
+      {
+        "w": "das",
+        "s": 3.598,
+        "e": 3.714
+      },
+      {
+        "w": "blinde",
+        "s": 3.795,
+        "e": 4.155
+      },
+      {
+        "w": "Vertrauen",
+        "s": 4.201,
+        "e": 4.689
+      },
+      {
+        "w": "zwischen",
+        "s": 4.736,
+        "e": 5.037
+      },
+      {
+        "w": "Fremden.",
+        "s": 5.084,
+        "e": 5.711
+      },
+      {
+        "w": "Bei",
+        "s": 6.047,
+        "e": 6.21
+      },
+      {
+        "w": "einem",
+        "s": 6.256,
+        "e": 6.442
+      },
+      {
+        "w": "bekannten",
+        "s": 6.477,
+        "e": 6.965
+      },
+      {
+        "w": "internationalen",
+        "s": 7.081,
+        "e": 7.847
+      },
+      {
+        "w": "Ehrlichkeitstest",
+        "s": 7.94,
+        "e": 8.857
+      },
+      {
+        "w": "wurden",
+        "s": 9.101,
+        "e": 9.426
+      },
+      {
+        "w": "in",
+        "s": 9.472,
+        "e": 9.53
+      },
+      {
+        "w": "Großstädten",
+        "s": 9.588,
+        "e": 10.157
+      },
+      {
+        "w": "rund",
+        "s": 10.227,
+        "e": 10.436
+      },
+      {
+        "w": "um",
+        "s": 10.506,
+        "e": 10.564
+      },
+      {
+        "w": "den",
+        "s": 10.61,
+        "e": 10.726
+      },
+      {
+        "w": "Globus",
+        "s": 10.761,
+        "e": 11.26
+      },
+      {
+        "w": "jeweils",
+        "s": 11.504,
+        "e": 11.887
+      },
+      {
+        "w": "zwölf",
+        "s": 11.98,
+        "e": 12.328
+      },
+      {
+        "w": "Geldbörsen",
+        "s": 12.41,
+        "e": 13.013
+      },
+      {
+        "w": "mit",
+        "s": 13.06,
+        "e": 13.187
+      },
+      {
+        "w": "Bargeld",
+        "s": 13.245,
+        "e": 13.687
+      },
+      {
+        "w": "und",
+        "s": 13.733,
+        "e": 13.826
+      },
+      {
+        "w": "Adresse",
+        "s": 13.884,
+        "e": 14.372
+      },
+      {
+        "w": "absichtlich",
+        "s": 14.615,
+        "e": 15.231
+      },
+      {
+        "w": "auf",
+        "s": 15.277,
+        "e": 15.358
+      },
+      {
+        "w": "der",
+        "s": 15.405,
+        "e": 15.475
+      },
+      {
+        "w": "Straße",
+        "s": 15.509,
+        "e": 15.892
+      },
+      {
+        "w": "liegen",
+        "s": 15.939,
+        "e": 16.125
+      },
+      {
+        "w": "gelassen.",
+        "s": 16.148,
+        "e": 16.717
+      },
+      {
+        "w": "Das",
+        "s": 17.112,
+        "e": 17.286
+      },
+      {
+        "w": "Ergebnis",
+        "s": 17.355,
+        "e": 17.808
+      },
+      {
+        "w": "in",
+        "s": 17.866,
+        "e": 17.924
+      },
+      {
+        "w": "Helsinki:",
+        "s": 17.982,
+        "e": 18.714
+      },
+      {
+        "w": "Elf",
+        "s": 19.108,
+        "e": 19.434
+      },
+      {
+        "w": "von",
+        "s": 19.584,
+        "e": 19.759
+      },
+      {
+        "w": "zwölf",
+        "s": 19.805,
+        "e": 20.119
+      },
+      {
+        "w": "Geldbörsen",
+        "s": 20.188,
+        "e": 20.769
+      },
+      {
+        "w": "kamen",
+        "s": 20.838,
+        "e": 21.152
+      },
+      {
+        "w": "vollständig",
+        "s": 21.233,
+        "e": 21.848
+      },
+      {
+        "w": "zurück.",
+        "s": 21.906,
+        "e": 22.475
+      },
+      {
+        "w": "Spitzenplatz",
+        "s": 22.87,
+        "e": 23.59
+      },
+      {
+        "w": "weltweit.",
+        "s": 23.683,
+        "e": 24.484
+      }
+    ]
+  },
+  "v021": {
+    "text": "Dieses Vertrauen funktioniert aber nur, weil die Regeln für alle gelten – und für Reiche sogar noch schmerzhafter sind. Während in Deutschland ein Bußgeld für zu schnelles Fahren für Millionäre oft kaum mehr als Kleingeld ist, berechnet Finnland schwere Verkehrsstrafen direkt nach dem Einkommen. Wer extrem viel verdient und kräftig aufs Gas tritt, zahlt nicht zweihundert Euro, sondern im Rekordfall über hundertzwanzigtausend Euro für einen einzigen Blitzer.",
+    "key": "2402348:1797931592777",
+    "words": [
+      {
+        "w": "Dieses",
+        "s": 0.045,
+        "e": 0.37
+      },
+      {
+        "w": "Vertrauen",
+        "s": 0.416,
+        "e": 0.915
+      },
+      {
+        "w": "funktioniert",
+        "s": 0.985,
+        "e": 1.473
+      },
+      {
+        "w": "aber",
+        "s": 1.519,
+        "e": 1.693
+      },
+      {
+        "w": "nur,",
+        "s": 1.74,
+        "e": 2.111
+      },
+      {
+        "w": "weil",
+        "s": 2.146,
+        "e": 2.308
+      },
+      {
+        "w": "die",
+        "s": 2.355,
+        "e": 2.436
+      },
+      {
+        "w": "Regeln",
+        "s": 2.494,
+        "e": 2.866
+      },
+      {
+        "w": "für",
+        "s": 2.935,
+        "e": 3.098
+      },
+      {
+        "w": "alle",
+        "s": 3.18,
+        "e": 3.424
+      },
+      {
+        "w": "gelten",
+        "s": 3.482,
+        "e": 3.876
+      },
+      {
+        "w": "–",
+        "s": 4.085,
+        "e": 4.132
+      },
+      {
+        "w": "und",
+        "s": 4.306,
+        "e": 4.445
+      },
+      {
+        "w": "für",
+        "s": 4.503,
+        "e": 4.643
+      },
+      {
+        "w": "Reiche",
+        "s": 4.666,
+        "e": 5.072
+      },
+      {
+        "w": "sogar",
+        "s": 5.153,
+        "e": 5.444
+      },
+      {
+        "w": "noch",
+        "s": 5.49,
+        "e": 5.653
+      },
+      {
+        "w": "schmerzhafter",
+        "s": 5.676,
+        "e": 6.291
+      },
+      {
+        "w": "sind.",
+        "s": 6.326,
+        "e": 6.756
+      },
+      {
+        "w": "Während",
+        "s": 7.278,
+        "e": 7.58
+      },
+      {
+        "w": "in",
+        "s": 7.626,
+        "e": 7.684
+      },
+      {
+        "w": "Deutschland",
+        "s": 7.742,
+        "e": 8.276
+      },
+      {
+        "w": "ein",
+        "s": 8.358,
+        "e": 8.474
+      },
+      {
+        "w": "Bußgeld",
+        "s": 8.555,
+        "e": 9.089
+      },
+      {
+        "w": "für",
+        "s": 9.136,
+        "e": 9.275
+      },
+      {
+        "w": "zu",
+        "s": 9.31,
+        "e": 9.426
+      },
+      {
+        "w": "schnelles",
+        "s": 9.472,
+        "e": 9.855
+      },
+      {
+        "w": "Fahren",
+        "s": 9.925,
+        "e": 10.239
+      },
+      {
+        "w": "für",
+        "s": 10.285,
+        "e": 10.413
+      },
+      {
+        "w": "Millionäre",
+        "s": 10.436,
+        "e": 11.074
+      },
+      {
+        "w": "oft",
+        "s": 11.156,
+        "e": 11.411
+      },
+      {
+        "w": "kaum",
+        "s": 11.469,
+        "e": 11.725
+      },
+      {
+        "w": "mehr",
+        "s": 11.783,
+        "e": 11.945
+      },
+      {
+        "w": "als",
+        "s": 11.98,
+        "e": 12.119
+      },
+      {
+        "w": "Kleingeld",
+        "s": 12.177,
+        "e": 12.677
+      },
+      {
+        "w": "ist,",
+        "s": 12.723,
+        "e": 13.153
+      },
+      {
+        "w": "berechnet",
+        "s": 13.362,
+        "e": 13.826
+      },
+      {
+        "w": "Finnland",
+        "s": 13.884,
+        "e": 14.267
+      },
+      {
+        "w": "schwere",
+        "s": 14.314,
+        "e": 14.72
+      },
+      {
+        "w": "Verkehrsstrafen",
+        "s": 14.766,
+        "e": 15.579
+      },
+      {
+        "w": "direkt",
+        "s": 15.649,
+        "e": 16.044
+      },
+      {
+        "w": "nach",
+        "s": 16.09,
+        "e": 16.229
+      },
+      {
+        "w": "dem",
+        "s": 16.264,
+        "e": 16.38
+      },
+      {
+        "w": "Einkommen.",
+        "s": 16.449,
+        "e": 17.053
+      },
+      {
+        "w": "Wer",
+        "s": 17.669,
+        "e": 17.866
+      },
+      {
+        "w": "extrem",
+        "s": 17.901,
+        "e": 18.377
+      },
+      {
+        "w": "viel",
+        "s": 18.458,
+        "e": 18.632
+      },
+      {
+        "w": "verdient",
+        "s": 18.69,
+        "e": 19.12
+      },
+      {
+        "w": "und",
+        "s": 19.236,
+        "e": 19.364
+      },
+      {
+        "w": "kräftig",
+        "s": 19.433,
+        "e": 19.886
+      },
+      {
+        "w": "aufs",
+        "s": 19.932,
+        "e": 20.072
+      },
+      {
+        "w": "Gas",
+        "s": 20.118,
+        "e": 20.316
+      },
+      {
+        "w": "tritt,",
+        "s": 20.374,
+        "e": 20.745
+      },
+      {
+        "w": "zahlt",
+        "s": 20.896,
+        "e": 21.14
+      },
+      {
+        "w": "nicht",
+        "s": 21.186,
+        "e": 21.349
+      },
+      {
+        "w": "zweihundert",
+        "s": 21.384,
+        "e": 21.883
+      },
+      {
+        "w": "Euro,",
+        "s": 21.941,
+        "e": 22.394
+      },
+      {
+        "w": "sondern",
+        "s": 22.545,
+        "e": 22.87
+      },
+      {
+        "w": "im",
+        "s": 22.916,
+        "e": 22.974
+      },
+      {
+        "w": "Rekordfall",
+        "s": 23.044,
+        "e": 23.601
+      },
+      {
+        "w": "über",
+        "s": 23.671,
+        "e": 23.845
+      },
+      {
+        "w": "hundertzwanzigtausend",
+        "s": 23.903,
+        "e": 25.052
+      },
+      {
+        "w": "Euro",
+        "s": 25.122,
+        "e": 25.482
+      },
+      {
+        "w": "für",
+        "s": 25.575,
+        "e": 25.749
+      },
+      {
+        "w": "einen",
+        "s": 25.796,
+        "e": 25.981
+      },
+      {
+        "w": "einzigen",
+        "s": 26.097,
+        "e": 26.539
+      },
+      {
+        "w": "Blitzer.",
+        "s": 26.573,
+        "e": 27.142
+      }
+    ]
+  },
+  "v022": {
+    "text": "Und wenn das Leben doch einmal brutal hart wird, greift ein Wort, das sich in keine andere Sprache wirklich übersetzen lässt: Sisu. Sisu ist kein lauter Heldenmut. Es ist die stille, sture Ausdauer, einfach weiterzumachen, wenn die Lage aussichtslos wirkt. Bei minus zwanzig Grad in den Eissee steigen, die Krise aushalten, die nächste Tasse Kaffee kochen – nicht umsonst trinken Finnen pro Kopf mehr Kaffee als jedes andere Volk der Erde.",
+    "key": "2625582:1797931592781",
+    "words": [
+      {
+        "w": "Und",
+        "s": 0.045,
+        "e": 0.172
+      },
+      {
+        "w": "wenn",
+        "s": 0.207,
+        "e": 0.335
+      },
+      {
+        "w": "das",
+        "s": 0.358,
+        "e": 0.474
+      },
+      {
+        "w": "Leben",
+        "s": 0.556,
+        "e": 0.811
+      },
+      {
+        "w": "doch",
+        "s": 0.869,
+        "e": 1.066
+      },
+      {
+        "w": "einmal",
+        "s": 1.124,
+        "e": 1.38
+      },
+      {
+        "w": "brutal",
+        "s": 1.415,
+        "e": 1.867
+      },
+      {
+        "w": "hart",
+        "s": 1.949,
+        "e": 2.158
+      },
+      {
+        "w": "wird,",
+        "s": 2.216,
+        "e": 2.622
+      },
+      {
+        "w": "greift",
+        "s": 2.796,
+        "e": 3.133
+      },
+      {
+        "w": "ein",
+        "s": 3.191,
+        "e": 3.284
+      },
+      {
+        "w": "Wort,",
+        "s": 3.353,
+        "e": 3.76
+      },
+      {
+        "w": "das",
+        "s": 3.876,
+        "e": 4.027
+      },
+      {
+        "w": "sich",
+        "s": 4.05,
+        "e": 4.178
+      },
+      {
+        "w": "in",
+        "s": 4.236,
+        "e": 4.305
+      },
+      {
+        "w": "keine",
+        "s": 4.387,
+        "e": 4.735
+      },
+      {
+        "w": "andere",
+        "s": 4.781,
+        "e": 5.083
+      },
+      {
+        "w": "Sprache",
+        "s": 5.118,
+        "e": 5.559
+      },
+      {
+        "w": "wirklich",
+        "s": 5.652,
+        "e": 6.082
+      },
+      {
+        "w": "übersetzen",
+        "s": 6.151,
+        "e": 6.674
+      },
+      {
+        "w": "lässt:",
+        "s": 6.72,
+        "e": 7.22
+      },
+      {
+        "w": "Sisu.",
+        "s": 7.614,
+        "e": 8.473
+      },
+      {
+        "w": "Sisu",
+        "s": 8.926,
+        "e": 9.507
+      },
+      {
+        "w": "ist",
+        "s": 9.623,
+        "e": 9.785
+      },
+      {
+        "w": "kein",
+        "s": 9.843,
+        "e": 10.018
+      },
+      {
+        "w": "lauter",
+        "s": 10.11,
+        "e": 10.436
+      },
+      {
+        "w": "Heldenmut.",
+        "s": 10.494,
+        "e": 11.271
+      },
+      {
+        "w": "Es",
+        "s": 11.666,
+        "e": 11.84
+      },
+      {
+        "w": "ist",
+        "s": 11.887,
+        "e": 11.991
+      },
+      {
+        "w": "die",
+        "s": 12.014,
+        "e": 12.107
+      },
+      {
+        "w": "stille,",
+        "s": 12.165,
+        "e": 12.758
+      },
+      {
+        "w": "sture",
+        "s": 12.932,
+        "e": 13.477
+      },
+      {
+        "w": "Ausdauer,",
+        "s": 13.524,
+        "e": 14.278
+      },
+      {
+        "w": "einfach",
+        "s": 14.487,
+        "e": 14.975
+      },
+      {
+        "w": "weiterzumachen,",
+        "s": 15.056,
+        "e": 16.008
+      },
+      {
+        "w": "wenn",
+        "s": 16.124,
+        "e": 16.275
+      },
+      {
+        "w": "die",
+        "s": 16.299,
+        "e": 16.38
+      },
+      {
+        "w": "Lage",
+        "s": 16.426,
+        "e": 16.717
+      },
+      {
+        "w": "aussichtslos",
+        "s": 16.798,
+        "e": 17.46
+      },
+      {
+        "w": "wirkt.",
+        "s": 17.529,
+        "e": 18.017
+      },
+      {
+        "w": "Bei",
+        "s": 18.412,
+        "e": 18.574
+      },
+      {
+        "w": "minus",
+        "s": 18.621,
+        "e": 18.899
+      },
+      {
+        "w": "zwanzig",
+        "s": 18.98,
+        "e": 19.399
+      },
+      {
+        "w": "Grad",
+        "s": 19.433,
+        "e": 19.735
+      },
+      {
+        "w": "in",
+        "s": 19.793,
+        "e": 19.851
+      },
+      {
+        "w": "den",
+        "s": 19.875,
+        "e": 19.991
+      },
+      {
+        "w": "Eissee",
+        "s": 20.072,
+        "e": 20.444
+      },
+      {
+        "w": "steigen,",
+        "s": 20.467,
+        "e": 21.059
+      },
+      {
+        "w": "die",
+        "s": 21.303,
+        "e": 21.419
+      },
+      {
+        "w": "Krise",
+        "s": 21.465,
+        "e": 21.825
+      },
+      {
+        "w": "aushalten,",
+        "s": 21.883,
+        "e": 22.626
+      },
+      {
+        "w": "die",
+        "s": 22.905,
+        "e": 23.021
+      },
+      {
+        "w": "nächste",
+        "s": 23.067,
+        "e": 23.392
+      },
+      {
+        "w": "Tasse",
+        "s": 23.439,
+        "e": 23.683
+      },
+      {
+        "w": "Kaffee",
+        "s": 23.729,
+        "e": 23.996
+      },
+      {
+        "w": "kochen",
+        "s": 24.043,
+        "e": 24.368
+      },
+      {
+        "w": "–",
+        "s": 24.577,
+        "e": 24.786
+      },
+      {
+        "w": "nicht",
+        "s": 24.902,
+        "e": 25.076
+      },
+      {
+        "w": "umsonst",
+        "s": 25.134,
+        "e": 25.61
+      },
+      {
+        "w": "trinken",
+        "s": 25.703,
+        "e": 26.051
+      },
+      {
+        "w": "Finnen",
+        "s": 26.121,
+        "e": 26.399
+      },
+      {
+        "w": "pro",
+        "s": 26.481,
+        "e": 26.678
+      },
+      {
+        "w": "Kopf",
+        "s": 26.759,
+        "e": 27.026
+      },
+      {
+        "w": "mehr",
+        "s": 27.143,
+        "e": 27.34
+      },
+      {
+        "w": "Kaffee",
+        "s": 27.398,
+        "e": 27.769
+      },
+      {
+        "w": "als",
+        "s": 27.828,
+        "e": 28.002
+      },
+      {
+        "w": "jedes",
+        "s": 28.095,
+        "e": 28.373
+      },
+      {
+        "w": "andere",
+        "s": 28.454,
+        "e": 28.756
+      },
+      {
+        "w": "Volk",
+        "s": 28.803,
+        "e": 29.023
+      },
+      {
+        "w": "der",
+        "s": 29.081,
+        "e": 29.163
+      },
+      {
+        "w": "Erde.",
+        "s": 29.221,
+        "e": 29.673
+      }
+    ]
+  },
+  "v023": {
+    "text": "Klingt fast zu perfekt, oder? Ein Land voller Vertrauen, fairer Regeln und warmer Saunen. Doch wer genauer hinschaut, merkt schnell: Auch im Musterland des Nordens zieht der Himmel manchmal bedrohlich zu.",
+    "key": "1203140:1797931592784",
+    "words": [
+      {
+        "w": "Klingt",
+        "s": 0.045,
+        "e": 0.312
+      },
+      {
+        "w": "fast",
+        "s": 0.347,
+        "e": 0.544
+      },
+      {
+        "w": "zu",
+        "s": 0.579,
+        "e": 0.672
+      },
+      {
+        "w": "perfekt,",
+        "s": 0.742,
+        "e": 1.288
+      },
+      {
+        "w": "oder?",
+        "s": 1.38,
+        "e": 1.845
+      },
+      {
+        "w": "Ein",
+        "s": 2.182,
+        "e": 2.321
+      },
+      {
+        "w": "Land",
+        "s": 2.39,
+        "e": 2.623
+      },
+      {
+        "w": "voller",
+        "s": 2.692,
+        "e": 2.936
+      },
+      {
+        "w": "Vertrauen,",
+        "s": 2.983,
+        "e": 3.714
+      },
+      {
+        "w": "fairer",
+        "s": 3.993,
+        "e": 4.341
+      },
+      {
+        "w": "Regeln",
+        "s": 4.399,
+        "e": 4.84
+      },
+      {
+        "w": "und",
+        "s": 5.293,
+        "e": 5.549
+      },
+      {
+        "w": "warmer",
+        "s": 5.665,
+        "e": 6.013
+      },
+      {
+        "w": "Saunen.",
+        "s": 6.071,
+        "e": 6.64
+      },
+      {
+        "w": "Doch",
+        "s": 6.977,
+        "e": 7.162
+      },
+      {
+        "w": "wer",
+        "s": 7.197,
+        "e": 7.302
+      },
+      {
+        "w": "genauer",
+        "s": 7.337,
+        "e": 7.697
+      },
+      {
+        "w": "hinschaut,",
+        "s": 7.743,
+        "e": 8.254
+      },
+      {
+        "w": "merkt",
+        "s": 8.3,
+        "e": 8.532
+      },
+      {
+        "w": "schnell:",
+        "s": 8.556,
+        "e": 9.043
+      },
+      {
+        "w": "Auch",
+        "s": 9.496,
+        "e": 9.693
+      },
+      {
+        "w": "im",
+        "s": 9.752,
+        "e": 9.844
+      },
+      {
+        "w": "Musterland",
+        "s": 9.914,
+        "e": 10.448
+      },
+      {
+        "w": "des",
+        "s": 10.483,
+        "e": 10.611
+      },
+      {
+        "w": "Nordens",
+        "s": 10.692,
+        "e": 11.11
+      },
+      {
+        "w": "zieht",
+        "s": 11.191,
+        "e": 11.389
+      },
+      {
+        "w": "der",
+        "s": 11.412,
+        "e": 11.481
+      },
+      {
+        "w": "Himmel",
+        "s": 11.528,
+        "e": 11.772
+      },
+      {
+        "w": "manchmal",
+        "s": 11.83,
+        "e": 12.236
+      },
+      {
+        "w": "bedrohlich",
+        "s": 12.282,
+        "e": 12.863
+      },
+      {
+        "w": "zu.",
+        "s": 12.944,
+        "e": 13.641
+      }
+    ]
+  },
+  "v024": {
+    "text": "Die erste Ernüchterung wartet an der Kasse – vor allem bei Alkohol und Lebensmitteln. Weil der finnische Staat den gigantischen Sozialstaat finanzieren muss, sind Steuern und Verbrauchsabgaben enorm hoch. Stärkerer Alkohol darf im normalen Supermarkt gar nicht verkauft werden, sondern nur in staatlichen Läden namens Alko.",
+    "key": "1627334:1797931592788",
+    "words": [
+      {
+        "w": "Die",
+        "s": 0.0,
+        "e": 0.174
+      },
+      {
+        "w": "erste",
+        "s": 0.221,
+        "e": 0.511
+      },
+      {
+        "w": "Ernüchterung",
+        "s": 0.557,
+        "e": 1.115
+      },
+      {
+        "w": "wartet",
+        "s": 1.184,
+        "e": 1.498
+      },
+      {
+        "w": "an",
+        "s": 1.544,
+        "e": 1.602
+      },
+      {
+        "w": "der",
+        "s": 1.637,
+        "e": 1.73
+      },
+      {
+        "w": "Kasse",
+        "s": 1.776,
+        "e": 2.159
+      },
+      {
+        "w": "–",
+        "s": 2.31,
+        "e": 2.485
+      },
+      {
+        "w": "vor",
+        "s": 2.635,
+        "e": 2.763
+      },
+      {
+        "w": "allem",
+        "s": 2.798,
+        "e": 2.995
+      },
+      {
+        "w": "bei",
+        "s": 3.053,
+        "e": 3.181
+      },
+      {
+        "w": "Alkohol",
+        "s": 3.262,
+        "e": 3.738
+      },
+      {
+        "w": "und",
+        "s": 3.796,
+        "e": 3.878
+      },
+      {
+        "w": "Lebensmitteln.",
+        "s": 3.936,
+        "e": 4.737
+      },
+      {
+        "w": "Weil",
+        "s": 5.132,
+        "e": 5.294
+      },
+      {
+        "w": "der",
+        "s": 5.329,
+        "e": 5.422
+      },
+      {
+        "w": "finnische",
+        "s": 5.48,
+        "e": 5.84
+      },
+      {
+        "w": "Staat",
+        "s": 5.898,
+        "e": 6.235
+      },
+      {
+        "w": "den",
+        "s": 6.258,
+        "e": 6.374
+      },
+      {
+        "w": "gigantischen",
+        "s": 6.432,
+        "e": 7.036
+      },
+      {
+        "w": "Sozialstaat",
+        "s": 7.07,
+        "e": 7.721
+      },
+      {
+        "w": "finanzieren",
+        "s": 7.767,
+        "e": 8.313
+      },
+      {
+        "w": "muss,",
+        "s": 8.348,
+        "e": 8.696
+      },
+      {
+        "w": "sind",
+        "s": 8.87,
+        "e": 9.021
+      },
+      {
+        "w": "Steuern",
+        "s": 9.067,
+        "e": 9.474
+      },
+      {
+        "w": "und",
+        "s": 9.532,
+        "e": 9.601
+      },
+      {
+        "w": "Verbrauchsabgaben",
+        "s": 9.648,
+        "e": 10.53
+      },
+      {
+        "w": "enorm",
+        "s": 10.6,
+        "e": 10.995
+      },
+      {
+        "w": "hoch.",
+        "s": 11.064,
+        "e": 11.482
+      },
+      {
+        "w": "Stärkerer",
+        "s": 11.877,
+        "e": 12.457
+      },
+      {
+        "w": "Alkohol",
+        "s": 12.516,
+        "e": 12.968
+      },
+      {
+        "w": "darf",
+        "s": 13.038,
+        "e": 13.2
+      },
+      {
+        "w": "im",
+        "s": 13.258,
+        "e": 13.317
+      },
+      {
+        "w": "normalen",
+        "s": 13.363,
+        "e": 13.758
+      },
+      {
+        "w": "Supermarkt",
+        "s": 13.793,
+        "e": 14.292
+      },
+      {
+        "w": "gar",
+        "s": 14.361,
+        "e": 14.489
+      },
+      {
+        "w": "nicht",
+        "s": 14.524,
+        "e": 14.663
+      },
+      {
+        "w": "verkauft",
+        "s": 14.698,
+        "e": 15.081
+      },
+      {
+        "w": "werden,",
+        "s": 15.128,
+        "e": 15.557
+      },
+      {
+        "w": "sondern",
+        "s": 15.801,
+        "e": 16.091
+      },
+      {
+        "w": "nur",
+        "s": 16.126,
+        "e": 16.347
+      },
+      {
+        "w": "in",
+        "s": 16.393,
+        "e": 16.463
+      },
+      {
+        "w": "staatlichen",
+        "s": 16.509,
+        "e": 17.043
+      },
+      {
+        "w": "Läden",
+        "s": 17.101,
+        "e": 17.403
+      },
+      {
+        "w": "namens",
+        "s": 17.45,
+        "e": 17.74
+      },
+      {
+        "w": "Alko.",
+        "s": 17.821,
+        "e": 18.355
+      }
+    ]
+  },
+  "v025": {
+    "text": "Die Folge ist ein Schauspiel, das an die Schweizer Grenze erinnert – nur auf dem Wasser. Jeden Tag legen riesige Fähren von Helsinki ab und fahren in zwei Stunden über den Finnischen Meerbusen nach Tallinn in Estland. Tausende Finnen kehren mit vollgepackten Rollwagen voller Getränke zurück, weil die Preise auf der anderen Seite des Meeres deutlich niedriger sind.",
+    "key": "1916012:1797931592792",
+    "words": [
+      {
+        "w": "Die",
+        "s": 0.045,
+        "e": 0.185
+      },
+      {
+        "w": "Folge",
+        "s": 0.231,
+        "e": 0.591
+      },
+      {
+        "w": "ist",
+        "s": 0.649,
+        "e": 0.777
+      },
+      {
+        "w": "ein",
+        "s": 0.823,
+        "e": 0.905
+      },
+      {
+        "w": "Schauspiel,",
+        "s": 0.963,
+        "e": 1.624
+      },
+      {
+        "w": "das",
+        "s": 1.706,
+        "e": 1.857
+      },
+      {
+        "w": "an",
+        "s": 1.915,
+        "e": 1.973
+      },
+      {
+        "w": "die",
+        "s": 2.008,
+        "e": 2.077
+      },
+      {
+        "w": "Schweizer",
+        "s": 2.112,
+        "e": 2.518
+      },
+      {
+        "w": "Grenze",
+        "s": 2.565,
+        "e": 2.925
+      },
+      {
+        "w": "erinnert",
+        "s": 2.983,
+        "e": 3.412
+      },
+      {
+        "w": "–",
+        "s": 3.563,
+        "e": 3.679
+      },
+      {
+        "w": "nur",
+        "s": 3.795,
+        "e": 4.074
+      },
+      {
+        "w": "auf",
+        "s": 4.109,
+        "e": 4.225
+      },
+      {
+        "w": "dem",
+        "s": 4.272,
+        "e": 4.376
+      },
+      {
+        "w": "Wasser.",
+        "s": 4.422,
+        "e": 4.956
+      },
+      {
+        "w": "Jeden",
+        "s": 5.665,
+        "e": 6.013
+      },
+      {
+        "w": "Tag",
+        "s": 6.071,
+        "e": 6.373
+      },
+      {
+        "w": "legen",
+        "s": 6.443,
+        "e": 6.663
+      },
+      {
+        "w": "riesige",
+        "s": 6.744,
+        "e": 7.151
+      },
+      {
+        "w": "Fähren",
+        "s": 7.197,
+        "e": 7.534
+      },
+      {
+        "w": "von",
+        "s": 7.58,
+        "e": 7.708
+      },
+      {
+        "w": "Helsinki",
+        "s": 7.766,
+        "e": 8.184
+      },
+      {
+        "w": "ab",
+        "s": 8.254,
+        "e": 8.416
+      },
+      {
+        "w": "und",
+        "s": 8.753,
+        "e": 8.927
+      },
+      {
+        "w": "fahren",
+        "s": 8.974,
+        "e": 9.287
+      },
+      {
+        "w": "in",
+        "s": 9.333,
+        "e": 9.403
+      },
+      {
+        "w": "zwei",
+        "s": 9.461,
+        "e": 9.728
+      },
+      {
+        "w": "Stunden",
+        "s": 9.775,
+        "e": 10.169
+      },
+      {
+        "w": "über",
+        "s": 10.262,
+        "e": 10.425
+      },
+      {
+        "w": "den",
+        "s": 10.448,
+        "e": 10.552
+      },
+      {
+        "w": "Finnischen",
+        "s": 10.622,
+        "e": 10.994
+      },
+      {
+        "w": "Meerbusen",
+        "s": 11.063,
+        "e": 11.586
+      },
+      {
+        "w": "nach",
+        "s": 11.621,
+        "e": 11.806
+      },
+      {
+        "w": "Tallinn",
+        "s": 11.888,
+        "e": 12.271
+      },
+      {
+        "w": "in",
+        "s": 12.364,
+        "e": 12.48
+      },
+      {
+        "w": "Estland.",
+        "s": 12.573,
+        "e": 13.281
+      },
+      {
+        "w": "Tausende",
+        "s": 13.734,
+        "e": 14.268
+      },
+      {
+        "w": "Finnen",
+        "s": 14.326,
+        "e": 14.593
+      },
+      {
+        "w": "kehren",
+        "s": 14.709,
+        "e": 15.011
+      },
+      {
+        "w": "mit",
+        "s": 15.034,
+        "e": 15.15
+      },
+      {
+        "w": "vollgepackten",
+        "s": 15.208,
+        "e": 15.847
+      },
+      {
+        "w": "Rollwagen",
+        "s": 15.905,
+        "e": 16.427
+      },
+      {
+        "w": "voller",
+        "s": 16.497,
+        "e": 16.799
+      },
+      {
+        "w": "Getränke",
+        "s": 16.833,
+        "e": 17.263
+      },
+      {
+        "w": "zurück,",
+        "s": 17.321,
+        "e": 17.785
+      },
+      {
+        "w": "weil",
+        "s": 18.029,
+        "e": 18.169
+      },
+      {
+        "w": "die",
+        "s": 18.203,
+        "e": 18.273
+      },
+      {
+        "w": "Preise",
+        "s": 18.308,
+        "e": 18.691
+      },
+      {
+        "w": "auf",
+        "s": 18.726,
+        "e": 18.819
+      },
+      {
+        "w": "der",
+        "s": 18.865,
+        "e": 18.935
+      },
+      {
+        "w": "anderen",
+        "s": 18.981,
+        "e": 19.306
+      },
+      {
+        "w": "Seite",
+        "s": 19.353,
+        "e": 19.608
+      },
+      {
+        "w": "des",
+        "s": 19.655,
+        "e": 19.759
+      },
+      {
+        "w": "Meeres",
+        "s": 19.829,
+        "e": 20.131
+      },
+      {
+        "w": "deutlich",
+        "s": 20.258,
+        "e": 20.676
+      },
+      {
+        "w": "niedriger",
+        "s": 20.734,
+        "e": 21.141
+      },
+      {
+        "w": "sind.",
+        "s": 21.187,
+        "e": 21.628
+      }
+    ]
+  },
+  "v026": {
+    "text": "Noch tiefer sitzen die Schatten der langen Dunkelheit. Im hohen Norden Lapplands geht die Sonne im Winter wochenlang gar nicht erst über den Horizont. Selbst im Süden drücken graue Tage, nasskalter Schneematsch und Monate ohne echtes Licht auf die Seele. Einsamkeit, Winterdepressionen und ein strenger Umgang mit eigenen Gefühlen gehören genauso zur finnischen Realität wie der erste Platz in jeder Glücksstatistik.",
+    "key": "2240590:1797931592797",
+    "words": [
+      {
+        "w": "Noch",
+        "s": 0.045,
+        "e": 0.289
+      },
+      {
+        "w": "tiefer",
+        "s": 0.347,
+        "e": 0.684
+      },
+      {
+        "w": "sitzen",
+        "s": 0.753,
+        "e": 1.032
+      },
+      {
+        "w": "die",
+        "s": 1.067,
+        "e": 1.136
+      },
+      {
+        "w": "Schatten",
+        "s": 1.183,
+        "e": 1.508
+      },
+      {
+        "w": "der",
+        "s": 1.554,
+        "e": 1.659
+      },
+      {
+        "w": "langen",
+        "s": 1.705,
+        "e": 1.914
+      },
+      {
+        "w": "Dunkelheit.",
+        "s": 1.949,
+        "e": 2.739
+      },
+      {
+        "w": "Im",
+        "s": 3.133,
+        "e": 3.273
+      },
+      {
+        "w": "hohen",
+        "s": 3.342,
+        "e": 3.563
+      },
+      {
+        "w": "Norden",
+        "s": 3.609,
+        "e": 3.9
+      },
+      {
+        "w": "Lapplands",
+        "s": 3.946,
+        "e": 4.399
+      },
+      {
+        "w": "geht",
+        "s": 4.468,
+        "e": 4.608
+      },
+      {
+        "w": "die",
+        "s": 4.631,
+        "e": 4.701
+      },
+      {
+        "w": "Sonne",
+        "s": 4.747,
+        "e": 4.979
+      },
+      {
+        "w": "im",
+        "s": 5.014,
+        "e": 5.072
+      },
+      {
+        "w": "Winter",
+        "s": 5.13,
+        "e": 5.432
+      },
+      {
+        "w": "wochenlang",
+        "s": 5.49,
+        "e": 6.047
+      },
+      {
+        "w": "gar",
+        "s": 6.094,
+        "e": 6.256
+      },
+      {
+        "w": "nicht",
+        "s": 6.291,
+        "e": 6.465
+      },
+      {
+        "w": "erst",
+        "s": 6.523,
+        "e": 6.663
+      },
+      {
+        "w": "über",
+        "s": 6.709,
+        "e": 6.849
+      },
+      {
+        "w": "den",
+        "s": 6.872,
+        "e": 6.965
+      },
+      {
+        "w": "Horizont.",
+        "s": 7.011,
+        "e": 7.777
+      },
+      {
+        "w": "Selbst",
+        "s": 8.23,
+        "e": 8.532
+      },
+      {
+        "w": "im",
+        "s": 8.578,
+        "e": 8.648
+      },
+      {
+        "w": "Süden",
+        "s": 8.718,
+        "e": 9.031
+      },
+      {
+        "w": "drücken",
+        "s": 9.078,
+        "e": 9.356
+      },
+      {
+        "w": "graue",
+        "s": 9.403,
+        "e": 9.681
+      },
+      {
+        "w": "Tage,",
+        "s": 9.751,
+        "e": 10.355
+      },
+      {
+        "w": "nasskalter",
+        "s": 10.529,
+        "e": 11.144
+      },
+      {
+        "w": "Schneematsch",
+        "s": 11.179,
+        "e": 11.736
+      },
+      {
+        "w": "und",
+        "s": 12.131,
+        "e": 12.352
+      },
+      {
+        "w": "Monate",
+        "s": 12.445,
+        "e": 12.943
+      },
+      {
+        "w": "ohne",
+        "s": 13.059,
+        "e": 13.338
+      },
+      {
+        "w": "echtes",
+        "s": 13.396,
+        "e": 13.686
+      },
+      {
+        "w": "Licht",
+        "s": 13.756,
+        "e": 13.953
+      },
+      {
+        "w": "auf",
+        "s": 14.0,
+        "e": 14.081
+      },
+      {
+        "w": "die",
+        "s": 14.139,
+        "e": 14.22
+      },
+      {
+        "w": "Seele.",
+        "s": 14.267,
+        "e": 14.778
+      },
+      {
+        "w": "Einsamkeit,",
+        "s": 15.23,
+        "e": 16.194
+      },
+      {
+        "w": "Winterdepressionen",
+        "s": 16.31,
+        "e": 17.402
+      },
+      {
+        "w": "und",
+        "s": 17.738,
+        "e": 17.947
+      },
+      {
+        "w": "ein",
+        "s": 18.017,
+        "e": 18.098
+      },
+      {
+        "w": "strenger",
+        "s": 18.156,
+        "e": 18.539
+      },
+      {
+        "w": "Umgang",
+        "s": 18.609,
+        "e": 18.934
+      },
+      {
+        "w": "mit",
+        "s": 18.969,
+        "e": 19.085
+      },
+      {
+        "w": "eigenen",
+        "s": 19.166,
+        "e": 19.515
+      },
+      {
+        "w": "Gefühlen",
+        "s": 19.561,
+        "e": 20.025
+      },
+      {
+        "w": "gehören",
+        "s": 20.095,
+        "e": 20.478
+      },
+      {
+        "w": "genauso",
+        "s": 20.525,
+        "e": 21.035
+      },
+      {
+        "w": "zur",
+        "s": 21.105,
+        "e": 21.233
+      },
+      {
+        "w": "finnischen",
+        "s": 21.291,
+        "e": 21.674
+      },
+      {
+        "w": "Realität",
+        "s": 21.732,
+        "e": 22.405
+      },
+      {
+        "w": "wie",
+        "s": 22.58,
+        "e": 22.742
+      },
+      {
+        "w": "der",
+        "s": 22.777,
+        "e": 22.87
+      },
+      {
+        "w": "erste",
+        "s": 22.951,
+        "e": 23.288
+      },
+      {
+        "w": "Platz",
+        "s": 23.334,
+        "e": 23.624
+      },
+      {
+        "w": "in",
+        "s": 23.694,
+        "e": 23.787
+      },
+      {
+        "w": "jeder",
+        "s": 23.903,
+        "e": 24.182
+      },
+      {
+        "w": "Glücksstatistik.",
+        "s": 24.24,
+        "e": 25.308
+      }
+    ]
+  },
+  "v027": {
+    "text": "Dazu kommt eine wirtschaftliche Bewährungsprobe. Jahrzehntelang war Nokia der gigantische Motor des Landes, zeitweise verantwortlich für einen enormen Teil aller Exporte. Als Smartphones die Welt übernahmen, brach dieses Imperium weg. Zwar wuchs danach eine starke Szene für Videospiele und neue Technologie heran, doch mit einer rasch alternden Bevölkerung und hohen Staatsausgaben kämpft auch Finnland heute um neues Wachstum.",
+    "key": "2215010:1797931592801",
+    "words": [
+      {
+        "w": "Dazu",
+        "s": 0.045,
+        "e": 0.347
+      },
+      {
+        "w": "kommt",
+        "s": 0.417,
+        "e": 0.591
+      },
+      {
+        "w": "eine",
+        "s": 0.637,
+        "e": 0.788
+      },
+      {
+        "w": "wirtschaftliche",
+        "s": 0.846,
+        "e": 1.45
+      },
+      {
+        "w": "Bewährungsprobe.",
+        "s": 1.496,
+        "e": 2.483
+      },
+      {
+        "w": "Jahrzehntelang",
+        "s": 2.692,
+        "e": 3.505
+      },
+      {
+        "w": "war",
+        "s": 3.574,
+        "e": 3.679
+      },
+      {
+        "w": "Nokia",
+        "s": 3.725,
+        "e": 4.109
+      },
+      {
+        "w": "der",
+        "s": 4.167,
+        "e": 4.248
+      },
+      {
+        "w": "gigantische",
+        "s": 4.283,
+        "e": 4.898
+      },
+      {
+        "w": "Motor",
+        "s": 4.956,
+        "e": 5.281
+      },
+      {
+        "w": "des",
+        "s": 5.304,
+        "e": 5.42
+      },
+      {
+        "w": "Landes,",
+        "s": 5.49,
+        "e": 6.071
+      },
+      {
+        "w": "zeitweise",
+        "s": 6.28,
+        "e": 6.802
+      },
+      {
+        "w": "verantwortlich",
+        "s": 6.848,
+        "e": 7.499
+      },
+      {
+        "w": "für",
+        "s": 7.545,
+        "e": 7.65
+      },
+      {
+        "w": "einen",
+        "s": 7.696,
+        "e": 7.847
+      },
+      {
+        "w": "enormen",
+        "s": 7.928,
+        "e": 8.416
+      },
+      {
+        "w": "Teil",
+        "s": 8.474,
+        "e": 8.753
+      },
+      {
+        "w": "aller",
+        "s": 8.845,
+        "e": 9.078
+      },
+      {
+        "w": "Exporte.",
+        "s": 9.124,
+        "e": 9.855
+      },
+      {
+        "w": "Als",
+        "s": 10.308,
+        "e": 10.494
+      },
+      {
+        "w": "Smartphones",
+        "s": 10.517,
+        "e": 11.121
+      },
+      {
+        "w": "die",
+        "s": 11.179,
+        "e": 11.249
+      },
+      {
+        "w": "Welt",
+        "s": 11.295,
+        "e": 11.481
+      },
+      {
+        "w": "übernahmen,",
+        "s": 11.527,
+        "e": 12.119
+      },
+      {
+        "w": "brach",
+        "s": 12.189,
+        "e": 12.514
+      },
+      {
+        "w": "dieses",
+        "s": 12.572,
+        "e": 12.816
+      },
+      {
+        "w": "Imperium",
+        "s": 12.874,
+        "e": 13.396
+      },
+      {
+        "w": "weg.",
+        "s": 13.455,
+        "e": 13.873
+      },
+      {
+        "w": "Zwar",
+        "s": 14.267,
+        "e": 14.488
+      },
+      {
+        "w": "wuchs",
+        "s": 14.534,
+        "e": 14.766
+      },
+      {
+        "w": "danach",
+        "s": 14.813,
+        "e": 15.126
+      },
+      {
+        "w": "eine",
+        "s": 15.184,
+        "e": 15.324
+      },
+      {
+        "w": "starke",
+        "s": 15.37,
+        "e": 15.753
+      },
+      {
+        "w": "Szene",
+        "s": 15.823,
+        "e": 16.137
+      },
+      {
+        "w": "für",
+        "s": 16.183,
+        "e": 16.299
+      },
+      {
+        "w": "Videospiele",
+        "s": 16.334,
+        "e": 17.019
+      },
+      {
+        "w": "und",
+        "s": 17.089,
+        "e": 17.181
+      },
+      {
+        "w": "neue",
+        "s": 17.263,
+        "e": 17.495
+      },
+      {
+        "w": "Technologie",
+        "s": 17.541,
+        "e": 18.145
+      },
+      {
+        "w": "heran,",
+        "s": 18.191,
+        "e": 18.714
+      },
+      {
+        "w": "doch",
+        "s": 18.958,
+        "e": 19.109
+      },
+      {
+        "w": "mit",
+        "s": 19.144,
+        "e": 19.236
+      },
+      {
+        "w": "einer",
+        "s": 19.283,
+        "e": 19.457
+      },
+      {
+        "w": "rasch",
+        "s": 19.515,
+        "e": 19.736
+      },
+      {
+        "w": "alternden",
+        "s": 19.829,
+        "e": 20.223
+      },
+      {
+        "w": "Bevölkerung",
+        "s": 20.27,
+        "e": 20.92
+      },
+      {
+        "w": "und",
+        "s": 21.013,
+        "e": 21.14
+      },
+      {
+        "w": "hohen",
+        "s": 21.222,
+        "e": 21.466
+      },
+      {
+        "w": "Staatsausgaben",
+        "s": 21.5,
+        "e": 22.383
+      },
+      {
+        "w": "kämpft",
+        "s": 22.592,
+        "e": 22.928
+      },
+      {
+        "w": "auch",
+        "s": 22.963,
+        "e": 23.068
+      },
+      {
+        "w": "Finnland",
+        "s": 23.114,
+        "e": 23.532
+      },
+      {
+        "w": "heute",
+        "s": 23.59,
+        "e": 23.869
+      },
+      {
+        "w": "um",
+        "s": 23.927,
+        "e": 23.996
+      },
+      {
+        "w": "neues",
+        "s": 24.055,
+        "e": 24.298
+      },
+      {
+        "w": "Wachstum.",
+        "s": 24.368,
+        "e": 25.018
+      }
+    ]
+  },
+  "v028": {
+    "text": "Und schließlich hat sich seit zweitausendzweiundzwanzig die größte Konstante des Landes über Nacht verändert. Jahrzehntelang blieb Finnland nach außen militärisch neutral – ein heikler Balanceakt neben dem übermächtigen Nachbarn im Osten. Mit dem Krieg in der Ukraine kippte die Stimmung im ganzen Land binnen weniger Wochen. Zweitausenddreiundzwanzig trat Finnland der NATO bei.",
+    "key": "2030672:1797931592805",
+    "words": [
+      {
+        "w": "Und",
+        "s": 0.045,
+        "e": 0.196
+      },
+      {
+        "w": "schließlich",
+        "s": 0.231,
+        "e": 0.788
+      },
+      {
+        "w": "hat",
+        "s": 0.869,
+        "e": 1.032
+      },
+      {
+        "w": "sich",
+        "s": 1.067,
+        "e": 1.194
+      },
+      {
+        "w": "seit",
+        "s": 1.229,
+        "e": 1.403
+      },
+      {
+        "w": "zweitausendzweiundzwanzig",
+        "s": 1.461,
+        "e": 2.936
+      },
+      {
+        "w": "die",
+        "s": 2.994,
+        "e": 3.11
+      },
+      {
+        "w": "größte",
+        "s": 3.168,
+        "e": 3.586
+      },
+      {
+        "w": "Konstante",
+        "s": 3.632,
+        "e": 4.143
+      },
+      {
+        "w": "des",
+        "s": 4.19,
+        "e": 4.317
+      },
+      {
+        "w": "Landes",
+        "s": 4.387,
+        "e": 4.7
+      },
+      {
+        "w": "über",
+        "s": 4.782,
+        "e": 4.979
+      },
+      {
+        "w": "Nacht",
+        "s": 5.025,
+        "e": 5.234
+      },
+      {
+        "w": "verändert.",
+        "s": 5.292,
+        "e": 6.036
+      },
+      {
+        "w": "Jahrzehntelang",
+        "s": 6.651,
+        "e": 7.406
+      },
+      {
+        "w": "blieb",
+        "s": 7.452,
+        "e": 7.649
+      },
+      {
+        "w": "Finnland",
+        "s": 7.707,
+        "e": 8.067
+      },
+      {
+        "w": "nach",
+        "s": 8.137,
+        "e": 8.299
+      },
+      {
+        "w": "außen",
+        "s": 8.358,
+        "e": 8.694
+      },
+      {
+        "w": "militärisch",
+        "s": 8.764,
+        "e": 9.414
+      },
+      {
+        "w": "neutral",
+        "s": 9.46,
+        "e": 9.983
+      },
+      {
+        "w": "–",
+        "s": 10.227,
+        "e": 10.354
+      },
+      {
+        "w": "ein",
+        "s": 10.633,
+        "e": 10.819
+      },
+      {
+        "w": "heikler",
+        "s": 10.912,
+        "e": 11.272
+      },
+      {
+        "w": "Balanceakt",
+        "s": 11.318,
+        "e": 12.038
+      },
+      {
+        "w": "neben",
+        "s": 12.154,
+        "e": 12.409
+      },
+      {
+        "w": "dem",
+        "s": 12.444,
+        "e": 12.56
+      },
+      {
+        "w": "übermächtigen",
+        "s": 12.676,
+        "e": 13.327
+      },
+      {
+        "w": "Nachbarn",
+        "s": 13.361,
+        "e": 13.721
+      },
+      {
+        "w": "im",
+        "s": 13.756,
+        "e": 13.826
+      },
+      {
+        "w": "Osten.",
+        "s": 13.895,
+        "e": 14.464
+      },
+      {
+        "w": "Mit",
+        "s": 15.173,
+        "e": 15.312
+      },
+      {
+        "w": "dem",
+        "s": 15.335,
+        "e": 15.451
+      },
+      {
+        "w": "Krieg",
+        "s": 15.509,
+        "e": 15.73
+      },
+      {
+        "w": "in",
+        "s": 15.776,
+        "e": 15.823
+      },
+      {
+        "w": "der",
+        "s": 15.858,
+        "e": 15.939
+      },
+      {
+        "w": "Ukraine",
+        "s": 15.985,
+        "e": 16.543
+      },
+      {
+        "w": "kippte",
+        "s": 16.612,
+        "e": 16.926
+      },
+      {
+        "w": "die",
+        "s": 16.972,
+        "e": 17.053
+      },
+      {
+        "w": "Stimmung",
+        "s": 17.088,
+        "e": 17.436
+      },
+      {
+        "w": "im",
+        "s": 17.483,
+        "e": 17.564
+      },
+      {
+        "w": "ganzen",
+        "s": 17.645,
+        "e": 18.005
+      },
+      {
+        "w": "Land",
+        "s": 18.075,
+        "e": 18.284
+      },
+      {
+        "w": "binnen",
+        "s": 18.365,
+        "e": 18.609
+      },
+      {
+        "w": "weniger",
+        "s": 18.679,
+        "e": 19.062
+      },
+      {
+        "w": "Wochen.",
+        "s": 19.097,
+        "e": 19.584
+      },
+      {
+        "w": "Zweitausenddreiundzwanzig",
+        "s": 20.037,
+        "e": 21.337
+      },
+      {
+        "w": "trat",
+        "s": 21.384,
+        "e": 21.604
+      },
+      {
+        "w": "Finnland",
+        "s": 21.662,
+        "e": 22.022
+      },
+      {
+        "w": "der",
+        "s": 22.057,
+        "e": 22.15
+      },
+      {
+        "w": "NATO",
+        "s": 22.196,
+        "e": 22.498
+      },
+      {
+        "w": "bei.",
+        "s": 22.545,
+        "e": 22.928
+      }
+    ]
+  },
+  "v029": {
+    "text": "Die lange Ostgrenze wurde gesichert, die Wehrpflicht blieb streng verankert – und plötzlich redete niemand mehr belustigt über die unterirdischen Hallen unter Helsinki. Was Jahrzehnte lang wie übertriebene Vorsicht aus einer anderen Epoche wirkte, ist heute Europas stillstes Sicherheitsnetz.",
+    "key": "1512444:1797931592809",
+    "words": [
+      {
+        "w": "Die",
+        "s": 0.045,
+        "e": 0.172
+      },
+      {
+        "w": "lange",
+        "s": 0.219,
+        "e": 0.428
+      },
+      {
+        "w": "Ostgrenze",
+        "s": 0.486,
+        "e": 0.997
+      },
+      {
+        "w": "wurde",
+        "s": 1.032,
+        "e": 1.217
+      },
+      {
+        "w": "gesichert,",
+        "s": 1.264,
+        "e": 1.972
+      },
+      {
+        "w": "die",
+        "s": 2.181,
+        "e": 2.297
+      },
+      {
+        "w": "Wehrpflicht",
+        "s": 2.355,
+        "e": 2.901
+      },
+      {
+        "w": "blieb",
+        "s": 2.947,
+        "e": 3.133
+      },
+      {
+        "w": "streng",
+        "s": 3.179,
+        "e": 3.47
+      },
+      {
+        "w": "verankert",
+        "s": 3.516,
+        "e": 4.05
+      },
+      {
+        "w": "–",
+        "s": 4.201,
+        "e": 4.271
+      },
+      {
+        "w": "und",
+        "s": 4.422,
+        "e": 4.538
+      },
+      {
+        "w": "plötzlich",
+        "s": 4.584,
+        "e": 5.072
+      },
+      {
+        "w": "redete",
+        "s": 5.153,
+        "e": 5.501
+      },
+      {
+        "w": "niemand",
+        "s": 5.571,
+        "e": 5.908
+      },
+      {
+        "w": "mehr",
+        "s": 5.966,
+        "e": 6.082
+      },
+      {
+        "w": "belustigt",
+        "s": 6.117,
+        "e": 6.651
+      },
+      {
+        "w": "über",
+        "s": 6.697,
+        "e": 6.859
+      },
+      {
+        "w": "die",
+        "s": 6.882,
+        "e": 6.952
+      },
+      {
+        "w": "unterirdischen",
+        "s": 7.01,
+        "e": 7.649
+      },
+      {
+        "w": "Hallen",
+        "s": 7.707,
+        "e": 7.985
+      },
+      {
+        "w": "unter",
+        "s": 8.055,
+        "e": 8.252
+      },
+      {
+        "w": "Helsinki.",
+        "s": 8.299,
+        "e": 9.065
+      },
+      {
+        "w": "Was",
+        "s": 9.68,
+        "e": 9.855
+      },
+      {
+        "w": "Jahrzehnte",
+        "s": 9.913,
+        "e": 10.4
+      },
+      {
+        "w": "lang",
+        "s": 10.447,
+        "e": 10.644
+      },
+      {
+        "w": "wie",
+        "s": 10.702,
+        "e": 10.818
+      },
+      {
+        "w": "übertriebene",
+        "s": 10.876,
+        "e": 11.55
+      },
+      {
+        "w": "Vorsicht",
+        "s": 11.631,
+        "e": 12.13
+      },
+      {
+        "w": "aus",
+        "s": 12.177,
+        "e": 12.269
+      },
+      {
+        "w": "einer",
+        "s": 12.328,
+        "e": 12.502
+      },
+      {
+        "w": "anderen",
+        "s": 12.548,
+        "e": 12.92
+      },
+      {
+        "w": "Epoche",
+        "s": 12.966,
+        "e": 13.303
+      },
+      {
+        "w": "wirkte,",
+        "s": 13.349,
+        "e": 13.941
+      },
+      {
+        "w": "ist",
+        "s": 14.15,
+        "e": 14.348
+      },
+      {
+        "w": "heute",
+        "s": 14.406,
+        "e": 14.708
+      },
+      {
+        "w": "Europas",
+        "s": 14.766,
+        "e": 15.3
+      },
+      {
+        "w": "stillstes",
+        "s": 15.358,
+        "e": 15.927
+      },
+      {
+        "w": "Sicherheitsnetz.",
+        "s": 15.961,
+        "e": 17.146
+      }
+    ]
+  },
+  "v030": {
+    "text": "Finnland ist kein warmes Paradies und kein Märchenland voller Dauerlächeln. Es ist ein Land, das verstanden hat, wie man aus extremen Bedingungen Ruhe formt. Glück bedeutet hier kein lautes Feuerwerk – sondern eine warme Wohnung bei minus zwanzig Grad, Nachbarn, die deine verlorene Geldbörse zurückbringen, und die Gewissheit, dass du im Notfall nicht allein fällst.",
+    "key": "1966286:1797931592812",
+    "words": [
+      {
+        "w": "Finnland",
+        "s": 0.0,
+        "e": 0.488
+      },
+      {
+        "w": "ist",
+        "s": 0.557,
+        "e": 0.673
+      },
+      {
+        "w": "kein",
+        "s": 0.72,
+        "e": 0.894
+      },
+      {
+        "w": "warmes",
+        "s": 0.975,
+        "e": 1.324
+      },
+      {
+        "w": "Paradies",
+        "s": 1.405,
+        "e": 1.997
+      },
+      {
+        "w": "und",
+        "s": 2.206,
+        "e": 2.345
+      },
+      {
+        "w": "kein",
+        "s": 2.392,
+        "e": 2.577
+      },
+      {
+        "w": "Märchenland",
+        "s": 2.659,
+        "e": 3.274
+      },
+      {
+        "w": "voller",
+        "s": 3.332,
+        "e": 3.564
+      },
+      {
+        "w": "Dauerlächeln.",
+        "s": 3.622,
+        "e": 4.458
+      },
+      {
+        "w": "Es",
+        "s": 4.981,
+        "e": 5.143
+      },
+      {
+        "w": "ist",
+        "s": 5.19,
+        "e": 5.306
+      },
+      {
+        "w": "ein",
+        "s": 5.364,
+        "e": 5.433
+      },
+      {
+        "w": "Land,",
+        "s": 5.503,
+        "e": 5.851
+      },
+      {
+        "w": "das",
+        "s": 5.909,
+        "e": 6.06
+      },
+      {
+        "w": "verstanden",
+        "s": 6.118,
+        "e": 6.606
+      },
+      {
+        "w": "hat,",
+        "s": 6.664,
+        "e": 6.908
+      },
+      {
+        "w": "wie",
+        "s": 6.943,
+        "e": 7.07
+      },
+      {
+        "w": "man",
+        "s": 7.105,
+        "e": 7.221
+      },
+      {
+        "w": "aus",
+        "s": 7.256,
+        "e": 7.361
+      },
+      {
+        "w": "extremen",
+        "s": 7.419,
+        "e": 7.953
+      },
+      {
+        "w": "Bedingungen",
+        "s": 8.011,
+        "e": 8.522
+      },
+      {
+        "w": "Ruhe",
+        "s": 8.638,
+        "e": 8.893
+      },
+      {
+        "w": "formt.",
+        "s": 8.963,
+        "e": 9.485
+      },
+      {
+        "w": "Glück",
+        "s": 9.938,
+        "e": 10.24
+      },
+      {
+        "w": "bedeutet",
+        "s": 10.356,
+        "e": 10.786
+      },
+      {
+        "w": "hier",
+        "s": 10.832,
+        "e": 10.971
+      },
+      {
+        "w": "kein",
+        "s": 11.029,
+        "e": 11.262
+      },
+      {
+        "w": "lautes",
+        "s": 11.331,
+        "e": 11.633
+      },
+      {
+        "w": "Feuerwerk",
+        "s": 11.703,
+        "e": 12.26
+      },
+      {
+        "w": "–",
+        "s": 12.469,
+        "e": 12.492
+      },
+      {
+        "w": "sondern",
+        "s": 12.643,
+        "e": 12.98
+      },
+      {
+        "w": "eine",
+        "s": 13.05,
+        "e": 13.224
+      },
+      {
+        "w": "warme",
+        "s": 13.282,
+        "e": 13.595
+      },
+      {
+        "w": "Wohnung",
+        "s": 13.642,
+        "e": 13.978
+      },
+      {
+        "w": "bei",
+        "s": 14.036,
+        "e": 14.141
+      },
+      {
+        "w": "minus",
+        "s": 14.187,
+        "e": 14.454
+      },
+      {
+        "w": "zwanzig",
+        "s": 14.512,
+        "e": 14.895
+      },
+      {
+        "w": "Grad,",
+        "s": 14.93,
+        "e": 15.429
+      },
+      {
+        "w": "Nachbarn,",
+        "s": 15.708,
+        "e": 16.312
+      },
+      {
+        "w": "die",
+        "s": 16.358,
+        "e": 16.474
+      },
+      {
+        "w": "deine",
+        "s": 16.509,
+        "e": 16.695
+      },
+      {
+        "w": "verlorene",
+        "s": 16.741,
+        "e": 17.229
+      },
+      {
+        "w": "Geldbörse",
+        "s": 17.287,
+        "e": 17.798
+      },
+      {
+        "w": "zurückbringen,",
+        "s": 17.856,
+        "e": 18.634
+      },
+      {
+        "w": "und",
+        "s": 19.028,
+        "e": 19.156
+      },
+      {
+        "w": "die",
+        "s": 19.179,
+        "e": 19.249
+      },
+      {
+        "w": "Gewissheit,",
+        "s": 19.284,
+        "e": 19.957
+      },
+      {
+        "w": "dass",
+        "s": 20.027,
+        "e": 20.201
+      },
+      {
+        "w": "du",
+        "s": 20.236,
+        "e": 20.305
+      },
+      {
+        "w": "im",
+        "s": 20.363,
+        "e": 20.422
+      },
+      {
+        "w": "Notfall",
+        "s": 20.491,
+        "e": 20.921
+      },
+      {
+        "w": "nicht",
+        "s": 20.99,
+        "e": 21.188
+      },
+      {
+        "w": "allein",
+        "s": 21.246,
+        "e": 21.524
+      },
+      {
+        "w": "fällst.",
+        "s": 21.594,
+        "e": 22.198
+      }
+    ]
+  },
+  "v031": {
+    "text": "Vielleicht ist genau das die eigentliche Lektion aus dem Norden: Manchmal sind Menschen nicht deshalb zufrieden, weil sie immer mehr wollen – sondern weil das Fundament unter ihren Füßen hält.",
+    "key": "1035334:1797931592815",
+    "words": [
+      {
+        "w": "Vielleicht",
+        "s": 0.045,
+        "e": 0.59
+      },
+      {
+        "w": "ist",
+        "s": 0.66,
+        "e": 0.823
+      },
+      {
+        "w": "genau",
+        "s": 0.869,
+        "e": 1.171
+      },
+      {
+        "w": "das",
+        "s": 1.264,
+        "e": 1.635
+      },
+      {
+        "w": "die",
+        "s": 1.809,
+        "e": 1.96
+      },
+      {
+        "w": "eigentliche",
+        "s": 2.03,
+        "e": 2.529
+      },
+      {
+        "w": "Lektion",
+        "s": 2.576,
+        "e": 3.04
+      },
+      {
+        "w": "aus",
+        "s": 3.098,
+        "e": 3.191
+      },
+      {
+        "w": "dem",
+        "s": 3.237,
+        "e": 3.353
+      },
+      {
+        "w": "Norden:",
+        "s": 3.4,
+        "e": 3.946
+      },
+      {
+        "w": "Manchmal",
+        "s": 4.654,
+        "e": 5.095
+      },
+      {
+        "w": "sind",
+        "s": 5.141,
+        "e": 5.281
+      },
+      {
+        "w": "Menschen",
+        "s": 5.35,
+        "e": 5.652
+      },
+      {
+        "w": "nicht",
+        "s": 5.687,
+        "e": 5.861
+      },
+      {
+        "w": "deshalb",
+        "s": 5.884,
+        "e": 6.209
+      },
+      {
+        "w": "zufrieden,",
+        "s": 6.268,
+        "e": 6.883
+      },
+      {
+        "w": "weil",
+        "s": 6.964,
+        "e": 7.115
+      },
+      {
+        "w": "sie",
+        "s": 7.162,
+        "e": 7.254
+      },
+      {
+        "w": "immer",
+        "s": 7.301,
+        "e": 7.521
+      },
+      {
+        "w": "mehr",
+        "s": 7.591,
+        "e": 7.8
+      },
+      {
+        "w": "wollen",
+        "s": 7.847,
+        "e": 8.148
+      },
+      {
+        "w": "–",
+        "s": 8.427,
+        "e": 8.45
+      },
+      {
+        "w": "sondern",
+        "s": 8.659,
+        "e": 9.124
+      },
+      {
+        "w": "weil",
+        "s": 9.216,
+        "e": 9.367
+      },
+      {
+        "w": "das",
+        "s": 9.402,
+        "e": 9.518
+      },
+      {
+        "w": "Fundament",
+        "s": 9.576,
+        "e": 10.227
+      },
+      {
+        "w": "unter",
+        "s": 10.319,
+        "e": 10.528
+      },
+      {
+        "w": "ihren",
+        "s": 10.575,
+        "e": 10.784
+      },
+      {
+        "w": "Füßen",
+        "s": 10.842,
+        "e": 11.167
+      },
+      {
+        "w": "hält.",
+        "s": 11.225,
+        "e": 11.643
+      }
+    ]
+  },
+  "v032": {
+    "text": "Hand aufs Herz: Könntest du dir vorstellen, in einem Land mit sechs Stunden Tageslicht, zwei Metern Abstand an der Bushaltestelle und klaren Regeln zu leben – oder wäre dir der finnische Winter dann doch zu dunkel? Schreib es mir in die Kommentare. Und wenn du wissen willst, welches andere europäische Land ebenfalls hunderttausende Bunker unter seinen Dörfern versteckt, schau dir als Nächstes unser Video über die Schweiz an.",
+    "key": "2133948:1797931592818",
+    "words": [
+      {
+        "w": "Hand",
+        "s": 0.045,
+        "e": 0.242
+      },
+      {
+        "w": "aufs",
+        "s": 0.3,
+        "e": 0.439
+      },
+      {
+        "w": "Herz:",
+        "s": 0.486,
+        "e": 1.008
+      },
+      {
+        "w": "Könntest",
+        "s": 1.287,
+        "e": 1.6
+      },
+      {
+        "w": "du",
+        "s": 1.624,
+        "e": 1.67
+      },
+      {
+        "w": "dir",
+        "s": 1.728,
+        "e": 1.833
+      },
+      {
+        "w": "vorstellen,",
+        "s": 1.891,
+        "e": 2.46
+      },
+      {
+        "w": "in",
+        "s": 2.494,
+        "e": 2.564
+      },
+      {
+        "w": "einem",
+        "s": 2.634,
+        "e": 2.808
+      },
+      {
+        "w": "Land",
+        "s": 2.889,
+        "e": 3.075
+      },
+      {
+        "w": "mit",
+        "s": 3.145,
+        "e": 3.272
+      },
+      {
+        "w": "sechs",
+        "s": 3.33,
+        "e": 3.563
+      },
+      {
+        "w": "Stunden",
+        "s": 3.586,
+        "e": 3.922
+      },
+      {
+        "w": "Tageslicht,",
+        "s": 3.98,
+        "e": 4.735
+      },
+      {
+        "w": "zwei",
+        "s": 4.909,
+        "e": 5.188
+      },
+      {
+        "w": "Metern",
+        "s": 5.234,
+        "e": 5.525
+      },
+      {
+        "w": "Abstand",
+        "s": 5.594,
+        "e": 5.977
+      },
+      {
+        "w": "an",
+        "s": 6.035,
+        "e": 6.094
+      },
+      {
+        "w": "der",
+        "s": 6.128,
+        "e": 6.21
+      },
+      {
+        "w": "Bushaltestelle",
+        "s": 6.245,
+        "e": 7.011
+      },
+      {
+        "w": "und",
+        "s": 7.185,
+        "e": 7.336
+      },
+      {
+        "w": "klaren",
+        "s": 7.383,
+        "e": 7.777
+      },
+      {
+        "w": "Regeln",
+        "s": 7.847,
+        "e": 8.184
+      },
+      {
+        "w": "zu",
+        "s": 8.242,
+        "e": 8.346
+      },
+      {
+        "w": "leben",
+        "s": 8.416,
+        "e": 8.683
+      },
+      {
+        "w": "–",
+        "s": 8.857,
+        "e": 8.88
+      },
+      {
+        "w": "oder",
+        "s": 9.217,
+        "e": 9.449
+      },
+      {
+        "w": "wäre",
+        "s": 9.496,
+        "e": 9.716
+      },
+      {
+        "w": "dir",
+        "s": 9.763,
+        "e": 9.867
+      },
+      {
+        "w": "der",
+        "s": 9.902,
+        "e": 9.983
+      },
+      {
+        "w": "finnische",
+        "s": 10.03,
+        "e": 10.378
+      },
+      {
+        "w": "Winter",
+        "s": 10.436,
+        "e": 10.703
+      },
+      {
+        "w": "dann",
+        "s": 10.738,
+        "e": 10.877
+      },
+      {
+        "w": "doch",
+        "s": 10.959,
+        "e": 11.191
+      },
+      {
+        "w": "zu",
+        "s": 11.249,
+        "e": 11.353
+      },
+      {
+        "w": "dunkel?",
+        "s": 11.411,
+        "e": 11.911
+      },
+      {
+        "w": "Schreib",
+        "s": 12.363,
+        "e": 12.712
+      },
+      {
+        "w": "es",
+        "s": 12.77,
+        "e": 12.828
+      },
+      {
+        "w": "mir",
+        "s": 12.897,
+        "e": 13.002
+      },
+      {
+        "w": "in",
+        "s": 13.037,
+        "e": 13.083
+      },
+      {
+        "w": "die",
+        "s": 13.118,
+        "e": 13.199
+      },
+      {
+        "w": "Kommentare.",
+        "s": 13.234,
+        "e": 14.047
+      },
+      {
+        "w": "Und",
+        "s": 14.383,
+        "e": 14.523
+      },
+      {
+        "w": "wenn",
+        "s": 14.581,
+        "e": 14.697
+      },
+      {
+        "w": "du",
+        "s": 14.72,
+        "e": 14.79
+      },
+      {
+        "w": "wissen",
+        "s": 14.836,
+        "e": 15.092
+      },
+      {
+        "w": "willst,",
+        "s": 15.138,
+        "e": 15.544
+      },
+      {
+        "w": "welches",
+        "s": 15.603,
+        "e": 15.997
+      },
+      {
+        "w": "andere",
+        "s": 16.09,
+        "e": 16.462
+      },
+      {
+        "w": "europäische",
+        "s": 16.485,
+        "e": 17.112
+      },
+      {
+        "w": "Land",
+        "s": 17.17,
+        "e": 17.39
+      },
+      {
+        "w": "ebenfalls",
+        "s": 17.507,
+        "e": 18.041
+      },
+      {
+        "w": "hunderttausende",
+        "s": 18.087,
+        "e": 18.818
+      },
+      {
+        "w": "Bunker",
+        "s": 18.865,
+        "e": 19.178
+      },
+      {
+        "w": "unter",
+        "s": 19.224,
+        "e": 19.422
+      },
+      {
+        "w": "seinen",
+        "s": 19.457,
+        "e": 19.7
+      },
+      {
+        "w": "Dörfern",
+        "s": 19.735,
+        "e": 20.06
+      },
+      {
+        "w": "versteckt,",
+        "s": 20.107,
+        "e": 20.699
+      },
+      {
+        "w": "schau",
+        "s": 21.094,
+        "e": 21.326
+      },
+      {
+        "w": "dir",
+        "s": 21.361,
+        "e": 21.465
+      },
+      {
+        "w": "als",
+        "s": 21.5,
+        "e": 21.639
+      },
+      {
+        "w": "Nächstes",
+        "s": 21.721,
+        "e": 22.127
+      },
+      {
+        "w": "unser",
+        "s": 22.22,
+        "e": 22.429
+      },
+      {
+        "w": "Video",
+        "s": 22.475,
+        "e": 22.835
+      },
+      {
+        "w": "über",
+        "s": 22.916,
+        "e": 23.102
+      },
+      {
+        "w": "die",
+        "s": 23.125,
+        "e": 23.195
+      },
+      {
+        "w": "Schweiz",
+        "s": 23.23,
+        "e": 23.567
+      },
+      {
+        "w": "an.",
+        "s": 23.636,
+        "e": 24.194
+      }
+    ]
+  }
+}

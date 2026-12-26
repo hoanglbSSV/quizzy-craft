@@ -1,0 +1,97 @@
+# B-roll – báo cáo ingest
+
+> Sinh bởi `node documentary/tools/broll.mjs ingest scripts/weltkompass/finnland/episode.json` – chạy lại sau mỗi lần thêm clip.
+
+**89/89 sẵn sàng** · thiếu 0 · lỗi 0. Danh sách cần tìm: [broll-shotlist.md](broll-shotlist.md).
+
+| | Asset | File | Kích thước | Giây | Ghi chú | Nguồn |
+|---|---|---|---|---|---|---|
+| ✅ | v-px242699 | `images/documentary/finnland/broll/px242699.mp4` | 1920×1080 h264 30fps | 32.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-242699/) |
+| ✅ | v-px198274 | `images/documentary/finnland/broll/px198274.mp4` | 1920×1080 h264 25fps | 38.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-198274/) |
+| ✅ | v-px128312 | `images/documentary/finnland/broll/px128312.mp4` | 1920×1080 h264 25fps | 35.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-128312/) |
+| ✅ | v-px119926 | `images/documentary/finnland/broll/px119926.mp4` | 1920×1080 h264 30fps | 17.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-119926/) |
+| ✅ | v-px43731 | `images/documentary/finnland/broll/px43731.mp4` | 1920×1080 h264 30fps | 39.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-43731/) |
+| ✅ | v-px78059 | `images/documentary/finnland/broll/px78059.mp4` | 1920×1080 h264 24fps | 22.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-78059/) |
+| ✅ | v-px14037 | `images/documentary/finnland/broll/px14037.mp4` | 1920×1080 h264 30fps | 29.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-14037/) |
+| ✅ | v-px111342 | `images/documentary/finnland/broll/px111342.mp4` | 1920×1080 h264 25fps | 35.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-111342/) |
+| ✅ | v-px34203 | `images/documentary/finnland/broll/px34203.mp4` | 1920×1080 h264 30fps | 30.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-34203/) |
+| ✅ | v-px125071 | `images/documentary/finnland/broll/px125071.mp4` | 1920×1080 h264 30fps | 40.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-125071/) |
+| ✅ | v-px78735 | `images/documentary/finnland/broll/px78735.mp4` | 1920×1080 h264 30fps | 36.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-78735/) |
+| ✅ | v-px79155 | `images/documentary/finnland/broll/px79155.mp4` | 1920×1080 h264 25fps | 36.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-79155/) |
+| ✅ | v-px321568 | `images/documentary/finnland/broll/px321568.mp4` | 1920×1080 h264 30fps | 22.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-321568/) |
+| ✅ | v-px33569 | `images/documentary/finnland/broll/px33569.mp4` | 1920×1080 h264 30fps | 36.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-33569/) |
+| ✅ | v-px128121 | `images/documentary/finnland/broll/px128121.mp4` | 1920×1080 h264 30fps | 40.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-128121/) |
+| ✅ | v-px328171 | `images/documentary/finnland/broll/px328171.mp4` | 1920×1080 h264 30fps | 11.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-328171/) |
+| ✅ | v-px63970 | `images/documentary/finnland/broll/px63970.mp4` | 1920×1080 h264 24fps | 31.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-63970/) |
+| ✅ | v-px7425 | `images/documentary/finnland/broll/px7425.mp4` | 1920×1080 h264 30fps | 40.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-7425/) |
+| ✅ | v-px154574 | `images/documentary/finnland/broll/px154574.mp4` | 1920×1080 h264 30fps | 36.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-154574/) |
+| ✅ | v-px268537 | `images/documentary/finnland/broll/px268537.mp4` | 1920×1080 h264 30fps | 36.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-268537/) |
+| ✅ | v-px63976 | `images/documentary/finnland/broll/px63976.mp4` | 1920×1080 h264 24fps | 33.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-63976/) |
+| ✅ | v-px335741 | `images/documentary/finnland/broll/px335741.mp4` | 1920×1080 h264 30fps | 35.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-335741/) |
+| ✅ | v-px325051 | `images/documentary/finnland/broll/px325051.mp4` | 1920×1080 h264 30fps | 18.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-325051/) |
+| ✅ | v-px318570 | `images/documentary/finnland/broll/px318570.mp4` | 1920×1080 h264 24fps | 32.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-318570/) |
+| ✅ | v-px8647 | `images/documentary/finnland/broll/px8647.mp4` | 1920×1080 h264 25fps | 30.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-8647/) |
+| ✅ | v-px264308 | `images/documentary/finnland/broll/px264308.mp4` | 1920×1080 h264 30fps | 10.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-264308/) |
+| ✅ | v-px8644 | `images/documentary/finnland/broll/px8644.mp4` | 1920×1080 h264 25fps | 30.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-8644/) |
+| ✅ | v-px145754 | `images/documentary/finnland/broll/px145754.mp4` | 1920×1080 h264 25fps | 18.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-145754/) |
+| ✅ | v-px39837 | `images/documentary/finnland/broll/px39837.mp4` | 1920×1080 h264 25fps | 34.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-39837/) |
+| ✅ | v-px175481 | `images/documentary/finnland/broll/px175481.mp4` | 1920×1080 h264 30fps | 31.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-175481/) |
+| ✅ | v-px115796 | `images/documentary/finnland/broll/px115796.mp4` | 1920×1080 h264 30fps | 13.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-115796/) |
+| ✅ | v-px139777 | `images/documentary/finnland/broll/px139777.mp4` | 1920×1080 h264 24fps | 40.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-139777/) |
+| ✅ | v-px154576 | `images/documentary/finnland/broll/px154576.mp4` | 1920×1080 h264 30fps | 35.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-154576/) |
+| ✅ | v-px62496 | `images/documentary/finnland/broll/px62496.mp4` | 1920×1080 h264 25fps | 37.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-62496/) |
+| ✅ | v-px209973 | `images/documentary/finnland/broll/px209973.mp4` | 1920×1080 h264 30fps | 14.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-209973/) |
+| ✅ | v-px26107 | `images/documentary/finnland/broll/px26107.mp4` | 1920×1080 h264 30fps | 30.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-26107/) |
+| ✅ | v-px238421 | `images/documentary/finnland/broll/px238421.mp4` | 1920×1080 h264 30fps | 14.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-238421/) |
+| ✅ | v-px135516 | `images/documentary/finnland/broll/px135516.mp4` | 1920×1080 h264 25fps | 36.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-135516/) |
+| ✅ | v-px140587 | `images/documentary/finnland/broll/px140587.mp4` | 1920×1080 h264 30fps | 30.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-140587/) |
+| ✅ | v-px69622 | `images/documentary/finnland/broll/px69622.mp4` | 1920×1080 h264 25fps | 39.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-69622/) |
+| ✅ | v-px29248 | `images/documentary/finnland/broll/px29248.mp4` | 1920×1080 h264 25fps | 31.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-29248/) |
+| ✅ | v-px238419 | `images/documentary/finnland/broll/px238419.mp4` | 1920×1080 h264 30fps | 9.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-238419/) |
+| ✅ | v-px238426 | `images/documentary/finnland/broll/px238426.mp4` | 1920×1080 h264 30fps | 18.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-238426/) |
+| ✅ | v-px144199 | `images/documentary/finnland/broll/px144199.mp4` | 1920×1080 h264 30fps | 36.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-144199/) |
+| ✅ | v-px255094 | `images/documentary/finnland/broll/px255094.mp4` | 1920×1080 h264 25fps | 32.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-255094/) |
+| ✅ | v-px148331 | `images/documentary/finnland/broll/px148331.mp4` | 1920×1080 h264 30fps | 31.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-148331/) |
+| ✅ | v-px8943 | `images/documentary/finnland/broll/px8943.mp4` | 1920×1080 h264 25fps | 40.4 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-8943/) |
+| ✅ | v-px115798 | `images/documentary/finnland/broll/px115798.mp4` | 1920×1080 h264 30fps | 10.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-115798/) |
+| ✅ | v-px75823 | `images/documentary/finnland/broll/px75823.mp4` | 1920×1080 h264 24fps | 37.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-75823/) |
+| ✅ | v-px141639 | `images/documentary/finnland/broll/px141639.mp4` | 1920×1080 h264 30fps | 27.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-141639/) |
+| ✅ | v-px260200 | `images/documentary/finnland/broll/px260200.mp4` | 1920×1080 h264 30fps | 30.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-260200/) |
+| ✅ | v-px47600 | `images/documentary/finnland/broll/px47600.mp4` | 1920×1080 h264 30fps | 58.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-47600/) |
+| ✅ | v-px292751 | `images/documentary/finnland/broll/px292751.mp4` | 1920×1080 h264 25fps | 12.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-292751/) |
+| ✅ | v-px262409 | `images/documentary/finnland/broll/px262409.mp4` | 1920×1080 h264 25fps | 22.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-262409/) |
+| ✅ | v-px138809 | `images/documentary/finnland/broll/px138809.mp4` | 1920×1080 h264 25fps | 23.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-138809/) |
+| ✅ | v-px335742 | `images/documentary/finnland/broll/px335742.mp4` | 1920×1080 h264 30fps | 14.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-335742/) |
+| ✅ | v-px238429 | `images/documentary/finnland/broll/px238429.mp4` | 1920×1080 h264 30fps | 26.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-238429/) |
+| ✅ | v-px264490 | `images/documentary/finnland/broll/px264490.mp4` | 1920×1080 h264 30fps | 35.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-264490/) |
+| ✅ | v-px212133 | `images/documentary/finnland/broll/px212133.mp4` | 1920×1080 h264 30fps | 37.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-212133/) |
+| ✅ | v-px3576 | `images/documentary/finnland/broll/px3576.mp4` | 1920×1080 h264 24fps | 37.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-3576/) |
+| ✅ | v-px34798 | `images/documentary/finnland/broll/px34798.mp4` | 1920×1080 h264 30fps | 37.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-34798/) |
+| ✅ | v-px325052 | `images/documentary/finnland/broll/px325052.mp4` | 1920×1080 h264 30fps | 17.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-325052/) |
+| ✅ | v-px65322 | `images/documentary/finnland/broll/px65322.mp4` | 1920×1080 h264 30fps | 36.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-65322/) |
+| ✅ | v-px247945 | `images/documentary/finnland/broll/px247945.mp4` | 1920×1080 h264 25fps | 40.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-247945/) |
+| ✅ | v-px385815 | `images/documentary/finnland/broll/px385815.mp4` | 1920×1080 h264 30fps | 57.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-385815/) |
+| ✅ | v-px63963 | `images/documentary/finnland/broll/px63963.mp4` | 1920×1080 h264 24fps | 27.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-63963/) |
+| ✅ | v-px238432 | `images/documentary/finnland/broll/px238432.mp4` | 1920×1080 h264 30fps | 29.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-238432/) |
+| ✅ | v-px238427 | `images/documentary/finnland/broll/px238427.mp4` | 1920×1080 h264 30fps | 21.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-238427/) |
+| ✅ | v-px139642 | `images/documentary/finnland/broll/px139642.mp4` | 1920×1080 h264 30fps | 40.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-139642/) |
+| ✅ | v-px238420 | `images/documentary/finnland/broll/px238420.mp4` | 1920×1080 h264 30fps | 14.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-238420/) |
+| ✅ | v-px238431 | `images/documentary/finnland/broll/px238431.mp4` | 1920×1080 h264 30fps | 29.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-238431/) |
+| ✅ | v-px238433 | `images/documentary/finnland/broll/px238433.mp4` | 1920×1080 h264 30fps | 29.5 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-238433/) |
+| ✅ | v-px34 | `images/documentary/finnland/broll/px34.mp4` | 1920×1080 h264 30fps | 30.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-34/) |
+| ✅ | v-px216912 | `images/documentary/finnland/broll/px216912.mp4` | 1920×1080 h264 30fps | 18.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-216912/) |
+| ✅ | v-px238435 | `images/documentary/finnland/broll/px238435.mp4` | 1920×1080 h264 30fps | 29.7 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-238435/) |
+| ✅ | v-px223716 | `images/documentary/finnland/broll/px223716.mp4` | 1920×1080 h264 25fps | 20.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-223716/) |
+| ✅ | v-px120640 | `images/documentary/finnland/broll/px120640.mp4` | 1920×1080 h264 30fps | 13.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-120640/) |
+| ✅ | v-px66599 | `images/documentary/finnland/broll/px66599.mp4` | 1920×1080 h264 25fps | 34.3 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-66599/) |
+| ✅ | v-px238430 | `images/documentary/finnland/broll/px238430.mp4` | 1920×1080 h264 30fps | 26.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-238430/) |
+| ✅ | v-px252866 | `images/documentary/finnland/broll/px252866.mp4` | 1920×1080 h264 30fps | 32.6 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-252866/) |
+| ✅ | v-px14966 | `images/documentary/finnland/broll/px14966.mp4` | 1920×1080 h264 30fps | 34.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-14966/) |
+| ✅ | v-px29315 | `images/documentary/finnland/broll/px29315.mp4` | 1920×1080 h264 25fps | 35.0 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-29315/) |
+| ✅ | v-px139644 | `images/documentary/finnland/broll/px139644.mp4` | 1920×1080 h264 30fps | 40.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-139644/) |
+| ✅ | v-px130603 | `images/documentary/finnland/broll/px130603.mp4` | 1920×1080 h264 25fps | 8.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-130603/) |
+| ✅ | v-px61547 | `images/documentary/finnland/broll/px61547.mp4` | 1920×1080 h264 30fps | 38.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-61547/) |
+| ✅ | v-px103926 | `images/documentary/finnland/broll/px103926.mp4` | 1920×1080 h264 30fps | 39.1 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-103926/) |
+| ✅ | v-px47601 | `images/documentary/finnland/broll/px47601.mp4` | 1920×1080 h264 30fps | 57.8 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-47601/) |
+| ✅ | v-px158966 | `images/documentary/finnland/broll/px158966.mp4` | 1920×1080 h264 30fps | 35.9 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-158966/) |
+| ✅ | v-px22451 | `images/documentary/finnland/broll/px22451.mp4` | 1920×1080 h264 25fps | 31.2 | đã chuẩn hoá | [link](https://pixabay.com/videos/id-22451/) |

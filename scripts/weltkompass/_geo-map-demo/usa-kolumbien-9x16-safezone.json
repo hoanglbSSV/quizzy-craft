@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "geo-map-usa-kolumbien-9x16-safezone",
+  "title": "Demo geo-map v2 – USA → Kolumbien + YT Shorts Safe-Zone Overlay",
+  "channelId": "weltkompass",
+  "styleVersion": "v2",
+  "language": "de-DE",
+  "format": "portrait",
+  "fps": 30,
+  "notes": "Bản kiểm chứng khung vùng che YouTube Shorts UI (debugSafeZone: true).",
+  "assets": {},
+  "sources": {
+    "ne": { "title": "Natural Earth 1:50m", "url": "https://www.naturalearthdata.com/" }
+  },
+  "voice": [
+    {
+      "id": "v01",
+      "file": "audio/documentary/geo-map-demo/v02.wav",
+      "status": "planned",
+      "estimatedSeconds": 7.5,
+      "text": "Von Florida führt der Direktflug über die Karibik ins 2.640 Meter hoch gelegene Bogotá in Kolumbien."
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "cue": "v01",
+      "kind": "graphic",
+      "graphic": "geo-map",
+      "sourceIds": ["ne"],
+      "params": {
+        "theme": "field-journal",
+        "safeZone": "shorts",
+        "debugSafeZone": true,
+        "detail": "50m",
+        "projection": "mercator",
+        "bounds": [[-102, -4], [-64, 44]],
+        "kicker": "FLUGKORRIDOR · AMERIKA",
+        "title": "USA → Kolumbien",
+        "subtitle": "Direktroute über die Karibik in die Anden",
+        "note": "Natural Earth 1:50m",
+        "scaleBar": true,
+        "compass": true,
+        "frameTicks": true,
+        "highlights": [
+          { "iso": "US", "role": "context", "color": "#EDE7D6", "stroke": "rgba(27,32,28,0.34)", "label": "USA", "labelCoords": [-93.5, 36.5], "labelSize": 22, "immediate": true },
+          { "iso": "CO", "color": "#E8501A", "stroke": "#1B201C", "strokeWidth": 1.7, "opacity": 0.90, "emphasis": true, "label": "Kolumbien", "labelCoords": [-72.0, 1.4], "labelColor": "#1B201C", "labelSize": 20, "at": "s+1.2" }
+        ],
+        "routes": [
+          {
+            "from": [-80.1918, 25.7617],
+            "to": [-74.0721, 4.711],
+            "color": "#1B201C",
+            "width": 3.4,
+            "arc": -0.16,
+            "icon": "plane",
+            "label": "≈ 2.430 km",
+            "labelSide": "right",
+            "at": "s+0.55",
+            "duration": 2.35
+          }
+        ],
+        "pins": [
+          { "coords": [-77.0369, 38.9072], "name": "Washington, D.C.", "sub": "38°54'N", "primary": false, "dir": "tr", "at": "s+0.2" },
+          { "coords": [-80.1918, 25.7617], "name": "Miami", "sub": "ABFLUG · 25°46'N", "primary": true, "dir": "tl", "at": "s+0.45" },
+          { "coords": [-74.0721, 4.711], "name": "Bogotá", "sub": "2.640 M · ANDEN", "primary": true, "dir": "tr", "at": "s+2.5" },
+          { "coords": [-75.5636, 6.2442], "name": "Medellín", "sub": "1.495 M · ANTIOQUIA", "primary": false, "dir": "tl", "at": "s+3.1" }
+        ],
+        "statsPosition": "left-stack",
+        "statsWidth": 368,
+        "stats": [
+          { "head": "≈ 3 Std. 40", "sub": "Flugzeit Miami → Bogotá", "color": "#1B201C", "at": "s+0.8" },
+          { "head": "2.640 m", "sub": "Höhenlage Bogotá (Anden)", "color": "#E8501A", "at": "s+1.4", "countTo": 2640, "countDuration": 0.9, "countPost": " m" }
+        ],
+        "camera": [
+          { "bounds": [[-100, -3], [-64, 43]], "zoom": 1.0 },
+          { "at": "s+1.1", "duration": 4.6, "bounds": [[-85, -3.5], [-66, 27.5]], "zoom": 1.0 }
+        ]
+      }
+    }
+  ]
+}

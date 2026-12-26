@@ -1,0 +1,48 @@
+# WeltKompass 06 · Finnland — Micro-Shot Plan (v2 budget: B-roll 55-65% · Graphic+3D 20-25% · Photo-card 15-20%)
+# Format: <cue_num> <category:key> ...
+# B = Pixabay B-roll clip | C = wk-chapter (counts as broll) | P = wk-photo-card (Commons)
+# G = wk-finnland-gfx (custom editorial/map/cutaway) | M = wk-terrain-finnland (3D DEM) | S = wk-big-stat
+
+# HOOK (v001-v004)
+001 B:winter-city-night B:blizzard-dark S:minus-15 P:helsinki-winter-night B:tunnel-rock
+002 S:tunnel-300km P:itakeskus-pool P:vaestonsuoja-shelter S:shelter-900k
+003 B:snow-forest-heavy S:daylight-6h G:border-hook B:finland-lake-sunrise
+004 M:finnland-wide B:helsinki-aerial
+
+# KAPITEL 1 · Die zweite Stadt im Granit (v005-v010)
+005 C:granit B:berlin-snow B:snow-train P:helsinki-tram-snow
+006 B:winter-street-lights G:district-heating B:power-plant-steam B:baltic-ice-sea P:icebreaker-sisu
+007 M:helsinki B:granite-quarry P:temppeliaukio-rock
+008 B:indoor-sports B:indoor-pool G:helsinki-underground B:tunnel-concrete
+009 S:bunker-50k B:helsinki-suomenlinna P:civil-defence-1940 P:aleksanterinkatu-1939
+010 B:winter-night-snow B:wood-fire-warm P:sauna-winter-cabin
+
+# KAPITEL 2 · Drei Millionen Saunen (v011-v016)
+011 C:sauna G:sauna-ratio P:sauna-loyly-steam B:finland-house-snow
+012 M:lakeland P:sauna-society B:ski-gondola-snow P:eduskuntatalo
+013 B:wood-fire-glow S:sauna-90c B:helsinki-harbor P:sauna-1939-diplomacy B:finland-lake-aerial
+014 B:helsinki-aerial-2 G:bus-stop-distance B:winter-pedestrian B:snow-road-quiet
+015 B:finland-lake-winter B:cozy-cafe B:finland-forest-aerial
+016 B:candle-warm G:word-kalsari B:home-mug-relax B:snow-trees-calm
+
+# KAPITEL 3 · Vertrauen statt Dauergrinsen (v017-v023)
+017 C:vertrauen B:snow-forest-walk B:finland-porvoo G:happiness-ladder B:finland-lake-dusk
+018 B:mother-baby S:babybox-1938 P:baby-box-kela P:baby-box-1957 B:lapland-reindeer B:helsinki-aerial-3
+019 B:nordic-library P:oodi-library S:school-lunch B:students-reading B:books-calm
+020 B:city-sidewalk B:winter-street-calm G:wallet-experiment B:helsinki-aerial-4 B:finland-forest-sun
+021 B:highway-winter-sun B:highway-forest-snow G:speed-fine-compare B:snow-road-aerial B:winter-drive-night
+022 G:word-sisu P:avanto-ice-swim B:frozen-shore-ice B:coffee-pour B:coffee-mug-steam S:coffee-world-1
+023 P:helsinki-cathedral-winter B:baltic-grey-clouds B:nordic-lighthouse-dark
+
+# KAPITEL 4 · Der Preis des Nordens (v024-v029)
+024 C:preis B:supermarket-cart B:supermarket-checkout P:alko-store
+025 B:baltic-ferry-aerial G:helsinki-tallinn-ferry B:baltic-ferry-side B:tallinn-winter
+026 M:lapland B:arctic-dusk-town B:polar-night-stars P:helsinki-jyrangontie B:lonely-frozen-lake
+027 P:nokia-3310 B:tech-office-1 B:tech-typing B:tallinn-oldtown B:helsinki-harbor-2
+028 B:finland-border-forest S:nato-2023 P:nato-flag-2023 G:nato-2023
+029 M:ostgrenze B:snow-forest-dark B:tunnel-rock-2
+
+# FAZIT · Glück ohne Feuerwerk (v030-v032)
+030 C:fazit B:finland-winter-sunrise B:cozy-candle-2 B:finland-reindeer-snow
+031 M:finnland-fazit B:helsinki-dusk-sky
+032 B:winter-city-glow B:finland-lake-calm B:helsinki-suomenlinna-2 B:finland-lake-sunrise B:finland-aerial-outro

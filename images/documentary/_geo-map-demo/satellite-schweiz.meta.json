@@ -1,0 +1,15 @@
+{
+  "provider": "eox-s2cloudless",
+  "source": "Sentinel-2 Cloudless 2021 (EOX IT Services)",
+  "license": "CC BY 4.0 (contains modified Copernicus Sentinel data)",
+  "query": "https://tiles.maps.eox.at/wms?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=s2cloudless-2021&STYLES=&SRS=EPSG%3A4326&FORMAT=image%2Fjpeg&BBOX=5.191667%2C45.308333%2C11.191667%2C48.208333&WIDTH=2048&HEIGHT=2048",
+  "bbox": {
+    "west": 5.191666666666663,
+    "south": 45.30833333333334,
+    "east": 11.191666666666663,
+    "north": 48.20833333333334
+  },
+  "width": 2048,
+  "height": 2048,
+  "fetchedAt": "2026-12-24T04:17:24.961660+00:00"
+}

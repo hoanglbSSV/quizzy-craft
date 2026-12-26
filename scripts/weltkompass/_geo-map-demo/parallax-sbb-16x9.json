@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "parallax-sbb-16x9",
+  "title": "Demo parallax-25d – SBB Bahnhofsuhr (Hybrid 2.5D Real Photo)",
+  "channelId": "weltkompass",
+  "styleVersion": "v2",
+  "language": "de-DE",
+  "format": "landscape",
+  "fps": 30,
+  "notes": "Demo module documentary/graphics/parallax-25d.mjs với ảnh chụp thật nền (SBB train) + chủ thể tách nền (SBB clock) + hạt giấy/bụi + chú thích leader line 45° chữ trần.",
+  "assets": {
+    "bg-train": {
+      "file": "images/documentary/schweiz/commons/sbb-train.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Wikimedia Commons · CC BY-SA 4.0"
+    },
+    "fg-clock": {
+      "file": "images/documentary/_geo-map-demo/sbb-clock-cutout.png",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Wikimedia Commons · SBB Bahnhofsuhr"
+    }
+  },
+  "sources": {
+    "sbb": { "title": "SBB CFF FFS / Hans Hilfiker (1944)", "url": "https://www.sbb.ch/" }
+  },
+  "voice": [
+    {
+      "id": "v01",
+      "file": "audio/documentary/geo-map-demo/v04.wav",
+      "status": "planned",
+      "estimatedSeconds": 7.5,
+      "text": "Die Schweizer Bahnhofsuhr braucht nur 58,5 Sekunden pro Runde — und wartet exakt 1,5 Sekunden auf das nächste Minuten-Signal."
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "cue": "v01",
+      "kind": "graphic",
+      "graphic": "parallax-25d",
+      "media": { "bg": "bg-train", "fg": "fg-clock" },
+      "params": {
+        "theme": "archival-dark",
+        "bgBlur": 4,
+        "bgDesaturate": 0.45,
+        "bgDim": 0.46,
+        "fgScale": 0.62,
+        "fgAnchor": [0.60, 0.50],
+        "camera": {
+          "bgFrom": { "scale": 1.04, "x": -18, "y": 4 },
+          "bgTo": { "scale": 1.10, "x": 14, "y": -6 },
+          "fgFrom": { "scale": 0.96, "x": 28, "y": 14 },
+          "fgTo": { "scale": 1.11, "x": -26, "y": -10 }
+        },
+        "atmosphere": { "grain": 0.036, "dust": 32, "lightWash": "top-left" },
+        "kicker": "SCHWEIZER PRÄZISION · 1944",
+        "title": "Die Uhr, die\nkurz anhält",
+        "subtitle": "Warum alle Bahnhöfe der Schweiz exakt im selben Takt springen",
+        "note": "Fotos: Wikimedia Commons (CC BY-SA 4.0) · Design: Hans Hilfiker (1944)",
+        "stats": [
+          { "head": "58,5 Sek.", "sub": "Umlaufzeit des roten Sekundenzeigers", "at": "s+0.9" },
+          { "head": "1,5 Sek.", "sub": "Synchron-Pause exakt auf 12 Uhr", "color": "#EDE8DE", "at": "s+2.1" }
+        ],
+        "annotations": [
+          { "x": 0.650, "y": 0.340, "name": "Kelle · Signalrot", "sub": "ABFAHRTSKELLE DES SCHAFFNERS", "dir": "tr", "arm": 84, "shelf": 28, "at": "s+0.8" },
+          { "x": 0.595, "y": 0.255, "name": "12-Uhr-Stopp", "sub": "1,5 SEK. TAKT-SYNCHRONISATION", "dir": "tl", "arm": 68, "shelf": 24, "at": "s+1.9" },
+          { "x": 0.515, "y": 0.625, "name": "Bauhaus-Zifferblatt", "sub": "HANS HILFIKER · 1944", "dir": "bl", "arm": 74, "shelf": 24, "primary": false, "at": "s+3.0" }
+        ]
+      }
+    }
+  ]
+}

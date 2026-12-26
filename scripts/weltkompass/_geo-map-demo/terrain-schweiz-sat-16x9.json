@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "terrain-schweiz-sat-16x9",
+  "title": "Demo terrain-tour v3 – Schweizer Alpen (Sentinel-2 + GeoJSON + ACES)",
+  "channelId": "weltkompass",
+  "styleVersion": "v2",
+  "language": "de-DE",
+  "format": "landscape",
+  "fps": 30,
+  "notes": "Demo 3D địa hình phủ ảnh vệ tinh Sentinel-2 Cloudless 2048×2048 + biên giới GeoJSON world-atlas + ACESFilmic + RoomEnvironment IBL + nhãn 45° chữ trần.",
+  "assets": {
+    "sat-schweiz": {
+      "file": "images/documentary/_geo-map-demo/satellite-schweiz.jpg",
+      "status": "ready",
+      "kind": "photo",
+      "credit": "Sentinel-2 Cloudless 2021 (EOX) · CC BY 4.0"
+    }
+  },
+  "sources": {
+    "eox": { "title": "EOX Sentinel-2 / NOAA ETOPO 2022", "url": "https://s2maps.eu/" }
+  },
+  "voice": [
+    {
+      "id": "v01",
+      "file": "audio/documentary/geo-map-demo/v03.wav",
+      "status": "planned",
+      "estimatedSeconds": 7.5,
+      "text": "Hoch über den Schweizer Alpen verbindet der Gotthardpass den Norden Europas mit Italien."
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "cue": "v01",
+      "kind": "graphic",
+      "graphic": "wk-terrain-schweiz-sat",
+      "media": { "satellite": "sat-schweiz" },
+      "params": {
+        "kicker": "WELTKOMPASS / SATELLITENRELIEF 3D",
+        "from": [7.4474, 46.948],
+        "to": [8.561, 46.556],
+        "name": "Gotthardmassiv",
+        "elevLabel": "2.106 M · ALPENHAUPTKAMM",
+        "focusIso": "CH",
+        "dist": 8.6,
+        "pitch": 39,
+        "bearing": -0.22,
+        "clouds": true,
+        "landmarks": [
+          { "coords": [7.4474, 46.948], "name": "Bern", "sub": "542 M · BUNDESSTADT", "dir": "tl" },
+          { "coords": [8.5417, 47.3769], "name": "Zürich", "sub": "408 M", "dir": "tr" }
+        ]
+      }
+    }
+  ]
+}

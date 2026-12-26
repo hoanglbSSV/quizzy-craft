@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="de">
+<meta charset="UTF-8">
+<title>WeltKompass 06 · Finnland (Thumbnail B – Stadt unter dem Eis?!)</title>
+<style>
+  @font-face {
+    font-family: "Anton";
+    src: url("../../../../fonts/kinetic-editorial/anton-latin.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "Barlow Condensed";
+    src: url("../../../../fonts/impossible-hour/barlow-condensed-latin-700-normal.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    width: 1280px; height: 720px; margin: 0; padding: 0; overflow: hidden;
+    background: #0a1018; -webkit-font-smoothing: antialiased;
+  }
+  .thumb {
+    position: relative; width: 1280px; height: 720px;
+    display: grid; grid-template-rows: 382px 338px; overflow: hidden;
+  }
+  .band { position: relative; width: 1280px; overflow: hidden; background: #0d1622; }
+  .band img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .photo-top {
+    object-position: 50% 68%;
+    transform: scale(1.02);
+    filter: contrast(1.10) saturate(1.12) brightness(1.02);
+  }
+  .photo-bottom {
+    object-position: 50% 42%;
+    transform: scale(1.04);
+    filter: contrast(1.20) saturate(1.18) brightness(0.96);
+  }
+  .band-bottom::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(8,14,22,0.34) 0%, rgba(8,14,22,0.06) 45%, rgba(8,14,22,0.46) 100%);
+  }
+  .horizon-cut {
+    position: absolute; top: 379px; left: 0; right: 0; height: 7px; z-index: 25;
+    background: linear-gradient(90deg, #FFD600 0%, #FF6B00 50%, #FFD600 100%);
+    box-shadow: 0 0 22px rgba(255, 107, 0, 0.72), 0 4px 14px rgba(0,0,0,0.85);
+  }
+  .arrow-down {
+    position: absolute; left: 50%; top: 344px; transform: translateX(-50%); z-index: 32;
+    width: 74px; height: 74px; border-radius: 50%;
+    background: #0b1320; border: 4px solid #FFD600;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 8px 26px rgba(0,0,0,0.85);
+  }
+  .upper-scrim {
+    position: absolute; top: 0; left: 0; right: 0; height: 280px; z-index: 18;
+    background: linear-gradient(180deg, rgba(6,10,18,0.90) 0%, rgba(6,10,18,0.68) 54%, rgba(6,10,18,0) 100%);
+  }
+  .headline {
+    position: absolute; top: 10px; left: 32px; right: 32px; z-index: 30;
+    text-align: center; pointer-events: none;
+  }
+  .line1, .line2 {
+    margin: 0; font-family: "Anton", Impact, sans-serif; font-weight: 400;
+    text-transform: uppercase; letter-spacing: 0.025em;
+    -webkit-text-stroke: 3.5px #06090f; paint-order: stroke fill;
+  }
+  .line1 {
+    font-size: 98px; line-height: 0.94; color: #ffffff;
+    text-shadow: 0 8px 24px rgba(0,0,0,0.92);
+  }
+  .line2 {
+    font-size: 102px; line-height: 0.96; color: #FFD600; margin-top: 4px;
+    text-shadow: 0 10px 28px rgba(0,0,0,0.94);
+  }
+  .kicker {
+    position: absolute; left: 30px; bottom: 26px; z-index: 30;
+    padding: 10px 20px 9px; background: #D32F2F; color: #ffffff;
+    font-family: "Barlow Condensed", Impact, sans-serif; font-weight: 700;
+    font-size: 34px; line-height: 1; letter-spacing: 0.08em; text-transform: uppercase;
+    border-radius: 3px; box-shadow: 0 6px 22px rgba(0,0,0,0.72);
+  }
+</style>
+<main class="thumb">
+  <section class="band band-top">
+    <img class="photo-top" src="../../../../images/documentary/finnland/thumbnail/helsinki-snow-blue.jpg" alt="Tief verschneiter Dom von Helsinki im arktischen Winter">
+  </section>
+  <section class="band band-bottom">
+    <img class="photo-bottom" src="../../../../images/documentary/finnland/thumbnail/temppeliaukio-granite-wide.jpg" alt="In massiven Granitfels gesprengte Halle unter Helsinki">
+  </section>
+  <div class="horizon-cut"></div>
+  <div class="arrow-down" aria-hidden="true">
+    <svg width="36" height="36" viewBox="0 0 24 24" fill="none">
+      <path d="M12 4v14m0 0l-6-6m6 6l6-6" stroke="#FFD600" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <div class="upper-scrim"></div>
+  <div class="headline">
+    <h1 class="line1">STADT UNTER</h1>
+    <div class="line2">DEM EIS?!</div>
+  </div>
+  <div class="kicker">300 KM TUNNEL · 900.000 PLÄTZE</div>
+</main>
+</html>

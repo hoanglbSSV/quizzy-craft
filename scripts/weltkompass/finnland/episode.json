@@ -1,0 +1,4448 @@
+{
+  "schemaVersion": "v1",
+  "episodeId": "finnland",
+  "title": "Warum das dunkelste Land Europas die glücklichsten Menschen hat",
+  "channelId": "weltkompass",
+  "styleVersion": "v2",
+  "language": "de-DE",
+  "format": "landscape",
+  "fps": 30,
+  "introMark": "Die verborgene Stadt unter dem Eis",
+  "style": {
+    "sfx": {
+      "winter-wind": {
+        "gain": 1,
+        "steps": [
+          {
+            "noise": {
+              "d": 1.6,
+              "gain": 0.11,
+              "type": "bandpass",
+              "f": 420,
+              "to": 880,
+              "q": 2.4,
+              "rise": 0.45
+            }
+          }
+        ]
+      },
+      "sub-drop": {
+        "gain": 1,
+        "steps": [
+          {
+            "tone": {
+              "f": 92,
+              "to": 44,
+              "d": 0.55,
+              "gain": 0.16
+            }
+          }
+        ]
+      },
+      "steel-lock": {
+        "gain": 1,
+        "steps": [
+          {
+            "tone": {
+              "f": 120,
+              "to": 58,
+              "d": 0.22,
+              "gain": 0.15
+            }
+          },
+          {
+            "noise": {
+              "at": 0.03,
+              "d": 0.18,
+              "gain": 0.12,
+              "type": "bandpass",
+              "f": 1400,
+              "q": 1.8
+            }
+          }
+        ]
+      },
+      "steam-hiss": {
+        "gain": 1,
+        "steps": [
+          {
+            "noise": {
+              "d": 0.85,
+              "gain": 0.1,
+              "type": "highpass",
+              "f": 3200,
+              "q": 0.7,
+              "rise": 0.12
+            }
+          }
+        ]
+      }
+    }
+  },
+  "assets": {
+    "p-helsinki-winter-night": {
+      "file": "images/documentary/finnland/commons/helsinki-winter-night.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "JIP · CC BY-SA 4.0"
+    },
+    "p-itakeskus-pool": {
+      "file": "images/documentary/finnland/commons/itakeskus-pool.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Tom Page · CC BY-SA 2.0"
+    },
+    "p-vaestonsuoja-shelter": {
+      "file": "images/documentary/finnland/commons/vaestonsuoja-shelter.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Mac Dreamstate · CC BY-SA 4.0"
+    },
+    "p-helsinki-tram-snow": {
+      "file": "images/documentary/finnland/commons/helsinki-tram-snow.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Coen · CC BY-SA 4.0"
+    },
+    "p-icebreaker-sisu": {
+      "file": "images/documentary/finnland/commons/icebreaker-sisu.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "WanderingTrad · CC BY-SA 4.0"
+    },
+    "p-temppeliaukio-rock": {
+      "file": "images/documentary/finnland/commons/temppeliaukio-rock.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Dennis G. Jarvis · CC BY-SA 2.0"
+    },
+    "p-civil-defence-1940": {
+      "file": "images/documentary/finnland/commons/civil-defence-1940.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Museovirasto (Finna) · CC BY 4.0"
+    },
+    "p-aleksanterinkatu-1939": {
+      "file": "images/documentary/finnland/commons/aleksanterinkatu-1939.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Finnish Army · Public domain"
+    },
+    "p-sauna-winter-cabin": {
+      "file": "images/documentary/finnland/commons/sauna-winter-cabin.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Ximonic (Simo Räsänen) · CC BY 3.0"
+    },
+    "p-sauna-loyly-steam": {
+      "file": "images/documentary/finnland/commons/sauna-loyly-steam.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Ville Kurki · CC BY-SA 4.0"
+    },
+    "p-sauna-society": {
+      "file": "images/documentary/finnland/commons/sauna-society.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Ville Miettinen · CC BY 2.0"
+    },
+    "p-eduskuntatalo": {
+      "file": "images/documentary/finnland/commons/eduskuntatalo.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Leonhard Lenz · CC0"
+    },
+    "p-sauna-1939-diplomacy": {
+      "file": "images/documentary/finnland/commons/sauna-1939-diplomacy.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Hugo Sundström · CC BY 4.0"
+    },
+    "p-baby-box-kela": {
+      "file": "images/documentary/finnland/commons/baby-box-kela.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Nimetön · CC BY 4.0"
+    },
+    "p-baby-box-1957": {
+      "file": "images/documentary/finnland/commons/baby-box-1957.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "U. A. Saarinen · CC BY 4.0"
+    },
+    "p-oodi-library": {
+      "file": "images/documentary/finnland/commons/oodi-library.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Safa Hovinen · CC BY 2.0"
+    },
+    "p-avanto-ice-swim": {
+      "file": "images/documentary/finnland/commons/avanto-ice-swim.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Tiia Monto · CC BY-SA 4.0"
+    },
+    "p-helsinki-cathedral-winter": {
+      "file": "images/documentary/finnland/commons/helsinki-cathedral-winter.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Juan José Cosgaya Arrieta · Public domain"
+    },
+    "p-alko-store": {
+      "file": "images/documentary/finnland/commons/alko-store.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Ximonic (Simo Räsänen) · CC BY-SA 4.0"
+    },
+    "p-helsinki-jyrangontie": {
+      "file": "images/documentary/finnland/commons/helsinki-jyrangontie.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Kriomet · CC BY-SA 4.0"
+    },
+    "p-nokia-3310": {
+      "file": "images/documentary/finnland/commons/nokia-3310.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Multicherry · CC BY-SA 4.0"
+    },
+    "p-nato-flag-2023": {
+      "file": "images/documentary/finnland/commons/nato-flag-2023.jpg",
+      "kind": "photo",
+      "status": "ready",
+      "credit": "Rory Arnold / UK Gov · CC BY 2.0"
+    },
+    "v-px242699": {
+      "file": "images/documentary/finnland/broll/px242699.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "rock cave tunnel"
+        ],
+        "mustShow": "Felsentunnel im dunklen Gestein",
+        "pixabay": 242699,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px198274": {
+      "file": "images/documentary/finnland/broll/px198274.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "berlin winter street snow"
+        ],
+        "mustShow": "Schneefall im deutschen Stadtverkehr",
+        "pixabay": 198274,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px128312": {
+      "file": "images/documentary/finnland/broll/px128312.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "power plant steam cold"
+        ],
+        "mustShow": "Kraftwerk mit Fernwärme-Dampf",
+        "pixabay": 128312,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px119926": {
+      "file": "images/documentary/finnland/broll/px119926.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "finland granite rock quarry"
+        ],
+        "mustShow": "Granitabbau im finnischen Felsgestein",
+        "pixabay": 119926,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px43731": {
+      "file": "images/documentary/finnland/broll/px43731.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "indoor sports gymnasium"
+        ],
+        "mustShow": "Große unterirdische Sporthalle",
+        "pixabay": 43731,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px78059": {
+      "file": "images/documentary/finnland/broll/px78059.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "indoor swimming pool"
+        ],
+        "mustShow": "Schwimmbecken in einer Halle",
+        "pixabay": 78059,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px14037": {
+      "file": "images/documentary/finnland/broll/px14037.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "underground concrete tunnel"
+        ],
+        "mustShow": "Langer unterirdischer Betontunnel",
+        "pixabay": 14037,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px111342": {
+      "file": "images/documentary/finnland/broll/px111342.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "ski lift gondola winter"
+        ],
+        "mustShow": "Skilift-Gondel über verschneiter Landschaft",
+        "pixabay": 111342,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px34203": {
+      "file": "images/documentary/finnland/broll/px34203.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "cozy cafe interior"
+        ],
+        "mustShow": "Gemütliches Café mit warmem Licht",
+        "pixabay": 34203,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px125071": {
+      "file": "images/documentary/finnland/broll/px125071.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "candle light cozy dark"
+        ],
+        "mustShow": "Warmes Kerzenlicht am dunklen Abend",
+        "pixabay": 125071,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px78735": {
+      "file": "images/documentary/finnland/broll/px78735.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "woman mug cozy home"
+        ],
+        "mustShow": "Gemütlicher Abend allein zu Hause mit Tasse",
+        "pixabay": 78735,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px79155": {
+      "file": "images/documentary/finnland/broll/px79155.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "mother newborn baby"
+        ],
+        "mustShow": "Mutter mit Neugeborenem",
+        "pixabay": 79155,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px321568": {
+      "file": "images/documentary/finnland/broll/px321568.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lapland finland reindeer snow"
+        ],
+        "mustShow": "Rentiere im verschneiten Lappland",
+        "pixabay": 321568,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px33569": {
+      "file": "images/documentary/finnland/broll/px33569.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "city sidewalk pedestrians"
+        ],
+        "mustShow": "Fußgänger auf ruhigem Bürgersteig",
+        "pixabay": 33569,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px128121": {
+      "file": "images/documentary/finnland/broll/px128121.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "warm candle dark room"
+        ],
+        "mustShow": "Ruhige Kerzenflamme im Winter",
+        "pixabay": 128121,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px328171": {
+      "file": "images/documentary/finnland/broll/px328171.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lapland white reindeer"
+        ],
+        "mustShow": "Schneeweiße Rentiere im Winter",
+        "pixabay": 328171,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px63970": {
+      "file": "images/documentary/finnland/broll/px63970.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "winter city night snowfall"
+        ],
+        "mustShow": "Verschneite Stadtstraße in der Winternacht",
+        "pixabay": 63970,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px7425": {
+      "file": "images/documentary/finnland/broll/px7425.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "night blizzard snowfall"
+        ],
+        "mustShow": "Schneegestöber in tiefer Dunkelheit",
+        "pixabay": 7425,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px154574": {
+      "file": "images/documentary/finnland/broll/px154574.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "frozen lake winter sunrise"
+        ],
+        "mustShow": "Sonnenaufgang über zugefrorenem See",
+        "pixabay": 154574,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px268537": {
+      "file": "images/documentary/finnland/broll/px268537.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "train snowstorm winter"
+        ],
+        "mustShow": "Zug fährt planmäßig durch starken Schneefall",
+        "pixabay": 268537,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px63976": {
+      "file": "images/documentary/finnland/broll/px63976.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "winter street evening snow"
+        ],
+        "mustShow": "Beleuchtete Winterstraße am Abend",
+        "pixabay": 63976,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px335741": {
+      "file": "images/documentary/finnland/broll/px335741.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "baltic sea ice tallinn"
+        ],
+        "mustShow": "Zugefrorene Ostsee bei Tallinn",
+        "pixabay": 335741,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px325051": {
+      "file": "images/documentary/finnland/broll/px325051.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "helsinki suomenlinna"
+        ],
+        "mustShow": "Seefestung Suomenlinna vor Helsinki",
+        "pixabay": 325051,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px318570": {
+      "file": "images/documentary/finnland/broll/px318570.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "dark winter snow night"
+        ],
+        "mustShow": "Dunkle Schneenacht im Norden",
+        "pixabay": 318570,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px8647": {
+      "file": "images/documentary/finnland/broll/px8647.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "wood fire flames warm"
+        ],
+        "mustShow": "Knisterndes Holzfeuer für die Sauna",
+        "pixabay": 8647,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px264308": {
+      "file": "images/documentary/finnland/broll/px264308.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "finland winter house snow"
+        ],
+        "mustShow": "Verschneites Holzhaus in Finnland",
+        "pixabay": 264308,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px8644": {
+      "file": "images/documentary/finnland/broll/px8644.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "wood fire embers"
+        ],
+        "mustShow": "Warme Glut im Holzofen",
+        "pixabay": 8644,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px145754": {
+      "file": "images/documentary/finnland/broll/px145754.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "helsinki harbor finland"
+        ],
+        "mustShow": "Hafen von Helsinki",
+        "pixabay": 145754,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px39837": {
+      "file": "images/documentary/finnland/broll/px39837.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "winter street pedestrians"
+        ],
+        "mustShow": "Fußgänger im winterlichen Stadtbild",
+        "pixabay": 39837,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px175481": {
+      "file": "images/documentary/finnland/broll/px175481.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "quiet snow road trees"
+        ],
+        "mustShow": "Einsame verschneite Waldstraße",
+        "pixabay": 175481,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px115796": {
+      "file": "images/documentary/finnland/broll/px115796.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "finland frozen lake"
+        ],
+        "mustShow": "Zugefrorener Waldsee in Finnland",
+        "pixabay": 115796,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px139777": {
+      "file": "images/documentary/finnland/broll/px139777.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "snowfall pine trees calm"
+        ],
+        "mustShow": "Ruhiger Winterwald im Schneefall",
+        "pixabay": 139777,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px154576": {
+      "file": "images/documentary/finnland/broll/px154576.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "frozen lake winter sunrise"
+        ],
+        "mustShow": "Sonnenaufgang über zugefrorenem See",
+        "pixabay": 154576,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px62496": {
+      "file": "images/documentary/finnland/broll/px62496.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "winter forest snow trees"
+        ],
+        "mustShow": "Spaziergang durch tiefen Winterwald",
+        "pixabay": 62496,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px209973": {
+      "file": "images/documentary/finnland/broll/px209973.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "porvoo finland aerial"
+        ],
+        "mustShow": "Altstadt von Porvoo in Finnland",
+        "pixabay": 209973,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px26107": {
+      "file": "images/documentary/finnland/broll/px26107.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "finland sunset lake"
+        ],
+        "mustShow": "Stiller Abendsee in Finnland",
+        "pixabay": 26107,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px238421": {
+      "file": "images/documentary/finnland/broll/px238421.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "helsinki city aerial"
+        ],
+        "mustShow": "Stadtgebiet von Helsinki",
+        "pixabay": 238421,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px135516": {
+      "file": "images/documentary/finnland/broll/px135516.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "modern university library"
+        ],
+        "mustShow": "Helle moderne Lern- und Bibliotheksräume",
+        "pixabay": 135516,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px140587": {
+      "file": "images/documentary/finnland/broll/px140587.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "students reading books"
+        ],
+        "mustShow": "Entspanntes Lesen in einer Bibliothek",
+        "pixabay": 140587,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px69622": {
+      "file": "images/documentary/finnland/broll/px69622.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "library bookshelves calm"
+        ],
+        "mustShow": "Ruhige Bibliothek mit Bücherregalen",
+        "pixabay": 69622,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px29248": {
+      "file": "images/documentary/finnland/broll/px29248.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "calm european street"
+        ],
+        "mustShow": "Ruhige europäische Einkaufsstraße",
+        "pixabay": 29248,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px238419": {
+      "file": "images/documentary/finnland/broll/px238419.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "helsinki finland drone"
+        ],
+        "mustShow": "Helsinki am Meer",
+        "pixabay": 238419,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px238426": {
+      "file": "images/documentary/finnland/broll/px238426.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "finland pine forest"
+        ],
+        "mustShow": "Nordischer Wald in Finnland",
+        "pixabay": 238426,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px144199": {
+      "file": "images/documentary/finnland/broll/px144199.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "cold winter highway sunrise"
+        ],
+        "mustShow": "Nordische Fernstraße in der Winterkälte",
+        "pixabay": 144199,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px255094": {
+      "file": "images/documentary/finnland/broll/px255094.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "winter forest highway"
+        ],
+        "mustShow": "Verkehrsstraße durch verschneite Wälder",
+        "pixabay": 255094,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px148331": {
+      "file": "images/documentary/finnland/broll/px148331.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "snow forest road aerial"
+        ],
+        "mustShow": "Schneebedeckte Straße aus der Luft",
+        "pixabay": 148331,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px8943": {
+      "file": "images/documentary/finnland/broll/px8943.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "night driving snowfall"
+        ],
+        "mustShow": "Nachtfahrt durch dichtes Schneetreiben",
+        "pixabay": 8943,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px115798": {
+      "file": "images/documentary/finnland/broll/px115798.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "frozen lake ice floes"
+        ],
+        "mustShow": "Eisschollen an zugefrorenem Seeufer",
+        "pixabay": 115798,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px75823": {
+      "file": "images/documentary/finnland/broll/px75823.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "hot coffee mug steam"
+        ],
+        "mustShow": "Dampfende Kaffeetasse am Morgen",
+        "pixabay": 75823,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px141639": {
+      "file": "images/documentary/finnland/broll/px141639.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "nordic lighthouse dusk"
+        ],
+        "mustShow": "Nordischer Leuchtturm in der Dämmerung",
+        "pixabay": 141639,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px260200": {
+      "file": "images/documentary/finnland/broll/px260200.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "baltic sea grey clouds"
+        ],
+        "mustShow": "Grauer Himmel über der Ostsee",
+        "pixabay": 260200,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px47600": {
+      "file": "images/documentary/finnland/broll/px47600.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "supermarket aisle cart"
+        ],
+        "mustShow": "Einkaufswagen im Supermarktgang",
+        "pixabay": 47600,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px292751": {
+      "file": "images/documentary/finnland/broll/px292751.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "supermarket checkout"
+        ],
+        "mustShow": "An der Kasse im Supermarkt",
+        "pixabay": 292751,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px262409": {
+      "file": "images/documentary/finnland/broll/px262409.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "nordic ferry aerial"
+        ],
+        "mustShow": "Großfähre auf der Ostsee aus der Luft",
+        "pixabay": 262409,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px138809": {
+      "file": "images/documentary/finnland/broll/px138809.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "baltic passenger ferry"
+        ],
+        "mustShow": "Ostseefähre auf Überfahrt",
+        "pixabay": 138809,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px335742": {
+      "file": "images/documentary/finnland/broll/px335742.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "tallinn winter snow"
+        ],
+        "mustShow": "Tallinn am verschneiten Finnischen Meerbusen",
+        "pixabay": 335742,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px238429": {
+      "file": "images/documentary/finnland/broll/px238429.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "arctic winter town dusk"
+        ],
+        "mustShow": "Arktische Stadt im blauen Polarlicht-Dunkel",
+        "pixabay": 238429,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px264490": {
+      "file": "images/documentary/finnland/broll/px264490.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "polar night snow stars"
+        ],
+        "mustShow": "Tiefe Polarnacht über verschneiter Landschaft",
+        "pixabay": 264490,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px212133": {
+      "file": "images/documentary/finnland/broll/px212133.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "lone walker frozen lake"
+        ],
+        "mustShow": "Einsame Person auf weitem zugefrorenem See",
+        "pixabay": 212133,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px3576": {
+      "file": "images/documentary/finnland/broll/px3576.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "modern tech laptop office"
+        ],
+        "mustShow": "Modernes Technologie- und Gaming-Büro",
+        "pixabay": 3576,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px34798": {
+      "file": "images/documentary/finnland/broll/px34798.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "coding typing laptop"
+        ],
+        "mustShow": "Softwareentwicklung am Laptop",
+        "pixabay": 34798,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px325052": {
+      "file": "images/documentary/finnland/broll/px325052.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "helsinki port boats"
+        ],
+        "mustShow": "Hafenviertel in Helsinki",
+        "pixabay": 325052,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px65322": {
+      "file": "images/documentary/finnland/broll/px65322.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "dark winter forest snow"
+        ],
+        "mustShow": "Stiller verschneiter Grenzwald",
+        "pixabay": 65322,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px247945": {
+      "file": "images/documentary/finnland/broll/px247945.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "winter snow sunrise lake"
+        ],
+        "mustShow": "Friedliche Wintermorgenstimmung am See",
+        "pixabay": 247945,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px385815": {
+      "file": "images/documentary/finnland/broll/px385815.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "helsinki dusk sky"
+        ],
+        "mustShow": "Abendhimmel über Helsinki",
+        "pixabay": 385815,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px63963": {
+      "file": "images/documentary/finnland/broll/px63963.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "winter night city lights"
+        ],
+        "mustShow": "Warme Lichter in verschneiter Winternacht",
+        "pixabay": 63963,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px238432": {
+      "file": "images/documentary/finnland/broll/px238432.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "finland calm lake"
+        ],
+        "mustShow": "Ruhiger See in Finnland",
+        "pixabay": 238432,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px238427": {
+      "file": "images/documentary/finnland/broll/px238427.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "suomenlinna finland aerial"
+        ],
+        "mustShow": "Küste und Festung Suomenlinna",
+        "pixabay": 238427,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px139642": {
+      "file": "images/documentary/finnland/broll/px139642.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "nordic snow pine forest"
+        ],
+        "mustShow": "Tief verschneiter nordischer Nadelwald",
+        "pixabay": 139642,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px238420": {
+      "file": "images/documentary/finnland/broll/px238420.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "helsinki aerial drone"
+        ],
+        "mustShow": "Helsinki aus der Luft",
+        "pixabay": 238420,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px238431": {
+      "file": "images/documentary/finnland/broll/px238431.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "finland lake forest aerial"
+        ],
+        "mustShow": "Finnische Seenlandschaft aus der Luft",
+        "pixabay": 238431,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px238433": {
+      "file": "images/documentary/finnland/broll/px238433.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "finland forest drone"
+        ],
+        "mustShow": "Endlose Wälder und Seen in Finnland",
+        "pixabay": 238433,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px34": {
+      "file": "images/documentary/finnland/broll/px34.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "coffee pouring hot steam"
+        ],
+        "mustShow": "Frischer dampfender Kaffee wird eingegossen",
+        "pixabay": 34,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px216912": {
+      "file": "images/documentary/finnland/broll/px216912.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "tallinn estonia aerial"
+        ],
+        "mustShow": "Tallinn und Ostseehafen aus der Luft",
+        "pixabay": 216912,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px238435": {
+      "file": "images/documentary/finnland/broll/px238435.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "finland forest trees"
+        ],
+        "mustShow": "Dichter finnischer Grenzwald",
+        "pixabay": 238435,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px223716": {
+      "file": "images/documentary/finnland/broll/px223716.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "indoor swimming pool"
+        ],
+        "mustShow": "Schwimmbecken in einer Halle",
+        "pixabay": 223716,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px120640": {
+      "file": "images/documentary/finnland/broll/px120640.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "finland granite rock quarry"
+        ],
+        "mustShow": "Granitabbau im finnischen Felsgestein",
+        "pixabay": 120640,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px66599": {
+      "file": "images/documentary/finnland/broll/px66599.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "mother newborn baby"
+        ],
+        "mustShow": "Mutter mit Neugeborenem",
+        "pixabay": 66599,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px238430": {
+      "file": "images/documentary/finnland/broll/px238430.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "mother newborn baby"
+        ],
+        "mustShow": "Mutter mit Neugeborenem",
+        "pixabay": 238430,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px252866": {
+      "file": "images/documentary/finnland/broll/px252866.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "train snowstorm winter"
+        ],
+        "mustShow": "Zug fährt planmäßig durch starken Schneefall",
+        "pixabay": 252866,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px14966": {
+      "file": "images/documentary/finnland/broll/px14966.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "baltic sea ice tallinn"
+        ],
+        "mustShow": "Zugefrorene Ostsee bei Tallinn",
+        "pixabay": 14966,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px29315": {
+      "file": "images/documentary/finnland/broll/px29315.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "dark winter forest snow"
+        ],
+        "mustShow": "Stiller verschneiter Grenzwald",
+        "pixabay": 29315,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px139644": {
+      "file": "images/documentary/finnland/broll/px139644.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "finland winter house snow"
+        ],
+        "mustShow": "Verschneites Holzhaus in Finnland",
+        "pixabay": 139644,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px130603": {
+      "file": "images/documentary/finnland/broll/px130603.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "finland frozen lake"
+        ],
+        "mustShow": "Zugefrorener Waldsee in Finnland",
+        "pixabay": 130603,
+        "match": "Finnland/Ostsee"
+      },
+      "status": "ready"
+    },
+    "v-px61547": {
+      "file": "images/documentary/finnland/broll/px61547.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "cold winter highway sunrise"
+        ],
+        "mustShow": "Nordische Fernstraße in der Winterkälte",
+        "pixabay": 61547,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px103926": {
+      "file": "images/documentary/finnland/broll/px103926.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "frozen lake ice floes"
+        ],
+        "mustShow": "Eisschollen an zugefrorenem Seeufer",
+        "pixabay": 103926,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px47601": {
+      "file": "images/documentary/finnland/broll/px47601.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "supermarket aisle cart"
+        ],
+        "mustShow": "Einkaufswagen im Supermarktgang",
+        "pixabay": 47601,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px158966": {
+      "file": "images/documentary/finnland/broll/px158966.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "modern tech laptop office"
+        ],
+        "mustShow": "Modernes Technologie- und Gaming-Büro",
+        "pixabay": 158966,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    },
+    "v-px22451": {
+      "file": "images/documentary/finnland/broll/px22451.mp4",
+      "kind": "broll",
+      "broll": {
+        "query": [
+          "coffee pouring hot steam"
+        ],
+        "mustShow": "Frischer dampfender Kaffee wird eingegossen",
+        "pixabay": 22451,
+        "match": "Symbolbild"
+      },
+      "status": "ready"
+    }
+  },
+  "sources": {
+    "Stadt Helsinki · Underground Master Plan & Schutzräume": {
+      "title": "Stadt Helsinki",
+      "url": "https://www.hel.fi/en/urban-environment-and-traffic/urban-planning-and-construction/urban-development/underground-helsinki"
+    },
+    "Helen · District Heating Helsinki": {
+      "title": "Helen",
+      "url": "https://www.helen.fi/en/heating-and-cooling/district-heating"
+    },
+    "Arctia · Icebreaking Fleet Finland": {
+      "title": "Arctia",
+      "url": "https://www.arctia.fi/en/fleet.html"
+    },
+    "Sisäministeriö · Zivilschutz & Schutzräume in Finnland": {
+      "title": "Sisäministeriö",
+      "url": "https://intermin.fi/en/rescue-services/preparedness/civil-defence-shelters"
+    },
+    "Finnish Defence Forces · Winter War History": {
+      "title": "Finnish Defence Forces",
+      "url": "https://puolustusvoimat.fi/en/frontpage"
+    },
+    "Statistics Finland · Population & Housing": {
+      "title": "Statistics Finland",
+      "url": "https://stat.fi/en"
+    },
+    "UNESCO · Sauna Culture in Finland": {
+      "title": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/sauna-culture-in-finland-01596"
+    },
+    "ThisisFINLAND · Sauna Culture & Sisu": {
+      "title": "ThisisFINLAND",
+      "url": "https://finland.fi/life-society/finnish-sauna/"
+    },
+    "World Happiness Report · Gallup & Oxford": {
+      "title": "World Happiness Report",
+      "url": "https://worldhappiness.report/"
+    },
+    "Kela · Maternity Package (Äitiyspakkaus)": {
+      "title": "Kela",
+      "url": "https://www.kela.fi/maternity-package"
+    },
+    "Finnish National Agency for Education · Education System": {
+      "title": "Finnish National Agency for Education",
+      "url": "https://www.oph.fi/en/education-system"
+    },
+    "Reader's Digest · Global Lost Wallet Honesty Test (Helsinki 11/12)": {
+      "title": "Reader's Digest",
+      "url": "https://www.rd.com/article/most-honest-cities-lost-wallet-test/"
+    },
+    "Poliisi Finland · Day-fine System (Päiväsakko)": {
+      "title": "Poliisi Finland",
+      "url": "https://poliisi.fi/en/fines"
+    },
+    "International Coffee Organization · Coffee Consumption Statistics": {
+      "title": "International Coffee Organization",
+      "url": "https://www.ico.org/"
+    },
+    "Alko Oy · State Alcohol Monopoly Finland": {
+      "title": "Alko Oy",
+      "url": "https://www.alko.fi/en/about-alko"
+    },
+    "Port of Helsinki · Passenger Traffic Helsinki–Tallinn": {
+      "title": "Port of Helsinki",
+      "url": "https://www.portofhelsinki.fi/en/"
+    },
+    "Finnish Meteorological Institute · Polar Night & Winter Climate": {
+      "title": "Finnish Meteorological Institute",
+      "url": "https://en.ilmatieteenlaitos.fi/"
+    },
+    "Statistics Finland · Foreign Trade & ICT Sector": {
+      "title": "Statistics Finland",
+      "url": "https://stat.fi/en"
+    },
+    "Finnish Border Guard · Eastern Border (1.340 km)": {
+      "title": "Finnish Border Guard",
+      "url": "https://raja.fi/en/frontpage"
+    },
+    "NATO · Finland Joins NATO (2023)": {
+      "title": "NATO",
+      "url": "https://www.nato.int/cps/en/natohq/news_213448.htm"
+    },
+    "NOAA NCEI · ETOPO 2022 Global Relief Model": {
+      "title": "NOAA NCEI",
+      "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+    }
+  },
+  "voice": [
+    {
+      "id": "v001",
+      "text": "Stell dir einen ganz normalen Dezembernachmittag in Helsinki vor. Es ist erst drei Uhr nachmittags, aber der Himmel ist schon tiefschwarz. Das Thermometer zeigt minus fünfzehn Grad, der Wind pfeift von der Ostsee durch die Straßen. Doch was kaum ein Besucher ahnt: Direkt unter seinen Füßen liegt eine zweite, völlig unsichtbare Stadt.",
+      "file": "audio/documentary/finnland/v001.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 22.609,
+      "status": "ready"
+    },
+    {
+      "id": "v002",
+      "text": "Tief in den massiven Granitfels gegraben erstrecken sich mehr als dreihundert Kilometer Tunnel. Darin verstecken sich ein komplettes Schwimmbad, Eisstadien, Einkaufszentren – und gigantische Schutzräume mit Platz für rund neunhunderttausend Menschen. Das ist deutlich mehr, als in ganz Helsinki überhaupt leben.",
+      "file": "audio/documentary/finnland/v002.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 17.826,
+      "status": "ready"
+    },
+    {
+      "id": "v003",
+      "text": "Nach jeder normalen Logik müsste das Leben hier ziemlich trostlos sein. Im Winter kaum sechs Stunden Tageslicht, monatelang Schnee, schweigsame Menschen an der Bushaltestelle – und im Osten eine über tausenddreihundert Kilometer lange Grenze zu Russland. Trotzdem steht ausgerechnet Finnland seit Jahren ununterbrochen auf Platz eins der glücklichsten Länder der Welt.",
+      "file": "audio/documentary/finnland/v003.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 22.174,
+      "status": "ready"
+    },
+    {
+      "id": "v004",
+      "text": "Wie schafft es ein kleines Volk im hohen Norden, aus Dunkelheit, Kälte und extremer Vorsicht das wohl entspannteste Land Europas zu machen? Und was ist der stille Preis, der auf keiner Postkarte steht?",
+      "file": "audio/documentary/finnland/v004.wav",
+      "gapAfter": 0.65,
+      "estimatedSeconds": 14.348,
+      "status": "ready"
+    },
+    {
+      "id": "v005",
+      "text": "Wenn in Deutschland im Januar zehn Zentimeter Neuschnee fallen, bricht auf Autobahnen und Schienen oft innerhalb von Minuten das Chaos aus. In Finnland zuckt bei zwanzig Zentimetern Schnee nicht einmal jemand mit der Schulter. Denn dieses Land bekämpft den Winter nicht – es ist komplett um ihn herum gebaut.",
+      "file": "audio/documentary/finnland/v005.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 21.304,
+      "status": "ready"
+    },
+    {
+      "id": "v006",
+      "text": "In der Innenstadt von Helsinki laufen viele Fußgänger sogar bei Frost über schneefreie Wege. Der Trick liegt direkt unter dem Pflaster: Ein gigantisches Netz aus Fernwärmerohren nutzt die Abwärme von Kraftwerken, um ausgewählte Gehwege und Einkaufsstraßen von unten eisfrei zu halten. Und selbst wenn die Ostsee im strengen Winter zufriert, schickt Finnland eine ganze Flotte schwerer Eisbrecher hinaus, damit kein einziger Hafen abgeschnitten wird.",
+      "file": "audio/documentary/finnland/v006.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 27.826,
+      "status": "ready"
+    },
+    {
+      "id": "v007",
+      "text": "Die eigentliche Meisterleistung liegt aber noch tiefer. Die ganze Hauptstadt ruht auf uraltem, extrem hartem Granitgestein. Seit Jahrzehnten sprengen finnische Ingenieure gewaltige Hallen in diesen Fels – und bauen eine Doppelwelt.",
+      "file": "audio/documentary/finnland/v007.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 13.478,
+      "status": "ready"
+    },
+    {
+      "id": "v008",
+      "text": "Im friedlichen Alltag klettern dort Kinder auf unterirdischen Spielplätzen, Familien schwimmen in einer gigantischen Felsenhalle, und Autos parken geschützt vor Eis und Schnee. Doch jede dieser Anlagen hat einen doppelten Boden. Innerhalb von nur zweiundsiebzig Stunden lassen sich Stahltüren verriegeln, Luftfilter hochfahren und ganze Sportzentren in atombombensichere Bunker verwandeln.",
+      "file": "audio/documentary/finnland/v008.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 21.304,
+      "status": "ready"
+    },
+    {
+      "id": "v009",
+      "text": "Über das gesamte Land verteilt gibt es rund fünfzigtausend Schutzräume für knapp fünf Millionen Menschen. Während andere Länder erst über Notfallpläne diskutieren, ist Vorsorge in Finnland so normal wie eine Winterjacke. Und diese Vorbereitung hat einen sehr realen historischen Grund – ein Trauma aus dem Winterkrieg gegen die Sowjetunion, das das Land bis heute prägt.",
+      "file": "audio/documentary/finnland/v009.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 23.913,
+      "status": "ready"
+    },
+    {
+      "id": "v010",
+      "text": "Doch dicke Betonwände und beheizte Straßen erklären noch lange nicht, warum die Menschen hier oben im Dunkeln nicht durchdrehen. Um das zu verstehen, musst du die Tür zu dem Raum öffnen, der für Finnen wichtiger ist als jedes Wohnzimmer.",
+      "file": "audio/documentary/finnland/v010.wav",
+      "gapAfter": 0.65,
+      "estimatedSeconds": 16.957,
+      "status": "ready"
+    },
+    {
+      "id": "v011",
+      "text": "In Finnland leben rund fünfeinhalb Millionen Menschen – und es gibt mehr als drei Millionen Saunen. Rein rechnerisch kommt also auf fast jeden zweiten Einwohner eine eigene Schwitzstube. Sauna ist hier kein teurer Wellnesstag am Wochenende. Sie gehört so selbstverständlich zur Wohnung wie die Küche oder das Bad.",
+      "file": "audio/documentary/finnland/v011.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 20.87,
+      "status": "ready"
+    },
+    {
+      "id": "v012",
+      "text": "Fast jedes größere Mietshaus hat eine eigene Gemeinschaftssauna. Es gibt Saunen auf Booten, in Gondeln von Skiliften, im finnischen Parlament – und in Helsinki sogar in einer ganz normalen Filiale von Burger King. Früher wurden Kinder in der Sauna geboren, weil es der sauberste und wärmste Ort im Haus war.",
+      "file": "audio/documentary/finnland/v012.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 21.739,
+      "status": "ready"
+    },
+    {
+      "id": "v013",
+      "text": "Und genau dort bricht eine der wichtigsten Regeln der modernen Welt zusammen: Status. Wenn der Firmenchef neben dem Praktikanten oder ein Minister neben einem ausländischen Diplomaten bei neunzig Grad auf einer Holzbank sitzt, verschwinden Anzüge, Titel und Hierarchien. Jahrzehntelang betrieb Finnland eine echte Sauna-Diplomatie. Manche der heikelsten politischen Gespräche des Kalten Krieges wurden nicht am Konferenztisch gelöst, sondern zwischen dampfenden Steinen.",
+      "file": "audio/documentary/finnland/v013.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 26.522,
+      "status": "ready"
+    },
+    {
+      "id": "v014",
+      "text": "Draußen auf der Straße wirken dieselben Menschen dagegen erst einmal wie ein Rätsel. Wenn du in Helsinki an einer Bushaltestelle stehst, halten die Wartenden ganz automatisch zwei Meter Abstand zueinander. Niemand macht erzwungenen Smalltalk über das Wetter. Niemand fragt dich aus Höflichkeit, wie es dir geht, wenn ihn die Antwort eigentlich gar nicht interessiert.",
+      "file": "audio/documentary/finnland/v014.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 23.478,
+      "status": "ready"
+    },
+    {
+      "id": "v015",
+      "text": "Für Deutsche oder Amerikaner wirkt diese Stille am Anfang oft kalt oder sogar unhöflich. Doch in Finnland ist Schweigen kein Zeichen von Ablehnung, sondern von Respekt. Du störst den anderen nicht mit leerem Gerede – und genau deshalb hat jedes Wort Gewicht, wenn es wirklich ausgesprochen wird.",
+      "file": "audio/documentary/finnland/v015.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 20.435,
+      "status": "ready"
+    },
+    {
+      "id": "v016",
+      "text": "Passend dazu haben die Finnen sogar ein eigenes Wort für einen gemütlichen Abend allein zu Hause: Kalsarikännit. Wörtlich übersetzt heißt das so viel wie sich allein in Unterhose zu Hause zu betrinken – völlig ohne schlechtes Gewissen und ohne den Druck, ständig etwas Besonderes erleben zu müssen. Und genau in diesem einen Satz steckt das vielleicht größte Missverständnis über das finnische Glück.",
+      "file": "audio/documentary/finnland/v016.wav",
+      "gapAfter": 0.65,
+      "estimatedSeconds": 26.957,
+      "status": "ready"
+    },
+    {
+      "id": "v017",
+      "text": "Wer die Schlagzeilen vom glücklichsten Land der Welt liest, stellt sich oft Menschen vor, die mit einem breiten Lächeln durch verschneite Wälder tanzen. Wenn du einen Finnen darauf ansprichst, bekommst du meist nur ein trockenes Schmunzeln. Denn die große weltweite Glücksstudie misst gar keine ständige Euphorie – sie misst Lebenszufriedenheit. Und die entsteht in Finnland vor allem dadurch, dass die größten Existenzängste aus dem Alltag verschwinden.",
+      "file": "audio/documentary/finnland/v017.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 28.696,
+      "status": "ready"
+    },
+    {
+      "id": "v018",
+      "text": "Das beginnt buchstäblich am ersten Tag des Lebens. Seit neunzehnhundertachtunddreißig bekommt jede werdende Mutter in Finnland ein Geschenk vom Staat: einen schlichten Pappkarton. Darin liegen Babykleidung, ein Schlafsack, ein Thermometer, Bilderbücher – und am Boden eine kleine Matratze. Der Karton selbst ist das erste Bett des Babys. Egal ob ein Kind in einer Villa in Helsinki oder in einem kleinen Dorf in Lappland geboren wird: Alle starten in exakt derselben Kiste.",
+      "file": "audio/documentary/finnland/v018.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 30.87,
+      "status": "ready"
+    },
+    {
+      "id": "v019",
+      "text": "Dieses Prinzip zieht sich durch das gesamte Schulsystem. Kinder werden nicht schon mit zehn Jahren in verschiedene Schubladen sortiert wie oft in Deutschland. Alle lernen jahrelang gemeinsam, jedes Kind bekommt ein kostenloses warmes Mittagessen, und der Lehrerberuf gehört zu den begehrtesten Jobs im Land. Weniger Leistungsdruck in der Grundschule, weniger Hausaufgaben – und trotzdem landen finnische Schüler regelmäßig weit vorn.",
+      "file": "audio/documentary/finnland/v019.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 26.087,
+      "status": "ready"
+    },
+    {
+      "id": "v020",
+      "text": "Das vielleicht erstaunlichste Fundament dieses Landes ist aber das blinde Vertrauen zwischen Fremden. Bei einem bekannten internationalen Ehrlichkeitstest wurden in Großstädten rund um den Globus jeweils zwölf Geldbörsen mit Bargeld und Adresse absichtlich auf der Straße liegen gelassen. Das Ergebnis in Helsinki: Elf von zwölf Geldbörsen kamen vollständig zurück. Spitzenplatz weltweit.",
+      "file": "audio/documentary/finnland/v020.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 22.174,
+      "status": "ready"
+    },
+    {
+      "id": "v021",
+      "text": "Dieses Vertrauen funktioniert aber nur, weil die Regeln für alle gelten – und für Reiche sogar noch schmerzhafter sind. Während in Deutschland ein Bußgeld für zu schnelles Fahren für Millionäre oft kaum mehr als Kleingeld ist, berechnet Finnland schwere Verkehrsstrafen direkt nach dem Einkommen. Wer extrem viel verdient und kräftig aufs Gas tritt, zahlt nicht zweihundert Euro, sondern im Rekordfall über hundertzwanzigtausend Euro für einen einzigen Blitzer.",
+      "file": "audio/documentary/finnland/v021.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 29.13,
+      "status": "ready"
+    },
+    {
+      "id": "v022",
+      "text": "Und wenn das Leben doch einmal brutal hart wird, greift ein Wort, das sich in keine andere Sprache wirklich übersetzen lässt: Sisu. Sisu ist kein lauter Heldenmut. Es ist die stille, sture Ausdauer, einfach weiterzumachen, wenn die Lage aussichtslos wirkt. Bei minus zwanzig Grad in den Eissee steigen, die Krise aushalten, die nächste Tasse Kaffee kochen – nicht umsonst trinken Finnen pro Kopf mehr Kaffee als jedes andere Volk der Erde.",
+      "file": "audio/documentary/finnland/v022.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 30.87,
+      "status": "ready"
+    },
+    {
+      "id": "v023",
+      "text": "Klingt fast zu perfekt, oder? Ein Land voller Vertrauen, fairer Regeln und warmer Saunen. Doch wer genauer hinschaut, merkt schnell: Auch im Musterland des Nordens zieht der Himmel manchmal bedrohlich zu.",
+      "file": "audio/documentary/finnland/v023.wav",
+      "gapAfter": 0.65,
+      "estimatedSeconds": 13.478,
+      "status": "ready"
+    },
+    {
+      "id": "v024",
+      "text": "Die erste Ernüchterung wartet an der Kasse – vor allem bei Alkohol und Lebensmitteln. Weil der finnische Staat den gigantischen Sozialstaat finanzieren muss, sind Steuern und Verbrauchsabgaben enorm hoch. Stärkerer Alkohol darf im normalen Supermarkt gar nicht verkauft werden, sondern nur in staatlichen Läden namens Alko.",
+      "file": "audio/documentary/finnland/v024.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 20.0,
+      "status": "ready"
+    },
+    {
+      "id": "v025",
+      "text": "Die Folge ist ein Schauspiel, das an die Schweizer Grenze erinnert – nur auf dem Wasser. Jeden Tag legen riesige Fähren von Helsinki ab und fahren in zwei Stunden über den Finnischen Meerbusen nach Tallinn in Estland. Tausende Finnen kehren mit vollgepackten Rollwagen voller Getränke zurück, weil die Preise auf der anderen Seite des Meeres deutlich niedriger sind.",
+      "file": "audio/documentary/finnland/v025.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 25.217,
+      "status": "ready"
+    },
+    {
+      "id": "v026",
+      "text": "Noch tiefer sitzen die Schatten der langen Dunkelheit. Im hohen Norden Lapplands geht die Sonne im Winter wochenlang gar nicht erst über den Horizont. Selbst im Süden drücken graue Tage, nasskalter Schneematsch und Monate ohne echtes Licht auf die Seele. Einsamkeit, Winterdepressionen und ein strenger Umgang mit eigenen Gefühlen gehören genauso zur finnischen Realität wie der erste Platz in jeder Glücksstatistik.",
+      "file": "audio/documentary/finnland/v026.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 26.522,
+      "status": "ready"
+    },
+    {
+      "id": "v027",
+      "text": "Dazu kommt eine wirtschaftliche Bewährungsprobe. Jahrzehntelang war Nokia der gigantische Motor des Landes, zeitweise verantwortlich für einen enormen Teil aller Exporte. Als Smartphones die Welt übernahmen, brach dieses Imperium weg. Zwar wuchs danach eine starke Szene für Videospiele und neue Technologie heran, doch mit einer rasch alternden Bevölkerung und hohen Staatsausgaben kämpft auch Finnland heute um neues Wachstum.",
+      "file": "audio/documentary/finnland/v027.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 25.217,
+      "status": "ready"
+    },
+    {
+      "id": "v028",
+      "text": "Und schließlich hat sich seit zweitausendzweiundzwanzig die größte Konstante des Landes über Nacht verändert. Jahrzehntelang blieb Finnland nach außen militärisch neutral – ein heikler Balanceakt neben dem übermächtigen Nachbarn im Osten. Mit dem Krieg in der Ukraine kippte die Stimmung im ganzen Land binnen weniger Wochen. Zweitausenddreiundzwanzig trat Finnland der NATO bei.",
+      "file": "audio/documentary/finnland/v028.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 22.609,
+      "status": "ready"
+    },
+    {
+      "id": "v029",
+      "text": "Die lange Ostgrenze wurde gesichert, die Wehrpflicht blieb streng verankert – und plötzlich redete niemand mehr belustigt über die unterirdischen Hallen unter Helsinki. Was Jahrzehnte lang wie übertriebene Vorsicht aus einer anderen Epoche wirkte, ist heute Europas stillstes Sicherheitsnetz.",
+      "file": "audio/documentary/finnland/v029.wav",
+      "gapAfter": 0.65,
+      "estimatedSeconds": 16.957,
+      "status": "ready"
+    },
+    {
+      "id": "v030",
+      "text": "Finnland ist kein warmes Paradies und kein Märchenland voller Dauerlächeln. Es ist ein Land, das verstanden hat, wie man aus extremen Bedingungen Ruhe formt. Glück bedeutet hier kein lautes Feuerwerk – sondern eine warme Wohnung bei minus zwanzig Grad, Nachbarn, die deine verlorene Geldbörse zurückbringen, und die Gewissheit, dass du im Notfall nicht allein fällst.",
+      "file": "audio/documentary/finnland/v030.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 23.913,
+      "status": "ready"
+    },
+    {
+      "id": "v031",
+      "text": "Vielleicht ist genau das die eigentliche Lektion aus dem Norden: Manchmal sind Menschen nicht deshalb zufrieden, weil sie immer mehr wollen – sondern weil das Fundament unter ihren Füßen hält.",
+      "file": "audio/documentary/finnland/v031.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 13.043,
+      "status": "ready"
+    },
+    {
+      "id": "v032",
+      "text": "Hand aufs Herz: Könntest du dir vorstellen, in einem Land mit sechs Stunden Tageslicht, zwei Metern Abstand an der Bushaltestelle und klaren Regeln zu leben – oder wäre dir der finnische Winter dann doch zu dunkel? Schreib es mir in die Kommentare. Und wenn du wissen willst, welches andere europäische Land ebenfalls hunderttausende Bunker unter seinen Dörfern versteckt, schau dir als Nächstes unser Video über die Schweiz an.",
+      "file": "audio/documentary/finnland/v032.wav",
+      "gapAfter": 0.3,
+      "estimatedSeconds": 29.565,
+      "status": "ready"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s001",
+      "cue": "v001",
+      "range": [
+        0,
+        "@ist"
+      ],
+      "label": false,
+      "kind": "clip",
+      "sfx": "winter-wind",
+      "sfxOffset": 0.1,
+      "sfxGain": 0.65,
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px63970"
+    },
+    {
+      "id": "s002",
+      "cue": "v001",
+      "range": [
+        "@ist",
+        "@das"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px7425"
+    },
+    {
+      "id": "s003",
+      "cue": "v001",
+      "range": [
+        "@das",
+        "@der#3"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Finnish Meteorological Institute · Polar Night & Winter Climate"
+      ],
+      "params": {
+        "kicker": "FINNLAND",
+        "value": "−15 °C",
+        "label": "15 Uhr nachmittags in Helsinki · Himmel tiefschwarz",
+        "at": "s+0.35"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 6.21,
+      "rate": 0.94,
+      "bg": "v-px63963"
+    },
+    {
+      "id": "s004",
+      "cue": "v001",
+      "range": [
+        "@der#3",
+        "@direkt"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-helsinki-winter-night"
+      },
+      "params": {
+        "title": "Aleksanterinkatu im Winter · Helsinki",
+        "side": "left"
+      },
+      "clipFrom": 5.87,
+      "rate": 0.94,
+      "bg": "v-px63970"
+    },
+    {
+      "id": "s005",
+      "cue": "v001",
+      "range": [
+        "@direkt",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "sfx": "sub-drop",
+      "sfxOffset": 0.15,
+      "sfxGain": 0.72,
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px242699"
+    },
+    {
+      "id": "s006",
+      "cue": "v002",
+      "range": [
+        0,
+        "@dreihundert"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Stadt Helsinki · Underground Master Plan & Schutzräume"
+      ],
+      "params": {
+        "kicker": "FINNLAND",
+        "value": "> 300 km",
+        "label": "Tunnelnetz tief im massiven Granitfels unter Helsinki",
+        "at": "s+0.35"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 8.55,
+      "rate": 0.94,
+      "bg": "v-px14037"
+    },
+    {
+      "id": "s007",
+      "cue": "v002",
+      "range": [
+        "@dreihundert",
+        "@einkaufszentren"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-itakeskus-pool"
+      },
+      "params": {
+        "title": "Felsenhalle unter Helsinki · Granit-Untergrund",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.52
+        ]
+      },
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px223716"
+    },
+    {
+      "id": "s008",
+      "cue": "v002",
+      "range": [
+        "@einkaufszentren",
+        "@das"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-vaestonsuoja-shelter"
+      },
+      "params": {
+        "title": "Finnischer Felsenschutzraum (Väestönsuoja)",
+        "side": "left"
+      },
+      "sfx": "paper",
+      "sfxOffset": 0.22,
+      "sfxGain": 0.55,
+      "clipFrom": 14.37,
+      "rate": 0.94,
+      "bg": "v-px242699"
+    },
+    {
+      "id": "s009",
+      "cue": "v002",
+      "range": [
+        "@das",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Stadt Helsinki · Underground Master Plan & Schutzräume"
+      ],
+      "params": {
+        "kicker": "FINNLAND",
+        "value": "≈ 900.000",
+        "label": "Schutzraumplätze in Helsinki – deutlich mehr als Einwohner",
+        "at": "s+0.35",
+        "bar": 1.0,
+        "barLabel": "Schutzplatz-Deckung > 130 % der Stadtbevölkerung"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 6.33,
+      "rate": 0.94,
+      "bg": "v-px238421"
+    },
+    {
+      "id": "s010",
+      "cue": "v003",
+      "range": [
+        0,
+        "@kaum"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px139642"
+    },
+    {
+      "id": "s011",
+      "cue": "v003",
+      "range": [
+        "@kaum",
+        "@im#2"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Finnish Meteorological Institute · Polar Night & Winter Climate"
+      ],
+      "params": {
+        "kicker": "FINNLAND",
+        "value": "< 6 Std.",
+        "label": "Tageslicht im tiefsten Winter in Süd-Finnland",
+        "at": "s+0.35",
+        "bar": 0.25,
+        "barLabel": "Weniger als ein Viertel des Tages hell"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 5.13,
+      "rate": 0.94,
+      "bg": "v-px238429"
+    },
+    {
+      "id": "s012",
+      "cue": "v003",
+      "range": [
+        "@im#2",
+        "@ausgerechnet"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-finnland-gfx",
+      "params": {
+        "mode": "border-hook"
+      },
+      "sourceIds": [
+        "Finnish Border Guard · Eastern Border (1.340 km)"
+      ],
+      "sfx": "soft-whoosh",
+      "sfxOffset": 0.15,
+      "sfxGain": 0.58
+    },
+    {
+      "id": "s013",
+      "cue": "v003",
+      "range": [
+        "@ausgerechnet",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px154574"
+    },
+    {
+      "id": "s014",
+      "cue": "v004",
+      "range": [
+        0,
+        "@wohl"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-terrain-finnland",
+      "params": {
+        "to": [
+          25.5,
+          62.6
+        ],
+        "name": "Finnland",
+        "wide": true,
+        "from": [
+          22.2,
+          59.3
+        ],
+        "title": "Finnland",
+        "subtitle": "Im hohen Norden Europas"
+      },
+      "sourceIds": [
+        "NOAA NCEI · ETOPO 2022 Global Relief Model"
+      ],
+      "transition": "atlas-dissolve",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.52
+    },
+    {
+      "id": "s015",
+      "cue": "v004",
+      "range": [
+        "@wohl",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px238420"
+    },
+    {
+      "id": "s016",
+      "cue": "v005",
+      "range": [
+        0,
+        "@und"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bgDim": 0.28,
+      "chapterMark": "Die zweite Stadt im Granit",
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.58,
+      "params": {
+        "kicker": "KAPITEL 01",
+        "title": "Die zweite Stadt im Granit",
+        "subtitle": "Wie Finnland den Winter austrickst",
+        "place": "WELTKOMPASS / FINNLAND"
+      },
+      "clipFrom": 5.11,
+      "rate": 0.94,
+      "bg": "v-px238427"
+    },
+    {
+      "id": "s017",
+      "cue": "v005",
+      "range": [
+        "@und",
+        "@bei"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px198274"
+    },
+    {
+      "id": "s018",
+      "cue": "v005",
+      "range": [
+        "@bei",
+        "@bekampft"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px268537"
+    },
+    {
+      "id": "s019",
+      "cue": "v005",
+      "range": [
+        "@bekampft",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-helsinki-tram-snow"
+      },
+      "params": {
+        "title": "Winterverkehr in Helsinki",
+        "side": "right"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px252866"
+    },
+    {
+      "id": "s020",
+      "cue": "v006",
+      "range": [
+        0,
+        "@wege"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px63976"
+    },
+    {
+      "id": "s021",
+      "cue": "v006",
+      "range": [
+        "@wege",
+        "@nutzt"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-finnland-gfx",
+      "params": {
+        "mode": "district-heating"
+      },
+      "sourceIds": [
+        "Helen · District Heating Helsinki"
+      ],
+      "sfx": "tick",
+      "sfxOffset": 0.45,
+      "sfxGain": 0.58
+    },
+    {
+      "id": "s022",
+      "cue": "v006",
+      "range": [
+        "@nutzt",
+        "@eisfrei"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px128312"
+    },
+    {
+      "id": "s023",
+      "cue": "v006",
+      "range": [
+        "@eisfrei",
+        "@finnland"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px335741"
+    },
+    {
+      "id": "s024",
+      "cue": "v006",
+      "range": [
+        "@finnland",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-icebreaker-sisu"
+      },
+      "params": {
+        "title": "Finnischer Eisbrecher „Sisu“ · Helsinki",
+        "side": "left"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px14966"
+    },
+    {
+      "id": "s025",
+      "cue": "v007",
+      "range": [
+        0,
+        "@ruht"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-terrain-finnland",
+      "params": {
+        "to": [
+          24.94,
+          60.17
+        ],
+        "name": "Helsinki",
+        "wide": false,
+        "title": "Helsinki",
+        "subtitle": "Hauptstadt auf uraltem Granit"
+      },
+      "sourceIds": [
+        "NOAA NCEI · ETOPO 2022 Global Relief Model"
+      ],
+      "transition": "atlas-dissolve",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.52
+    },
+    {
+      "id": "s026",
+      "cue": "v007",
+      "range": [
+        "@ruht",
+        "@gewaltige"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px119926"
+    },
+    {
+      "id": "s027",
+      "cue": "v007",
+      "range": [
+        "@gewaltige",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-temppeliaukio-rock"
+      },
+      "params": {
+        "title": "Felsenkirche Temppeliaukio · Helsinki",
+        "side": "right"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px120640"
+    },
+    {
+      "id": "s028",
+      "cue": "v008",
+      "range": [
+        0,
+        "@einer"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px43731"
+    },
+    {
+      "id": "s029",
+      "cue": "v008",
+      "range": [
+        "@einer",
+        "@jede"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px78059"
+    },
+    {
+      "id": "s030",
+      "cue": "v008",
+      "range": [
+        "@jede",
+        "@sich"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-finnland-gfx",
+      "params": {
+        "mode": "helsinki-underground"
+      },
+      "sourceIds": [
+        "Stadt Helsinki · Underground Master Plan & Schutzräume"
+      ],
+      "sfx": "steel-lock",
+      "sfxOffset": 2.9,
+      "sfxGain": 0.58
+    },
+    {
+      "id": "s031",
+      "cue": "v008",
+      "range": [
+        "@sich",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px14037"
+    },
+    {
+      "id": "s032",
+      "cue": "v009",
+      "range": [
+        0,
+        "@menschen"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Sisäministeriö · Zivilschutz & Schutzräume in Finnland"
+      ],
+      "params": {
+        "kicker": "FINNLAND",
+        "value": "≈ 50.000",
+        "label": "Schutzräume landesweit · Platz für knapp 5 Mio. Menschen",
+        "at": "s+0.35",
+        "bar": 0.88,
+        "barLabel": "Schutzplätze für rund 85–90 % der Bevölkerung"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 6.84,
+      "rate": 0.94,
+      "bg": "v-px325052"
+    },
+    {
+      "id": "s033",
+      "cue": "v009",
+      "range": [
+        "@menschen",
+        "@wie"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px325051"
+    },
+    {
+      "id": "s034",
+      "cue": "v009",
+      "range": [
+        "@wie",
+        "@ein"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-civil-defence-1940"
+      },
+      "params": {
+        "title": "Zivilschutz im Winterkrieg · 1940",
+        "side": "left"
+      },
+      "sfx": "paper",
+      "sfxOffset": 0.22,
+      "sfxGain": 0.55,
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px29315"
+    },
+    {
+      "id": "s035",
+      "cue": "v009",
+      "range": [
+        "@ein",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-aleksanterinkatu-1939"
+      },
+      "params": {
+        "title": "Helsinki im Herbst 1939 · Archiv",
+        "side": "right"
+      },
+      "clipFrom": 5.8,
+      "rate": 0.94,
+      "bg": "v-px63976"
+    },
+    {
+      "id": "s036",
+      "cue": "v010",
+      "range": [
+        0,
+        "@hier"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px318570"
+    },
+    {
+      "id": "s037",
+      "cue": "v010",
+      "range": [
+        "@hier",
+        "@tur"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px8647"
+    },
+    {
+      "id": "s038",
+      "cue": "v010",
+      "range": [
+        "@tur",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-sauna-winter-cabin"
+      },
+      "params": {
+        "title": "Finnische Rauchsauna im Winter · Kuusijärvi",
+        "side": "left"
+      },
+      "sfx": "steam-hiss",
+      "sfxOffset": 0.25,
+      "sfxGain": 0.55,
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px139644"
+    },
+    {
+      "id": "s039",
+      "cue": "v011",
+      "range": [
+        0,
+        "@als"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bgDim": 0.28,
+      "chapterMark": "Drei Millionen Saunen",
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.58,
+      "params": {
+        "kicker": "KAPITEL 02",
+        "title": "Drei Millionen Saunen",
+        "subtitle": "Hitze, Gleichheit und die Kunst des Schweigens",
+        "place": "WELTKOMPASS / FINNLAND"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px264308"
+    },
+    {
+      "id": "s040",
+      "cue": "v011",
+      "range": [
+        "@als",
+        "@einwohner"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-finnland-gfx",
+      "params": {
+        "mode": "sauna-ratio"
+      },
+      "sourceIds": [
+        "Statistics Finland · Population & Housing"
+      ],
+      "bgDim": 0.28,
+      "sfx": "steam-hiss",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 5.45,
+      "rate": 0.94,
+      "bg": "v-px8647"
+    },
+    {
+      "id": "s041",
+      "cue": "v011",
+      "range": [
+        "@einwohner",
+        "@sie"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-sauna-loyly-steam"
+      },
+      "params": {
+        "title": "Aufguss (Löyly) · Finnische Saunakultur",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.44
+        ]
+      },
+      "clipFrom": 5.75,
+      "rate": 0.94,
+      "bg": "v-px8644"
+    },
+    {
+      "id": "s042",
+      "cue": "v011",
+      "range": [
+        "@sie",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 5.33,
+      "rate": 0.94,
+      "asset": "v-px264308"
+    },
+    {
+      "id": "s043",
+      "cue": "v012",
+      "range": [
+        0,
+        "@booten"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-terrain-finnland",
+      "params": {
+        "to": [
+          27.68,
+          62.89
+        ],
+        "name": "Finnische Seenplatte",
+        "wide": false
+      },
+      "sourceIds": [
+        "NOAA NCEI · ETOPO 2022 Global Relief Model"
+      ],
+      "transition": "atlas-dissolve",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.52
+    },
+    {
+      "id": "s044",
+      "cue": "v012",
+      "range": [
+        "@booten",
+        "@in#3"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-sauna-society"
+      },
+      "params": {
+        "title": "Finnische Saunagesellschaft · Helsinki",
+        "side": "left"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px130603"
+    },
+    {
+      "id": "s045",
+      "cue": "v012",
+      "range": [
+        "@in#3",
+        "@sauna"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px111342"
+    },
+    {
+      "id": "s046",
+      "cue": "v012",
+      "range": [
+        "@sauna",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-eduskuntatalo"
+      },
+      "params": {
+        "title": "Finnisches Parlament (Eduskuntatalo)",
+        "side": "left"
+      },
+      "clipFrom": 10.79,
+      "rate": 0.94,
+      "bg": "v-px238427"
+    },
+    {
+      "id": "s047",
+      "cue": "v013",
+      "range": [
+        0,
+        "@status"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px8644"
+    },
+    {
+      "id": "s048",
+      "cue": "v013",
+      "range": [
+        "@status",
+        "@auslandischen"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "ThisisFINLAND · Sauna Culture & Sisu"
+      ],
+      "params": {
+        "kicker": "FINNLAND",
+        "value": "90 °C",
+        "label": "Holzbank statt Konferenztisch · Sauna-Diplomatie ohne Titel",
+        "at": "s+0.35"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 11.19,
+      "rate": 0.94,
+      "bg": "v-px8647"
+    },
+    {
+      "id": "s049",
+      "cue": "v013",
+      "range": [
+        "@auslandischen",
+        "@hierarchien"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px145754"
+    },
+    {
+      "id": "s050",
+      "cue": "v013",
+      "range": [
+        "@hierarchien",
+        "@des"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-sauna-1939-diplomacy"
+      },
+      "params": {
+        "title": "Finnische Sauna-Diplomatie · Archiv",
+        "side": "left"
+      },
+      "sfx": "paper",
+      "sfxOffset": 0.22,
+      "sfxGain": 0.55,
+      "clipFrom": 12.39,
+      "rate": 0.94,
+      "bg": "v-px8644"
+    },
+    {
+      "id": "s051",
+      "cue": "v013",
+      "range": [
+        "@des",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px238431"
+    },
+    {
+      "id": "s052",
+      "cue": "v014",
+      "range": [
+        0,
+        "@du"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 7.57,
+      "rate": 0.94,
+      "asset": "v-px238420"
+    },
+    {
+      "id": "s053",
+      "cue": "v014",
+      "range": [
+        "@du",
+        "@meter"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-finnland-gfx",
+      "params": {
+        "mode": "bus-stop-distance"
+      },
+      "bgDim": 0.28,
+      "sfx": "tick",
+      "sfxOffset": 0.55,
+      "sfxGain": 0.58,
+      "clipFrom": 5.54,
+      "rate": 0.94,
+      "bg": "v-px33569"
+    },
+    {
+      "id": "s054",
+      "cue": "v014",
+      "range": [
+        "@meter",
+        "@aus"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px39837"
+    },
+    {
+      "id": "s055",
+      "cue": "v014",
+      "range": [
+        "@aus",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px175481"
+    },
+    {
+      "id": "s056",
+      "cue": "v015",
+      "range": [
+        0,
+        "@finnland"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px115796"
+    },
+    {
+      "id": "s057",
+      "cue": "v015",
+      "range": [
+        "@finnland",
+        "@mit"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px34203"
+    },
+    {
+      "id": "s058",
+      "cue": "v015",
+      "range": [
+        "@mit",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px238433"
+    },
+    {
+      "id": "s059",
+      "cue": "v016",
+      "range": [
+        0,
+        "@kalsarikannit"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px125071"
+    },
+    {
+      "id": "s060",
+      "cue": "v016",
+      "range": [
+        "@kalsarikannit",
+        "@betrinken"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-finnland-gfx",
+      "params": {
+        "mode": "word-editorial",
+        "kicker": "FINNISCHER BEGRIFF · LEBENSGEFÜHL",
+        "word": "Kalsarikännit",
+        "size": 112,
+        "desc": "Sich allein zu Hause entspannt etwas gönnen – ganz ohne sozialen Druck.",
+        "phonetic": "[kal-sa-ri-kän-nit] · wörtlich: Unterhosen-Rausch"
+      },
+      "sourceIds": [
+        "ThisisFINLAND · Sauna Culture & Sisu"
+      ],
+      "bgDim": 0.28,
+      "sfx": "soft-whoosh",
+      "sfxOffset": 0.12,
+      "sfxGain": 0.58,
+      "clipFrom": 6.46,
+      "rate": 0.94,
+      "bg": "v-px128121"
+    },
+    {
+      "id": "s061",
+      "cue": "v016",
+      "range": [
+        "@betrinken",
+        "@mussen"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px78735"
+    },
+    {
+      "id": "s062",
+      "cue": "v016",
+      "range": [
+        "@mussen",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px139777"
+    },
+    {
+      "id": "s063",
+      "cue": "v017",
+      "range": [
+        0,
+        "@vor"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bgDim": 0.28,
+      "chapterMark": "Vertrauen statt Dauergrinsen",
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.58,
+      "params": {
+        "kicker": "KAPITEL 03",
+        "title": "Vertrauen statt Dauergrinsen",
+        "subtitle": "Das wahre Geheimnis hinter Platz eins",
+        "place": "WELTKOMPASS / FINNLAND"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px154576"
+    },
+    {
+      "id": "s064",
+      "cue": "v017",
+      "range": [
+        "@vor",
+        "@finnen"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px62496"
+    },
+    {
+      "id": "s065",
+      "cue": "v017",
+      "range": [
+        "@finnen",
+        "@glucksstudie"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px209973"
+    },
+    {
+      "id": "s066",
+      "cue": "v017",
+      "range": [
+        "@glucksstudie",
+        "@in"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-finnland-gfx",
+      "params": {
+        "mode": "happiness-ladder"
+      },
+      "sourceIds": [
+        "World Happiness Report · Gallup & Oxford"
+      ],
+      "bgDim": 0.28,
+      "sfx": "tick",
+      "sfxOffset": 0.45,
+      "sfxGain": 0.58,
+      "clipFrom": 6.18,
+      "rate": 0.94,
+      "bg": "v-px139642"
+    },
+    {
+      "id": "s067",
+      "cue": "v017",
+      "range": [
+        "@in",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px26107"
+    },
+    {
+      "id": "s068",
+      "cue": "v018",
+      "range": [
+        0,
+        "@werdende"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px79155"
+    },
+    {
+      "id": "s069",
+      "cue": "v018",
+      "range": [
+        "@werdende",
+        "@liegen"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Kela · Maternity Package (Äitiyspakkaus)"
+      ],
+      "params": {
+        "kicker": "FINNLAND",
+        "value": "Seit 1938",
+        "label": "Staatlicher Pappkarton für jede werdende Mutter in Finnland",
+        "at": "s+0.35"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px66599"
+    },
+    {
+      "id": "s070",
+      "cue": "v018",
+      "range": [
+        "@liegen",
+        "@kleine"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-baby-box-kela"
+      },
+      "params": {
+        "title": "Finnische Babybox (Äitiyspakkaus)",
+        "side": "left",
+        "focal": [
+          0.5,
+          0.52
+        ]
+      },
+      "sfx": "paper",
+      "sfxOffset": 0.22,
+      "sfxGain": 0.55,
+      "clipFrom": 0.2,
+      "rate": 0.92,
+      "bg": "v-px238430"
+    },
+    {
+      "id": "s071",
+      "cue": "v018",
+      "range": [
+        "@kleine",
+        "@egal"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-baby-box-1957"
+      },
+      "params": {
+        "title": "Mutterschaftspaket seit 1938 · Archiv 1957",
+        "side": "right"
+      },
+      "clipFrom": 6.47,
+      "rate": 0.94,
+      "bg": "v-px125071"
+    },
+    {
+      "id": "s072",
+      "cue": "v018",
+      "range": [
+        "@egal",
+        "@kleinen"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px321568"
+    },
+    {
+      "id": "s073",
+      "cue": "v018",
+      "range": [
+        "@kleinen",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px238421"
+    },
+    {
+      "id": "s074",
+      "cue": "v019",
+      "range": [
+        0,
+        "@mit"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px135516"
+    },
+    {
+      "id": "s075",
+      "cue": "v019",
+      "range": [
+        "@mit",
+        "@lernen"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-oodi-library"
+      },
+      "params": {
+        "title": "Zentralbibliothek Oodi · Helsinki",
+        "side": "right"
+      },
+      "clipFrom": 7.55,
+      "rate": 0.94,
+      "bg": "v-px69622"
+    },
+    {
+      "id": "s076",
+      "cue": "v019",
+      "range": [
+        "@lernen",
+        "@lehrerberuf"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "Finnish National Agency for Education · Education System"
+      ],
+      "params": {
+        "kicker": "FINNLAND",
+        "value": "0 €",
+        "label": "Kostenloses warmes Mittagessen für jedes Schulkind",
+        "at": "s+0.35"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 6.82,
+      "rate": 0.92,
+      "bg": "v-px238431"
+    },
+    {
+      "id": "s077",
+      "cue": "v019",
+      "range": [
+        "@lehrerberuf",
+        "@grundschule"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px140587"
+    },
+    {
+      "id": "s078",
+      "cue": "v019",
+      "range": [
+        "@grundschule",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px69622"
+    },
+    {
+      "id": "s079",
+      "cue": "v020",
+      "range": [
+        0,
+        "@vertrauen"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px33569"
+    },
+    {
+      "id": "s080",
+      "cue": "v020",
+      "range": [
+        "@vertrauen",
+        "@gro"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px29248"
+    },
+    {
+      "id": "s081",
+      "cue": "v020",
+      "range": [
+        "@gro",
+        "@adresse"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-finnland-gfx",
+      "params": {
+        "mode": "wallet-experiment"
+      },
+      "sourceIds": [
+        "Reader's Digest · Global Lost Wallet Honesty Test (Helsinki 11/12)"
+      ],
+      "bgDim": 0.28,
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 7.03,
+      "rate": 0.94,
+      "bg": "v-px39837"
+    },
+    {
+      "id": "s082",
+      "cue": "v020",
+      "range": [
+        "@adresse",
+        "@helsinki"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px238419"
+    },
+    {
+      "id": "s083",
+      "cue": "v020",
+      "range": [
+        "@helsinki",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px238426"
+    },
+    {
+      "id": "s084",
+      "cue": "v021",
+      "range": [
+        0,
+        "@fur#2"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px144199"
+    },
+    {
+      "id": "s085",
+      "cue": "v021",
+      "range": [
+        "@fur#2",
+        "@fahren"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px255094"
+    },
+    {
+      "id": "s086",
+      "cue": "v021",
+      "range": [
+        "@fahren",
+        "@direkt"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-finnland-gfx",
+      "params": {
+        "mode": "speed-fine-compare"
+      },
+      "sourceIds": [
+        "Poliisi Finland · Day-fine System (Päiväsakko)"
+      ],
+      "bgDim": 0.28,
+      "sfx": "tick",
+      "sfxOffset": 0.85,
+      "sfxGain": 0.58,
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px61547"
+    },
+    {
+      "id": "s087",
+      "cue": "v021",
+      "range": [
+        "@direkt",
+        "@nicht"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px148331"
+    },
+    {
+      "id": "s088",
+      "cue": "v021",
+      "range": [
+        "@nicht",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px8943"
+    },
+    {
+      "id": "s089",
+      "cue": "v022",
+      "range": [
+        0,
+        "@das#2"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-finnland-gfx",
+      "params": {
+        "mode": "word-editorial",
+        "kicker": "FINNISCHES PRINZIP",
+        "word": "SISU",
+        "size": 152,
+        "desc": "Stille, sture Ausdauer: einfach weitermachen, wenn die Lage aussichtslos wirkt.",
+        "phonetic": "Unübersetzbare finnische Mentalität"
+      },
+      "sourceIds": [
+        "ThisisFINLAND · Sauna Culture & Sisu"
+      ],
+      "bgDim": 0.28,
+      "sfx": "sub-drop",
+      "sfxOffset": 0.12,
+      "sfxGain": 0.58,
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px103926"
+    },
+    {
+      "id": "s090",
+      "cue": "v022",
+      "range": [
+        "@das#2",
+        "@kein"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-avanto-ice-swim"
+      },
+      "params": {
+        "title": "Eisbaden (Avanto) im finnischen Winter",
+        "side": "left"
+      },
+      "clipFrom": 7.1,
+      "rate": 0.94,
+      "bg": "v-px14966"
+    },
+    {
+      "id": "s091",
+      "cue": "v022",
+      "range": [
+        "@kein",
+        "@die#2"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px115798"
+    },
+    {
+      "id": "s092",
+      "cue": "v022",
+      "range": [
+        "@die#2",
+        "@steigen"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px34"
+    },
+    {
+      "id": "s093",
+      "cue": "v022",
+      "range": [
+        "@steigen",
+        "@trinken"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px75823"
+    },
+    {
+      "id": "s094",
+      "cue": "v022",
+      "range": [
+        "@trinken",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "International Coffee Organization · Coffee Consumption Statistics"
+      ],
+      "params": {
+        "kicker": "FINNLAND",
+        "value": "Platz 1",
+        "label": "Höchster Kaffeekonsum pro Kopf weltweit · gelebtes Sisu",
+        "at": "s+0.35"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px22451"
+    },
+    {
+      "id": "s095",
+      "cue": "v023",
+      "range": [
+        0,
+        "@regeln"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-helsinki-cathedral-winter"
+      },
+      "params": {
+        "title": "Dom von Helsinki im Winter",
+        "side": "right"
+      },
+      "clipFrom": 6.71,
+      "rate": 0.94,
+      "bg": "v-px238430"
+    },
+    {
+      "id": "s096",
+      "cue": "v023",
+      "range": [
+        "@regeln",
+        "@im"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.15,
+      "rate": 0.94,
+      "asset": "v-px335741"
+    },
+    {
+      "id": "s097",
+      "cue": "v023",
+      "range": [
+        "@im",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px141639"
+    },
+    {
+      "id": "s098",
+      "cue": "v024",
+      "range": [
+        0,
+        "@und"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bgDim": 0.28,
+      "chapterMark": "Der Preis des Nordens",
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.58,
+      "params": {
+        "kicker": "KAPITEL 04",
+        "title": "Der Preis des Nordens",
+        "subtitle": "Fähren, Dunkelheit und eine neue Grenze",
+        "place": "WELTKOMPASS / FINNLAND"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px260200"
+    },
+    {
+      "id": "s099",
+      "cue": "v024",
+      "range": [
+        "@und",
+        "@sind"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px47600"
+    },
+    {
+      "id": "s100",
+      "cue": "v024",
+      "range": [
+        "@sind",
+        "@supermarkt"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px292751"
+    },
+    {
+      "id": "s101",
+      "cue": "v024",
+      "range": [
+        "@supermarkt",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-alko-store"
+      },
+      "params": {
+        "title": "Staatliches Alkoholmonopol „Alko“ · Helsinki",
+        "side": "right"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px47601"
+    },
+    {
+      "id": "s102",
+      "cue": "v025",
+      "range": [
+        0,
+        "@dem"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px262409"
+    },
+    {
+      "id": "s103",
+      "cue": "v025",
+      "range": [
+        "@dem",
+        "@uber"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-finnland-gfx",
+      "params": {
+        "mode": "helsinki-tallinn-ferry"
+      },
+      "sourceIds": [
+        "Port of Helsinki · Passenger Traffic Helsinki–Tallinn"
+      ],
+      "sfx": "soft-whoosh",
+      "sfxOffset": 0.18,
+      "sfxGain": 0.58
+    },
+    {
+      "id": "s104",
+      "cue": "v025",
+      "range": [
+        "@uber",
+        "@getranke"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px138809"
+    },
+    {
+      "id": "s105",
+      "cue": "v025",
+      "range": [
+        "@getranke",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px335742"
+    },
+    {
+      "id": "s106",
+      "cue": "v026",
+      "range": [
+        0,
+        "@geht"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-terrain-finnland",
+      "params": {
+        "to": [
+          25.73,
+          66.5
+        ],
+        "name": "Lappland · Polarkreis",
+        "wide": false,
+        "title": "Lappland",
+        "subtitle": "Wochenlang ohne Sonne"
+      },
+      "sourceIds": [
+        "NOAA NCEI · ETOPO 2022 Global Relief Model"
+      ],
+      "transition": "atlas-dissolve",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.52
+    },
+    {
+      "id": "s107",
+      "cue": "v026",
+      "range": [
+        "@geht",
+        "@selbst"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px238429"
+    },
+    {
+      "id": "s108",
+      "cue": "v026",
+      "range": [
+        "@selbst",
+        "@auf"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px264490"
+    },
+    {
+      "id": "s109",
+      "cue": "v026",
+      "range": [
+        "@auf",
+        "@gehoren"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-helsinki-jyrangontie"
+      },
+      "params": {
+        "title": "Lange Winternacht in Helsinki",
+        "side": "right"
+      },
+      "clipFrom": 6.16,
+      "rate": 0.94,
+      "bg": "v-px318570"
+    },
+    {
+      "id": "s110",
+      "cue": "v026",
+      "range": [
+        "@gehoren",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px212133"
+    },
+    {
+      "id": "s111",
+      "cue": "v027",
+      "range": [
+        0,
+        "@landes"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-nokia-3310"
+      },
+      "params": {
+        "title": "Nokia 3310 · Symbol einer Ära",
+        "side": "right",
+        "focal": [
+          0.5,
+          0.45
+        ]
+      },
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px158966"
+    },
+    {
+      "id": "s112",
+      "cue": "v027",
+      "range": [
+        "@landes",
+        "@die"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px3576"
+    },
+    {
+      "id": "s113",
+      "cue": "v027",
+      "range": [
+        "@die",
+        "@szene"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px34798"
+    },
+    {
+      "id": "s114",
+      "cue": "v027",
+      "range": [
+        "@szene",
+        "@alternden"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px216912"
+    },
+    {
+      "id": "s115",
+      "cue": "v027",
+      "range": [
+        "@alternden",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px325052"
+    },
+    {
+      "id": "s116",
+      "cue": "v028",
+      "range": [
+        0,
+        "@verandert"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px238435"
+    },
+    {
+      "id": "s117",
+      "cue": "v028",
+      "range": [
+        "@verandert",
+        "@dem"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-big-stat",
+      "bgDim": 0.32,
+      "sourceIds": [
+        "NATO · Finland Joins NATO (2023)"
+      ],
+      "params": {
+        "kicker": "FINNLAND",
+        "value": "2023",
+        "label": "Ende jahrzehntelanger Neutralität · Finnland tritt der NATO bei",
+        "at": "s+0.35"
+      },
+      "sfx": "tick",
+      "sfxOffset": 0.35,
+      "sfxGain": 0.58,
+      "clipFrom": 7.05,
+      "rate": 0.94,
+      "bg": "v-px238433"
+    },
+    {
+      "id": "s118",
+      "cue": "v028",
+      "range": [
+        "@dem",
+        "@stimmung"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-photo-card",
+      "bgDim": 0.36,
+      "media": {
+        "photo": "p-nato-flag-2023"
+      },
+      "params": {
+        "title": "NATO-Beitritt Finnlands · 4. April 2023",
+        "side": "left",
+        "focal": [
+          0.48,
+          0.36
+        ]
+      },
+      "sfx": "paper",
+      "sfxOffset": 0.22,
+      "sfxGain": 0.55,
+      "clipFrom": 8.07,
+      "rate": 0.94,
+      "bg": "v-px238426"
+    },
+    {
+      "id": "s119",
+      "cue": "v028",
+      "range": [
+        "@stimmung",
+        1
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-finnland-gfx",
+      "params": {
+        "mode": "nato-2023"
+      },
+      "sourceIds": [
+        "NATO · Finland Joins NATO (2023)"
+      ],
+      "sfx": "sub-drop",
+      "sfxOffset": 0.18,
+      "sfxGain": 0.58
+    },
+    {
+      "id": "s120",
+      "cue": "v029",
+      "range": [
+        0,
+        "@redete"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-terrain-finnland",
+      "params": {
+        "to": [
+          29.76,
+          62.6
+        ],
+        "name": "Ostgrenze · 1.340 km",
+        "wide": false
+      },
+      "sourceIds": [
+        "NOAA NCEI · ETOPO 2022 Global Relief Model"
+      ],
+      "transition": "atlas-dissolve",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.52
+    },
+    {
+      "id": "s121",
+      "cue": "v029",
+      "range": [
+        "@redete",
+        "@wie"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px65322"
+    },
+    {
+      "id": "s122",
+      "cue": "v029",
+      "range": [
+        "@wie",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 6.31,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px242699"
+    },
+    {
+      "id": "s123",
+      "cue": "v030",
+      "range": [
+        0,
+        "@das"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-chapter",
+      "bgDim": 0.28,
+      "chapterMark": "Glück ohne Feuerwerk",
+      "transition": "dissolve-soft",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.58,
+      "params": {
+        "kicker": "FAZIT",
+        "title": "Glück ohne Feuerwerk",
+        "subtitle": "Was wir vom Norden lernen können",
+        "place": "WELTKOMPASS / FINNLAND"
+      },
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "bg": "v-px247945"
+    },
+    {
+      "id": "s124",
+      "cue": "v030",
+      "range": [
+        "@das",
+        "@lautes"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 5.34,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px154576"
+    },
+    {
+      "id": "s125",
+      "cue": "v030",
+      "range": [
+        "@lautes",
+        "@deine"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px128121"
+    },
+    {
+      "id": "s126",
+      "cue": "v030",
+      "range": [
+        "@deine",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px328171"
+    },
+    {
+      "id": "s127",
+      "cue": "v031",
+      "range": [
+        0,
+        "@zufrieden"
+      ],
+      "label": false,
+      "kind": "graphic",
+      "graphic": "wk-terrain-finnland",
+      "params": {
+        "to": [
+          25.5,
+          63.1
+        ],
+        "name": "Finnland",
+        "wide": true
+      },
+      "sourceIds": [
+        "NOAA NCEI · ETOPO 2022 Global Relief Model"
+      ],
+      "transition": "atlas-dissolve",
+      "sfx": "soft-whoosh",
+      "sfxGain": 0.52
+    },
+    {
+      "id": "s128",
+      "cue": "v031",
+      "range": [
+        "@zufrieden",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px385815"
+    },
+    {
+      "id": "s129",
+      "cue": "v032",
+      "range": [
+        0,
+        "@zwei"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px63963"
+    },
+    {
+      "id": "s130",
+      "cue": "v032",
+      "range": [
+        "@zwei",
+        "@ware"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px238432"
+    },
+    {
+      "id": "s131",
+      "cue": "v032",
+      "range": [
+        "@ware",
+        "@kommentare"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 0.2,
+      "rate": 0.94,
+      "asset": "v-px238427"
+    },
+    {
+      "id": "s132",
+      "cue": "v032",
+      "range": [
+        "@kommentare",
+        "@unter"
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 7.24,
+      "rate": 0.94,
+      "texts": [
+        {
+          "style": "note",
+          "text": "Symbolbild",
+          "at": "s+0.45"
+        }
+      ],
+      "asset": "v-px154574"
+    },
+    {
+      "id": "s133",
+      "cue": "v032",
+      "range": [
+        "@unter",
+        1
+      ],
+      "label": false,
+      "kind": "clip",
+      "clipFrom": 5.9,
+      "rate": 0.94,
+      "asset": "v-px238432"
+    }
+  ],
+  "captions": {
+    "mode": "none"
+  },
+  "music": {
+    "status": "ready",
+    "preset": "channel-default",
+    "volume": 0.135,
+    "name": "Real Life",
+    "file": "audio/documentary/finnland/greenrocketaudio-real-life-612733.mp3",
+    "rights": "greenrocketaudio · Pixabay Content License",
+    "where": [
+      "https://pixabay.com/music/search/612733/"
+    ],
+    "brief": "Ruhige, lizenzfreie Dokumentationsmusik (Clean-Playlist, kein Content-ID)"
+  }
+}
