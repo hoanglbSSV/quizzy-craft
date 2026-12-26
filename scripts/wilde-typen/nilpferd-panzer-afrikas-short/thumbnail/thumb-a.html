@@ -1,0 +1,102 @@
+<!doctype html>
+<!-- Wilde Typen · Escobars Nilpferde in Kolumbien · thumbnail Shorts 1080×1920
+     Ảnh chính: Cận mặt hà mã trưởng thành nổi bật giữa mặt nước sáng rõ – Muhammad Mahdi Karim (CC BY-SA 4.0, 100% ảnh chụp thật)
+     Huy hiệu: Hà mã thật tại Hacienda Nápoles, Colombia – Alvaro Morales Ríos (CC BY-SA 4.0, 100% ảnh chụp thật)
+     Chụp: node tools/thumbnail.mjs scripts/wilde-typen/nilpferd-panzer-afrikas-short/thumbnail/thumb-a.html --size=1080x1920 -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Wilde Typen · Wie 4 Nilpferde plötzlich Kolumbien eroberten</title>
+  <link rel="stylesheet" href="../../graphics/short-cover.css">
+  <style>
+    body {
+      --line-one: 158px;
+      --line-two: 132px;
+      background: #07131e;
+    }
+    .photo {
+      top: 410px;
+      height: 1510px;
+      object-fit: cover;
+      object-position: 46% 48%;
+      transform: scale(1.04);
+      transform-origin: 48% 50%;
+      filter: brightness(1.06) contrast(1.16) saturate(1.22);
+    }
+    .shade {
+      background:
+        linear-gradient(180deg, #07131e 0%, #07131e 19%, rgba(7, 19, 30, .86) 27%, rgba(7, 19, 30, .18) 38%, transparent 48%, transparent 74%, rgba(5, 11, 18, .94) 100%),
+        radial-gradient(ellipse at 50% 54%, transparent 34%, rgba(5, 11, 18, .40) 100%);
+    }
+    .headline {
+      inset: 196px 24px auto;
+      line-height: 0.96;
+      letter-spacing: .015em;
+    }
+    .headline span {
+      -webkit-text-stroke: 18px #050a10;
+      text-shadow: 0 12px #050a10, 0 22px 44px rgba(0, 0, 0, .94);
+    }
+    .headline span + span {
+      margin-top: 20px;
+      color: #ffd600;
+      font-size: var(--line-two);
+    }
+    /* Badge đặt giữa-dưới (né hoàn toàn góc dưới phải icon Shorts!) */
+    .badge {
+      top: 1424px;
+      left: 52px;
+      max-width: 850px;
+      padding: 15px 38px 15px 15px;
+      gap: 24px;
+      background: rgba(6, 13, 22, .94);
+      border: 4px solid rgba(255, 214, 0, .72);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, .84);
+    }
+    .badge-ic {
+      position: relative;
+      width: 164px;
+      height: 164px;
+      border-radius: 50%;
+      border: 7px solid #ffd600;
+      background: url('../../../../images/documentary/nilpferd-panzer-afrikas/commons/hippo_colombia.jpg') 52% 45% / cover no-repeat;
+      flex: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .68);
+    }
+    .badge-ic::after {
+      content: '!';
+      position: absolute;
+      right: -10px;
+      bottom: -8px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: #e6221c;
+      border: 5px solid #060d16;
+      color: #ffffff;
+      font: 400 40px/50px Anton, Impact, sans-serif;
+      text-align: center;
+      box-sizing: border-box;
+    }
+    .badge-copy span:first-child {
+      font-size: 50px;
+      color: #ffffff;
+      letter-spacing: .03em;
+    }
+    .badge-copy span + span {
+      margin-top: 4px;
+      font-size: 82px;
+      color: #ffd600;
+    }
+  </style>
+</head>
+<body>
+  <img class="photo" src="../../../../images/documentary/nilpferd-panzer-afrikas/commons/hippo_yawn_kilby.jpg" alt="Ausgewachsenes Nilpferd mit geöffnetem Maul im grünen Flusswasser">
+  <div class="shade"></div>
+  <h1 class="headline"><span>4 NILPFERDE</span><span>AUSSER KONTROLLE!</span></h1>
+  <div class="badge">
+    <div class="badge-ic" aria-hidden="true"></div>
+    <div class="badge-copy"><span>KOLUMBIEN</span><span>4 → 160+ TIERE!</span></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "episodeId": "kaenguru",
+  "channelId": "wilde-typen",
+  "title": "5 Gründe, warum Kängurus reine Türsteher sind 🦘💪",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/kaenguru/audio",
+  "cueGaps": {
+    "c01": 0.20,
+    "c02": 0.20,
+    "c03": 0.22,
+    "c04": 0.22,
+    "c05": 0.44
+  },
+  "outroSeconds": 0.20,
+  "music": {
+    "file": "out/wilde-typen/kaenguru/audio/music.mp3",
+    "bpm": 120,
+    "volume": 0.19
+  },
+  "assets": {
+    "gym_buff":     { "file": "images/documentary/kaenguru/broll/gym_buff.mp4" },
+    "street_fight": { "file": "images/documentary/kaenguru/broll/street_fight.mp4" },
+    "tail_kick":    { "file": "images/documentary/kaenguru/broll/tail_kick.mp4" },
+    "water_close":  { "file": "images/documentary/kaenguru/broll/water_close.mp4" },
+    "water_dam":    { "file": "images/documentary/kaenguru/broll/water_dam.mp4" },
+    "jump_outback": { "file": "images/documentary/kaenguru/broll/jump_outback.mp4" },
+    "stare_4k":     { "file": "images/documentary/kaenguru/broll/stare_4k.mp4" }
+  }
+}

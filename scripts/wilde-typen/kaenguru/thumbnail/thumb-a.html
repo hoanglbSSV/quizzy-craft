@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- Wilde Typen · Das Känguru (5 Momente) · thumbnail Shorts 1080×1920
+     Ảnh chính: Ảnh chụp thật chuột túi đỏ đứng thẳng ưỡn ngực nhìn thẳng ống kính – Pixabay 7588753 (4640×6960 gốc dọc)
+     Chụp: node tools/thumbnail.mjs scripts/wilde-typen/kaenguru/thumbnail/thumb-a.html --size=1080x1920 -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Wilde Typen · 5 Gründe, warum Kängurus reine Türsteher sind</title>
+  <link rel="stylesheet" href="../../graphics/short-cover.css">
+  <style>
+    body {
+      --position: 50% 24%;
+      --line-one: 132px;
+      --line-two: 118px;
+      background: #141c12;
+    }
+    .photo {
+      top: 390px;
+      height: 1530px;
+      object-fit: cover;
+      object-position: 50% 10%;
+      transform: scale(1.06);
+      transform-origin: 50% 18%;
+      filter: brightness(1.06) contrast(1.16) saturate(1.22);
+    }
+    .shade {
+      background:
+        linear-gradient(180deg, #091008 0%, #091008 19%, rgba(9, 16, 8, .86) 25%, rgba(9, 16, 8, .18) 33%, transparent 42%, transparent 78%, rgba(7, 11, 6, .88) 100%),
+        radial-gradient(ellipse at 50% 56%, transparent 38%, rgba(8, 12, 7, .36) 100%);
+    }
+    .top-badge {
+      position: absolute;
+      top: 126px;
+      right: 48px;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 30px;
+      border-radius: 16px;
+      background: #ffd600;
+      border: 5px solid #091008;
+      color: #091008;
+      font: 400 54px/1 Anton, Impact, sans-serif;
+      letter-spacing: .04em;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, .72);
+      z-index: 5;
+    }
+    .headline {
+      inset: 238px 28px auto;
+      line-height: 0.98;
+      letter-spacing: .015em;
+      z-index: 4;
+    }
+    .headline span {
+      -webkit-text-stroke: 18px #070b06;
+      text-shadow: 0 12px #070b06, 0 22px 44px rgba(0, 0, 0, .92);
+    }
+    .headline span + span {
+      margin-top: 20px;
+      color: #ffd600;
+      font-size: var(--line-two);
+    }
+  </style>
+</head>
+<body>
+  <img class="photo" src="../../../../images/documentary/kaenguru/photos/thumb_stand_pb.jpg" alt="Muskulöses Rotes Riesenkänguru steht aufrecht und schaut in die Kamera">
+  <div class="shade"></div>
+  <div class="top-badge">5 FAKTEN</div>
+  <h1 class="headline"><span>SIEHT SÜSS AUS,</span><span>BOXT WIE EIN PROFI!</span></h1>
+</body>
+</html>

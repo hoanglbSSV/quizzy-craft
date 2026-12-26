@@ -1,0 +1,8 @@
+{
+  "voiceTempo": 1.09,
+  "music": {
+    "source": "audio/wilde-typen/honigdachs/backgroundmusicmaster-sneaky-mischief-382647.mp3",
+    "trimStart": 19.60,
+    "tempo": 1.02
+  }
+}

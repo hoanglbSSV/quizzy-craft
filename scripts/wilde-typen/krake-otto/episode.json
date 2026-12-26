@@ -1,0 +1,77 @@
+{
+  "episodeId": "krake-otto",
+  "channelId": "wilde-typen",
+  "title": "Unterschätz NIEMALS einen Kraken… 🐙⚡",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/krake-otto/audio",
+  "cueGaps": {
+    "c01": 0.16,
+    "c02": 0.18,
+    "c03": 0.16,
+    "c04": 0.22,
+    "c05": 0.22
+  },
+  "outroSeconds": 0.20,
+  "music": {
+    "file": "out/wilde-typen/krake-otto/audio/music.mp3",
+    "bpm": 120,
+    "volume": 0.20
+  },
+  "assets": {
+    "oct_eye": {
+      "file": "images/documentary/krake-otto/broll/oct_eye.mp4",
+      "credit": "Ericsfr · CC BY-SA 4.0"
+    },
+    "oct_tentacles": {
+      "file": "images/documentary/krake-otto/broll/oct_tentacles.mp4"
+    },
+    "aq_lit": {
+      "file": "images/documentary/krake-otto/broll/aq_lit.mp4"
+    },
+    "aq_dark": {
+      "file": "images/documentary/krake-otto/broll/aq_dark.mp4"
+    },
+    "oct_munich_dark": {
+      "file": "images/documentary/krake-otto/broll/oct_munich_dark.mp4",
+      "credit": "MartinThoma · CC0"
+    },
+    "uw_light": {
+      "file": "images/documentary/krake-otto/broll/uw_light.mp4"
+    },
+    "oct_munich_lit": {
+      "file": "images/documentary/krake-otto/broll/oct_munich_lit.mp4",
+      "credit": "MartinThoma · CC0"
+    },
+    "oct_climb_tank": {
+      "file": "images/documentary/krake-otto/broll/oct_climb_tank.mp4",
+      "credit": "Shuoli1999 · CC0"
+    },
+    "water_jet": {
+      "file": "images/documentary/krake-otto/broll/water_jet.mp4"
+    },
+    "bulb_hang": {
+      "file": "images/documentary/krake-otto/broll/bulb_hang.mp4"
+    },
+    "bulb_dark": {
+      "file": "images/documentary/krake-otto/broll/bulb_dark.mp4"
+    },
+    "oct_rest": {
+      "file": "images/documentary/krake-otto/broll/oct_rest.mp4"
+    },
+    "oct_puzzle": {
+      "file": "images/documentary/krake-otto/broll/oct_puzzle.mp4",
+      "credit": "Richter et al. · CC BY 4.0"
+    },
+    "oct_walk": {
+      "file": "images/documentary/krake-otto/broll/oct_walk.mp4"
+    },
+    "oct_swim_color": {
+      "file": "images/documentary/krake-otto/broll/oct_swim_color.mp4",
+      "credit": "Amada44 · CC BY-SA 3.0"
+    }
+  },
+  "shortsBeats": [
+    { "tag": "whoosh", "cue": "c03", "at": "@Krake", "db": -17 },
+    { "tag": "pop", "cue": "c06", "at": "@neun", "db": -17 }
+  ]
+}

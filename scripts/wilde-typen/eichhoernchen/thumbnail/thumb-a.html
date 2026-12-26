@@ -1,0 +1,84 @@
+<!doctype html>
+<!-- Wilde Typen · Das Eichhörnchen (Format A) · thumbnail Shorts 1080×1920
+     Ảnh chính: Cận cảnh sóc đỏ châu Âu (Sciurus vulgaris) ôm hạt liếc cảnh giác dưới nắng sáng (khung 4K Pixabay #161933, 100 % ảnh thật)
+     Huy hiệu: Sóc đỏ ngậm nguyên quả óc chó trên bãi cỏ xanh (khung 4K Pixabay #372551, 100 % ảnh thật)
+     Chụp: node tools/thumbnail.mjs scripts/wilde-typen/eichhoernchen/thumbnail/thumb-a.html --size=1080x1920 -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Wilde Typen · Das Eichhörnchen – Eiskalter Trickbetrug</title>
+  <link rel="stylesheet" href="../../graphics/short-cover.css">
+  <style>
+    body {
+      --line-one: 138px;
+      --line-two: 152px;
+      background: #140f08;
+    }
+    .photo {
+      top: 340px;
+      height: 1240px;
+      object-fit: cover;
+      object-position: 52% 24%;
+      transform: none;
+      filter: brightness(1.06) contrast(1.14) saturate(1.22);
+    }
+    .shade {
+      background:
+        linear-gradient(180deg, #100c07 0%, #100c07 19%, rgba(16, 12, 7, .92) 26%, rgba(16, 12, 7, .16) 38%, transparent 48%, transparent 72%, rgba(12, 9, 5, .92) 86%, #0c0905 100%),
+        radial-gradient(ellipse at 50% 52%, transparent 38%, rgba(10, 8, 5, .32) 100%);
+    }
+    .headline {
+      inset: 198px 24px auto;
+      line-height: 0.94;
+      letter-spacing: .01em;
+    }
+    .headline span {
+      -webkit-text-stroke: 18px #070809;
+      text-shadow: 0 12px #070809, 0 22px 44px rgba(0, 0, 0, .92);
+    }
+    .headline span + span {
+      margin-top: 16px;
+      color: #ffd600;
+      font-size: var(--line-two);
+    }
+    .badge {
+      top: 1430px;
+      left: 52px;
+      padding: 14px 36px 14px 14px;
+      gap: 22px;
+      background: rgba(14, 11, 8, .94);
+      border: 4px solid rgba(255, 214, 0, .74);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, .82);
+    }
+    .badge-ic {
+      position: relative;
+      width: 156px;
+      height: 156px;
+      border-radius: 50%;
+      border: 7px solid #ffd600;
+      background: url('../../../../images/documentary/eichhoernchen/photos/thumb_squirrel_walnut.jpg') 36% 52% / 165% no-repeat;
+      flex: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .64);
+    }
+    .badge-copy span:first-child {
+      font-size: 46px;
+      color: #ffffff;
+      letter-spacing: .04em;
+    }
+    .badge-copy span + span {
+      margin-top: 6px;
+      font-size: 74px;
+      color: #ffd600;
+    }
+  </style>
+</head>
+<body>
+  <img class="photo" src="../../../../images/documentary/eichhoernchen/photos/thumb_squirrel_main.jpg" alt="Europäisches Eichhörnchen hält eine Nuss und blickt wachsam um sich">
+  <div class="shade"></div>
+  <h1 class="headline"><span>EISKALTER</span><span>TRICKBETRUG?!</span></h1>
+  <div class="badge">
+    <div class="badge-ic" aria-hidden="true"></div>
+    <div class="badge-copy"><span>EICHHÖRNCHEN</span><span>BLUFF IM PARK</span></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "_note": "Cắt sạch khoảng lặng đầu/cuối mọi cue VO cho vòng lặp kín (Seamless Loop) và chỉnh nhịp nhạc nền Sneaky Mischief lên 122 BPM (vào phách ngay 0:00, bỏ 0.19s lặng đầu).",
+  "voice": {
+    "c01": { "end": 3.00, "cuts": [] },
+    "c02": { "end": 6.77, "cuts": [[0.00, 0.055], [2.42, 2.71]] },
+    "c03": { "end": 5.57, "cuts": [[0.00, 0.055], [0.95, 1.15]] },
+    "c04": { "end": 0.93, "cuts": [] },
+    "c05": { "end": 3.08, "cuts": [] },
+    "c06": { "end": 5.09, "cuts": [] }
+  },
+  "music": {
+    "source": "audio/wilde-typen/honigdachs/backgroundmusicmaster-sneaky-mischief-382647.mp3",
+    "sourceBpm": 117.5,
+    "targetBpm": 122
+  }
+}

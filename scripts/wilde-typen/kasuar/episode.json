@@ -1,0 +1,32 @@
+{
+  "episodeId": "kasuar",
+  "channelId": "wilde-typen",
+  "title": "Der gefährlichste Vogel der Welt ist ein… 🐦😳",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/kasuar/audio",
+  "cueGaps": {
+    "c01": 0.12,
+    "c02": 0.16,
+    "c03": 0.16,
+    "c04": 0.16
+  },
+  "outroSeconds": 0.60,
+  "music": {
+    "file": "out/wilde-typen/kasuar/audio/music.mp3",
+    "bpm": 118,
+    "volume": 0.19
+  },
+  "assets": {
+    "s01_rf_hook": { "file": "images/documentary/kasuar/broll/s01_rf_hook.mp4", "sourceKind": "video", "credit": "Emőke Dénes · CC BY-SA 4.0" },
+    "s02_rf_sprint": { "file": "images/documentary/kasuar/broll/s02_rf_sprint.mp4", "sourceKind": "video", "credit": "Chris Olszewski · CC BY-SA 4.0" },
+    "s03_rf_jump": { "file": "images/documentary/kasuar/broll/s03_rf_jump.mp4", "sourceKind": "video", "credit": null },
+    "s04_casque": { "file": "images/documentary/kasuar/broll/s04_casque_still.mp4", "sourceKind": "still-motion", "credit": "shankar s. · CC BY 2.0" },
+    "s05_rf_grollen": { "file": "images/documentary/kasuar/broll/s05_rf_grollen.mp4", "sourceKind": "video", "credit": "Mosista Pambudi · CC BY-SA 4.0" },
+    "s06_rf_dino": { "file": "images/documentary/kasuar/broll/s06_rf_dino.mp4", "sourceKind": "video", "credit": "Chris Olszewski · CC BY-SA 4.0" },
+    "s07_rf_leaves": { "file": "images/documentary/kasuar/broll/s07_rf_leaves.mp4", "sourceKind": "video", "credit": "Donald Hobern · CC BY 2.0" },
+    "s08_green_eggs": { "file": "images/documentary/kasuar/broll/s08_green_eggs_still.mp4", "sourceKind": "still-motion", "credit": "Arjan Haverkamp · CC BY 2.0" },
+    "s09_rf_chick": { "file": "images/documentary/kasuar/broll/s09_rf_chick.mp4", "sourceKind": "video", "credit": "Robert J Tidey · CC BY-SA 3.0" },
+    "s10_rf_finale": { "file": "images/documentary/kasuar/broll/s10_rf_finale.mp4", "sourceKind": "video", "credit": "Arjan Haverkamp · CC BY 2.0" }
+  },
+  "shortsBeats": []
+}

@@ -1,0 +1,15 @@
+{
+  "_note": "Cắt gọn khoảng lặng đuôi thừa 5 cue VO Joerg; đẩy nhẹ c01 1.06x để khóa Hook s01 <= 3.49s (0 WARN) giữ nhịp mở đầu sắc bén.",
+  "voice": {
+    "c01": { "end": 3.32, "tempo": 1.06 },
+    "c02": { "end": 4.70 },
+    "c03": { "end": 6.24 },
+    "c04": { "end": 4.30 },
+    "c05": { "end": 6.32 }
+  },
+  "music": {
+    "source": "audio/wilde-typen/honigdachs/backgroundmusicmaster-sneaky-mischief-382647.mp3",
+    "trimStart": 0.19,
+    "tempo": 1.03
+  }
+}

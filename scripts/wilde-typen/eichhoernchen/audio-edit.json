@@ -1,0 +1,15 @@
+{
+  "_note": "Cắt gọn khoảng lặng đuôi thừa trên 5 cue VO Joerg (tốc độ 1.00x tự nhiên) để khóa Hook s01 <= 3.45s và tổng thời lượng ~25.9s Format A.",
+  "voice": {
+    "c01": { "end": 2.98 },
+    "c02": { "end": 5.82 },
+    "c03": { "end": 5.00 },
+    "c04": { "end": 3.88 },
+    "c05": { "end": 6.74 }
+  },
+  "music": {
+    "source": "audio/wilde-typen/honigdachs/backgroundmusicmaster-sneaky-mischief-382647.mp3",
+    "trimStart": 0.19,
+    "tempo": 1.02
+  }
+}

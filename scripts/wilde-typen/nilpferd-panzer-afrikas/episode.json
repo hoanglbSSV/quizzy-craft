@@ -1,0 +1,21 @@
+{
+  "episodeId": "nilpferd-panzer-afrikas",
+  "channelId": "wilde-typen",
+  "format": "long-form-16x9",
+  "fps": 30,
+  "title": "Warum selbst Löwen und Krokodile vor dem Nilpferd fliehen",
+  "language": "de-DE",
+  "voice": "scripts/wilde-typen/nilpferd-panzer-afrikas/voice.json",
+  "builder": "scripts/wilde-typen/nilpferd-panzer-afrikas/build.mjs",
+  "graphics": "scripts/wilde-typen/nilpferd-panzer-afrikas/graphics/hippo-gfx.js",
+  "music": {
+    "source": "",
+    "prepared": "out/wilde-typen/nilpferd-panzer-afrikas/audio/music.mp3",
+    "volume": 0.21
+  },
+  "thumbnails": [
+    "scripts/wilde-typen/nilpferd-panzer-afrikas/thumbnail/thumb-a.png",
+    "scripts/wilde-typen/nilpferd-panzer-afrikas/thumbnail/thumb-b.png"
+  ],
+  "srt": "out/wilde-typen/nilpferd-panzer-afrikas/nilpferd-panzer-afrikas.de.srt"
+}

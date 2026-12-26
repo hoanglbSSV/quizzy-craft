@@ -1,0 +1,59 @@
+{
+  "episodeId": "nilpferd-panzer-afrikas-short",
+  "channelId": "wilde-typen",
+  "title": "Wie 4 Nilpferde plötzlich Kolumbien eroberten 🦛🌎",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/nilpferd-panzer-afrikas-short/audio",
+  "cueGaps": {
+    "c01": 0.14,
+    "c02": 0.16,
+    "c03": 0.18,
+    "c04": 0.18,
+    "c05": 0.36
+  },
+  "outroSeconds": 0.60,
+  "music": {
+    "file": "out/wilde-typen/nilpferd-panzer-afrikas-short/audio/music.mp3",
+    "bpm": 120,
+    "volume": 0.19
+  },
+  "assets": {
+    "s01_hook_bright": {
+      "file": "images/documentary/nilpferd-panzer-afrikas-short/broll/s01_hook_bright.mp4",
+      "credit": null
+    },
+    "s02_colombia_river": {
+      "file": "images/documentary/nilpferd-panzer-afrikas-short/broll/s02_colombia_river.mp4",
+      "credit": null
+    },
+    "s03_map_bg": {
+      "file": "images/documentary/nilpferd-panzer-afrikas-short/broll/s03_map_bg.mp4",
+      "credit": null
+    },
+    "s04_hacienda": {
+      "file": "images/documentary/nilpferd-panzer-afrikas-short/broll/s04_hacienda.mp4",
+      "credit": "Arrasaris · CC BY-SA 4.0"
+    },
+    "s05_heavy_walk": {
+      "file": "images/documentary/nilpferd-panzer-afrikas-short/broll/s05_heavy_walk.mp4",
+      "credit": null
+    },
+    "s06_no_enemy": {
+      "file": "images/documentary/nilpferd-panzer-afrikas-short/broll/s06_no_enemy.mp4",
+      "credit": null
+    },
+    "s07_no_drought": {
+      "file": "images/documentary/nilpferd-panzer-afrikas-short/broll/s07_no_drought.mp4",
+      "credit": null
+    },
+    "s08_paradise": {
+      "file": "images/documentary/nilpferd-panzer-afrikas-short/broll/s08_paradise.mp4",
+      "credit": null
+    },
+    "s09_finale_splash": {
+      "file": "images/documentary/nilpferd-panzer-afrikas-short/broll/s09_finale_splash.mp4",
+      "credit": null
+    }
+  },
+  "shortsBeats": []
+}

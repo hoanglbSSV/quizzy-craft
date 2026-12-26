@@ -1,0 +1,34 @@
+{
+  "crow_scream": {
+    "file": "images/documentary/kraehe-maske/photos/crow_scream.jpg",
+    "credit": "christels",
+    "license": "Pixabay Content License",
+    "page": "https://pixabay.com/photos/raven-bird-beak-black-bird-5666095/",
+    "width": 4264,
+    "height": 3046
+  },
+  "crow_dive": {
+    "file": "images/documentary/kraehe-maske/photos/crow_dive.jpg",
+    "credit": "TheOtherKev",
+    "license": "Pixabay Content License",
+    "page": "https://pixabay.com/photos/crow-corvid-flying-crow-black-bird-7884476/",
+    "width": 3140,
+    "height": 2362
+  },
+  "crow_eye": {
+    "file": "images/documentary/kraehe-maske/photos/crow_eye.jpg",
+    "credit": "Alexas_Fotos",
+    "license": "Pixabay Content License",
+    "page": "https://pixabay.com/photos/crow-raven-bird-black-nature-beak-3347677/",
+    "width": 5378,
+    "height": 3370
+  },
+  "crow_swoop": {
+    "file": "images/documentary/kraehe-maske/photos/crow_swoop.jpg",
+    "credit": "alicepaipai",
+    "license": "Pixabay Content License",
+    "page": "https://pixabay.com/photos/crow-fly-winter-animal-birds-3452762/",
+    "width": 5872,
+    "height": 3303
+  }
+}

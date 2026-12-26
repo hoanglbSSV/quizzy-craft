@@ -1,0 +1,84 @@
+<!doctype html>
+<!-- Wilde Typen · Der Pinguin (Format C) · thumbnail Shorts 1080×1920
+     Ảnh chính: Chim cánh cụt Hoàng đế đứng thẳng mặc "Frack" trên nền tuyết sáng (khung 4K từ video thật Blagoj Klincharski · CC BY 3.0)
+     Huy hiệu: Chim cánh cụt Hoàng đế nằm sấp trượt bụng trên tuyết (khung 4K từ video thật Blagoj Klincharski · CC BY 3.0)
+     Chụp: node tools/thumbnail.mjs scripts/wilde-typen/pinguin/thumbnail/thumb-a.html --size=1080x1920 -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Wilde Typen · Die stolzesten Vögel der Welt… und der Pinguin</title>
+  <link rel="stylesheet" href="../../graphics/short-cover.css">
+  <style>
+    body {
+      --line-one: 146px;
+      --line-two: 188px;
+      background: #0b131c;
+    }
+    .photo {
+      top: 340px;
+      height: 1240px;
+      object-fit: cover;
+      object-position: 61% 30%;
+      transform: none;
+      filter: brightness(1.03) contrast(1.12) saturate(1.18);
+    }
+    .shade {
+      background:
+        linear-gradient(180deg, #081018 0%, #081018 19%, rgba(8, 16, 24, .90) 25%, rgba(8, 16, 24, .18) 36%, transparent 45%, transparent 72%, rgba(7, 13, 20, .90) 86%, #070d14 100%),
+        radial-gradient(ellipse at 54% 54%, transparent 38%, rgba(6, 12, 18, .30) 100%);
+    }
+    .headline {
+      inset: 198px 28px auto;
+      line-height: 0.94;
+      letter-spacing: .015em;
+    }
+    .headline span {
+      -webkit-text-stroke: 18px #070809;
+      text-shadow: 0 12px #070809, 0 22px 44px rgba(0, 0, 0, .92);
+    }
+    .headline span + span {
+      margin-top: 16px;
+      color: #ffd600;
+      font-size: var(--line-two);
+    }
+    .badge {
+      top: 1430px;
+      left: 52px;
+      padding: 14px 34px 14px 14px;
+      gap: 22px;
+      background: rgba(10, 15, 22, .94);
+      border: 4px solid rgba(255, 214, 0, .74);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, .82);
+    }
+    .badge-ic {
+      position: relative;
+      width: 156px;
+      height: 156px;
+      border-radius: 50%;
+      border: 7px solid #ffd600;
+      background: url('../../../../images/documentary/pinguin/photos/thumb_emperor_slide.jpg') 40% 62% / 170% no-repeat;
+      flex: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .64);
+    }
+    .badge-copy span:first-child {
+      font-size: 46px;
+      color: #ffffff;
+      letter-spacing: .04em;
+    }
+    .badge-copy span + span {
+      margin-top: 6px;
+      font-size: 74px;
+      color: #ffd600;
+    }
+  </style>
+</head>
+<body>
+  <img class="photo" src="../../../../images/documentary/pinguin/photos/thumb_emperor_frack.jpg" alt="Kaiserpinguin steht im Frack auf hellem Schnee in der Antarktis">
+  <div class="shade"></div>
+  <h1 class="headline"><span>VOGEL DES</span><span>JAHRES?!</span></h1>
+  <div class="badge">
+    <div class="badge-ic" aria-hidden="true"></div>
+    <div class="badge-copy"><span>PINGUIN</span><span>0 FLUGSTUNDEN</span></div>
+  </div>
+</body>
+</html>

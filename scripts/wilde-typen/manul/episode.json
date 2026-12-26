@@ -1,0 +1,27 @@
+{
+  "episodeId": "manul",
+  "channelId": "wilde-typen",
+  "title": "Die gefährlichsten Raubkatzen… und der Manul 😾",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/manul/audio",
+  "cueGaps": {
+    "c01": 0.12,
+    "c02": 0.30,
+    "c03": 0.16,
+    "c04": 0.20
+  },
+  "outroSeconds": 0.26,
+  "music": {
+    "file": "out/wilde-typen/manul/audio/music.mp3",
+    "bpm": 120,
+    "volume": 0.22
+  },
+  "assets": {
+    "tiger_walk":       { "file": "images/documentary/manul/broll/tiger_walk.mp4" },
+    "snow_leopard":     { "file": "images/documentary/manul/broll/snow_leopard.mp4" },
+    "manul_stare":      { "file": "images/documentary/manul/broll/manul_stare.mp4" },
+    "manul_round":      { "file": "images/documentary/manul/broll/manul_round.mp4" },
+    "manul_paws_cu":    { "file": "images/documentary/manul/broll/manul_paws_cu.mp4" },
+    "manul_tail_stare": { "file": "images/documentary/manul/broll/manul_tail_stare.mp4" }
+  }
+}

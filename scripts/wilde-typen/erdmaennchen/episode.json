@@ -1,0 +1,41 @@
+{
+  "episodeId": "erdmaennchen",
+  "channelId": "wilde-typen",
+  "title": "So süß – und trotzdem Afrikas strengste Truppe 😳",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/erdmaennchen/audio",
+  "voiceStart": 0.27,
+  "cueGaps": {
+    "c01": 0.06,
+    "c02": 0.16,
+    "c03": 0.16,
+    "c04": 0.18
+  },
+  "outroSeconds": 0.62,
+  "music": {
+    "file": "out/wilde-typen/erdmaennchen/audio/music.mp3",
+    "bpm": 120,
+    "volume": 0.20,
+    "inAt": 0.28,
+    "fadeIn": 0.18,
+    "fadeOut": 0.45,
+    "silenceEnd": 0.05
+  },
+  "comedyDips": [
+    { "triggerWord": "c05:@Und", "dur": 0.35, "floor": 0.25 }
+  ],
+  "assets": {
+    "s01_hook_trupp":       { "file": "images/documentary/erdmaennchen/broll/s01_hook_trupp.mp4" },
+    "s02_spaeher_wache":    { "file": "images/documentary/erdmaennchen/broll/s02_spaeher_wache.mp4" },
+    "s03_warnruf":          { "file": "images/documentary/erdmaennchen/broll/s03_warnruf.mp4" },
+    "s04_sand_hunt":        { "file": "images/documentary/erdmaennchen/broll/s04_sand_hunt.mp4" },
+    "s05_nachwuchs_burrow": { "file": "images/documentary/erdmaennchen/broll/s05_nachwuchs_burrow.mp4" },
+    "s05b_beute_eat":       { "file": "images/documentary/erdmaennchen/broll/s05b_beute_eat.mp4" },
+    "s06_alpha_paar":       { "file": "images/documentary/erdmaennchen/broll/s06_alpha_paar.mp4" },
+    "s07_clan_fight":       { "file": "images/documentary/erdmaennchen/broll/s07_clan_fight.mp4" },
+    "s08_knopfaugen":       { "file": "images/documentary/erdmaennchen/broll/s08_knopfaugen.mp4" },
+    "s09_sonnenbad":        { "file": "images/documentary/erdmaennchen/broll/s09_sonnenbad.mp4" },
+    "s10a_mafia_guard":     { "file": "images/documentary/erdmaennchen/broll/s10a_mafia_guard.mp4" },
+    "s10_wuesten_mafia":    { "file": "images/documentary/erdmaennchen/broll/s10_wuesten_mafia.mp4" }
+  }
+}

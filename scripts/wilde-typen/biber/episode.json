@@ -1,0 +1,33 @@
+{
+  "episodeId": "biber",
+  "channelId": "wilde-typen",
+  "title": "Dieses Geräusch macht jeden Biber wahnsinnig 🦫🔊",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/biber/audio",
+  "cueGaps": {
+    "c01": 0.12,
+    "c02": 0.16,
+    "c03": 0.16,
+    "c04": 0.16
+  },
+  "outroSeconds": 0.60,
+  "music": {
+    "file": "out/wilde-typen/biber/audio/music.mp3",
+    "bpm": 116,
+    "volume": 0.19
+  },
+  "assets": {
+    "s01_hook_beaver": { "file": "images/documentary/biber/broll/s01_hook_beaver.mp4", "sourceKind": "video", "credit": null },
+    "s02_gnawed_tree": { "file": "images/documentary/biber/broll/s02_gnawed_tree.mp4", "sourceKind": "video", "credit": null },
+    "s03_dam_live": { "file": "images/documentary/biber/broll/s03_dam_live.mp4", "sourceKind": "video", "credit": null },
+    "s04_reflex_alert": { "file": "images/documentary/biber/broll/s04_reflex_alert.mp4", "sourceKind": "video", "credit": null },
+    "s05_speaker_ground": { "file": "images/documentary/biber/broll/s05_speaker_ground.mp4", "sourceKind": "video", "credit": null },
+    "s06_drag_branch": { "file": "images/documentary/biber/broll/s06_drag_branch.mp4", "sourceKind": "video", "credit": null },
+    "s07_mud_build": { "file": "images/documentary/biber/broll/s07_mud_build.mp4", "sourceKind": "video", "credit": "Volker Rösener · CC BY-SA 4.0" },
+    "s08_dry_plain": { "file": "images/documentary/biber/broll/s08_dry_plain.mp4", "sourceKind": "video", "credit": null },
+    "s09_dry_grass": { "file": "images/documentary/biber/broll/s09_dry_grass.mp4", "sourceKind": "video", "credit": null },
+    "s10_beaver_closeup": { "file": "images/documentary/biber/broll/s09_serious_face.mp4", "sourceKind": "video", "credit": null },
+    "s11_calm_swim_clean": { "file": "images/documentary/biber/broll/s11_calm_swim_clean.mp4", "sourceKind": "video", "credit": "Rudo · CC BY 3.0" }
+  },
+  "shortsBeats": []
+}

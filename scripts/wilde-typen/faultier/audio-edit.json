@@ -1,0 +1,15 @@
+{
+  "_note": "Cắt gọn khoảng lặng đuôi thừa trên 5 cue VO Joerg (giữ tốc độ tự nhiên 1.00x, giữ nguyên nhịp nghỉ tự nhiên 0.60s trước 'Trotzdem' trong c05 cho COMEDY_DROP) để khóa Hook <= 3.18s và tổng thời lượng ~23.2s.",
+  "voice": {
+    "c01": { "end": 2.78 },
+    "c02": { "end": 3.96 },
+    "c03": { "end": 4.16 },
+    "c04": { "end": 5.28 },
+    "c05": { "end": 5.52 }
+  },
+  "music": {
+    "source": "audio/wilde-typen/honigdachs/backgroundmusicmaster-sneaky-mischief-382647.mp3",
+    "trimStart": 0.19,
+    "tempo": 1.02
+  }
+}

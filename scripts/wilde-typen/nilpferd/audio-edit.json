@@ -1,0 +1,16 @@
+{
+  "_note": "Cắt sạch lặng thừa đầu/cuối và rút khoảng nghỉ dài giữa câu cho nhịp Shorts 27-29s (Seamless Loop), đẩy nhẹ tempo VO 1.10x (WSOLA giữ nguyên cao độ) và chỉnh nhịp nhạc Pixabay Sneaky Mischief lên 122 BPM.",
+  "voiceTempo": 1.10,
+  "voice": {
+    "c01": { "end": 6.66, "cuts": [[2.20, 2.46], [3.14, 3.64]] },
+    "c02": { "end": 7.50, "cuts": [[3.25, 3.63]] },
+    "c03": { "end": 6.47, "cuts": [[2.46, 2.69]] },
+    "c04": { "end": 5.96, "cuts": [[2.30, 2.46], [4.01, 4.21]] },
+    "c05": { "end": 6.62, "cuts": [[2.89, 3.17]] }
+  },
+  "music": {
+    "source": "audio/wilde-typen/honigdachs/backgroundmusicmaster-sneaky-mischief-382647.mp3",
+    "sourceBpm": 117.5,
+    "targetBpm": 122
+  }
+}

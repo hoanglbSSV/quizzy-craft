@@ -1,0 +1,70 @@
+{
+  "episodeId": "orca-port-starboard",
+  "channelId": "wilde-typen",
+  "title": "Selbst Weiße Haie fliehen vor diesen zwei Orcas 🐋",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/orca-port-starboard/audio",
+  "cueGaps": {
+    "c01": 0.16,
+    "c02": 0.18,
+    "c03": 0.18,
+    "c04": 0.22
+  },
+  "outroSeconds": 0.30,
+  "music": {
+    "file": "out/wilde-typen/orca-port-starboard/audio/music.mp3",
+    "bpm": 110,
+    "volume": 0.19
+  },
+  "assets": {
+    "gw_turn_full": {
+      "file": "images/documentary/orca-port-starboard/broll/gw_turn_full.mp4",
+      "credit": "Michael Pritchett · CC BY 3.0"
+    },
+    "orca_fins_full": {
+      "file": "images/documentary/orca-port-starboard/broll/orca_fins_full.mp4",
+      "credit": "Fair Projects · CC BY 3.0"
+    },
+    "orca_patrol_full": {
+      "file": "images/documentary/orca-port-starboard/broll/orca_patrol_full.mp4",
+      "credit": "Fair Projects · CC BY 3.0"
+    },
+    "orca_pod_full": {
+      "file": "images/documentary/orca-port-starboard/broll/orca_pod_full.mp4",
+      "credit": "Fair Projects · CC BY 3.0 · Foto: White Shark Ocean (CC BY-SA 4.0)"
+    },
+    "mossel_hunt_aerial": {
+      "file": "images/documentary/orca-port-starboard/broll/mossel_hunt_aerial.mp4",
+      "credit": "Towner et al. (2022) Ecology · Figshare"
+    },
+    "gw_closeup_full": {
+      "file": "images/documentary/orca-port-starboard/broll/gw_closeup_full.mp4",
+      "credit": "Gremly Media · CC BY 3.0"
+    },
+    "mossel_swirl_live": {
+      "file": "images/documentary/orca-port-starboard/broll/mossel_swirl_live.mp4",
+      "credit": "Towner et al. (2022) Ecology · Figshare"
+    },
+    "orca_power_pexels": {
+      "file": "images/documentary/orca-port-starboard/broll/orca_power_pexels.mp4",
+      "credit": "Zlatin Georgiev · Pexels"
+    },
+    "orca_solo_live": {
+      "file": "images/documentary/orca-port-starboard/broll/orca_solo_live.mp4",
+      "credit": "Fair Projects · CC BY 3.0"
+    },
+    "gw_ocean_full": {
+      "file": "images/documentary/orca-port-starboard/broll/gw_ocean_full.mp4",
+      "credit": "Gremly Media · CC BY 3.0"
+    },
+    "orca_surge_clear": {
+      "file": "images/documentary/orca-port-starboard/broll/orca_surge_clear.mp4",
+      "credit": "Fair Projects · CC BY 3.0"
+    },
+    "orca_finale_pexels": {
+      "file": "images/documentary/orca-port-starboard/broll/orca_finale_pexels.mp4",
+      "credit": "Zlatin Georgiev · Pexels"
+    }
+  },
+  "shortsBeats": []
+}

@@ -1,0 +1,97 @@
+<!doctype html>
+<!-- Wilde Typen · Die Krähe (17 Jahre Rache) · thumbnail Shorts 1080×1920
+     Ảnh chính: Cận mặt quạ đen há mỏ kêu – christels (Pixabay 5666095, ảnh chụp thật)
+     Huy hiệu: Quạ đen xòe cánh lao xuống – TheOtherKev (Pixabay 7884476, ảnh chụp thật)
+     Chụp: node tools/thumbnail.mjs scripts/wilde-typen/kraehe-maske/thumbnail/thumb-a.html --size=1080x1920 -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Wilde Typen · Leg dich NIEMALS mit einer Krähe an…</title>
+  <link rel="stylesheet" href="../../graphics/short-cover.css">
+  <style>
+    body {
+      --position: 65% 42%;
+      --line-one: 154px;
+      --line-two: 166px;
+      background: #142211;
+    }
+    .photo {
+      transform: translateY(250px) scale(1.12);
+      transform-origin: 66% 42%;
+      filter: brightness(1.06) contrast(1.14) saturate(1.22);
+    }
+    .shade {
+      background:
+        linear-gradient(180deg, #0b1109 0%, #0b1109 16%, rgba(11, 17, 9, .86) 24%, rgba(11, 17, 9, .34) 36%, transparent 48%, transparent 74%, rgba(8, 11, 7, .90) 100%),
+        radial-gradient(ellipse at 52% 54%, transparent 32%, rgba(8, 12, 7, .42) 100%);
+    }
+    .headline {
+      inset: 224px 26px auto;
+      line-height: 0.96;
+      letter-spacing: .02em;
+    }
+    .headline span {
+      -webkit-text-stroke: 18px #070907;
+      text-shadow: 0 12px #070907, 0 22px 44px rgba(0, 0, 0, .92);
+    }
+    .headline span + span {
+      margin-top: 26px;
+      color: #ffd600;
+      font-size: var(--line-two);
+    }
+    .badge {
+      top: 1420px;
+      left: 52px;
+      padding: 15px 38px 15px 15px;
+      gap: 24px;
+      background: rgba(12, 13, 10, .94);
+      border: 4px solid rgba(255, 214, 0, .55);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, .78);
+    }
+    .badge-ic {
+      position: relative;
+      width: 166px;
+      height: 166px;
+      border-radius: 50%;
+      border: 7px solid #ffd600;
+      background: url('../../../../images/documentary/kraehe-maske/photos/crow_dive.jpg') 54% 48% / cover no-repeat;
+      flex: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .6);
+    }
+    .badge-ic::after {
+      content: '!';
+      position: absolute;
+      right: -10px;
+      bottom: -8px;
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: #e6221c;
+      border: 5px solid #0c0d0a;
+      color: #fff;
+      font: 400 42px/52px Anton, Impact, sans-serif;
+      text-align: center;
+      box-sizing: border-box;
+    }
+    .badge-copy span:first-child {
+      font-size: 56px;
+      color: #ffffff;
+      letter-spacing: .02em;
+    }
+    .badge-copy span + span {
+      margin-top: 4px;
+      font-size: 86px;
+      color: #ffd600;
+    }
+  </style>
+</head>
+<body>
+  <img class="photo" src="../../../../images/documentary/kraehe-maske/photos/crow_scream.jpg" alt="Krähe schreit nah in die Kamera">
+  <div class="shade"></div>
+  <h1 class="headline"><span>NIEMALS</span><span>VERÄRGERN!</span></h1>
+  <div class="badge">
+    <div class="badge-ic" aria-hidden="true"></div>
+    <div class="badge-copy"><span>17 JAHRE</span><span>RACHE!</span></div>
+  </div>
+</body>
+</html>

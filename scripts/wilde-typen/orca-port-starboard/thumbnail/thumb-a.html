@@ -1,0 +1,101 @@
+<!doctype html>
+<!-- Wilde Typen · Orcas vs. Weißer Hai (Port & Starboard) · thumbnail Shorts 1080×1920
+     Ảnh chính: 2 Orca hoang dã phóng khỏi mặt nước – NOAA Photo Library (Public Domain, 100% ảnh chụp thật)
+     Huy hiệu: Cận cảnh hàm cá mập trắng ngoài khơi Dyer Island, Gansbaai – Olga Ernst (CC BY-SA 4.0, 100% ảnh chụp thật)
+     Chụp: node tools/thumbnail.mjs scripts/wilde-typen/orca-port-starboard/thumbnail/thumb-a.html --size=1080x1920 -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Wilde Typen · Selbst Weiße Haie fliehen vor diesen zwei Orcas</title>
+  <link rel="stylesheet" href="../../graphics/short-cover.css">
+  <style>
+    body {
+      --line-one: 162px;
+      --line-two: 184px;
+      background: #040a12;
+    }
+    .photo {
+      top: 470px;
+      height: 1450px;
+      object-fit: cover;
+      object-position: 36% 38%;
+      transform: scale(1.06);
+      transform-origin: 36% 40%;
+      filter: brightness(1.08) contrast(1.18) saturate(1.22);
+    }
+    .shade {
+      background:
+        linear-gradient(180deg, #040a12 0%, #040a12 22%, rgba(4, 10, 18, .86) 29%, rgba(4, 10, 18, .18) 38%, transparent 46%, transparent 74%, rgba(3, 8, 15, .94) 100%),
+        radial-gradient(ellipse at 50% 52%, transparent 34%, rgba(3, 8, 15, .44) 100%);
+    }
+    .headline {
+      inset: 204px 28px auto;
+      line-height: 0.94;
+      letter-spacing: .02em;
+    }
+    .headline span {
+      -webkit-text-stroke: 18px #040a12;
+      text-shadow: 0 12px #040a12, 0 22px 44px rgba(0, 0, 0, .94);
+    }
+    .headline span + span {
+      margin-top: 22px;
+      color: #ffd600;
+      font-size: var(--line-two);
+    }
+    .badge {
+      top: 1422px;
+      left: 48px;
+      max-width: 840px;
+      padding: 15px 38px 15px 15px;
+      gap: 24px;
+      background: rgba(5, 11, 20, .94);
+      border: 4px solid rgba(255, 214, 0, .68);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, .84);
+    }
+    .badge-ic {
+      position: relative;
+      width: 168px;
+      height: 168px;
+      border-radius: 50%;
+      border: 7px solid #ffd600;
+      background: url('../../../../images/documentary/orca-port-starboard/photos/gw_dyer.jpg') 48% 55% / 138% no-repeat;
+      flex: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .68);
+    }
+    .badge-ic::after {
+      content: '!';
+      position: absolute;
+      right: -10px;
+      bottom: -8px;
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: #e6221c;
+      border: 5px solid #050b14;
+      color: #ffffff;
+      font: 400 42px/52px Anton, Impact, sans-serif;
+      text-align: center;
+      box-sizing: border-box;
+    }
+    .badge-copy span:first-child {
+      font-size: 52px;
+      color: #ffffff;
+      letter-spacing: .025em;
+    }
+    .badge-copy span + span {
+      margin-top: 4px;
+      font-size: 82px;
+      color: #ffd600;
+    }
+  </style>
+</head>
+<body>
+  <img class="photo" src="../../../../images/documentary/orca-port-starboard/photos/orca_jump_noaa.jpg" alt="Zwei wilde Orcas springen aus dem Meer">
+  <div class="shade"></div>
+  <h1 class="headline"><span>SELBST HAIE</span><span>FLIEHEN!</span></h1>
+  <div class="badge">
+    <div class="badge-ic" aria-hidden="true"></div>
+    <div class="badge-copy"><span>WEISSER HAI?</span><span>CHANCENLOS!</span></div>
+  </div>
+</body>
+</html>

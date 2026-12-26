@@ -1,0 +1,29 @@
+{
+  "_note": "Cấu hình VO riêng cho Short Orcas vs. Weißer Hai (Port & Starboard) theo kịch bản V2: bắt buộc eleven_multilingual_v2, stability 0.36, similarity_boost 0.78, style 0.20, nhịp tự nhiên không ép tốc độ.",
+  "name": "Joerg – Expressive German Narrator",
+  "voiceId": "4LGl9vcIlBA26XGSPOpo",
+  "modelId": "eleven_multilingual_v2",
+  "languageCode": "de",
+  "voiceSettings": {
+    "stability": 0.36,
+    "similarity_boost": 0.78,
+    "style": 0.20,
+    "use_speaker_boost": true,
+    "speed": 1.02
+  },
+  "loudness": -16,
+  "fallback": {
+    "name": "George – Warm, Captivating Storyteller (premade fallback)",
+    "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+    "modelId": "eleven_multilingual_v2",
+    "languageCode": "de",
+    "voiceSettings": {
+      "stability": 0.36,
+      "similarity_boost": 0.78,
+      "style": 0.20,
+      "use_speaker_boost": true,
+      "speed": 1.02
+    },
+    "loudness": -16
+  }
+}

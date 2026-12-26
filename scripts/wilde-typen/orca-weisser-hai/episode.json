@@ -1,0 +1,21 @@
+{
+  "episodeId": "orca-weisser-hai",
+  "channelId": "wilde-typen",
+  "format": "long-form-16x9",
+  "fps": 30,
+  "title": "Warum selbst Weiße Haie vor diesen zwei Orcas fliehen",
+  "language": "de-DE",
+  "voice": "scripts/wilde-typen/orca-weisser-hai/voice.json",
+  "builder": "scripts/wilde-typen/orca-weisser-hai/build.mjs",
+  "graphics": "scripts/wilde-typen/orca-weisser-hai/graphics/orca-gfx.js",
+  "music": {
+    "source": "audio/wilde-typen/schuhschnabel/ovrsoull-investigative-pulse-454726.mp3",
+    "prepared": "out/wilde-typen/orca-weisser-hai/audio/music.mp3",
+    "volume": 0.22
+  },
+  "thumbnails": [
+    "scripts/wilde-typen/orca-weisser-hai/thumbnail/thumb-a.png",
+    "scripts/wilde-typen/orca-weisser-hai/thumbnail/thumb-b.png"
+  ],
+  "srt": "out/wilde-typen/orca-weisser-hai/orca-weisser-hai.de.srt"
+}

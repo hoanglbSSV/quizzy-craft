@@ -1,0 +1,84 @@
+<!doctype html>
+<!-- Wilde Typen · Das Faultier (Format B) · thumbnail Shorts 1080×1920
+     Ảnh chính: Cận mặt lười ba ngón ngoài tự nhiên mỉm cười nhìn camera dưới nắng rừng mưa (assets/human_cleared/sloth 1.mp4, 100 % ảnh quay thật, 0 % AI)
+     Huy hiệu: Lười ba ngón đang bơi sủi bọt trên sông (northways · Openverse/Flickr CC BY 2.0, 100 % ảnh chụp thật)
+     Chụp: node tools/thumbnail.mjs scripts/wilde-typen/faultier/thumbnail/thumb-a.html --size=1080x1920 -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Wilde Typen · Das Faultier – 30 Tage pro Blatt & 40 Min. Luft</title>
+  <link rel="stylesheet" href="../../graphics/short-cover.css">
+  <style>
+    body {
+      --line-one: 152px;
+      --line-two: 172px;
+      background: #09130b;
+    }
+    .photo {
+      top: 340px;
+      height: 1240px;
+      object-fit: cover;
+      object-position: 42% 48%;
+      transform: none;
+      filter: brightness(1.08) contrast(1.14) saturate(1.22);
+    }
+    .shade {
+      background:
+        linear-gradient(180deg, #071009 0%, #071009 19%, rgba(7, 16, 9, .92) 26%, rgba(7, 16, 9, .18) 38%, transparent 48%, transparent 72%, rgba(6, 12, 7, .92) 86%, #060c07 100%),
+        radial-gradient(ellipse at 48% 52%, transparent 38%, rgba(5, 11, 6, .34) 100%);
+    }
+    .headline {
+      inset: 198px 28px auto;
+      line-height: 0.94;
+      letter-spacing: .015em;
+    }
+    .headline span {
+      -webkit-text-stroke: 18px #070809;
+      text-shadow: 0 12px #070809, 0 22px 44px rgba(0, 0, 0, .92);
+    }
+    .headline span + span {
+      margin-top: 16px;
+      color: #ffd600;
+      font-size: var(--line-two);
+    }
+    .badge {
+      top: 1430px;
+      left: 52px;
+      padding: 14px 36px 14px 14px;
+      gap: 22px;
+      background: rgba(9, 15, 11, .94);
+      border: 4px solid rgba(255, 214, 0, .74);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, .82);
+    }
+    .badge-ic {
+      position: relative;
+      width: 156px;
+      height: 156px;
+      border-radius: 50%;
+      border: 7px solid #ffd600;
+      background: url('../../../../images/documentary/faultier/photos/sloth_swim_northways.jpg') 54% 62% / 160% no-repeat;
+      flex: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .64);
+    }
+    .badge-copy span:first-child {
+      font-size: 46px;
+      color: #ffffff;
+      letter-spacing: .04em;
+    }
+    .badge-copy span + span {
+      margin-top: 6px;
+      font-size: 80px;
+      color: #ffd600;
+    }
+  </style>
+</head>
+<body>
+  <img class="photo" src="../../../../images/documentary/faultier/photos/thumb_sloth_real.jpg" alt="Dreifinger-Faultier lächelt entspannt im grünen Regenwald">
+  <div class="shade"></div>
+  <h1 class="headline"><span>30 TAGE</span><span>PRO BLATT?!</span></h1>
+  <div class="badge">
+    <div class="badge-ic" aria-hidden="true"></div>
+    <div class="badge-copy"><span>UNTER WASSER</span><span>40 MIN. LUFT</span></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Thumbnail A · Orca vs. Weißer Hai</title>
+<style>
+  @font-face { font-family:'Anton'; font-weight:400; font-display:block; src:url('../../../../fonts/kinetic-editorial/anton-latin.woff2') format('woff2'); }
+  @font-face { font-family:'Plus Jakarta Sans'; font-weight:700 800; font-display:block; src:url('../../../../fonts/kinetic-editorial/plus-jakarta-sans-latin.woff2') format('woff2'); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { width:1280px; height:720px; overflow:hidden; background:#07121c; }
+  .canvas { position:relative; width:1280px; height:720px; overflow:hidden; }
+
+  /* Full 16:9 hero photo with subtle cinematic punch */
+  .bg {
+    position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+    filter:contrast(1.10) saturate(1.14) brightness(0.99);
+  }
+
+  /* Subtle dark scrim ONLY in top-left sky so headline pops without darkening the animals */
+  .scrim {
+    position:absolute; inset:0; z-index:2;
+    background:
+      radial-gradient(ellipse 68% 46% at 24% 12%, rgba(4,10,18,0.72) 0%, rgba(4,10,18,0.28) 58%, transparent 100%),
+      linear-gradient(180deg, rgba(4,10,18,0.34) 0%, transparent 32%, transparent 82%, rgba(4,10,18,0.28) 100%);
+  }
+
+  /* Headline sitting cleanly in the open top-left sky with >= 42px safe margin */
+  .headline {
+    position:absolute; left:58px; top:42px; z-index:4;
+    font-family:'Anton',sans-serif; text-transform:uppercase; line-height:0.96;
+    display:flex; flex-direction:column; align-items:flex-start; gap:12px;
+  }
+  .row {
+    display:flex; align-items:baseline; gap:18px;
+  }
+  .w1 {
+    font-size:108px; color:#ffffff; letter-spacing:.02em;
+    -webkit-text-stroke:6px #000000; paint-order:stroke fill;
+    text-shadow:0 8px 0 #000, 0 14px 30px rgba(0,0,0,0.92);
+  }
+  .w2 {
+    font-size:108px; color:#ffd600; letter-spacing:.02em;
+    -webkit-text-stroke:6px #000000; paint-order:stroke fill;
+    text-shadow:0 8px 0 #000, 0 14px 30px rgba(0,0,0,0.92);
+  }
+  .sub {
+    display:inline-block; padding:8px 18px 9px;
+    background:#e62e24; color:#ffffff; border:3px solid #000;
+    font:800 24px/1 'Plus Jakarta Sans',sans-serif; letter-spacing:.14em; text-transform:uppercase;
+    box-shadow:0 6px 0 #000, 0 12px 24px rgba(0,0,0,0.75);
+  }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <img class="bg" src="bg-hero.jpg" alt="Zwei Orcas greifen einen Weißen Hai an">
+  <div class="scrim"></div>
+  <div class="headline">
+    <div class="row"><span class="w1">KEINE</span><span class="w2">CHANCE!</span></div>
+    <div class="sub">2 ORCAS · SÜDAFRIKA</div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "episodeId": "panda",
+  "channelId": "wilde-typen",
+  "title": "5 Beweise, dass Pandas ein Bug der Natur sind 🐼💀",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/panda/audio",
+  "cueGaps": {
+    "c01": 0.18,
+    "c02": 0.34,
+    "c03": 0.34,
+    "c04": 0.36
+  },
+  "outroSeconds": 0.20,
+  "music": {
+    "file": "out/wilde-typen/panda/audio/music.mp3",
+    "bpm": 120,
+    "volume": 0.19
+  },
+  "assets": {
+    "panda_fall":        { "file": "images/documentary/panda/broll/panda_fall.mp4" },
+    "panda_bamboo_wide": { "file": "images/documentary/panda/broll/panda_bamboo_wide.mp4" },
+    "panda_bamboo_cu":   { "file": "images/documentary/panda/broll/panda_bamboo_cu.mp4" },
+    "panda_twins":       { "file": "images/documentary/panda/broll/panda_twins.mp4" },
+    "panda_roll":        { "file": "images/documentary/panda/broll/panda_roll.mp4" },
+    "panda_sleep":       { "file": "images/documentary/panda/broll/panda_sleep.mp4" },
+    "panda_hug":         { "file": "images/documentary/panda/broll/panda_hug.mp4" }
+  }
+}

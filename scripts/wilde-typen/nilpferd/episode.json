@@ -1,0 +1,38 @@
+{
+  "episodeId": "nilpferd",
+  "channelId": "wilde-typen",
+  "title": "Wenn ein Nilpferd wedelt: RENN! 🦛💨",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/nilpferd/audio",
+  "cueGaps": {
+    "c01": 0.20,
+    "c02": 0.22,
+    "c03": 0.20,
+    "c04": 0.22
+  },
+  "outroSeconds": 0.12,
+  "music": {
+    "file": "out/wilde-typen/nilpferd/audio/music.mp3",
+    "bpm": 122,
+    "volume": 0.22
+  },
+  "assets": {
+    "poop_spray": { "file": "images/documentary/nilpferd/broll/poop_spray.mp4" },
+    "poop_tobu":  { "file": "images/documentary/nilpferd/broll/poop_tobu.mp4" },
+    "croc_panic": { "file": "images/documentary/nilpferd/broll/croc_panic.mp4" },
+    "croc_chew":  { "file": "images/documentary/nilpferd/broll/croc_chew.mp4" },
+    "croc_bite":  { "file": "images/documentary/nilpferd/broll/croc_bite.mp4" },
+    "uw_walk":    { "file": "images/documentary/nilpferd/broll/uw_walk.mp4" },
+    "uw_jog":     { "file": "images/documentary/nilpferd/broll/uw_jog.mp4" },
+    "melon_toss": { "file": "images/documentary/nilpferd/broll/melon_toss.mp4" },
+    "melon_pov":  { "file": "images/documentary/nilpferd/broll/melon_pov.mp4" },
+    "skin_4k":    { "file": "images/documentary/nilpferd/broll/skin_4k.mp4" },
+    "yawn_4k":    { "file": "images/documentary/nilpferd/broll/yawn_4k.mp4" }
+  },
+  "shortsBeats": [
+    { "tag": "whoosh", "cue": "c01", "at": "@Renn", "db": -16 },
+    { "tag": "bloop", "cue": "c02", "at": "@kauen", "db": -17 },
+    { "tag": "COMEDY_DROP", "cue": "c03", "at": "@joggen" },
+    { "tag": "COMEDY_DROP", "cue": "c05", "at": "@ist" }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "_note": "Cấu hình giọng riêng cho Long-form EP01 Orca vs. Weißer Hai: eleven_flash_v2_5 theo kịch bản (tiết kiệm 50% credit), preset stability 0.40 / style 0.25 / speed 1.05. Tự động fallback George nếu 402 paid_plan_required.",
+  "name": "Joerg – Expressive German Narrator",
+  "voiceId": "4LGl9vcIlBA26XGSPOpo",
+  "modelId": "eleven_flash_v2_5",
+  "languageCode": "de",
+  "voiceSettings": {
+    "stability": 0.40,
+    "similarity_boost": 0.75,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "loudness": -16,
+  "fallback": {
+    "name": "George – Warm, Captivating Storyteller (premade fallback)",
+    "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+    "modelId": "eleven_flash_v2_5",
+    "languageCode": "de",
+    "voiceSettings": {
+      "stability": 0.40,
+      "similarity_boost": 0.75,
+      "style": 0.25,
+      "use_speaker_boost": true,
+      "speed": 1.05
+    },
+    "loudness": -16
+  }
+}

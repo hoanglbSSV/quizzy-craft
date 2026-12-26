@@ -1,0 +1,39 @@
+{
+  "episodeId": "faultier",
+  "channelId": "wilde-typen",
+  "title": "40 Minuten unter Wasser – und 30 Tage fürs Essen 🦥",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/faultier/audio",
+  "voiceStart": 0.38,
+  "cueGaps": {
+    "c01": 0.14,
+    "c02": 0.16,
+    "c03": 0.16,
+    "c04": 0.18
+  },
+  "outroSeconds": 0.62,
+  "music": {
+    "file": "out/wilde-typen/faultier/audio/music.mp3",
+    "bpm": 120,
+    "volume": 0.20,
+    "inAt": 0.34,
+    "fadeIn": 0.18,
+    "fadeOut": 0.45,
+    "silenceEnd": 0.05
+  },
+  "comedyDips": [
+    { "triggerWord": "c05:@Trotzdem", "dur": 0.35, "floor": 0.25 }
+  ],
+  "assets": {
+    "s01_algen_hook":       { "file": "images/documentary/faultier/broll/s01_algen_hook.mp4" },
+    "s02_leaf_chew":        { "file": "images/documentary/faultier/broll/s02_leaf_chew.mp4", "credit": "Fiver, der Hellseher · CC BY-SA 4.0" },
+    "s03_canopy_slow":      { "file": "images/documentary/faultier/broll/s03_canopy_slow.mp4" },
+    "s04_sloth_swim_still": { "file": "images/documentary/faultier/broll/s04_sloth_swim_still.mp4", "sourceKind": "still-motion", "credit": "northways · CC BY 2.0" },
+    "s05_dolphin_uw":       { "file": "images/documentary/faultier/broll/s05_dolphin_uw.mp4" },
+    "s06_sloth_down":       { "file": "images/documentary/faultier/broll/s06_sloth_down.mp4" },
+    "s07_jaguar_lurk":      { "file": "images/documentary/faultier/broll/s07_jaguar_lurk.mp4" },
+    "s08_claws_branch":     { "file": "images/documentary/faultier/broll/s08_claws_branch.mp4", "credit": "gails_pict · CC BY 2.0" },
+    "s09_sloth_hang":       { "file": "images/documentary/faultier/broll/s09_sloth_hang.mp4", "credit": "Fiver, der Hellseher · CC BY-SA 4.0" },
+    "s10_sloth_real_end":   { "file": "images/documentary/faultier/broll/s10_sloth_real_end.mp4" }
+  }
+}

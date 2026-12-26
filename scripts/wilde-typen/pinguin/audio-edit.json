@@ -1,0 +1,10 @@
+{
+  "_note": "Cắt gọn khoảng lặng đuôi thừa trên 5 cue VO Joerg (giữ tốc độ tự nhiên 1.00x, nâng nhẹ bass ấm cho nửa 1 trailer c01–c02) để khóa Hook s01 <= 3.1s và nhịp Format C ~13.0s.",
+  "voice": {
+    "c01": { "end": 2.74, "eq": "equalizer=f=120:t=q:w=1.2:g=2.2" },
+    "c02": { "end": 3.46, "eq": "equalizer=f=120:t=q:w=1.2:g=2.2" },
+    "c03": { "end": 1.34 },
+    "c04": { "end": 2.26 },
+    "c05": { "end": 1.28 }
+  }
+}

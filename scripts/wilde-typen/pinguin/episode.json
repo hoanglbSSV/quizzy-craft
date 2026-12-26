@@ -1,0 +1,31 @@
+{
+  "episodeId": "pinguin",
+  "channelId": "wilde-typen",
+  "title": "Die stolzesten Vögel der Welt… und der Pinguin 🐧",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/pinguin/audio",
+  "voiceStart": 0.36,
+  "cueGaps": {
+    "c01": 0.10,
+    "c02": 0.44,
+    "c03": 0.14,
+    "c04": 0.14
+  },
+  "outroSeconds": 0.65,
+  "displayReplacements": [
+    ["^zwei$", "2"]
+  ],
+  "music": {
+    "file": "out/wilde-typen/pinguin/audio/music.mp3",
+    "bpm": 120,
+    "volume": 0.21
+  },
+  "assets": {
+    "s01_steinadler":    { "file": "images/documentary/pinguin/broll/s01_steinadler.mp4" },
+    "s02_wanderfalke":   { "file": "images/documentary/pinguin/broll/s02_wanderfalke.mp4" },
+    "s03_pinguin_walk":  { "file": "images/documentary/pinguin/broll/s03_pinguin_walk.mp4", "credit": "Lauren Farmer · CC BY 3.0" },
+    "s04a_pinguin_wing": { "file": "images/documentary/pinguin/broll/s04a_pinguin_wing.mp4", "credit": "Blagoj Klincharski · CC BY 3.0" },
+    "s04b_pinguin_frack":{ "file": "images/documentary/pinguin/broll/s04b_pinguin_frack.mp4", "credit": "Blagoj Klincharski · CC BY 3.0" },
+    "s05_pinguin_slide": { "file": "images/documentary/pinguin/broll/s05_pinguin_slide.mp4", "credit": "Blagoj Klincharski · CC BY 3.0" }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "_note": "Cắt lặng đuôi thừa 5 cue VO Joerg; đẩy nhẹ c01 1.09x để #1 gọn đúng <= 3.5s (chặn rơi 0:04), giữ nguyên 1.00x tự nhiên cho c02-c05 và giữ nguyên khoảng nghỉ 0.45s ngay trước 'Und trotzdem...' để ngắt nhạc 0.40s.",
+  "voice": {
+    "c01": { "end": 3.58, "cuts": [[1.64, 1.84]], "tempo": 1.09 },
+    "c02": { "end": 4.22, "cuts": [] },
+    "c03": { "end": 3.60, "cuts": [] },
+    "c04": { "end": 3.88, "cuts": [] },
+    "c05": { "end": 4.98, "cuts": [[1.16, 1.44]] }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "voiceTempo": 1.0,
+  "voice": {
+    "c01": { "end": 2.94, "cuts": [] },
+    "c02": { "end": 6.24, "cuts": [] },
+    "c03": { "end": 4.78, "cuts": [] },
+    "c04": { "end": 4.78, "cuts": [] },
+    "c05": { "end": 9.34, "cuts": [] }
+  },
+  "music": {
+    "source": "audio/wilde-typen/schuhschnabel/ovrsoull-investigative-pulse-454726.mp3",
+    "trimStart": 25.20,
+    "targetBpm": 110,
+    "sourceBpm": 110
+  }
+}

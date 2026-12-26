@@ -1,0 +1,84 @@
+<!doctype html>
+<!-- Wilde Typen · Das Erdmännchen (Format B) · thumbnail Shorts 1080×1920
+     Ảnh chính: Chồn đất (Suricata suricatta) đứng thẳng gác ca sắc nét giữa nắng vàng sa mạc Kalahari (khung 4K Pixabay, 100% ảnh thật)
+     Huy hiệu: Bọ cạp sa mạc / cận mặt chồn đất gác ca (100% ảnh thật)
+     Chụp: node tools/thumbnail.mjs scripts/wilde-typen/erdmaennchen/thumbnail/thumb-a.html --size=1080x1920 -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Wilde Typen · Das Erdmännchen – Niedlich? Von wegen!</title>
+  <link rel="stylesheet" href="../../graphics/short-cover.css">
+  <style>
+    body {
+      --line-one: 150px;
+      --line-two: 158px;
+      background: #140e07;
+    }
+    .photo {
+      top: 330px;
+      height: 1260px;
+      object-fit: cover;
+      object-position: 50% 34%;
+      transform: none;
+      filter: brightness(1.06) contrast(1.14) saturate(1.22);
+    }
+    .shade {
+      background:
+        linear-gradient(180deg, #120c06 0%, #120c06 18%, rgba(18, 12, 6, .90) 25%, rgba(18, 12, 6, .14) 37%, transparent 48%, transparent 72%, rgba(14, 9, 4, .92) 86%, #0d0804 100%),
+        radial-gradient(ellipse at 50% 52%, transparent 38%, rgba(12, 8, 4, .30) 100%);
+    }
+    .headline {
+      inset: 198px 24px auto;
+      line-height: 0.94;
+      letter-spacing: .01em;
+    }
+    .headline span {
+      -webkit-text-stroke: 18px #070809;
+      text-shadow: 0 12px #070809, 0 22px 44px rgba(0, 0, 0, .92);
+    }
+    .headline span + span {
+      margin-top: 16px;
+      color: #ffd600;
+      font-size: var(--line-two);
+    }
+    .badge {
+      top: 1430px;
+      left: 52px;
+      padding: 14px 36px 14px 14px;
+      gap: 22px;
+      background: rgba(16, 11, 6, .94);
+      border: 4px solid rgba(255, 214, 0, .74);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, .82);
+    }
+    .badge-ic {
+      position: relative;
+      width: 156px;
+      height: 156px;
+      border-radius: 50%;
+      border: 7px solid #ffd600;
+      background: url('../../../../images/documentary/erdmaennchen/photos/thumb_meerkat_badge.jpg') 34% 44% / 170% no-repeat;
+      flex: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .64);
+    }
+    .badge-copy span:first-child {
+      font-size: 46px;
+      color: #ffffff;
+      letter-spacing: .04em;
+    }
+    .badge-copy span + span {
+      margin-top: 12px;
+      font-size: 72px;
+      color: #ffd600;
+    }
+  </style>
+</head>
+<body>
+  <img class="photo" src="../../../../images/documentary/erdmaennchen/photos/thumb_meerkat_main.jpg" alt="Erdmännchen steht wachsam im Sonnenlicht der Wüste">
+  <div class="shade"></div>
+  <h1 class="headline"><span>NIEDLICH?</span><span>VON WEGEN!</span></h1>
+  <div class="badge">
+    <div class="badge-ic" aria-hidden="true"></div>
+    <div class="badge-copy"><span>ERDMÄNNCHEN</span><span>WÜSTEN-TRUPP</span></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "_note": "Cấu hình giọng cho Wilde Typen Long-form EP02 (nilpferd-panzer-afrikas): SSOT Joerg (eleven_multilingual_v2), tốc độ 1.05x tự nhiên nhưng sắc nét cho bản dài ~10 phút. Tự động fallback George nếu 402 paid_plan_required.",
+  "name": "Joerg – Expressive German Narrator",
+  "voiceId": "4LGl9vcIlBA26XGSPOpo",
+  "modelId": "eleven_multilingual_v2",
+  "languageCode": "de",
+  "voiceSettings": {
+    "stability": 0.38,
+    "similarity_boost": 0.75,
+    "style": 0.22,
+    "use_speaker_boost": true,
+    "speed": 1.05
+  },
+  "loudness": -16,
+  "fallback": {
+    "name": "George – Warm, Captivating Storyteller (premade fallback)",
+    "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+    "modelId": "eleven_multilingual_v2",
+    "languageCode": "de",
+    "voiceSettings": {
+      "stability": 0.38,
+      "similarity_boost": 0.75,
+      "style": 0.22,
+      "use_speaker_boost": true,
+      "speed": 1.05
+    },
+    "loudness": -16
+  }
+}

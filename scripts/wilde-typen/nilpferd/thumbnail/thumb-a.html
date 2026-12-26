@@ -1,0 +1,97 @@
+<!doctype html>
+<!-- Wilde Typen · Das Nilpferd (5 Fakten) · thumbnail Shorts 1080×1920
+     Ảnh chính: Cận mặt hà mã há miệng 150 độ – MLbay (Pixabay 5217358, ảnh chụp thật)
+     Huy hiệu: Cận mặt hà mã há rộng răng nanh – clarbner (Pixabay 6472256, ảnh chụp thật)
+     Chụp: node tools/thumbnail.mjs scripts/wilde-typen/nilpferd/thumbnail/thumb-a.html --size=1080x1920 -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Wilde Typen · Wenn ein Nilpferd wedelt: RENN!</title>
+  <link rel="stylesheet" href="../../graphics/short-cover.css">
+  <style>
+    body {
+      --position: 44% 52%;
+      --line-one: 162px;
+      --line-two: 138px;
+      background: #14191e;
+    }
+    .photo {
+      transform: translateY(115px) scale(1.06);
+      transform-origin: 42% 56%;
+      filter: brightness(1.08) contrast(1.16) saturate(1.24);
+    }
+    .shade {
+      background:
+        linear-gradient(180deg, #090d11 0%, #090d11 13%, rgba(9, 13, 17, .82) 23%, rgba(9, 13, 17, .28) 36%, transparent 48%, transparent 74%, rgba(8, 10, 13, .92) 100%),
+        radial-gradient(ellipse at 48% 55%, transparent 32%, rgba(7, 10, 14, .44) 100%);
+    }
+    .headline {
+      inset: 210px 24px auto;
+      line-height: 0.96;
+      letter-spacing: .015em;
+    }
+    .headline span {
+      -webkit-text-stroke: 18px #070809;
+      text-shadow: 0 12px #070809, 0 22px 44px rgba(0, 0, 0, .92);
+    }
+    .headline span + span {
+      margin-top: 22px;
+      color: #ffd600;
+      font-size: var(--line-two);
+    }
+    .badge {
+      top: 1418px;
+      left: 52px;
+      padding: 15px 38px 15px 15px;
+      gap: 24px;
+      background: rgba(12, 13, 15, .94);
+      border: 4px solid rgba(255, 214, 0, .62);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, .80);
+    }
+    .badge-ic {
+      position: relative;
+      width: 166px;
+      height: 166px;
+      border-radius: 50%;
+      border: 7px solid #ffd600;
+      background: url('../../../../images/documentary/nilpferd/photos/yawn2.jpg') 72% 45% / cover no-repeat;
+      flex: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .62);
+    }
+    .badge-ic::after {
+      content: '!';
+      position: absolute;
+      right: -10px;
+      bottom: -8px;
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: #e6221c;
+      border: 5px solid #0c0d0f;
+      color: #fff;
+      font: 400 42px/52px Anton, Impact, sans-serif;
+      text-align: center;
+      box-sizing: border-box;
+    }
+    .badge-copy span:first-child {
+      font-size: 56px;
+      color: #ffffff;
+      letter-spacing: .02em;
+    }
+    .badge-copy span + span {
+      margin-top: 4px;
+      font-size: 86px;
+      color: #ffd600;
+    }
+  </style>
+</head>
+<body>
+  <img class="photo" src="../../../../images/documentary/nilpferd/photos/yawn4.jpg" alt="Nilpferd reißt das Maul weit auf">
+  <div class="shade"></div>
+  <h1 class="headline"><span>NIEMALS</span><span>DAHINTER STEHEN!</span></h1>
+  <div class="badge">
+    <div class="badge-ic" aria-hidden="true"></div>
+    <div class="badge-copy"><span>5 FAKTEN</span><span>RENN WEG!</span></div>
+  </div>
+</body>
+</html>

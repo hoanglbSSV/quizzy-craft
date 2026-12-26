@@ -1,0 +1,48 @@
+{
+  "episodeId": "kraehe-maske",
+  "channelId": "wilde-typen",
+  "title": "Leg dich NIEMALS mit einer Krähe an…",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/kraehe-maske/audio",
+  "cueGaps": {
+    "c01": 0.24,
+    "c02": 0.26,
+    "c03": 0.28,
+    "c04": 0.42,
+    "c05": 0.30
+  },
+  "outroSeconds": 0.12,
+  "music": {
+    "file": "out/wilde-typen/kraehe-maske/audio/music.mp3",
+    "bpm": 122,
+    "volume": 0.24
+  },
+  "assets": {
+    "call": { "file": "images/documentary/kraehe-maske/broll/call.mp4" },
+    "vertical_crow": { "file": "images/documentary/kraehe-maske/broll/vertical_crow.mp4" },
+    "stare_4k": { "file": "images/documentary/kraehe-maske/broll/stare_4k.mp4" },
+    "mask_4k": { "file": "images/documentary/kraehe-maske/broll/mask_4k.mp4" },
+    "crows_chaos": { "file": "images/documentary/kraehe-maske/broll/crows_chaos.mp4" },
+    "crows_sunset": { "file": "images/documentary/kraehe-maske/broll/crows_sunset.mp4" },
+    "takeoff": { "file": "images/documentary/kraehe-maske/broll/takeoff.mp4" },
+    "pair_crows": {
+      "file": "images/documentary/kraehe-maske/broll/pair_crows.mp4",
+      "credit": "Elfix · CC0 1.0"
+    },
+    "flock_sky": { "file": "images/documentary/kraehe-maske/broll/flock_sky.mp4" },
+    "young": { "file": "images/documentary/kraehe-maske/broll/young.mp4" },
+    "baby_beg": {
+      "file": "images/documentary/kraehe-maske/broll/baby_beg.mp4",
+      "credit": "Elfix · CC0 1.0"
+    },
+    "raven_4k": { "file": "images/documentary/kraehe-maske/broll/raven_4k.mp4" },
+    "raven_close": { "file": "images/documentary/kraehe-maske/broll/raven_close.mp4" }
+  },
+  "shortsBeats": [
+    { "tag": "whoosh", "cue": "c02", "at": "@fingen", "db": -17 },
+    { "tag": "thud", "cue": "c03", "at": "@attackiert", "db": -16 },
+    { "tag": "COMEDY_DROP", "cue": "c05", "at": "@Selbst" },
+    { "tag": "thud", "cue": "c06", "at": "@Fahndungsfoto", "db": -16 }
+  ]
+}
+

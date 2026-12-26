@@ -1,0 +1,11 @@
+{
+  "_note": "Cắt sạch khoảng lặng đuôi thừa trên 5 cue VO Joerg (giữ nguyên tốc độ 1.00x tự nhiên, giữ rõ nhịp nghỉ giữa 'Er ist rund.' / 'Er ist wütend.' và dấu '–' trước 'für warme Pfoten.') để khớp sát nhịp EDL 14.5s Format C.",
+  "voiceTempo": 1.0,
+  "voice": {
+    "c01": { "end": 3.00, "cuts": [[0.80, 1.02]], "eq": "equalizer=f=120:t=q:w=1.2:g=2.2" },
+    "c02": { "end": 2.96, "cuts": [[1.15, 1.25]], "eq": "equalizer=f=120:t=q:w=1.2:g=2.2" },
+    "c03": { "end": 1.72, "cuts": [] },
+    "c04": { "end": 1.82, "cuts": [] },
+    "c05": { "end": 4.12, "cuts": [] }
+  }
+}

@@ -1,0 +1,102 @@
+<!doctype html>
+<!-- Wilde Typen · Krake Otto (Stromausfall in Coburg) · thumbnail Shorts 1080×1920
+     Ảnh chính: Cận mặt bạch tuộc với đôi mắt vàng sắc lẹm nhìn thẳng ống kính – edmondlafoto (Pixabay 3262715, ảnh chụp thật)
+     Huy hiệu: Cận cảnh xúc tu bạch tuộc bám kính – cocoparisienne (Pixabay 250101, ảnh chụp thật)
+     Chụp: node tools/thumbnail.mjs scripts/wilde-typen/krake-otto/thumbnail/thumb-a.html --size=1080x1920 -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Wilde Typen · Unterschätz NIEMALS einen Kraken…</title>
+  <link rel="stylesheet" href="../../graphics/short-cover.css">
+  <style>
+    body {
+      --position: 48% 6%;
+      --line-one: 162px;
+      --line-two: 148px;
+      background: #06090e;
+    }
+    .photo {
+      top: 495px;
+      height: 1425px;
+      object-fit: cover;
+      object-position: 48% 3%;
+      transform: scale(1.04);
+      transform-origin: 48% 12%;
+      filter: brightness(1.16) contrast(1.18) saturate(1.24);
+    }
+    .shade {
+      background:
+        linear-gradient(180deg, #05090e 0%, #05090e 24%, rgba(5, 9, 14, .82) 30%, rgba(5, 9, 14, .14) 37%, transparent 44%, transparent 74%, rgba(4, 8, 12, .94) 100%),
+        radial-gradient(ellipse at 50% 48%, transparent 36%, rgba(4, 8, 12, .42) 100%);
+    }
+    .headline {
+      inset: 214px 28px auto;
+      line-height: 0.96;
+      letter-spacing: .02em;
+    }
+    .headline span {
+      -webkit-text-stroke: 18px #06090e;
+      text-shadow: 0 12px #06090e, 0 22px 44px rgba(0, 0, 0, .94);
+    }
+    .headline span + span {
+      margin-top: 24px;
+      color: #ffd600;
+      font-size: var(--line-two);
+    }
+    .badge {
+      top: 1418px;
+      left: 48px;
+      max-width: 820px;
+      padding: 15px 38px 15px 15px;
+      gap: 24px;
+      background: rgba(8, 13, 20, .94);
+      border: 4px solid rgba(255, 214, 0, .62);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, .82);
+    }
+    .badge-ic {
+      position: relative;
+      width: 166px;
+      height: 166px;
+      border-radius: 50%;
+      border: 7px solid #ffd600;
+      background: url('../../../../images/documentary/krake-otto/photos/thumb_tentacles.jpg') 50% 50% / cover no-repeat;
+      flex: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .65);
+    }
+    .badge-ic::after {
+      content: '⚡';
+      position: absolute;
+      right: -10px;
+      bottom: -8px;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: #e6221c;
+      border: 5px solid #080d14;
+      color: #ffd600;
+      font: 700 34px/52px 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif;
+      text-align: center;
+      box-sizing: border-box;
+    }
+    .badge-copy span:first-child {
+      font-size: 54px;
+      color: #ffffff;
+      letter-spacing: .025em;
+    }
+    .badge-copy span + span {
+      margin-top: 4px;
+      font-size: 86px;
+      color: #ffd600;
+    }
+  </style>
+</head>
+<body>
+  <img class="photo" src="../../../../images/documentary/krake-otto/photos/thumb_dramatic.jpg" alt="Krake mit scharfem gelbem Auge schaut direkt in die Kamera">
+  <div class="shade"></div>
+  <h1 class="headline"><span>ZU SCHLAU!</span><span>STROMAUSFALL!</span></h1>
+  <div class="badge">
+    <div class="badge-ic" aria-hidden="true"></div>
+    <div class="badge-copy"><span>KRAKE OTTO</span><span>9 GEHIRNE!</span></div>
+  </div>
+</body>
+</html>

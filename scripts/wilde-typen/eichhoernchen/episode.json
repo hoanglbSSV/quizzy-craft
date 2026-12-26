@@ -1,0 +1,41 @@
+{
+  "episodeId": "eichhoernchen",
+  "channelId": "wilde-typen",
+  "title": "Wie Eichhörnchen im Park eiskalt bluffen 🐿️😳",
+  "language": "de-DE",
+  "voiceDirectory": "out/wilde-typen/eichhoernchen/audio",
+  "voiceStart": 0.32,
+  "cueGaps": {
+    "c01": 0.08,
+    "c02": 0.16,
+    "c03": 0.16,
+    "c04": 0.18
+  },
+  "outroSeconds": 0.62,
+  "music": {
+    "file": "out/wilde-typen/eichhoernchen/audio/music.mp3",
+    "bpm": 120,
+    "volume": 0.20,
+    "inAt": 0.32,
+    "fadeIn": 0.18,
+    "fadeOut": 0.45,
+    "silenceEnd": 0.05
+  },
+  "comedyDips": [
+    { "triggerWord": "c05:@Nur", "dur": 0.35, "floor": 0.25 }
+  ],
+  "assets": {
+    "s01_hook_squirrel":  { "file": "images/documentary/eichhoernchen/broll/s01_hook_squirrel.mp4" },
+    "s02_autumn_forage":  { "file": "images/documentary/eichhoernchen/broll/s02_autumn_forage.mp4" },
+    "s03_jay_watching":   { "file": "images/documentary/eichhoernchen/broll/s03_jay_watching.mp4" },
+    "s04_dig_show":       { "file": "images/documentary/eichhoernchen/broll/s04_dig_show.mp4" },
+    "s05_cover_empty":    { "file": "images/documentary/eichhoernchen/broll/s05_cover_empty.mp4" },
+    "s06_nut_in_mouth":   { "file": "images/documentary/eichhoernchen/broll/s06_nut_in_mouth.mp4" },
+    "s07_climb_away":     { "file": "images/documentary/eichhoernchen/broll/s07_climb_away.mp4" },
+    "s08_smug_grass":     { "file": "images/documentary/eichhoernchen/broll/s08_smug_grass.mp4" },
+    "s09_tail_moss":      { "file": "images/documentary/eichhoernchen/broll/s09_tail_moss.mp4" },
+    "s10_oak_sapling":    { "file": "images/documentary/eichhoernchen/broll/s10_oak_sapling.mp4" },
+    "s11_green_forest":   { "file": "images/documentary/eichhoernchen/broll/s11_green_forest.mp4" },
+    "s11b_squirrel_forest": { "file": "images/documentary/eichhoernchen/broll/s11b_squirrel_forest.mp4" }
+  }
+}

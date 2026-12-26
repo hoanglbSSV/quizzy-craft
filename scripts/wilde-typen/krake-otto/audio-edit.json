@@ -1,0 +1,17 @@
+{
+  "_note": "Cắt lặng thừa hai đầu/giữa câu, giữ nguyên nhịp nghỉ tỉnh bơ trong c05 (Kurzschluss. Licht aus. Problem gelöst.), tăng tốc nhẹ 1.09x (WSOLA giữ nguyên cao độ giọng Joerg) để khớp đúng 26.5s Zero Outro Loop; nhạc nền Pixabay Sneaky Mischief (pizzicato tinh nghịch, không Content ID) đẩy lên 120 BPM, bỏ 0.19s lặng đầu.",
+  "voiceTempo": 1.09,
+  "voice": {
+    "c01": { "end": 1.93, "cuts": [] },
+    "c02": { "end": 6.00, "cuts": [[3.44, 3.74]] },
+    "c03": { "end": 6.66, "cuts": [[1.74, 1.97], [2.71, 2.91], [4.00, 4.27]] },
+    "c04": { "end": 6.40, "cuts": [[2.51, 2.75]] },
+    "c05": { "end": 2.88, "cuts": [] },
+    "c06": { "end": 4.94, "cuts": [[2.18, 2.48]] }
+  },
+  "music": {
+    "source": "audio/wilde-typen/honigdachs/backgroundmusicmaster-sneaky-mischief-382647.mp3",
+    "sourceBpm": 117.5,
+    "targetBpm": 120
+  }
+}

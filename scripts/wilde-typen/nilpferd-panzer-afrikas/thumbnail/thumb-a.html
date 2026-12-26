@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Thumbnail A · Das Nilpferd (Selbst Löwen fliehen!)</title>
+<style>
+  @font-face { font-family:'Anton'; font-weight:400; font-display:block; src:url('../../../../fonts/kinetic-editorial/anton-latin.woff2') format('woff2'); }
+  @font-face { font-family:'Plus Jakarta Sans'; font-weight:700 800; font-display:block; src:url('../../../../fonts/kinetic-editorial/plus-jakarta-sans-latin.woff2') format('woff2'); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { width:1280px; height:720px; overflow:hidden; background:#07121c; }
+  .canvas { position:relative; width:1280px; height:720px; overflow:hidden; background:#0b131d; }
+
+  /* Đẩy chủ thể sang phải để hàm 150° & răng nanh sáng trọn bên phải, 0% bị chữ đè */
+  .bg {
+    position:absolute; left:0; top:0; width:100%; height:100%; object-fit:cover;
+    transform:scale(1.26) translateX(108px) translateY(-8px);
+    transform-origin:center center;
+    filter:contrast(1.14) saturate(1.22) brightness(1.03);
+  }
+
+  /* Scrim tập trung bên trái cho chữ + badge, để hàm & nước sông bên phải rực nét */
+  .scrim {
+    position:absolute; inset:0; z-index:2;
+    background:
+      linear-gradient(90deg, rgba(5,10,16,0.88) 0%, rgba(5,10,16,0.62) 34%, rgba(5,10,16,0.12) 56%, transparent 74%),
+      linear-gradient(180deg, rgba(5,10,16,0.28) 0%, transparent 25%, transparent 80%, rgba(5,10,16,0.34) 100%);
+  }
+
+  .headline {
+    position:absolute; left:56px; top:48px; z-index:4;
+    font-family:'Anton',sans-serif; text-transform:uppercase; line-height:0.93;
+    display:flex; flex-direction:column; align-items:flex-start; gap:8px;
+  }
+  .w1 {
+    font-size:108px; color:#ffffff; letter-spacing:.02em;
+    -webkit-text-stroke:6px #000000; paint-order:stroke fill;
+    text-shadow:0 8px 0 #000, 0 14px 30px rgba(0,0,0,0.94);
+  }
+  .w2 {
+    font-size:132px; color:#ffd600; letter-spacing:.02em;
+    -webkit-text-stroke:6px #000000; paint-order:stroke fill;
+    text-shadow:0 8px 0 #000, 0 14px 30px rgba(0,0,0,0.94);
+  }
+
+  .badge {
+    position:absolute; left:56px; bottom:48px; z-index:4;
+    padding:12px 24px 13px;
+    background:#e62e24; color:#ffffff; border:3.5px solid #000;
+    font:800 30px/1 'Plus Jakarta Sans',sans-serif; letter-spacing:.12em; text-transform:uppercase;
+    box-shadow:0 6px 0 #000, 0 14px 28px rgba(0,0,0,0.85);
+  }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <img class="bg" src="../../../../images/documentary/nilpferd/photos/yawn4.jpg" alt="Nilpferd reißt im Abendlicht sein 150-Grad-Maul auf">
+  <div class="scrim"></div>
+  <div class="headline">
+    <div class="w1">SELBST LÖWEN</div>
+    <div class="w2">FLIEHEN!</div>
+  </div>
+  <div class="badge">3 TONNEN · 8.100 N</div>
+</div>
+</body>
+</html>

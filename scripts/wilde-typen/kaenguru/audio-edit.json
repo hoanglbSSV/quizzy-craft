@@ -1,0 +1,17 @@
+{
+  "_note": "Giữ nguyên tốc độ giọng Joerg tự nhiên (1.00x, eleven_multilingual_v2) để không bị 'mùi AI'; chỉ rút gọn khoảng lặng thừa để đạt đúng 26.74s (Zero Outro + 0.20s đuôi âm tròn chữ), và chừa 0.46s nhịp nghỉ khô sau 'rückwärts?' cho cú ngắt nhạc 0.50s.",
+  "voiceTempo": 1.00,
+  "voice": {
+    "c01": { "end": 5.29, "cuts": [[3.62, 4.02]] },
+    "c02": { "end": 4.53, "cuts": [] },
+    "c03": { "end": 5.26, "cuts": [[2.92, 3.09]] },
+    "c04": { "end": 4.97, "cuts": [[1.02, 1.15]] },
+    "c05": { "end": 4.80, "cuts": [[1.52, 1.68], [2.92, 3.24]] },
+    "c06": { "end": 1.27, "cuts": [] }
+  },
+  "music": {
+    "source": "audio/wilde-typen/honigdachs/backgroundmusicmaster-sneaky-mischief-382647.mp3",
+    "sourceBpm": 117.5,
+    "targetBpm": 120
+  }
+}

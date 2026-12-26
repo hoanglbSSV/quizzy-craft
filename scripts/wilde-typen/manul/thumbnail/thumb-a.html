@@ -1,0 +1,97 @@
+<!doctype html>
+<!-- Wilde Typen · Raubkatzen vs. Manul (Format C) · thumbnail Shorts 1080×1920
+     Ảnh chính: Cận cảnh Manul lông xù cau có – Jecqan (Pixabay 7763486, 100 % ảnh chụp thật)
+     Huy hiệu: Cận mặt mắt lườm Manul – PetraBlahoutova (Pixabay 520789, 100 % ảnh chụp thật)
+     Chụp: node tools/thumbnail.mjs scripts/wilde-typen/manul/thumbnail/thumb-a.html --size=1080x1920 -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Wilde Typen · Die gefährlichsten Raubkatzen… und der Manul</title>
+  <link rel="stylesheet" href="../../graphics/short-cover.css">
+  <style>
+    body {
+      --line-one: 122px;
+      --line-two: 184px;
+      background: #10161a;
+    }
+    .photo {
+      top: 390px;
+      height: 1180px;
+      object-fit: cover;
+      object-position: 74% 32%;
+      transform: none;
+      filter: brightness(1.12) contrast(1.16) saturate(1.18);
+    }
+    .shade {
+      background:
+        linear-gradient(180deg, #090e12 0%, #090e12 20%, rgba(9, 14, 18, .92) 26%, rgba(9, 14, 18, .25) 36%, transparent 45%, transparent 72%, rgba(7, 10, 14, .92) 86%, #070a0e 100%),
+        radial-gradient(ellipse at 50% 54%, transparent 36%, rgba(6, 10, 14, .42) 100%);
+    }
+    .channel {
+      top: 130px;
+      left: 52px;
+      padding: 13px 24px 14px;
+      border: 3px solid rgba(255, 214, 0, .82);
+      background: rgba(11, 14, 17, .88);
+      font-size: 32px;
+    }
+    .channel em {
+      font-style: normal;
+      color: #ffd600;
+    }
+    .headline {
+      inset: 224px 28px auto;
+      line-height: 0.96;
+      letter-spacing: .015em;
+    }
+    .headline span {
+      -webkit-text-stroke: 18px #070809;
+      text-shadow: 0 12px #070809, 0 22px 44px rgba(0, 0, 0, .94);
+    }
+    .headline span + span {
+      margin-top: 20px;
+      color: #ffd600;
+      font-size: var(--line-two);
+    }
+    .badge {
+      top: 1425px;
+      left: 52px;
+      padding: 14px 36px 14px 14px;
+      gap: 24px;
+      background: rgba(12, 14, 17, .94);
+      border: 4px solid rgba(255, 214, 0, .68);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, .82);
+    }
+    .badge-ic {
+      position: relative;
+      width: 158px;
+      height: 158px;
+      border-radius: 50%;
+      border: 7px solid #ffd600;
+      background: url('../../../../images/documentary/manul/photos/manul_520789.jpg') 50% 42% / cover no-repeat;
+      flex: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .64);
+    }
+    .badge-copy span:first-child {
+      font-size: 50px;
+      color: #ffffff;
+      letter-spacing: .04em;
+    }
+    .badge-copy span + span {
+      margin-top: 6px;
+      font-size: 82px;
+      color: #ffd600;
+    }
+  </style>
+</head>
+<body>
+  <img class="photo" src="../../../../images/documentary/manul/photos/manul_7763486.jpg" alt="Manul blickt mürrisch in die Kamera">
+  <div class="shade"></div>
+  <div class="channel">WILDE <em>TYPEN</em></div>
+  <h1 class="headline"><span>GLEICHE FAMILIE.</span><span>NULL BOCK!</span></h1>
+  <div class="badge">
+    <div class="badge-ic" aria-hidden="true"></div>
+    <div class="badge-copy"><span>MANUL</span><span>-50 °C!</span></div>
+  </div>
+</body>
+</html>
