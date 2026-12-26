@@ -9,6 +9,7 @@ node_modules/
 
 # Render output (video, ảnh chụp thử, đoạn render dở, dữ liệu compile): dựng lại được từ mã + nguồn
 out/
+output/
 labs/mv/*/out/
 labs/mv/*/work/
 
