@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    @font-face {
+      font-family: 'Anton';
+      src: url('../../../../fonts/kinetic-editorial/anton-latin.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+      font-display: block;
+    }
+    @font-face {
+      font-family: 'Montserrat';
+      src: url('../../../../fonts/montserrat/Montserrat-VF.ttf') format('truetype');
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: block;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 1080px; height: 1920px; overflow: hidden; background: #07090b; }
+    .canvas { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+    .bg {
+      position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover;
+      filter: contrast(1.09) saturate(1.10);
+    }
+    .sky-fade {
+      position: absolute; top: 0; left: 0; right: 0; height: 340px;
+      background: linear-gradient(180deg, rgba(6, 10, 14, 0.42) 0%, rgba(6, 10, 14, 0.14) 55%, rgba(6, 10, 14, 0) 100%);
+    }
+    .bottom-fade {
+      position: absolute; left: 0; right: 0; bottom: 0; height: 36%;
+      background: linear-gradient(180deg, rgba(6, 10, 14, 0) 0%, rgba(6, 10, 14, 0.48) 48%, rgba(6, 10, 14, 0.84) 100%);
+    }
+    .headline {
+      position: absolute; top: 122px; left: 50%; transform: translateX(-50%);
+      font-family: 'Anton', 'Montserrat', sans-serif; font-size: 136px; line-height: 1;
+      letter-spacing: 0.03em; color: #FFFFFF; -webkit-text-stroke: 8px #000000;
+      paint-order: stroke fill;
+      text-shadow: 0 8px 0 #000000, 0 18px 34px rgba(0, 0, 0, 0.72);
+      text-transform: uppercase; white-space: nowrap;
+    }
+    .headline .hl { color: #FFD600; }
+    .wm-card {
+      position: absolute; top: 1384px; left: 50%; transform: translateX(-50%);
+      width: 720px; height: 140px; padding: 16px 30px 16px 26px;
+      display: flex; flex-direction: column; justify-content: center; gap: 8px;
+      background: rgba(8, 12, 18, 0.60); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border-left: 5px solid #FFD600;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      border-right: 1px solid rgba(255, 255, 255, 0.12);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+    }
+    .wm-row { display: flex; align-items: center; gap: 14px; }
+    .wm-dot {
+      width: 11px; height: 11px; border-radius: 50%; background: #FF3B30;
+      box-shadow: 0 0 12px rgba(255, 59, 48, 0.85); flex-shrink: 0;
+    }
+    .wm-title {
+      font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 26px;
+      letter-spacing: 0.11em; color: #F4F7FA; text-transform: uppercase; white-space: nowrap;
+    }
+    .wm-sub {
+      padding-top: 8px; border-top: 1px solid rgba(255, 255, 255, 0.13);
+      font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 17px;
+      letter-spacing: 0.11em; color: rgba(214, 224, 236, 0.88);
+      text-transform: uppercase; white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="bg-hammer-clean.jpg" alt="" />
+    <div class="sky-fade"></div>
+    <div class="bottom-fade"></div>
+
+    <div class="headline">ONLY <span class="hl">NAILS!</span></div>
+
+    <div class="wm-card">
+      <div class="wm-row">
+        <span class="wm-dot"></span>
+        <span class="wm-title">ZERO MARGIN</span>
+      </div>
+      <div class="wm-sub">DOCUMENTARY · SOUTHEAST ASIA · ~100 FT</div>
+    </div>
+  </div>
+</body>
+</html>

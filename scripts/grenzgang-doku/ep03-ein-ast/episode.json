@@ -1,0 +1,237 @@
+{
+  "episodeId": "ep03-ein-ast",
+  "channelId": "grenzgang-doku",
+  "title": "50 Meter hoch, nur ein Ast… für 30 € pro Liter",
+  "language": "de",
+  "voiceConfig": "scripts/grenzgang-doku/voice.json",
+  "voiceOverride": {
+    "modelId": "eleven_multilingual_v2",
+    "fallbackModelId": "eleven_turbo_v2_5",
+    "voiceSettings": {
+      "stability": 0.34,
+      "similarity_boost": 0.78,
+      "style": 0.16,
+      "use_speaker_boost": true,
+      "speed": 1.05
+    }
+  },
+  "fps": 60,
+  "sourceVideo": "source/Grenzgang Doku/shorts 3/2 Ngày 1 đêm săn mật ong rừng già.mp4",
+  "useRawAudio": false,
+  "soundProfile": "clean-ambient",
+  "ambientConfig": {
+    "introClip": "audio/grenzgang-doku/ep03-ein-ast/clean_wind.wav",
+    "bg1Clip": "audio/grenzgang-doku/ep03-ein-ast/clean_wind.wav",
+    "silenceClip": "audio/grenzgang-doku/ep03-ein-ast/clean_bees_macro.wav",
+    "bg2Clip": "audio/grenzgang-doku/ep03-ein-ast/clean_bees_swarm.wav",
+    "introDb": -3.5,
+    "bg1Db": -17,
+    "silenceDb": -2.5,
+    "bg2Db": -16,
+    "fadeOutDuration": 0.50,
+    "fadeOutMargin": 0.05
+  },
+  "audioConfig": {
+    "musicVolume": 0.09,
+    "rawAudioDb": -2,
+    "duckThreshold": 0.03,
+    "duckRatio": 3.0
+  },
+  "brandSafety": "Dokumentation · Nicht nachmachen",
+  "bottomVignette": false,
+  "watermarkCover": {
+    "enabled": false
+  },
+  "callouts": [
+    { "shotId": "s01", "endShotId": "s01", "text": "• 50 METER HÖHE", "accent": "gold" },
+    { "shotId": "s02", "endShotId": "s03", "text": "• NUR EIN AST", "accent": "gold" },
+    { "shotId": "s04", "endShotId": "s06", "text": "• RÜCKWEG: RISKANT", "accent": "danger" },
+    { "shotId": "s08", "endShotId": "s10", "text": "• ECHTER WALDHONIG", "accent": "gold" },
+    { "shotId": "s11", "endShotId": "s12", "text": "• RUND 30 € / LITER", "accent": "warn" },
+    { "shotId": "s13", "endShotId": "s13", "text": "• ABSTIEG AUF NÄGELN", "accent": "gold" }
+  ],
+  "subtitles": {
+    "bottomPercent": 35,
+    "maxWordsPerChunk": 3,
+    "holdLastToEnd": false,
+    "lastHoldAfterSpeech": 0.30,
+    "displayMap": {
+      "fünfzig": "50",
+      "dreißig": "30"
+    },
+    "highlights": [
+      "FAST FÜNFZIG METER",
+      "LEBENSGEFÄHRLICH",
+      "DREISSIG EURO"
+    ]
+  },
+  "voiceIntroOffset": 1.2,
+  "zeroOutroSeconds": 0.70,
+  "silenceBreak": {
+    "afterVoice": "v01",
+    "shotId": "s07",
+    "immediateAfterVoice": true,
+    "preGapSeconds": 0.1,
+    "silenceDuration": 2.0,
+    "musicMuteDuration": 2.0,
+    "fullMute": true
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "outStart": 0.0,
+      "outEnd": 1.2,
+      "srcStart": "03:52.0",
+      "srcEnd": "03:53.2",
+      "padTail": 0.8,
+      "desc": "Khoảng lặng vàng #1: Cây cầu 1 cành gỗ bắc qua vực 50m (gió rừng 0 dB, tắt nhạc)",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s02",
+      "outStart": 1.2,
+      "outEnd": 3.7,
+      "srcStart": "03:53.5",
+      "srcEnd": "03:56.0",
+      "padTail": 1.2,
+      "voiceCue": "v01",
+      "alignToVoiceStart": true,
+      "desc": "Găng tay đỏ chỉ dọc cành gỗ thô trên nền vực xanh thẳm",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s03",
+      "outStart": 3.7,
+      "outEnd": 5.8,
+      "srcStart": "03:32.2",
+      "srcEnd": "03:34.2",
+      "padTail": 3.0,
+      "voiceCue": "v01",
+      "syncWord": "fünfzig",
+      "desc": "Ngước từ gốc lên thân cây cổ thụ 50m đóng đinh leo",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s04",
+      "outStart": 5.8,
+      "outEnd": 8.3,
+      "srcStart": "03:49.0",
+      "srcEnd": "03:51.5",
+      "padTail": 1.0,
+      "voiceCue": "v01",
+      "syncWord": "Hoch",
+      "syncOccurrence": 2,
+      "desc": "Góc nhìn trên ngọn cây chỉ tổ ong đầu tiên treo lơ lửng",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s05",
+      "outStart": 8.3,
+      "outEnd": 10.0,
+      "srcStart": "03:56.8",
+      "srcEnd": "03:58.8",
+      "padTail": 0.8,
+      "voiceCue": "v01",
+      "syncWord": "Hinüber",
+      "desc": "Cận khớp nối thân cây & cành gỗ bắc ngang sang tổ #1 (liền mạch tổ #1, không nhảy tổ #2)",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s06",
+      "outStart": 10.0,
+      "outEnd": 11.5,
+      "srcStart": "03:35.5",
+      "srcEnd": "03:37.0",
+      "padTail": 1.2,
+      "voiceCue": "v01",
+      "syncWord": "Rückweg",
+      "shakeWord": "Lebensgefährlich",
+      "desc": "Chỉ tổ ong treo ngoài đầu cành chênh vênh — đường về sinh tử",
+      "zoom": [1.0, 1.04]
+    },
+    {
+      "id": "s07",
+      "outStart": 11.5,
+      "outEnd": 13.5,
+      "srcStart": "04:04.5",
+      "srcEnd": "04:06.5",
+      "padTail": 0.6,
+      "silentHold": true,
+      "desc": "Khoảng lặng vàng #2: Macro tổ ong rừng bít nắp trên vực (ong vo ve thật 0 dB, tắt nhạc & ẩn badge)",
+      "zoom": [1.0, 1.045],
+      "pulseAt": [0.35, 1.15]
+    },
+    {
+      "id": "s08",
+      "outStart": 13.5,
+      "outEnd": 15.0,
+      "srcStart": "04:02.0",
+      "srcEnd": "04:03.5",
+      "padTail": 1.0,
+      "voiceCue": "v02",
+      "alignToVoiceStart": true,
+      "desc": "Bó khói bốc trắng trên thân cành lớn",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s09",
+      "outStart": 15.0,
+      "outEnd": 16.5,
+      "srcStart": "04:08.0",
+      "srcEnd": "04:09.5",
+      "padTail": 1.0,
+      "voiceCue": "v02",
+      "syncWord": "Griff",
+      "desc": "Thò dao dưới cành cắt sáp mật giữa đàn ong",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s10",
+      "outStart": 16.5,
+      "outEnd": 19.2,
+      "srcStart": "04:10.5",
+      "srcEnd": "04:13.5",
+      "padTail": 1.0,
+      "voiceCue": "v02",
+      "syncWord": "wilder",
+      "desc": "Tảng mật ong rừng vàng óng chảy xuống túi giữa đàn ong bay kín",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s11",
+      "outStart": 19.2,
+      "outEnd": 20.5,
+      "srcStart": "04:18.0",
+      "srcEnd": "04:19.3",
+      "padTail": 0.8,
+      "voiceCue": "v02",
+      "syncWord": "Preis",
+      "desc": "Góc nhìn từ dưới gốc cây 50m thấy túi mật thả dây từ trời cao",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s12",
+      "outStart": 20.5,
+      "outEnd": 22.2,
+      "srcStart": "04:20.2",
+      "srcEnd": "04:22.0",
+      "padTail": 0.8,
+      "voiceCue": "v02",
+      "syncWord": "Rund",
+      "desc": "Người săn ong trùm mặt nạ lưới ôm túi mật rừng nguyên sáp",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s13",
+      "outStart": 22.2,
+      "outEnd": 25.5,
+      "srcStart": "05:01.0",
+      "srcEnd": "05:04.2",
+      "padTail": 0.0,
+      "voiceCue": "v02",
+      "syncWord": "Würdest",
+      "desc": "Bám đinh sắt tụt dọc thân cây khổng lồ — kéo dài +0.70s hình động thật + fade-out 0.50s (khóa trước 05:04.2)",
+      "zoom": [1.0, 1.035]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "episodeId": "ep03-one-branch-en",
+  "channelId": "zero-margin-en",
+  "title": "160 Feet Up, Just One Branch… for $32 a Liter",
+  "language": "en",
+  "voiceConfig": "scripts/grenzgang-doku/voice-en.json",
+  "voiceOverride": {
+    "modelId": "eleven_multilingual_v2",
+    "fallbackModelId": "eleven_turbo_v2_5",
+    "voiceSettings": {
+      "stability": 0.34,
+      "similarity_boost": 0.78,
+      "style": 0.16,
+      "use_speaker_boost": true,
+      "speed": 1.06
+    }
+  },
+  "fps": 60,
+  "sourceVideo": "source/Grenzgang Doku/shorts 3/2 Ngày 1 đêm săn mật ong rừng già.mp4",
+  "clipDir": "images/grenzgang-doku/ep03-ein-ast",
+  "useRawAudio": false,
+  "soundProfile": "clean-ambient",
+  "ambientConfig": {
+    "introClip": "audio/grenzgang-doku/ep03-ein-ast/clean_wind.wav",
+    "bg1Clip": "audio/grenzgang-doku/ep03-ein-ast/clean_wind.wav",
+    "silenceClip": "audio/grenzgang-doku/ep03-ein-ast/clean_bees_macro.wav",
+    "bg2Clip": "audio/grenzgang-doku/ep03-ein-ast/clean_bees_swarm.wav",
+    "introDb": -3.5,
+    "bg1Db": -17,
+    "silenceDb": -2.5,
+    "bg2Db": -16,
+    "fadeOutDuration": 0.50,
+    "fadeOutMargin": 0.05
+  },
+  "audioConfig": {
+    "musicVolume": 0.09,
+    "rawAudioDb": -2,
+    "duckThreshold": 0.03,
+    "duckRatio": 3.0
+  },
+  "brandSafety": "Documentary · Do not attempt",
+  "bottomVignette": false,
+  "watermarkCover": {
+    "enabled": false
+  },
+  "callouts": [
+    { "shotId": "s01", "endShotId": "s01", "text": "• 160 FEET HIGH", "accent": "gold" },
+    { "shotId": "s02", "endShotId": "s03", "text": "• JUST ONE BRANCH", "accent": "gold" },
+    { "shotId": "s04", "endShotId": "s06", "text": "• WAY BACK: DEADLY", "accent": "danger" },
+    { "shotId": "s08", "endShotId": "s10", "text": "• RAW WILD HONEY", "accent": "gold" },
+    { "shotId": "s11", "endShotId": "s12", "text": "• ~$32 PER LITER", "accent": "warn" },
+    { "shotId": "s13", "endShotId": "s13", "text": "• CLIMBING DOWN ON NAILS", "accent": "gold" }
+  ],
+  "subtitles": {
+    "bottomPercent": 35,
+    "maxWordsPerChunk": 3,
+    "holdLastToEnd": false,
+    "lastHoldAfterSpeech": 0.30,
+    "highlights": [
+      "160 FEET",
+      "DEADLY",
+      "32 DOLLARS"
+    ]
+  },
+  "voiceIntroOffset": 1.2,
+  "zeroOutroSeconds": 0.70,
+  "silenceBreak": {
+    "afterVoice": "v01",
+    "shotId": "s07",
+    "immediateAfterVoice": true,
+    "preGapSeconds": 0.1,
+    "silenceDuration": 2.0,
+    "musicMuteDuration": 2.0,
+    "fullMute": true
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "outStart": 0.0,
+      "outEnd": 1.2,
+      "srcStart": "03:52.0",
+      "srcEnd": "03:53.2",
+      "padTail": 0.8,
+      "desc": "Golden Silence #1: Single wooden branch bridged 160 ft over jungle canopy (real forest wind 0 dB, music muted)",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s02",
+      "outStart": 1.2,
+      "outEnd": 3.7,
+      "srcStart": "03:53.5",
+      "srcEnd": "03:56.0",
+      "padTail": 1.2,
+      "voiceCue": "v01",
+      "alignToVoiceStart": true,
+      "desc": "Red-gloved hand pointing along rough wooden branch over green abyss",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s03",
+      "outStart": 3.7,
+      "outEnd": 5.8,
+      "srcStart": "03:32.2",
+      "srcEnd": "03:34.2",
+      "padTail": 1.2,
+      "voiceCue": "v01",
+      "syncWord": "160",
+      "desc": "Looking straight up the 160-foot giant rainforest trunk lined with nails",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s04",
+      "outStart": 5.8,
+      "outEnd": 8.3,
+      "srcStart": "03:49.0",
+      "srcEnd": "03:51.5",
+      "padTail": 1.0,
+      "voiceCue": "v01",
+      "syncWord": "High",
+      "desc": "POV high above the canopy pointing out the first giant hive",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s05",
+      "outStart": 8.3,
+      "outEnd": 10.0,
+      "srcStart": "03:56.8",
+      "srcEnd": "03:58.8",
+      "padTail": 0.8,
+      "voiceCue": "v01",
+      "syncWord": "Going",
+      "desc": "Close junction of main trunk and wooden bridge leading straight to hive #1",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s06",
+      "outStart": 10.0,
+      "outEnd": 11.5,
+      "srcStart": "03:35.5",
+      "srcEnd": "03:37.0",
+      "padTail": 1.2,
+      "voiceCue": "v01",
+      "syncWord": "Coming",
+      "shakeWord": "Deadly",
+      "desc": "Hive hanging at the tip of the narrow limb — deadly return path",
+      "zoom": [1.0, 1.04]
+    },
+    {
+      "id": "s07",
+      "outStart": 11.5,
+      "outEnd": 13.5,
+      "srcStart": "04:04.5",
+      "srcEnd": "04:06.5",
+      "padTail": 0.6,
+      "silentHold": true,
+      "desc": "Golden Silence #2: Macro honeycomb hanging over the drop (real bees buzzing 0 dB, music & badge off)",
+      "zoom": [1.0, 1.045],
+      "pulseAt": [0.35, 1.15]
+    },
+    {
+      "id": "s08",
+      "outStart": 13.5,
+      "outEnd": 15.0,
+      "srcStart": "04:02.0",
+      "srcEnd": "04:03.5",
+      "padTail": 1.0,
+      "voiceCue": "v02",
+      "alignToVoiceStart": true,
+      "desc": "Smoking leaf torch resting on the high jungle bough",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s09",
+      "outStart": 15.0,
+      "outEnd": 16.5,
+      "srcStart": "04:08.0",
+      "srcEnd": "04:09.5",
+      "padTail": 1.0,
+      "voiceCue": "v02",
+      "syncWord": "reach",
+      "desc": "Reaching beneath the limb to slice raw comb among giant bees",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s10",
+      "outStart": 16.5,
+      "outEnd": 19.2,
+      "srcStart": "04:10.5",
+      "srcEnd": "04:13.5",
+      "padTail": 1.0,
+      "voiceCue": "v02",
+      "syncWord": "wild",
+      "desc": "Golden wild honeycomb dropping straight into the sack through the swarm",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s11",
+      "outStart": 19.2,
+      "outEnd": 20.5,
+      "srcStart": "04:18.0",
+      "srcEnd": "04:19.3",
+      "padTail": 0.8,
+      "voiceCue": "v02",
+      "syncWord": "price",
+      "desc": "Ground view up the 160-foot trunk as the honey bag lowers on a thin rope",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s12",
+      "outStart": 20.5,
+      "outEnd": 22.2,
+      "srcStart": "04:20.2",
+      "srcEnd": "04:22.0",
+      "padTail": 0.8,
+      "voiceCue": "v02",
+      "syncWord": "Around",
+      "desc": "Masked honey hunter holding the harvested bag of wild comb",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s13",
+      "outStart": 22.2,
+      "outEnd": 25.5,
+      "srcStart": "05:01.0",
+      "srcEnd": "05:04.2",
+      "padTail": 0.0,
+      "voiceCue": "v02",
+      "syncWord": "Would",
+      "desc": "Climbing back down the spiked giant trunk — +0.70s real motion tail + 0.50s smooth audio fade-out (locked before 05:04.2)",
+      "zoom": [1.0, 1.035]
+    }
+  ]
+}

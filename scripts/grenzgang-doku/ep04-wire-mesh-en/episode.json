@@ -1,0 +1,211 @@
+{
+  "episodeId": "ep04-wire-mesh-en",
+  "channelId": "zero-margin-en",
+  "title": "160 Feet Up in Just a Wire Mesh… for $32 a Liter",
+  "language": "en",
+  "voiceConfig": "scripts/grenzgang-doku/voice-en.json",
+  "voiceOverride": {
+    "modelId": "eleven_multilingual_v2",
+    "fallbackModelId": "eleven_turbo_v2_5",
+    "voiceSettings": {
+      "stability": 0.34,
+      "similarity_boost": 0.78,
+      "style": 0.16,
+      "use_speaker_boost": true,
+      "speed": 1.06
+    }
+  },
+  "fps": 60,
+  "sourceVideo": "source/Grenzgang Doku/shorts 3/2 Ngày 1 đêm săn mật ong rừng già.mp4",
+  "clipDir": "images/grenzgang-doku/ep04-drahtnetz",
+  "useRawAudio": false,
+  "soundProfile": "clean-ambient",
+  "ambientConfig": {
+    "introClip": "audio/grenzgang-doku/ep04-drahtnetz/clean_smoke_bees.wav",
+    "bg1Clip": "audio/grenzgang-doku/ep04-drahtnetz/clean_smoke_bees.wav",
+    "silenceClip": "audio/grenzgang-doku/ep04-drahtnetz/clean_bees_swarm.wav",
+    "bg2Clip": "audio/grenzgang-doku/ep04-drahtnetz/clean_smoke_bees.wav",
+    "introDb": -3.5,
+    "bg1Db": -17,
+    "silenceDb": -2.5,
+    "bg2Db": -16,
+    "fadeOutDuration": 0.50,
+    "fadeOutMargin": 0.05
+  },
+  "audioConfig": {
+    "musicVolume": 0.09,
+    "rawAudioDb": -2,
+    "duckThreshold": 0.03,
+    "duckRatio": 3.0
+  },
+  "brandSafety": "Documentary · Do not attempt",
+  "bottomVignette": false,
+  "watermarkCover": {
+    "enabled": false
+  },
+  "callouts": [
+    { "shotId": "s01", "endShotId": "s01", "text": "• BLINDED BY SMOKE", "accent": "gold" },
+    { "shotId": "s02", "endShotId": "s03", "text": "• JUST A WIRE MESH", "accent": "gold" },
+    { "shotId": "s04", "endShotId": "s05", "text": "• 160 FT DROP", "accent": "danger" },
+    { "shotId": "s07", "endShotId": "s08", "text": "• ZERO MARGIN", "accent": "danger" },
+    { "shotId": "s09", "endShotId": "s09", "text": "• SMALLER THAN HOPED", "accent": "warn" },
+    { "shotId": "s10", "endShotId": "s10", "text": "• ~$32 PER LITER", "accent": "warn" },
+    { "shotId": "s11", "endShotId": "s11", "text": "• CLIMBING DOWN ON NAILS", "accent": "gold" }
+  ],
+  "subtitles": {
+    "bottomPercent": 35,
+    "maxWordsPerChunk": 3,
+    "holdLastToEnd": false,
+    "lastHoldAfterSpeech": 0.30,
+    "highlights": [
+      "WIRE MESH",
+      "ZERO MARGIN",
+      "32 DOLLARS"
+    ]
+  },
+  "voiceIntroOffset": 1.2,
+  "zeroOutroSeconds": 0.70,
+  "silenceBreak": {
+    "afterVoice": "v01",
+    "shotId": "s06",
+    "immediateAfterVoice": true,
+    "preGapSeconds": 0.1,
+    "silenceDuration": 2.0,
+    "musicMuteDuration": 2.0,
+    "fullMute": true
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "outStart": 0.0,
+      "outEnd": 1.2,
+      "srcStart": "04:33.5",
+      "srcEnd": "04:34.7",
+      "padTail": 0.8,
+      "desc": "Golden Silence #1: Climber in wire mesh surrounded by thick smoke (real smoke/wind/bees 0 dB, music muted)",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s02",
+      "outStart": 1.2,
+      "outEnd": 4.0,
+      "srcStart": "04:35.0",
+      "srcEnd": "04:38.0",
+      "padTail": 1.0,
+      "voiceCue": "v01",
+      "alignToVoiceStart": true,
+      "desc": "Brown hoodie and wire mesh face screen swallowed by swirling white smoke",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s03",
+      "outStart": 4.0,
+      "outEnd": 5.8,
+      "srcStart": "04:30.2",
+      "srcEnd": "04:32.0",
+      "padTail": 1.0,
+      "voiceCue": "v01",
+      "syncWord": "wire",
+      "desc": "Gripping the tall trunk preparing to climb toward the second hive",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s04",
+      "outStart": 5.8,
+      "outEnd": 8.6,
+      "srcStart": "04:23.0",
+      "srcEnd": "04:25.8",
+      "padTail": 1.0,
+      "voiceCue": "v01",
+      "syncWord": "Nearly",
+      "desc": "Looking straight down into the 160-foot green canopy drop below the smoking limb",
+      "zoom": [1.0, 1.04]
+    },
+    {
+      "id": "s05",
+      "outStart": 8.6,
+      "outEnd": 11.5,
+      "srcStart": "04:39.5",
+      "srcEnd": "04:42.2",
+      "padTail": 1.0,
+      "voiceCue": "v01",
+      "syncWord": "Right",
+      "shakeWord": "bees",
+      "desc": "Looking up into the canopy where thousands of giant honeybees swarm overhead",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s06",
+      "outStart": 11.5,
+      "outEnd": 13.5,
+      "srcStart": "04:45.5",
+      "srcEnd": "04:47.5",
+      "padTail": 0.6,
+      "silentHold": true,
+      "desc": "Golden Silence #2: Giant bees blanketing the hive and camera (real swarm buzz 0 dB, music & badge off)",
+      "zoom": [1.0, 1.045],
+      "pulseAt": [0.35, 1.15]
+    },
+    {
+      "id": "s07",
+      "outStart": 13.5,
+      "outEnd": 16.4,
+      "srcStart": "04:26.2",
+      "srcEnd": "04:29.2",
+      "padTail": 1.0,
+      "voiceCue": "v02",
+      "alignToVoiceStart": true,
+      "desc": "Hauling drinking water and smoke torch up 160 feet on a thin rope",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s08",
+      "outStart": 16.4,
+      "outEnd": 19.0,
+      "srcStart": "04:49.5",
+      "srcEnd": "04:52.0",
+      "padTail": 1.0,
+      "voiceCue": "v02",
+      "syncWord": "mistake",
+      "shakeWord": "margin",
+      "desc": "Slicing the second hive into a hanging bucket above the sheer drop",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s09",
+      "outStart": 19.0,
+      "outEnd": 20.7,
+      "srcStart": "04:43.0",
+      "srcEnd": "04:44.6",
+      "padTail": 0.8,
+      "voiceCue": "v02",
+      "syncWord": "hive",
+      "desc": "Close view of the smaller-than-hoped second comb crawling with giant bees",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s10",
+      "outStart": 20.7,
+      "outEnd": 23.0,
+      "srcStart": "04:53.5",
+      "srcEnd": "04:57.5",
+      "padTail": 0.0,
+      "voiceCue": "v02",
+      "syncWord": "still",
+      "desc": "Lowering the honey bag against the open sky on a single thin line (locked before 04:57.5)",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s11",
+      "outStart": 23.0,
+      "outEnd": 25.5,
+      "srcStart": "05:01.2",
+      "srcEnd": "05:04.2",
+      "padTail": 0.0,
+      "voiceCue": "v02",
+      "syncWord": "Would",
+      "desc": "Stepping back down the spiked giant trunk — +0.70s real motion tail + 0.50s smooth audio fade-out (locked before 05:04.2)",
+      "zoom": [1.0, 1.035]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    @font-face {
+      font-family: 'Anton';
+      src: url('../../../../fonts/kinetic-editorial/anton-latin.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+      font-display: block;
+    }
+    @font-face {
+      font-family: 'Montserrat';
+      src: url('../../../../fonts/montserrat/Montserrat-VF.ttf') format('truetype');
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: block;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 1080px; height: 1920px; overflow: hidden; background: #07090b; }
+    .canvas { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+    .bg {
+      position: absolute; inset: 0; width: 1080px; height: 1920px;
+      object-fit: cover; filter: contrast(1.09) saturate(1.10);
+    }
+    .top-fade {
+      position: absolute; top: 0; left: 0; right: 0; height: 560px;
+      background: linear-gradient(180deg, rgba(6, 10, 14, 0.70) 0%, rgba(6, 10, 14, 0.36) 56%, rgba(6, 10, 14, 0) 100%);
+    }
+    .top-tag {
+      position: absolute; top: 188px; left: 50%; transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center;
+    }
+    .line1 {
+      font-family: 'Anton', 'Montserrat', sans-serif;
+      font-size: 96px; line-height: 0.98; letter-spacing: 0.03em;
+      color: #FFFFFF; -webkit-text-stroke: 7px #000000; paint-order: stroke fill;
+      text-shadow: 0 7px 0 #000000, 0 14px 28px rgba(0,0,0,0.78);
+      text-transform: uppercase; white-space: nowrap;
+    }
+    .line2 {
+      font-family: 'Anton', 'Montserrat', sans-serif;
+      font-size: 98px; line-height: 0.98; letter-spacing: 0.025em;
+      color: #FFD600; -webkit-text-stroke: 8px #000000; paint-order: stroke fill;
+      text-shadow: 0 8px 0 #000000, 0 18px 34px rgba(0,0,0,0.82);
+      text-transform: uppercase; white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="bg-s08b.jpg" alt="" />
+    <div class="top-fade"></div>
+    <div class="top-tag">
+      <div class="line1">OHNE SEIL.</div>
+      <div class="line2">EIN NAGEL LOCKER!</div>
+    </div>
+  </div>
+</body>
+</html>

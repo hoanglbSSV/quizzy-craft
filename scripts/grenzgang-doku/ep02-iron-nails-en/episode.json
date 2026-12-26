@@ -1,0 +1,204 @@
+{
+  "episodeId": "ep02-iron-nails-en",
+  "channelId": "zero-margin-en",
+  "title": "100 Feet Up Using ONLY Nails & a Hammer… No Rope",
+  "language": "en",
+  "voiceConfig": "scripts/grenzgang-doku/voice-en.json",
+  "voiceOverride": {
+    "modelId": "eleven_multilingual_v2",
+    "fallbackModelId": "eleven_turbo_v2_5",
+    "voiceSettings": {
+      "stability": 0.36,
+      "similarity_boost": 0.78,
+      "style": 0.22,
+      "use_speaker_boost": true,
+      "speed": 1.07
+    }
+  },
+  "fps": 60,
+  "sourceVideo": "source/Grenzgang Doku/shorts 2/Chinh Phục Ngọn Cây Khô Cao Nhất Vùng Để Hái Hoa Lan, Vàng Seo Chớ Gặp Bất Ngờ! #vangseocho.mp4",
+  "clipDir": "images/grenzgang-doku/ep02-eisennagel",
+  "useRawAudio": true,
+  "soundProfile": "raw-audio",
+  "audioConfig": {
+    "musicVolume": 0.11,
+    "rawAudioDb": -2,
+    "duckThreshold": 0.03,
+    "duckRatio": 3.0
+  },
+  "brandSafety": "Documentary · Do not attempt",
+  "bottomVignette": true,
+  "watermarkCover": {
+    "enabled": true,
+    "mode": "card",
+    "compact": true,
+    "bgAlpha": 0.60,
+    "label": "ZERO MARGIN",
+    "sublabel": "DOCUMENTARY · SOUTHEAST ASIA · ~100 FT",
+    "top": 1384,
+    "width": 720,
+    "height": 140,
+    "transformOrigin": "52.6% 75.6%"
+  },
+  "subtitles": {
+    "bottomPercent": 33.5,
+    "maxWordsPerChunk": 3,
+    "holdLastToEnd": true,
+    "highlights": [
+      "NO ROPE",
+      "IRON NAILS",
+      "HUNDRED FEET",
+      "DEAD TREE",
+      "LOOSE NAIL",
+      "WILD ORCHID",
+      "MONTH'S PAY"
+    ]
+  },
+  "voiceIntroOffset": 1.2,
+  "crackWord": "loose",
+  "zeroOutroSeconds": 0.35,
+  "silenceBreak": {
+    "afterVoice": "v01",
+    "shotId": "s07",
+    "immediateAfterVoice": true,
+    "preGapSeconds": 0.12,
+    "silenceDuration": 2.5,
+    "musicMuteDuration": 2.5,
+    "fullMute": true
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "outStart": 0.0,
+      "outEnd": 1.2,
+      "srcStart": "00:56.0",
+      "srcEnd": "00:57.2",
+      "padTail": 1.2,
+      "desc": "Hook SFX: Gripping dead trunk, hammering iron nail before voice enters",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s02",
+      "outStart": 1.2,
+      "outEnd": 3.2,
+      "srcStart": "00:57.2",
+      "srcEnd": "00:59.5",
+      "voiceCue": "v01",
+      "alignToVoiceStart": true,
+      "desc": "Voice Part 1 opens: Driving nails straight into vertical dead trunk with no harness",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s03",
+      "outStart": 3.2,
+      "outEnd": 5.0,
+      "srcStart": "01:08.0",
+      "srcEnd": "01:10.0",
+      "voiceCue": "v01",
+      "syncWord": "and",
+      "desc": "Quick cut wide shot hammering high above endless green canopy",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s04",
+      "outStart": 5.0,
+      "outEnd": 7.5,
+      "srcStart": "04:38.0",
+      "srcEnd": "04:40.5",
+      "voiceCue": "v01",
+      "syncWord": "hundred",
+      "desc": "Climbing higher on his homemade iron-nail ladder",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s05",
+      "outStart": 7.5,
+      "outEnd": 10.0,
+      "srcStart": "05:10.0",
+      "srcEnd": "05:12.5",
+      "voiceCue": "v01",
+      "syncWord": "hammers",
+      "desc": "Straddling twisted dead branch raising hammer overhead",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s06",
+      "outStart": 10.0,
+      "outEnd": 12.5,
+      "srcStart": "07:38.0",
+      "srcEnd": "07:40.5",
+      "voiceCue": "v01",
+      "syncWord": "One",
+      "shakeWord": "loose",
+      "desc": "360-degree drop straight down past his red canvas shoes",
+      "zoom": [1.0, 1.04]
+    },
+    {
+      "id": "s07",
+      "outStart": 12.5,
+      "outEnd": 13.75,
+      "srcStart": "07:40.5",
+      "srcEnd": "07:42.0",
+      "silentHold": true,
+      "desc": "Golden Silence #2 (Part A): Balancing on the edge — VOICE & MUSIC MUTED",
+      "zoom": [1.0, 1.04],
+      "pulseAt": [0.35, 1.0]
+    },
+    {
+      "id": "s08",
+      "outStart": 13.75,
+      "outEnd": 15.0,
+      "srcStart": "07:20.0",
+      "srcEnd": "07:21.5",
+      "silentHold": true,
+      "silentOffsetRatio": 0.5,
+      "desc": "Golden Silence #2 (Part B): Hugging trunk gasping for air in high wind",
+      "zoom": [1.0, 1.045],
+      "pulseAt": [0.22, 0.85]
+    },
+    {
+      "id": "s09",
+      "outStart": 15.0,
+      "outEnd": 18.0,
+      "srcStart": "05:45.0",
+      "srcEnd": "05:48.0",
+      "voiceCue": "v02",
+      "alignToVoiceStart": true,
+      "desc": "Voice Part 2 opens: Giant wild orchid clinging to the crown of the dead tree",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s10",
+      "outStart": 18.0,
+      "outEnd": 21.0,
+      "srcStart": "06:15.0",
+      "srcEnd": "06:18.0",
+      "voiceCue": "v02",
+      "syncWord": "rare",
+      "desc": "Using knife to pry the rare wild orchid off dry bark",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s11",
+      "outStart": 21.0,
+      "outEnd": 23.0,
+      "srcStart": "07:12.0",
+      "srcEnd": "07:14.0",
+      "voiceCue": "v02",
+      "syncWord": "Now",
+      "desc": "Standing exposed on high horizontal branch preparing to descend",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s12",
+      "outStart": 23.0,
+      "outEnd": 25.0,
+      "srcStart": "08:20.0",
+      "srcEnd": "08:22.0",
+      "voiceCue": "v02",
+      "syncWord": "back",
+      "desc": "Climbing backward down each nail — Zero Outro hard cut back to 0:00",
+      "zoom": [1.0, 1.035]
+    }
+  ]
+}

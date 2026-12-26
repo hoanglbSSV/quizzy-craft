@@ -1,0 +1,257 @@
+{
+  "episodeId": "ep05-rostige-naegel",
+  "channelId": "grenzgang-doku",
+  "title": "Kein Seil. Nur verrostete Nägel – für eine wilde Orchidee",
+  "language": "de",
+  "voiceConfig": "scripts/grenzgang-doku/voice.json",
+  "voiceOverride": {
+    "modelId": "eleven_multilingual_v2",
+    "fallbackModelId": "eleven_turbo_v2_5",
+    "voiceSettings": {
+      "stability": 0.34,
+      "similarity_boost": 0.78,
+      "style": 0.16,
+      "use_speaker_boost": true,
+      "speed": 1.05
+    }
+  },
+  "fps": 60,
+  "sourceVideo": "source/Grenzgang Doku/short 4/Phát Hiện Giò Lan Tuyệt Đẹp Trên Ngọn Cây Cao, Vàng Seo Chớ Quyết Tâm Chinh Phục! #hoalan #lanrung #rung @nêu bật.mp4",
+  "useRawAudio": true,
+  "watermarkMask": "scripts/grenzgang-doku/ep05-rostige-naegel/wm-mask.png",
+  "soundProfile": "curated-raw",
+  "curatedAudioConfig": {
+    "ambientShotId": "s06b",
+    "ambientDb": -26,
+    "introRawEnd": 1.9,
+    "introDb": -3.5,
+    "silenceShotId": "s08b",
+    "silenceDb": -3.0,
+    "tailMusicMuteSeconds": 0.65,
+    "shotRawWindows": {
+      "s01": { "start": 0.0, "end": 1.85, "db": -3.5 },
+      "s04": { "start": 0.0, "end": 2.35, "db": -16.0 },
+      "s06b": { "start": 0.0, "end": 2.4, "db": -18.5 },
+      "s08b": { "start": 0.15, "end": 2.1, "db": -3.0 },
+      "s09": { "start": 0.12, "end": 1.0, "db": -14.0 },
+      "s10": { "start": 0.0, "end": 1.8, "db": -15.5 },
+      "s11": { "start": 0.3, "end": 2.8, "db": -16.0 },
+      "s12": { "start": 0.0, "end": 1.83, "db": -11.0 }
+    }
+  },
+  "audioConfig": {
+    "musicVolume": 0.095,
+    "rawAudioDb": -2,
+    "duckThreshold": 0.03,
+    "duckRatio": 3.0
+  },
+  "brandSafety": "Dokumentation · Nicht nachmachen",
+  "bottomVignette": false,
+  "watermarkCover": {
+    "enabled": false
+  },
+  "callouts": [
+    { "shotId": "s02", "endShotId": "s02", "text": "• VIETNAM", "accent": "gold" },
+    { "shotId": "s03", "endShotId": "s03", "text": "• KEINE SICHERUNG", "accent": "danger" },
+    { "shotId": "s05", "endShotId": "s05", "text": "• ALTE HONIGJÄGER-SPUR", "accent": "gold" },
+    { "shotId": "s06b", "endShotId": "s06b", "text": "• FELSEN & HÖHLEN", "accent": "danger" },
+    { "shotId": "s07", "endShotId": "s07", "text": "• ART UNBEKANNT", "accent": "gold" },
+    { "shotId": "s08a", "endShotId": "s08a", "text": "• HEUTE: NUR EIN BRUCHTEIL", "accent": "warn" },
+    { "shotId": "s10", "endShotId": "s10", "text": "• RISIKO: DER ABSTIEG", "accent": "danger" }
+  ],
+  "subtitles": {
+    "bottomPercent": 35,
+    "maxWordsPerChunk": 3,
+    "holdLastToEnd": false,
+    "lastHoldAfterSpeech": 0.25,
+    "displayMap": {
+      "hundertdreißig": "130"
+    },
+    "highlights": [
+      "VERROSTETE NÄGEL",
+      "HUNDERTDREISSIG EURO",
+      "DOCH DER RÜCKWEG"
+    ]
+  },
+  "voiceIntroOffset": 0.72,
+  "zeroOutroSeconds": 0.65,
+  "silenceBreak": {
+    "afterVoice": "v01",
+    "shotId": "s08b",
+    "immediateAfterVoice": true,
+    "preGapSeconds": 0.12,
+    "silenceDuration": 1.85,
+    "musicMuteDuration": 1.85,
+    "fullMute": true
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "outStart": 0.0,
+      "outEnd": 2.4,
+      "srcStart": "10:10.0",
+      "srcEnd": "10:12.4",
+      "padTail": 0.5,
+      "voiceCue": "v01",
+      "desc": "Hook (Loop điểm nối 10:10.0): Cú khựng người lúc tụt xuống, đinh rỉ rung + tiếng kêu Úi! thật",
+      "zoom": [1.0, 1.07],
+      "shakeAt": [0.06]
+    },
+    {
+      "id": "s02",
+      "outStart": 2.4,
+      "outEnd": 4.4,
+      "srcStart": "01:05.5",
+      "srcEnd": "01:08.3",
+      "padTail": 0.8,
+      "voiceCue": "v01",
+      "syncWord": "Kein",
+      "desc": "Góc ngang thân cây nhẵn, leo tay trần + giày vải đỏ giữa biển dương xỉ",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s03",
+      "outStart": 4.4,
+      "outEnd": 6.8,
+      "srcStart": "02:06.2",
+      "srcEnd": "02:09.4",
+      "padTail": 0.8,
+      "voiceCue": "v01",
+      "syncWord": "Hüftgurt",
+      "desc": "Camera 360° lộ rõ đai hông đen giữ gậy camera và vực cây bên phải",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s04",
+      "outStart": 6.8,
+      "outEnd": 9.0,
+      "srcStart": "02:13.0",
+      "srcEnd": "02:15.5",
+      "padTail": 0.4,
+      "voiceCue": "v01",
+      "syncWord": "Halt",
+      "desc": "Cú orbit hero vòng quanh thân cây cong dưới ổ dương xỉ lớn (raw gió & hơi thở sạch)",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s05",
+      "outStart": 9.0,
+      "outEnd": 11.4,
+      "srcStart": "09:35.0",
+      "srcEnd": "09:37.8",
+      "padTail": 0.8,
+      "voiceCue": "v01",
+      "syncWord": "Jahren",
+      "desc": "Cận dọc thân cây loang lổ sẹo vỏ cây và hàng đinh rỉ cũ thợ ong đóng",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s06a",
+      "outStart": 11.4,
+      "outEnd": 13.0,
+      "srcStart": "07:20.0",
+      "srcEnd": "07:22.2",
+      "padTail": 0.8,
+      "voiceCue": "v01",
+      "syncWord": "Unter",
+      "desc": "Đứng trên ổ dương xỉ khổng lồ nhìn ra dải núi rừng xanh thẳm phía sau",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s06b",
+      "outStart": 13.0,
+      "outEnd": 14.8,
+      "srcStart": "10:33.0",
+      "srcEnd": "10:35.4",
+      "padTail": 0.6,
+      "voiceCue": "v01",
+      "syncWord": "Felsen",
+      "desc": "Góc chúc thẳng xuống tán lá xanh thẳm phủ trên đá và hang sâu bên dưới",
+      "zoom": [1.0, 1.04]
+    },
+    {
+      "id": "s07",
+      "outStart": 14.8,
+      "outEnd": 16.8,
+      "srcStart": "04:04.5",
+      "srcEnd": "04:07.1",
+      "padTail": 0.8,
+      "voiceCue": "v01",
+      "syncWord": "Ziel",
+      "desc": "Ngồi chênh vênh ở chạc cây, chỉ tay vào bụi lan rừng trên cành khô mục",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s08a",
+      "outStart": 16.8,
+      "outEnd": 19.2,
+      "srcStart": "08:29.1",
+      "srcEnd": "08:33.2",
+      "padTail": 0.5,
+      "voiceCue": "v01",
+      "syncWord": "Früher",
+      "desc": "Cụm lan rừng lướt sát ống kính trên nền vực cây (mốc nét 08:29.1–08:31.5)",
+      "zoom": [1.0, 1.04]
+    },
+    {
+      "id": "s08b",
+      "outStart": 19.2,
+      "outEnd": 21.05,
+      "srcStart": "04:26.9",
+      "srcEnd": "04:29.1",
+      "padTail": 0.4,
+      "silentHold": true,
+      "desc": "Khoảng lặng vàng #2 (1.85s): Vung dao rựa bổ cành khô THWACK! sạch thoại VN, tắt nhạc & voice",
+      "zoom": [1.0, 1.05],
+      "pulseAt": [0.35, 1.05]
+    },
+    {
+      "id": "s09",
+      "outStart": 21.05,
+      "outEnd": 23.2,
+      "srcStart": "04:44.5",
+      "srcEnd": "04:47.3",
+      "padTail": 0.8,
+      "voiceCue": "v02",
+      "alignToVoiceStart": true,
+      "desc": "Cận lưỡi dao và tay trần bẩy rễ lan khỏi lớp vỏ mục (raw sạch 04:44.6–04:45.5)",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s10",
+      "outStart": 23.2,
+      "outEnd": 25.3,
+      "srcStart": "06:58.0",
+      "srcEnd": "07:00.2",
+      "padTail": 0.4,
+      "voiceCue": "v02",
+      "syncWord": "Rückweg",
+      "desc": "Camera 360° bắt cận nét căng thẳng khi bám cành cây chuẩn bị đường xuống",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s11",
+      "outStart": 25.3,
+      "outEnd": 27.6,
+      "srcStart": "10:25.2",
+      "srcEnd": "10:28.8",
+      "padTail": 0.5,
+      "voiceCue": "v02",
+      "syncWord": "Pflanze",
+      "desc": "Tay thả bụi lan buộc dây trắng đung đưa xuống dọc thân cây, chân tì gờ đinh",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s12",
+      "outStart": 27.6,
+      "outEnd": 30.0,
+      "srcStart": "10:08.12",
+      "srcEnd": "10:09.95",
+      "padTail": 0.0,
+      "voiceCue": "v02",
+      "syncWord": "mitten",
+      "desc": "Khung liền trước s01 (10:08.12→10:09.95): tụt người tìm điểm bám nối thẳng loop sang 10:10.0",
+      "zoom": [1.0, 1.035]
+    }
+  ]
+}

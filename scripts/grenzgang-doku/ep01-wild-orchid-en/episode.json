@@ -1,0 +1,244 @@
+{
+  "episodeId": "ep01-wild-orchid-en",
+  "channelId": "grenzgang-doku-en",
+  "title": "100 Feet Up – NO ROPE on a Rotting Branch",
+  "language": "en",
+  "voiceConfig": "scripts/grenzgang-doku/voice-en.json",
+  "fps": 60,
+  "sourceVideo": "source/Grenzgang Doku/Cành Khô có cây hoa lan Nằm Tận Nơi Xa Nhất  Tất Cả Thợ Săn Ong Và Thợ Hái Lan Đều Bỏ Cuộc, Nhưng Chúng Tôi Vẫn Tiếp Tục! #hoalan #lanrung #matong.mp4",
+  "brandSafety": "Documentary · Do not attempt",
+  "watermarkCover": {
+    "enabled": true,
+    "label": "DOKU · SOUTHEAST ASIA",
+    "top": 414,
+    "right": 0,
+    "minWidth": 420,
+    "height": 112
+  },
+  "subtitles": {
+    "bottomPercent": 35,
+    "maxWordsPerChunk": 3,
+    "highlights": [
+      "NO ROPE",
+      "WILD ORCHID",
+      "ONE HAND"
+    ],
+    "emojiSuffix": {
+      "NO ROPE": "😱",
+      "WILD ORCHID": "🌿",
+      "MONTH'S WAGES": "💵",
+      "ALL OVER": "💀",
+      "ONE HAND": "✋",
+      "DO THIS?": "👇"
+    }
+  },
+  "callouts": [
+    {
+      "text": "⚠️ 100 FT DROP · NO SAFETY",
+      "shotId": "s01",
+      "offset": 0.25,
+      "duration": 2.0,
+      "accent": "warn"
+    },
+    {
+      "text": "⚡ BRITTLE DEAD WOOD",
+      "cue": "v01",
+      "word": "brittle",
+      "offset": -0.15,
+      "duration": 1.85,
+      "accent": "warn"
+    },
+    {
+      "text": "💓 100 FT STRAIGHT DOWN",
+      "shotId": "s07",
+      "offset": 0.45,
+      "duration": 1.95,
+      "accent": "danger"
+    },
+    {
+      "text": "🌿 RARE WILD ORCHID",
+      "shotId": "s08b",
+      "offset": 0.04,
+      "duration": 1.5,
+      "accent": "gold"
+    },
+    {
+      "text": "💵 1+ MONTH'S WAGES",
+      "shotId": "s09b",
+      "offset": 0.04,
+      "duration": 1.75,
+      "accent": "gold"
+    },
+    {
+      "text": "😱 WOULD YOU DO IT? 👇",
+      "shotId": "s12",
+      "offset": 0.12,
+      "duration": 1.6,
+      "accent": "gold"
+    }
+  ],
+  "zeroOutroSeconds": 0.15,
+  "crackWord": "brittle",
+  "silenceBreak": {
+    "afterVoice": "v01",
+    "shotId": "s07",
+    "preGapSeconds": 0.5,
+    "silenceDuration": 2.5,
+    "musicMuteDuration": 0.4
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "outStart": 0.0,
+      "outEnd": 2.3,
+      "srcStart": "00:00.0",
+      "srcEnd": "00:02.5",
+      "voiceCue": "v01",
+      "desc": "Hands gripping machete, looking straight down into deep jungle canopy",
+      "zoom": [1.0, 1.035],
+      "shakeAt": [0.05]
+    },
+    {
+      "id": "s02",
+      "outStart": 2.3,
+      "outEnd": 5.0,
+      "srcStart": "00:03.5",
+      "srcEnd": "00:06.0",
+      "voiceCue": "v01",
+      "syncWord": "no",
+      "desc": "Gripping dry branch, camera glances down into sheer abyss",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s03",
+      "outStart": 5.0,
+      "outEnd": 7.5,
+      "srcStart": "00:15.5",
+      "srcEnd": "00:18.0",
+      "voiceCue": "v01",
+      "syncWord": "Why",
+      "desc": "Pointing out along impossibly long dead branch suspended over valley",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s04",
+      "outStart": 7.5,
+      "outEnd": 10.5,
+      "srcStart": "01:01.0",
+      "srcEnd": "01:04.0",
+      "voiceCue": "v01",
+      "syncWord": "Every",
+      "desc": "Bare hands sliding forward along slick dead bark",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s05",
+      "outStart": 10.5,
+      "outEnd": 13.0,
+      "srcStart": "02:54.0",
+      "srcEnd": "02:56.5",
+      "voiceCue": "v01",
+      "syncWord": "The",
+      "desc": "Branch narrows sharply, bleached hollow dead wood",
+      "zoom": [1.0, 1.04],
+      "shakeWord": "brittle"
+    },
+    {
+      "id": "s06",
+      "outStart": 13.0,
+      "outEnd": 15.5,
+      "srcStart": "03:44.0",
+      "srcEnd": "03:46.5",
+      "desc": "Glancing back toward distant main trunk (breathing pause before silent drop)",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s07",
+      "outStart": 15.5,
+      "outEnd": 18.0,
+      "srcStart": "05:24.0",
+      "srcEnd": "05:26.5",
+      "silentHold": true,
+      "desc": "Straddling the fragile branch tip looking straight down — 2.5s VOICE SILENCE",
+      "zoom": [1.0, 1.05],
+      "pulseAt": [0.42, 0.72]
+    },
+    {
+      "id": "s08",
+      "outStart": 18.0,
+      "outEnd": 20.1,
+      "srcStart": "04:09.5",
+      "srcEnd": "04:13.0",
+      "voiceCue": "v02",
+      "syncWord": "His",
+      "desc": "Close-up of hollow branch tip with wild orchid clinging to the edge",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s08b",
+      "outStart": 20.1,
+      "outEnd": 21.6,
+      "clipFile": "broll_orchid.mp4",
+      "isBroll": true,
+      "voiceCue": "v02",
+      "syncWord": "rare",
+      "desc": "Trending B-roll cutaway: exotic wild slipper orchid macro (Pixabay #215494)",
+      "zoom": [1.02, 1.09]
+    },
+    {
+      "id": "s09",
+      "outStart": 21.6,
+      "outEnd": 23.2,
+      "srcStart": "05:36.0",
+      "srcEnd": "05:39.5",
+      "voiceCue": "v02",
+      "syncWord": "Collectors",
+      "desc": "Using long machete blade to pry wild orchid roots off dry bark",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s09b",
+      "outStart": 23.2,
+      "outEnd": 25.0,
+      "clipFile": "broll_cash.mp4",
+      "isBroll": true,
+      "voiceCue": "v02",
+      "syncWord": "more",
+      "desc": "Trending B-roll cutaway: US $100 dollar bills close-up (Pixabay #198751)",
+      "zoom": [1.03, 1.10]
+    },
+    {
+      "id": "s10",
+      "outStart": 25.0,
+      "outEnd": 28.0,
+      "srcStart": "05:49.0",
+      "srcEnd": "05:52.0",
+      "voiceCue": "v02",
+      "syncWord": "One",
+      "desc": "Holding the wild orchid mid-air 100 feet above the jungle",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s11",
+      "outStart": 28.0,
+      "outEnd": 31.0,
+      "srcStart": "06:18.0",
+      "srcEnd": "06:21.5",
+      "voiceCue": "v02",
+      "syncWord": "On",
+      "desc": "Clamping orchid in one hand while crawling backward along narrow branch",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s12",
+      "outStart": 31.0,
+      "outEnd": 33.0,
+      "srcStart": "06:59.0",
+      "srcEnd": "07:02.0",
+      "voiceCue": "v02",
+      "syncWord": "Would",
+      "desc": "Final look across the impossible dead branch — Zero Outro hard cut",
+      "zoom": [1.0, 1.03]
+    }
+  ]
+}

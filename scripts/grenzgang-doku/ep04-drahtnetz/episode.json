@@ -1,0 +1,214 @@
+{
+  "episodeId": "ep04-drahtnetz",
+  "channelId": "grenzgang-doku",
+  "title": "50 Meter hoch, nur ein Drahtnetz – für 30 €/Liter",
+  "language": "de",
+  "voiceConfig": "scripts/grenzgang-doku/voice.json",
+  "voiceOverride": {
+    "modelId": "eleven_multilingual_v2",
+    "fallbackModelId": "eleven_turbo_v2_5",
+    "voiceSettings": {
+      "stability": 0.34,
+      "similarity_boost": 0.78,
+      "style": 0.16,
+      "use_speaker_boost": true,
+      "speed": 1.05
+    }
+  },
+  "fps": 60,
+  "sourceVideo": "source/Grenzgang Doku/shorts 3/2 Ngày 1 đêm săn mật ong rừng già.mp4",
+  "useRawAudio": false,
+  "soundProfile": "clean-ambient",
+  "ambientConfig": {
+    "introClip": "audio/grenzgang-doku/ep04-drahtnetz/clean_smoke_bees.wav",
+    "bg1Clip": "audio/grenzgang-doku/ep04-drahtnetz/clean_smoke_bees.wav",
+    "silenceClip": "audio/grenzgang-doku/ep04-drahtnetz/clean_bees_swarm.wav",
+    "bg2Clip": "audio/grenzgang-doku/ep04-drahtnetz/clean_smoke_bees.wav",
+    "introDb": -3.5,
+    "bg1Db": -17,
+    "silenceDb": -2.5,
+    "bg2Db": -16,
+    "fadeOutDuration": 0.50,
+    "fadeOutMargin": 0.05
+  },
+  "audioConfig": {
+    "musicVolume": 0.09,
+    "rawAudioDb": -2,
+    "duckThreshold": 0.03,
+    "duckRatio": 3.0
+  },
+  "brandSafety": "Dokumentation · Nicht nachmachen",
+  "bottomVignette": false,
+  "watermarkCover": {
+    "enabled": false
+  },
+  "callouts": [
+    { "shotId": "s01", "endShotId": "s01", "text": "• MITTEN IM RAUCH", "accent": "gold" },
+    { "shotId": "s02", "endShotId": "s03", "text": "• NUR EIN DRAHTNETZ", "accent": "gold" },
+    { "shotId": "s04", "endShotId": "s05", "text": "• 50 M ABGRUND", "accent": "danger" },
+    { "shotId": "s07", "endShotId": "s08", "text": "• NULL SPIELRAUM", "accent": "danger" },
+    { "shotId": "s09", "endShotId": "s09", "text": "• KLEINER ALS ERHOFFT", "accent": "warn" },
+    { "shotId": "s10", "endShotId": "s10", "text": "• RUND 30 € / LITER", "accent": "warn" },
+    { "shotId": "s11", "endShotId": "s11", "text": "• ABSTIEG AUF NÄGELN", "accent": "gold" }
+  ],
+  "subtitles": {
+    "bottomPercent": 35,
+    "maxWordsPerChunk": 3,
+    "holdLastToEnd": false,
+    "lastHoldAfterSpeech": 0.30,
+    "displayMap": {
+      "fünfzig": "50",
+      "dreißig": "30"
+    },
+    "highlights": [
+      "EIN DRAHTNETZ",
+      "NULL SPIELRAUM",
+      "DREISSIG EURO"
+    ]
+  },
+  "voiceIntroOffset": 1.2,
+  "zeroOutroSeconds": 0.70,
+  "silenceBreak": {
+    "afterVoice": "v01",
+    "shotId": "s06",
+    "immediateAfterVoice": true,
+    "preGapSeconds": 0.1,
+    "silenceDuration": 2.0,
+    "musicMuteDuration": 2.0,
+    "fullMute": true
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "outStart": 0.0,
+      "outEnd": 1.2,
+      "srcStart": "04:33.5",
+      "srcEnd": "04:34.7",
+      "padTail": 0.8,
+      "desc": "Khoảng lặng vàng #1: Người leo đội mũ lưới giữa biển khói trắng (khói/gió/ong 0 dB, tắt nhạc)",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s02",
+      "outStart": 1.2,
+      "outEnd": 4.0,
+      "srcStart": "04:35.0",
+      "srcEnd": "04:38.0",
+      "padTail": 1.0,
+      "voiceCue": "v01",
+      "alignToVoiceStart": true,
+      "desc": "Áo hoodie nâu và mặt nạ lưới sắt giữa màn khói dày đặc trên ngọn cây",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s03",
+      "outStart": 4.0,
+      "outEnd": 5.8,
+      "srcStart": "04:30.2",
+      "srcEnd": "04:32.0",
+      "padTail": 1.0,
+      "voiceCue": "v01",
+      "syncWord": "Drahtnetz",
+      "desc": "Bám thân cây cao ngất chuẩn bị leo tiếp sang tổ ong thứ 2",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s04",
+      "outStart": 5.8,
+      "outEnd": 8.6,
+      "srcStart": "04:23.0",
+      "srcEnd": "04:25.8",
+      "padTail": 1.0,
+      "voiceCue": "v01",
+      "syncWord": "Fast",
+      "desc": "Nhìn thẳng xuống vực rừng 50m bên dưới cành cây khói nghi ngút",
+      "zoom": [1.0, 1.04]
+    },
+    {
+      "id": "s05",
+      "outStart": 8.6,
+      "outEnd": 11.5,
+      "srcStart": "04:39.5",
+      "srcEnd": "04:42.2",
+      "padTail": 1.0,
+      "voiceCue": "v01",
+      "syncWord": "Direkt",
+      "shakeWord": "Riesenbienen",
+      "desc": "Ngước lên tán cây nơi đàn ong rừng khổng lồ đang bủa vây",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s06",
+      "outStart": 11.5,
+      "outEnd": 13.5,
+      "srcStart": "04:45.5",
+      "srcEnd": "04:47.5",
+      "padTail": 0.6,
+      "silentHold": true,
+      "desc": "Khoảng lặng vàng #2: Đàn ong rừng khổng lồ phủ kín tổ & bay rào rạt (ong thật 0 dB, tắt nhạc & ẩn badge)",
+      "zoom": [1.0, 1.045],
+      "pulseAt": [0.35, 1.15]
+    },
+    {
+      "id": "s07",
+      "outStart": 13.5,
+      "outEnd": 16.4,
+      "srcStart": "04:26.2",
+      "srcEnd": "04:29.2",
+      "padTail": 1.0,
+      "voiceCue": "v02",
+      "alignToVoiceStart": true,
+      "desc": "Kéo chai nước uống và bó khói bằng dây thừng lên ngọn cây 50m",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s08",
+      "outStart": 16.4,
+      "outEnd": 19.0,
+      "srcStart": "04:49.5",
+      "srcEnd": "04:52.0",
+      "padTail": 1.0,
+      "voiceCue": "v02",
+      "syncWord": "Jeder",
+      "shakeWord": "Spielraum",
+      "desc": "Cắt tổ ong thứ 2 cho vào xô treo lơ lửng trên vực không có chỗ cho sai lầm",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s09",
+      "outStart": 19.0,
+      "outEnd": 20.7,
+      "srcStart": "04:43.0",
+      "srcEnd": "04:44.6",
+      "padTail": 0.8,
+      "voiceCue": "v02",
+      "syncWord": "Nest",
+      "desc": "Cận cảnh tổ ong thứ 2 nhỏ hơn kỳ vọng nhưng đầy ong rừng",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s10",
+      "outStart": 20.7,
+      "outEnd": 23.0,
+      "srcStart": "04:53.5",
+      "srcEnd": "04:57.5",
+      "padTail": 0.0,
+      "voiceCue": "v02",
+      "syncWord": "trotzdem",
+      "desc": "Thả dây ròng rọc đưa túi tổ ong từ trên trời xuống (khóa cứng trước 04:57.5)",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s11",
+      "outStart": 23.0,
+      "outEnd": 25.5,
+      "srcStart": "05:01.2",
+      "srcEnd": "05:04.2",
+      "padTail": 0.0,
+      "voiceCue": "v02",
+      "syncWord": "Würdest",
+      "desc": "Bám từng chiếc đinh sắt tụt xuống thân cây — kéo dài +0.70s hình động thật + fade-out 0.50s (khóa cứng trước 05:04.2)",
+      "zoom": [1.0, 1.035]
+    }
+  ]
+}

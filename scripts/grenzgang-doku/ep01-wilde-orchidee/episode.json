@@ -1,0 +1,167 @@
+{
+  "episodeId": "ep01-wilde-orchidee",
+  "channelId": "grenzgang-doku",
+  "title": "30 Meter hoch – OHNE Seil auf morschem Ast",
+  "language": "de",
+  "fps": 60,
+  "sourceVideo": "source/Grenzgang Doku/Cành Khô có cây hoa lan Nằm Tận Nơi Xa Nhất  Tất Cả Thợ Săn Ong Và Thợ Hái Lan Đều Bỏ Cuộc, Nhưng Chúng Tôi Vẫn Tiếp Tục! #hoalan #lanrung #matong.mp4",
+  "brandSafety": "Dokumentation · Bitte nicht nachmachen",
+  "watermarkCover": {
+    "enabled": true,
+    "label": "DOKU · SÜDOSTASIEN",
+    "top": 414,
+    "right": 0,
+    "minWidth": 420,
+    "height": 112
+  },
+  "subtitles": {
+    "bottomPercent": 35,
+    "maxWordsPerChunk": 3,
+    "highlights": [
+      "OHNE SEIL",
+      "WILDE ORCHIDEE",
+      "NUR EINE HAND"
+    ]
+  },
+  "zeroOutroSeconds": 0.15,
+  "silenceBreak": {
+    "afterVoice": "v01",
+    "shotId": "s07",
+    "preGapSeconds": 0.5,
+    "silenceDuration": 2.5,
+    "musicMuteDuration": 0.4
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "outStart": 0.0,
+      "outEnd": 2.5,
+      "srcStart": "00:00.0",
+      "srcEnd": "00:02.5",
+      "voiceCue": "v01",
+      "desc": "Hai tay cầm dao rựa, nhìn xuống tán rừng sâu hun hút",
+      "zoom": [1.0, 1.035],
+      "shakeAt": [0.05]
+    },
+    {
+      "id": "s02",
+      "outStart": 2.5,
+      "outEnd": 5.0,
+      "srcStart": "00:03.5",
+      "srcEnd": "00:06.0",
+      "voiceCue": "v01",
+      "syncWord": "ohne",
+      "desc": "Tay bám cành khô, góc máy liếc dọc xuống vực sâu",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s03",
+      "outStart": 5.0,
+      "outEnd": 7.5,
+      "srcStart": "00:15.5",
+      "srcEnd": "00:18.0",
+      "voiceCue": "v01",
+      "syncWord": "Wofür",
+      "desc": "Tay chỉ thẳng ra đầu cành khô dài ngoằng giữa thung lũng",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s04",
+      "outStart": 7.5,
+      "outEnd": 10.5,
+      "srcStart": "01:01.0",
+      "srcEnd": "01:04.0",
+      "voiceCue": "v01",
+      "syncWord": "Jeder",
+      "desc": "Hai tay trần trượt trên thân cành trơn nhẵn, bò ra ngoài",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s05",
+      "outStart": 10.5,
+      "outEnd": 13.0,
+      "srcStart": "02:54.0",
+      "srcEnd": "02:56.5",
+      "voiceCue": "v01",
+      "syncWord": "Das",
+      "desc": "Cành thu hẹp dần, gỗ khô bạc màu",
+      "zoom": [1.0, 1.04],
+      "shakeWord": "brüchig"
+    },
+    {
+      "id": "s06",
+      "outStart": 13.0,
+      "outEnd": 15.5,
+      "srcStart": "03:44.0",
+      "srcEnd": "03:46.5",
+      "desc": "Ngoái nhìn lại thân cây chính tít phía sau (chừa khoảng thở trước cảnh 07)",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s07",
+      "outStart": 15.5,
+      "outEnd": 18.0,
+      "srcStart": "05:24.0",
+      "srcEnd": "05:26.5",
+      "silentHold": true,
+      "desc": "Ngồi vắt vẻo chót vót đầu cành, nhìn thẳng xuống vực — TẮT VOICE 2.5s",
+      "zoom": [1.0, 1.05],
+      "pulseAt": [0.42, 0.72]
+    },
+    {
+      "id": "s08",
+      "outStart": 18.0,
+      "outEnd": 21.5,
+      "srcStart": "04:09.5",
+      "srcEnd": "04:13.0",
+      "voiceCue": "v02",
+      "syncWord": "Sein",
+      "desc": "Cận cảnh đầu cành rỗng ruột và cây lan rừng mọc chơ vơ",
+      "zoom": [1.0, 1.04]
+    },
+    {
+      "id": "s09",
+      "outStart": 21.5,
+      "outEnd": 25.0,
+      "srcStart": "05:36.0",
+      "srcEnd": "05:39.5",
+      "voiceCue": "v02",
+      "syncWord": "Sammler",
+      "desc": "Dùng mũi dao dài tách gốc lan khỏi vỏ cây",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s10",
+      "outStart": 25.0,
+      "outEnd": 28.0,
+      "srcStart": "05:49.0",
+      "srcEnd": "05:52.0",
+      "voiceCue": "v02",
+      "syncWord": "Ein",
+      "desc": "Cầm trọn cây lan rừng trên tay giữa không trung",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s11",
+      "outStart": 28.0,
+      "outEnd": 31.5,
+      "srcStart": "06:18.0",
+      "srcEnd": "06:21.5",
+      "voiceCue": "v02",
+      "syncWord": "Für",
+      "desc": "Một tay ôm lan, bò giật lùi dọc cành hẹp về trong",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s12",
+      "outStart": 31.5,
+      "outEnd": 34.5,
+      "srcStart": "06:59.0",
+      "srcEnd": "07:02.0",
+      "voiceCue": "v02",
+      "syncWord": "Würdest",
+      "desc": "Nhìn lại cả đoạn cành khô dài hun hút vừa chinh phục — Zero Outro",
+      "zoom": [1.0, 1.03]
+    }
+  ]
+}

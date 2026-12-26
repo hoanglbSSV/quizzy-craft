@@ -1,0 +1,209 @@
+{
+  "episodeId": "ep02-eisennagel",
+  "channelId": "grenzgang-doku",
+  "title": "Er hämmert Nägel in einen toten Baum – 30m hoch, ohne Seil",
+  "language": "de",
+  "voiceConfig": "scripts/grenzgang-doku/voice.json",
+  "voiceOverride": {
+    "modelId": "eleven_multilingual_v2",
+    "fallbackModelId": "eleven_turbo_v2_5",
+    "voiceSettings": {
+      "stability": 0.36,
+      "similarity_boost": 0.78,
+      "style": 0.20,
+      "use_speaker_boost": true,
+      "speed": 1.05
+    }
+  },
+  "fps": 60,
+  "sourceVideo": "source/Grenzgang Doku/shorts 2/Chinh Phục Ngọn Cây Khô Cao Nhất Vùng Để Hái Hoa Lan, Vàng Seo Chớ Gặp Bất Ngờ! #vangseocho.mp4",
+  "useRawAudio": true,
+  "watermarkMask": "scripts/grenzgang-doku/ep02-eisennagel/wm-mask.png",
+  "soundProfile": "raw-audio",
+  "audioConfig": {
+    "musicVolume": 0.11,
+    "rawAudioDb": -2,
+    "duckThreshold": 0.03,
+    "duckRatio": 3.0
+  },
+  "brandSafety": "Dokumentation · Nicht nachmachen",
+  "bottomVignette": true,
+  "watermarkCover": {
+    "enabled": true,
+    "mode": "card",
+    "compact": true,
+    "bgAlpha": 0.60,
+    "label": "GRENZGANG DOKU",
+    "sublabel": "DOKUMENTATION · SÜDOSTASIEN · ~30 M",
+    "top": 1384,
+    "width": 720,
+    "height": 140,
+    "transformOrigin": "52.6% 75.6%"
+  },
+  "subtitles": {
+    "bottomPercent": 33.5,
+    "maxWordsPerChunk": 3,
+    "holdLastToEnd": true,
+    "highlights": [
+      "KEIN SEIL",
+      "EISENNÄGEL",
+      "DREISSIG METER",
+      "TOTEN BAUM",
+      "LOCKERER NAGEL",
+      "WILDE ORCHIDEE",
+      "MONATSLOHN"
+    ],
+    "chunkTimingOverrides": {
+      "FÜR SAMMLER OFT": { "start": 21.78, "end": 22.48 },
+      "EIN GANZER": { "start": 22.50, "end": 23.22 },
+      "MONATSLOHN": { "start": 23.24, "end": 23.96 }
+    }
+  },
+  "voiceIntroOffset": 1.2,
+  "crackWord": "lockerer",
+  "zeroOutroSeconds": 0.35,
+  "silenceBreak": {
+    "afterVoice": "v01",
+    "shotId": "s07",
+    "immediateAfterVoice": true,
+    "preGapSeconds": 0.12,
+    "silenceDuration": 2.5,
+    "musicMuteDuration": 2.5,
+    "fullMute": true
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "outStart": 0.0,
+      "outEnd": 1.2,
+      "srcStart": "00:56.0",
+      "srcEnd": "00:57.2",
+      "padTail": 1.2,
+      "desc": "Hook SFX: Bám sát thân cây chết, vung búa đập mạnh đinh sắt trước voice",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s02",
+      "outStart": 1.2,
+      "outEnd": 3.2,
+      "srcStart": "00:57.2",
+      "srcEnd": "00:59.5",
+      "voiceCue": "v01",
+      "alignToVoiceStart": true,
+      "desc": "Vào Voice Phần 1: Đập đinh trên thân cây dựng đứng không dây bảo hộ",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s03",
+      "outStart": 3.2,
+      "outEnd": 5.0,
+      "srcStart": "01:08.0",
+      "srcEnd": "01:10.0",
+      "voiceCue": "v01",
+      "syncWord": "und",
+      "desc": "Cắt nhanh góc rộng vung búa giữa biển rừng xanh",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s04",
+      "outStart": 5.0,
+      "outEnd": 7.5,
+      "srcStart": "04:38.0",
+      "srcEnd": "04:40.5",
+      "voiceCue": "v01",
+      "syncWord": "Dreißig",
+      "desc": "Leo cao tự đóng thang đinh lên thân cây chết giữa thung lũng",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s05",
+      "outStart": 7.5,
+      "outEnd": 10.0,
+      "srcStart": "05:10.0",
+      "srcEnd": "05:12.5",
+      "voiceCue": "v01",
+      "syncWord": "hämmert",
+      "desc": "Đứng dạng hai chân trên cành cong giơ búa đóng đinh cao vút",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s06",
+      "outStart": 10.0,
+      "outEnd": 12.5,
+      "srcStart": "07:38.0",
+      "srcEnd": "07:40.5",
+      "voiceCue": "v01",
+      "syncWord": "einziger",
+      "shakeWord": "lockerer",
+      "desc": "Góc quay 360 độ nhìn thẳng xuống vực sâu qua đôi giày vải đỏ",
+      "zoom": [1.0, 1.04]
+    },
+    {
+      "id": "s07",
+      "outStart": 12.5,
+      "outEnd": 13.75,
+      "srcStart": "07:40.5",
+      "srcEnd": "07:42.0",
+      "silentHold": true,
+      "desc": "Khoảng lặng vàng #2 (phần A): Đứng chênh vênh giữa trời — TẮT VOICE & NHẠC",
+      "zoom": [1.0, 1.04],
+      "pulseAt": [0.35, 1.0]
+    },
+    {
+      "id": "s08",
+      "outStart": 13.75,
+      "outEnd": 15.0,
+      "srcStart": "07:20.0",
+      "srcEnd": "07:21.5",
+      "silentHold": true,
+      "silentOffsetRatio": 0.5,
+      "desc": "Khoảng lặng vàng #2 (phần B): Ôm chặt thân cây thở dốc giữa gió rít",
+      "zoom": [1.0, 1.045],
+      "pulseAt": [0.22, 0.85]
+    },
+    {
+      "id": "s09",
+      "outStart": 15.0,
+      "outEnd": 18.0,
+      "srcStart": "05:45.0",
+      "srcEnd": "05:48.0",
+      "voiceCue": "v02",
+      "alignToVoiceStart": true,
+      "desc": "Vào Voice Phần 2: Cận cảnh tay giữ thân cây, lộ bụi lan rừng khổng lồ trên ngọn",
+      "zoom": [1.0, 1.035]
+    },
+    {
+      "id": "s10",
+      "outStart": 18.0,
+      "outEnd": 21.0,
+      "srcStart": "06:15.0",
+      "srcEnd": "06:18.0",
+      "voiceCue": "v02",
+      "syncWord": "Für",
+      "desc": "Dùng dao tách bụi lan rừng quý khỏi vỏ thân cây chết",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s11",
+      "outStart": 21.0,
+      "outEnd": 23.0,
+      "srcStart": "07:12.0",
+      "srcEnd": "07:14.0",
+      "voiceCue": "v02",
+      "syncWord": "Und",
+      "desc": "Đứng trên cành ngang giữa trời chuẩn bị đường về",
+      "zoom": [1.0, 1.03]
+    },
+    {
+      "id": "s12",
+      "outStart": 23.0,
+      "outEnd": 25.0,
+      "srcStart": "08:20.0",
+      "srcEnd": "08:22.0",
+      "voiceCue": "v02",
+      "syncWord": "rückwärts",
+      "desc": "Tụt ngược xuống từng chiếc đinh sắt — Zero Outro cắt cụt kích loop về 0:00",
+      "zoom": [1.0, 1.035]
+    }
+  ]
+}

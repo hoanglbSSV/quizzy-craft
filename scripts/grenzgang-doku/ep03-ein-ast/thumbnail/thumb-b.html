@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    @font-face {
+      font-family: 'Anton';
+      src: url('../../../../fonts/kinetic-editorial/anton-latin.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+      font-display: block;
+    }
+    @font-face {
+      font-family: 'Montserrat';
+      src: url('../../../../fonts/montserrat/Montserrat-VF.ttf') format('truetype');
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: block;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 1080px; height: 1920px; overflow: hidden; background: #07090b; }
+    .canvas { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+    .bg {
+      position: absolute; inset: 0; width: 1080px; height: 1920px;
+      object-fit: cover; filter: contrast(1.10) brightness(1.04);
+    }
+    .top-fade {
+      position: absolute; top: 0; left: 0; right: 0; height: 420px;
+      background: linear-gradient(180deg, rgba(6, 10, 14, 0.72) 0%, rgba(6, 10, 14, 0.30) 52%, rgba(6, 10, 14, 0) 100%);
+    }
+    .top-tag {
+      position: absolute; top: 108px; left: 50%; transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center;
+    }
+    .kicker {
+      display: inline-flex; align-items: center; padding: 9px 24px;
+      background: rgba(10, 13, 19, 0.90); border-left: 5px solid #FFD600; border-radius: 4px;
+      font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 27px;
+      letter-spacing: 0.13em; color: #F4F7FA; text-transform: uppercase; white-space: nowrap;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.48);
+    }
+    .headline {
+      font-family: 'Anton', 'Montserrat', sans-serif;
+      font-size: 118px; line-height: 0.98; letter-spacing: 0.025em;
+      color: #FFD600; -webkit-text-stroke: 8px #000000; paint-order: stroke fill;
+      text-shadow: 0 8px 0 #000000, 0 16px 32px rgba(0,0,0,0.80);
+      text-transform: uppercase; white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg" src="bg-0333.jpg" alt="" />
+    <div class="top-fade"></div>
+    <div class="top-tag">
+      <div class="kicker">NUR AUF NÄGELN · 30 € / LITER</div>
+      <div class="headline">FAST 50 METER!</div>
+    </div>
+  </div>
+</body>
+</html>
